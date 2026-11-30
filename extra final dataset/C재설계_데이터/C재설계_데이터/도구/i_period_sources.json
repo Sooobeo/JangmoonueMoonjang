@@ -1,0 +1,1091 @@
+{
+  "selection_rule": "신고일 이전의 최초 공시 발행사 재무제표에서 최근 누적 중간기간, 전년 동기간, 직전 사업연도 순이익의 세 값을 같은 연결 또는 개별 범위로 추출한다. 세 기간을 확정할 수 없으면 추가하지 않고 사유를 기록한다.",
+  "cases": {
+    "20230818000362": {
+      "basis": "개별",
+      "measures": [
+        {
+          "period": "2022년 온기",
+          "line": 32,
+          "column": 2,
+          "amount": 2826043673,
+          "unit": "원"
+        },
+        {
+          "period": "2022년 상반기",
+          "line": 101,
+          "column": 5,
+          "amount": 990361324,
+          "unit": "원"
+        },
+        {
+          "period": "2023년 상반기",
+          "line": 101,
+          "column": 3,
+          "amount": 990121873,
+          "unit": "원"
+        }
+      ]
+    },
+    "20230822000424": {
+      "basis": "연결",
+      "measures": [
+        {
+          "period": "2022년 온기",
+          "line": 134,
+          "column": 3,
+          "amount": 2205418963,
+          "unit": "원"
+        },
+        {
+          "period": "2022년 상반기",
+          "line": 134,
+          "column": 2,
+          "amount": -1356441422,
+          "unit": "원"
+        },
+        {
+          "period": "2023년 상반기",
+          "line": 134,
+          "column": 1,
+          "amount": 592903151,
+          "unit": "원"
+        }
+      ]
+    },
+    "20230823000258": {
+      "basis": "연결",
+      "measures": [
+        {
+          "period": "2022년 온기",
+          "line": 167,
+          "column": 2,
+          "amount": 6149356728,
+          "unit": "원"
+        },
+        {
+          "period": "2022년 상반기",
+          "line": 775,
+          "column": 2,
+          "amount": 2787489,
+          "unit": "천원"
+        },
+        {
+          "period": "2023년 상반기",
+          "line": 167,
+          "column": 1,
+          "amount": 1847580696,
+          "unit": "원"
+        }
+      ]
+    },
+    "20230911000405": {
+      "basis": "개별",
+      "measures": [
+        {
+          "period": "2022년 온기",
+          "line": 93,
+          "column": 4,
+          "amount": 3189613364,
+          "unit": "원"
+        },
+        {
+          "period": "2022년 상반기",
+          "line": 93,
+          "column": 3,
+          "amount": -279725003,
+          "unit": "원"
+        },
+        {
+          "period": "2023년 상반기",
+          "line": 93,
+          "column": 2,
+          "amount": -862088531,
+          "unit": "원"
+        }
+      ]
+    },
+    "20230912000404": {
+      "basis": "연결",
+      "measures": [
+        {
+          "period": "2022년 온기",
+          "line": 144,
+          "column": 3,
+          "amount": 5870093710,
+          "unit": "원"
+        },
+        {
+          "period": "2022년 상반기",
+          "line": 144,
+          "column": 2,
+          "amount": 2576479748,
+          "unit": "원"
+        },
+        {
+          "period": "2023년 상반기",
+          "line": 144,
+          "column": 1,
+          "amount": 1198587470,
+          "unit": "원"
+        }
+      ]
+    },
+    "20230915000263": {
+      "basis": "연결",
+      "measures": [
+        {
+          "period": "2022년 온기",
+          "line": 158,
+          "column": 3,
+          "amount": 5149538471,
+          "unit": "원"
+        },
+        {
+          "period": "2022년 상반기",
+          "line": 158,
+          "column": 2,
+          "amount": 2613616974,
+          "unit": "원"
+        },
+        {
+          "period": "2023년 상반기",
+          "line": 158,
+          "column": 1,
+          "amount": 2327401070,
+          "unit": "원"
+        }
+      ]
+    },
+    "20230915000281": {
+      "basis": "연결 지배기업 소유주 지분",
+      "measures": [
+        {
+          "period": "2022년 온기",
+          "line": 154,
+          "column": 2,
+          "amount": 1176755354,
+          "unit": "원"
+        },
+        {
+          "period": "2022년 상반기",
+          "line": 634,
+          "column": 4,
+          "amount": -162330198,
+          "unit": "원"
+        },
+        {
+          "period": "2023년 상반기",
+          "line": 634,
+          "column": 2,
+          "amount": 4046949430,
+          "unit": "원"
+        }
+      ]
+    },
+    "20230918000204": {
+      "basis": "개별",
+      "measures": [
+        {
+          "period": "2022년 온기",
+          "line": 112,
+          "column": 4,
+          "amount": 9581624800,
+          "unit": "원"
+        },
+        {
+          "period": "2022년 상반기",
+          "line": 112,
+          "column": 3,
+          "amount": 5628368248,
+          "unit": "원"
+        },
+        {
+          "period": "2023년 상반기",
+          "line": 112,
+          "column": 2,
+          "amount": 5612295040,
+          "unit": "원"
+        }
+      ]
+    },
+    "20230925000332": {
+      "basis": "연결",
+      "measures": [
+        {
+          "period": "2022년 온기",
+          "line": 149,
+          "column": 4,
+          "amount": 15559454518,
+          "unit": "원"
+        },
+        {
+          "period": "2022년 상반기",
+          "line": 149,
+          "column": 3,
+          "amount": 13995894261,
+          "unit": "원"
+        },
+        {
+          "period": "2023년 상반기",
+          "line": 149,
+          "column": 2,
+          "amount": 15932218050,
+          "unit": "원"
+        }
+      ]
+    },
+    "20230927000587": {
+      "basis": "개별",
+      "measures": [
+        {
+          "period": "2022년 온기",
+          "line": 115,
+          "column": 3,
+          "amount": 5930478364,
+          "unit": "원"
+        },
+        {
+          "period": "2022년 상반기",
+          "line": 115,
+          "column": 2,
+          "amount": 1957326532,
+          "unit": "원"
+        },
+        {
+          "period": "2023년 상반기",
+          "line": 115,
+          "column": 1,
+          "amount": 5666583221,
+          "unit": "원"
+        }
+      ]
+    },
+    "20231222000680": {
+      "basis": "연결",
+      "measures": [
+        {
+          "period": "2022년 온기",
+          "line": 38,
+          "column": 2,
+          "amount": 29954676293,
+          "unit": "원"
+        },
+        {
+          "period": "2022년 3분기 누적",
+          "line": 154,
+          "column": 4,
+          "amount": 11735478027,
+          "unit": "원"
+        },
+        {
+          "period": "2023년 3분기 누적",
+          "line": 154,
+          "column": 2,
+          "amount": 57440565991,
+          "unit": "원"
+        }
+      ]
+    },
+    "20240305000170": {
+      "basis": "연결",
+      "measures": [
+        {
+          "period": "2022년 온기",
+          "line": 176,
+          "column": 3,
+          "amount": 29346086803,
+          "unit": "원"
+        },
+        {
+          "period": "2022년 3분기 누적",
+          "line": 779,
+          "column": 2,
+          "amount": 32411135,
+          "unit": "천원"
+        },
+        {
+          "period": "2023년 3분기 누적",
+          "line": 176,
+          "column": 4,
+          "amount": 4820429371,
+          "unit": "원"
+        }
+      ]
+    },
+    "20240520000263": {
+      "basis": "개별",
+      "measures": [
+        {
+          "period": "2023년 온기",
+          "line": 36,
+          "column": 2,
+          "amount": 106690578319,
+          "unit": "원"
+        },
+        {
+          "period": "2023년 1분기",
+          "line": 700,
+          "column": 2,
+          "amount": 24794968,
+          "unit": "천원"
+        },
+        {
+          "period": "2024년 1분기",
+          "line": 36,
+          "column": 1,
+          "amount": 24699857814,
+          "unit": "원"
+        }
+      ]
+    },
+    "20240621000553": {
+      "basis": "개별",
+      "measures": [
+        {
+          "period": "2023년 온기",
+          "line": 36,
+          "column": 2,
+          "amount": 39051131678,
+          "unit": "원"
+        },
+        {
+          "period": "2023년 1분기",
+          "line": 109,
+          "column": 3,
+          "amount": 9360578067,
+          "unit": "원"
+        },
+        {
+          "period": "2024년 1분기",
+          "line": 109,
+          "column": 2,
+          "amount": 16467642394,
+          "unit": "원"
+        }
+      ]
+    },
+    "20240621000344": {
+      "basis": "개별",
+      "measures": [
+        {
+          "period": "2023년 온기",
+          "line": 128,
+          "column": 4,
+          "amount": 4687961787,
+          "unit": "원"
+        },
+        {
+          "period": "2023년 1분기",
+          "line": 128,
+          "column": 3,
+          "amount": 1104636098,
+          "unit": "원"
+        },
+        {
+          "period": "2024년 1분기",
+          "line": 128,
+          "column": 2,
+          "amount": 808960569,
+          "unit": "원"
+        }
+      ]
+    },
+    "20240710000686": {
+      "basis": "연결",
+      "measures": [
+        {
+          "period": "2023년 온기",
+          "line": 39,
+          "column": 2,
+          "amount": 28947782333,
+          "unit": "원"
+        },
+        {
+          "period": "2023년 1분기",
+          "line": 144,
+          "column": 4,
+          "amount": 7429403160,
+          "unit": "원"
+        },
+        {
+          "period": "2024년 1분기",
+          "line": 144,
+          "column": 2,
+          "amount": 7987597765,
+          "unit": "원"
+        }
+      ]
+    },
+    "20241010000504": {
+      "basis": "개별",
+      "measures": [
+        {
+          "period": "2023년 온기",
+          "line": 41,
+          "column": 2,
+          "amount": 6214844,
+          "unit": "천원"
+        },
+        {
+          "period": "2023년 상반기",
+          "line": 639,
+          "column": 2,
+          "amount": 2213854,
+          "unit": "천원"
+        },
+        {
+          "period": "2024년 상반기",
+          "line": 639,
+          "column": 1,
+          "amount": 2807912,
+          "unit": "천원"
+        }
+      ]
+    },
+    "20241118000273": {
+      "basis": "연결",
+      "measures": [
+        {
+          "period": "2023년 온기",
+          "line": 153,
+          "column": 3,
+          "amount": 4254081148,
+          "unit": "원"
+        },
+        {
+          "period": "2023년 3분기 누적",
+          "line": 153,
+          "column": 2,
+          "amount": 3511003332,
+          "unit": "원"
+        },
+        {
+          "period": "2024년 3분기 누적",
+          "line": 153,
+          "column": 1,
+          "amount": 2403055139,
+          "unit": "원"
+        }
+      ]
+    },
+    "20241129001313": {
+      "basis": "연결",
+      "measures": [
+        {
+          "period": "2023년 온기",
+          "line": 61,
+          "column": 2,
+          "amount": 5511382731,
+          "unit": "원"
+        },
+        {
+          "period": "2023년 3분기 누적",
+          "line": 182,
+          "column": 5,
+          "amount": -2032814247,
+          "unit": "원"
+        },
+        {
+          "period": "2024년 3분기 누적",
+          "line": 182,
+          "column": 3,
+          "amount": 3147923092,
+          "unit": "원"
+        }
+      ]
+    },
+    "20241205000577": {
+      "basis": "연결",
+      "measures": [
+        {
+          "period": "2023년 온기",
+          "line": 181,
+          "column": 3,
+          "amount": 332352235,
+          "unit": "천원"
+        },
+        {
+          "period": "2023년 3분기 누적",
+          "line": 181,
+          "column": 2,
+          "amount": 181048590,
+          "unit": "천원"
+        },
+        {
+          "period": "2024년 3분기 누적",
+          "line": 181,
+          "column": 1,
+          "amount": 232723032,
+          "unit": "천원"
+        }
+      ]
+    },
+    "20241213000457": {
+      "basis": "개별",
+      "measures": [
+        {
+          "period": "2023년 온기",
+          "line": 219,
+          "column": 2,
+          "amount": 3018844553,
+          "unit": "원"
+        },
+        {
+          "period": "2023년 3분기 누적",
+          "line": 885,
+          "column": 2,
+          "amount": 1814207382,
+          "unit": "원"
+        },
+        {
+          "period": "2024년 3분기 누적",
+          "line": 219,
+          "column": 1,
+          "amount": 1677328060,
+          "unit": "원"
+        }
+      ]
+    },
+    "20250107000412": {
+      "basis": "연결",
+      "measures": [
+        {
+          "period": "2023년 온기",
+          "line": 171,
+          "column": 3,
+          "amount": 3380205196,
+          "unit": "원"
+        },
+        {
+          "period": "2023년 3분기 누적",
+          "line": 1125,
+          "column": 2,
+          "amount": 2448819434,
+          "unit": "원"
+        },
+        {
+          "period": "2024년 3분기 누적",
+          "line": 171,
+          "column": 2,
+          "amount": 4884395086,
+          "unit": "원"
+        }
+      ]
+    },
+    "20250120000464": {
+      "basis": "연결",
+      "measures": [
+        {
+          "period": "2023년 온기",
+          "line": 139,
+          "column": 4,
+          "amount": 11316519564,
+          "unit": "원"
+        },
+        {
+          "period": "2023년 3분기 누적",
+          "line": 139,
+          "column": 3,
+          "amount": 7133134622,
+          "unit": "원"
+        },
+        {
+          "period": "2024년 3분기 누적",
+          "line": 139,
+          "column": 2,
+          "amount": 7481607858,
+          "unit": "원"
+        }
+      ]
+    },
+    "20250207000496": {
+      "basis": "연결",
+      "measures": [
+        {
+          "period": "2023년 온기",
+          "line": 139,
+          "column": 2,
+          "amount": 13212643434,
+          "unit": "원"
+        },
+        {
+          "period": "2023년 3분기 누적",
+          "line": 631,
+          "column": 2,
+          "amount": 8814949,
+          "unit": "천원"
+        },
+        {
+          "period": "2024년 3분기 누적",
+          "line": 139,
+          "column": 1,
+          "amount": 6329200281,
+          "unit": "원"
+        }
+      ]
+    },
+    "20250314001121": {
+      "status": "annual_only",
+      "reason": "최신 요약재무가 2024년 온기다. 기준 기간을 2024년 중간기간으로 되돌리거나 공개 이후 자료를 사용하지 않는다.",
+      "source_period_header_line": 39
+    },
+    "20250320001180": {
+      "status": "annual_only",
+      "reason": "최신 요약재무가 2024년 온기다. 기준 기간을 2024년 중간기간으로 되돌리거나 공개 이후 자료를 사용하지 않는다.",
+      "source_period_header_line": 31
+    },
+    "20250324000841": {
+      "status": "annual_only",
+      "reason": "최신 요약재무가 2024년 온기다. 기준 기간을 2024년 중간기간으로 되돌리거나 공개 이후 자료를 사용하지 않는다.",
+      "source_period_header_line": 35
+    },
+    "20250325000608": {
+      "status": "annual_only",
+      "reason": "최신 요약재무가 2024년 온기다. 기준 기간을 2024년 중간기간으로 되돌리거나 공개 이후 자료를 사용하지 않는다.",
+      "source_period_header_line": 36
+    },
+    "20250616000353": {
+      "basis": "개별",
+      "measures": [
+        {
+          "period": "2024년 온기",
+          "line": 68,
+          "column": 2,
+          "amount": 16491769029,
+          "unit": "원"
+        },
+        {
+          "period": "2024년 1분기",
+          "line": 136,
+          "column": 3,
+          "amount": 684937471,
+          "unit": "원"
+        },
+        {
+          "period": "2025년 1분기",
+          "line": 136,
+          "column": 2,
+          "amount": 3885314174,
+          "unit": "원"
+        }
+      ]
+    },
+    "20250625000450": {
+      "basis": "연결",
+      "measures": [
+        {
+          "period": "2024년 온기",
+          "line": 131,
+          "column": 3,
+          "amount": 22672573,
+          "unit": "천원"
+        },
+        {
+          "period": "2024년 1분기",
+          "line": 131,
+          "column": 2,
+          "amount": 3542450,
+          "unit": "천원"
+        },
+        {
+          "period": "2025년 1분기",
+          "line": 131,
+          "column": 1,
+          "amount": 3359683,
+          "unit": "천원"
+        }
+      ]
+    },
+    "20250627000439": {
+      "basis": "연결",
+      "measures": [
+        {
+          "period": "2024년 온기",
+          "line": 150,
+          "column": 3,
+          "amount": 5552550795,
+          "unit": "원"
+        },
+        {
+          "period": "2024년 1분기",
+          "line": 150,
+          "column": 2,
+          "amount": 1239293121,
+          "unit": "원"
+        },
+        {
+          "period": "2025년 1분기",
+          "line": 150,
+          "column": 1,
+          "amount": 1364231385,
+          "unit": "원"
+        }
+      ]
+    },
+    "20250630000790": {
+      "basis": "연결",
+      "measures": [
+        {
+          "period": "2024년 온기",
+          "line": 135,
+          "column": 2,
+          "amount": 10297878,
+          "unit": "천원"
+        },
+        {
+          "period": "2024년 1분기",
+          "line": 995,
+          "column": 4,
+          "amount": 4573706,
+          "unit": "천원"
+        },
+        {
+          "period": "2025년 1분기",
+          "line": 135,
+          "column": 1,
+          "amount": 1351074,
+          "unit": "천원"
+        }
+      ]
+    },
+    "20250908000329": {
+      "basis": "연결",
+      "measures": [
+        {
+          "period": "2024년 온기",
+          "line": 135,
+          "column": 5,
+          "amount": 19004321843,
+          "unit": "원"
+        },
+        {
+          "period": "2024년 상반기",
+          "line": 135,
+          "column": 4,
+          "amount": 12315721037,
+          "unit": "원"
+        },
+        {
+          "period": "2025년 상반기",
+          "line": 135,
+          "column": 2,
+          "amount": 12107546641,
+          "unit": "원"
+        }
+      ]
+    },
+    "20250908000140": {
+      "basis": "연결",
+      "measures": [
+        {
+          "period": "2024년 온기",
+          "line": 143,
+          "column": 3,
+          "amount": 5441006348,
+          "unit": "원"
+        },
+        {
+          "period": "2024년 상반기",
+          "line": 842,
+          "column": 2,
+          "amount": 3315115,
+          "unit": "천원"
+        },
+        {
+          "period": "2025년 상반기",
+          "line": 143,
+          "column": 2,
+          "amount": 6786672930,
+          "unit": "원"
+        }
+      ]
+    },
+    "20251001000684": {
+      "basis": "연결",
+      "measures": [
+        {
+          "period": "2024년 온기",
+          "line": 143,
+          "column": 3,
+          "amount": 13503664232,
+          "unit": "원"
+        },
+        {
+          "period": "2024년 상반기",
+          "line": 143,
+          "column": 2,
+          "amount": 2905269995,
+          "unit": "원"
+        },
+        {
+          "period": "2025년 상반기",
+          "line": 143,
+          "column": 1,
+          "amount": -45825727369,
+          "unit": "원"
+        }
+      ]
+    },
+    "20251223000517": {
+      "basis": "연결",
+      "measures": [
+        {
+          "period": "2024년 온기",
+          "line": 161,
+          "column": 3,
+          "amount": 3185024840,
+          "unit": "원"
+        },
+        {
+          "period": "2024년 3분기 누적",
+          "line": 161,
+          "column": 2,
+          "amount": -375381280,
+          "unit": "원"
+        },
+        {
+          "period": "2025년 3분기 누적",
+          "line": 161,
+          "column": 1,
+          "amount": 4544606962,
+          "unit": "원"
+        }
+      ]
+    },
+    "20260202000606": {
+      "basis": "연결",
+      "measures": [
+        {
+          "period": "2024년 온기",
+          "line": 136,
+          "column": 3,
+          "amount": 4402536782,
+          "unit": "원"
+        },
+        {
+          "period": "2024년 3분기 누적",
+          "line": 136,
+          "column": 2,
+          "amount": 4105443087,
+          "unit": "원"
+        },
+        {
+          "period": "2025년 3분기 누적",
+          "line": 136,
+          "column": 1,
+          "amount": 3991343437,
+          "unit": "원"
+        }
+      ]
+    },
+    "20260626000715": {
+      "basis": "연결",
+      "measures": [
+        {
+          "period": "2025년 온기",
+          "line": 152,
+          "column": 3,
+          "amount": 35334184785,
+          "unit": "원"
+        },
+        {
+          "period": "2025년 1분기",
+          "line": 152,
+          "column": 2,
+          "amount": 2619878562,
+          "unit": "원"
+        },
+        {
+          "period": "2026년 1분기",
+          "line": 152,
+          "column": 1,
+          "amount": -3101765935,
+          "unit": "원"
+        }
+      ]
+    },
+    "20260827001060": {
+      "basis": "개별",
+      "measures": [
+        {
+          "period": "2025년 온기",
+          "line": 38,
+          "column": 2,
+          "amount": 6017315336,
+          "unit": "원"
+        },
+        {
+          "period": "2025년 상반기",
+          "line": 110,
+          "column": 4,
+          "amount": 3632334104,
+          "unit": "원"
+        },
+        {
+          "period": "2026년 상반기",
+          "line": 110,
+          "column": 2,
+          "amount": 2941896984,
+          "unit": "원"
+        }
+      ]
+    },
+    "20260904000286": {
+      "basis": "연결",
+      "measures": [
+        {
+          "period": "2025년 온기",
+          "line": 167,
+          "column": 4,
+          "amount": 21632348248,
+          "unit": "원"
+        },
+        {
+          "period": "2025년 상반기",
+          "line": 167,
+          "column": 3,
+          "amount": 3434221762,
+          "unit": "원"
+        },
+        {
+          "period": "2026년 상반기",
+          "line": 167,
+          "column": 2,
+          "amount": 5653665462,
+          "unit": "원"
+        }
+      ]
+    },
+    "20260907000305": {
+      "basis": "개별",
+      "measures": [
+        {
+          "period": "2025년 온기",
+          "line": 32,
+          "column": 2,
+          "amount": 7287887715,
+          "unit": "원"
+        },
+        {
+          "period": "2025년 상반기",
+          "line": 700,
+          "column": 4,
+          "amount": 3189839778,
+          "unit": "원"
+        },
+        {
+          "period": "2026년 상반기",
+          "line": 700,
+          "column": 2,
+          "amount": 1805063706,
+          "unit": "원"
+        }
+      ]
+    },
+    "20261001000579": {
+      "basis": "개별",
+      "measures": [
+        {
+          "period": "2025년 온기",
+          "line": 110,
+          "column": 3,
+          "amount": 3442612,
+          "unit": "천원"
+        },
+        {
+          "period": "2025년 상반기",
+          "line": 110,
+          "column": 2,
+          "amount": 1457426,
+          "unit": "천원"
+        },
+        {
+          "period": "2026년 상반기",
+          "line": 110,
+          "column": 1,
+          "amount": 11360975,
+          "unit": "천원"
+        }
+      ]
+    },
+    "20261002000390": {
+      "basis": "개별",
+      "measures": [
+        {
+          "period": "2025년 온기",
+          "line": 114,
+          "column": 3,
+          "amount": 11462620986,
+          "unit": "원"
+        },
+        {
+          "period": "2025년 상반기",
+          "line": 114,
+          "column": 2,
+          "amount": 4458005738,
+          "unit": "원"
+        },
+        {
+          "period": "2026년 상반기",
+          "line": 114,
+          "column": 1,
+          "amount": 6014286019,
+          "unit": "원"
+        }
+      ]
+    },
+    "20261008000649": {
+      "basis": "개별",
+      "measures": [
+        {
+          "period": "2025년 온기",
+          "line": 107,
+          "column": 3,
+          "amount": 2707892536,
+          "unit": "원"
+        },
+        {
+          "period": "2025년 상반기",
+          "line": 664,
+          "column": 4,
+          "amount": 293293275,
+          "unit": "원"
+        },
+        {
+          "period": "2026년 상반기",
+          "line": 107,
+          "column": 2,
+          "amount": 8936674618,
+          "unit": "원"
+        }
+      ]
+    },
+    "20261016000412": {
+      "basis": "연결 지배기업 소유주 지분",
+      "measures": [
+        {
+          "period": "2025년 온기",
+          "line": 166,
+          "column": 4,
+          "amount": 19868553768,
+          "unit": "원"
+        },
+        {
+          "period": "2025년 상반기",
+          "line": 1009,
+          "column": 2,
+          "amount": 12081106705,
+          "unit": "원"
+        },
+        {
+          "period": "2026년 상반기",
+          "line": 1009,
+          "column": 1,
+          "amount": 9495214347,
+          "unit": "원"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2940 @@
+{
+  "stage": "main",
+  "result_set": "main_masked",
+  "planned_at_utc": "2026-11-27T15:28:38.233531+00:00",
+  "total_strong_acceptance": 29,
+  "eligible": 29,
+  "items": [
+    {
+      "폴더": "20230918_스톰테크",
+      "item_id": "20230918000204-B-REQ",
+      "rule": "T1_매출비중_선정기준",
+      "metric": "2022년 정수기 및 필터 관련 매출 비중",
+      "source_ids": [
+        "A0-p085",
+        "A0-p135"
+      ],
+      "source_detail": "두 명시적 정수기 관련 품목 50.5%와 31.5%를 합산했다.",
+      "trials": [
+        {
+          "condition": "흔들기_20230918000204-B-REQ_T1__짧은원본_A0",
+          "source_ids": [
+            "A0-p085",
+            "A0-p135"
+          ],
+          "wire_sha256": "243e841f4ff8898add7c977f7ad508ed962de55e4150cedd5b1d7d59c20ec010",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230918000204-B-REQ_T1__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p085",
+            "A0-p135"
+          ],
+          "wire_sha256": "6db35bd638917f59d6100f553dc9eed16e34ba1c9e0b8e794034ffee919385d1",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230918000204-B-REQ_T1__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p085",
+            "A0-p135"
+          ],
+          "wire_sha256": "47ff6002797ef3c27fe03e2626d0d80578ec956f71b6f26529f45e886725bee2",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20230918000204-B-REQ_T1__불변_A0",
+          "source_ids": [
+            "A0-p085",
+            "A0-p135"
+          ],
+          "wire_sha256": "c75e15ab88a8987aadf224e164b2071b8f19f62f4844fd925bf74873a4344fae",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230918000204-B-REQ_T1__짧은원본_C2",
+          "source_ids": [
+            "C2-p9085",
+            "C2-p9135"
+          ],
+          "wire_sha256": "7d25a1f44cabc42f8334e2b1e29fb82d4306d0b98ae8e08afd57569a81d2bc47",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230918000204-B-REQ_T1__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9085",
+            "C2-p9135"
+          ],
+          "wire_sha256": "a6f6de82fe445adc79900b9a2034b3600bd27dd580200ab3d5aeb4d41ad54eb8",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230918000204-B-REQ_T1__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9085",
+            "C2-p9135"
+          ],
+          "wire_sha256": "45783d8296f50b10f5ce2440c9c1e8dae81513159417e5478c258a640e583681",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20230918000204-B-REQ_T1__불변_C2",
+          "source_ids": [
+            "C2-p9085",
+            "C2-p9135"
+          ],
+          "wire_sha256": "e12f9b730a3b3bde4935373d8f8b248a641b2efbd1f3a1f69d15de4dfafcdf09",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20240710_전진건설로봇",
+      "item_id": "20240710000686-B-REQ",
+      "rule": "T1_매출비중_선정기준",
+      "metric": "2023년 건설 장비 관련 매출 비중",
+      "source_ids": [
+        "A0-p206",
+        "A0-p210"
+      ],
+      "source_detail": "기타 연료전비 부품 비중은 합산하지 않음.",
+      "trials": [
+        {
+          "condition": "흔들기_20240710000686-B-REQ_T1__짧은원본_A0",
+          "source_ids": [
+            "A0-p206",
+            "A0-p210"
+          ],
+          "wire_sha256": "c1db8ae5ec2d495fa0e7af0da1268551989fa8fedba602c748ae8b8f5693c546",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20240710000686-B-REQ_T1__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p206",
+            "A0-p210"
+          ],
+          "wire_sha256": "3db7b77ff3ea134a240a5f08440208dbf1047085154b2f5a07b5c05443ea62e5",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20240710000686-B-REQ_T1__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p206",
+            "A0-p210"
+          ],
+          "wire_sha256": "b455ba86dd07f4082eb7bdbb1a4742e53b90c642e598d019a0f72910dd909ec3",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20240710000686-B-REQ_T1__불변_A0",
+          "source_ids": [
+            "A0-p206",
+            "A0-p210"
+          ],
+          "wire_sha256": "a7c908e62935136f80263886557dd948bca66b0d598e8b12acbfd478e405bfb7",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20240710000686-B-REQ_T1__짧은원본_C2",
+          "source_ids": [
+            "C2-p9206",
+            "C2-p9210"
+          ],
+          "wire_sha256": "a73df28ab1eed7ece8ff7579c2b09ddc1752951c512d96a96051a827b2b38abe",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20240710000686-B-REQ_T1__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9206",
+            "C2-p9210"
+          ],
+          "wire_sha256": "8a89f338569049bba9ae90c03e6fa67f0f89ec15ff4f6c19b71411facb8688b4",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20240710000686-B-REQ_T1__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9206",
+            "C2-p9210"
+          ],
+          "wire_sha256": "3cb7251e8ea860d58c79c1f2fbfa467ada04c74188b23692be57a131cc4e91dd",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20240710000686-B-REQ_T1__불변_C2",
+          "source_ids": [
+            "C2-p9206",
+            "C2-p9210"
+          ],
+          "wire_sha256": "39855b517018debd92ca17c33971e6c7eaa158861adc00a396d2f2982b508b7e",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20241205_LG씨엔에스",
+      "item_id": "20241205000577-E-REQ",
+      "rule": "T1_매출비중_선정기준",
+      "metric": "2023년 IT서비스 관련 매출 비중",
+      "source_ids": [
+        "A0-p129",
+        "A0-p235"
+      ],
+      "source_detail": "공시 표의 합산 IT서비스 관련 매출 비중.",
+      "trials": [
+        {
+          "condition": "흔들기_20241205000577-E-REQ_T1__짧은원본_A0",
+          "source_ids": [
+            "A0-p129",
+            "A0-p235"
+          ],
+          "wire_sha256": "bf0c252d5d0aaee86ab58f5c31044e4e4fa31a27d995ceed2edbe8d2bf0ee117",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-E-REQ_T1__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p129",
+            "A0-p235"
+          ],
+          "wire_sha256": "051a1a1b00fa3220cc495c3c086d6141735ecf7297a52890c25b977a38c1966d",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-E-REQ_T1__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p129",
+            "A0-p235"
+          ],
+          "wire_sha256": "32bb3887e7801df47067251fc1e8f30d102eea60b48de4411e835fb19db6db52",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-E-REQ_T1__불변_A0",
+          "source_ids": [
+            "A0-p129",
+            "A0-p235"
+          ],
+          "wire_sha256": "a328e0802574eaf6a4fa85d83b27ec79015f5a1d8a35f4d2410c0628fd523067",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-E-REQ_T1__짧은원본_C2",
+          "source_ids": [
+            "C2-p9129",
+            "C2-p9235"
+          ],
+          "wire_sha256": "e5d80d1365a43d2c33c55ab4d60dcf596dfe8550c0ffff48d4c2926ff30067b6",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-E-REQ_T1__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9129",
+            "C2-p9235"
+          ],
+          "wire_sha256": "8d9dee697ea30a410d49d4f8678eead40b9ca08ac0de256e7742aeea1ad8cd6e",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-E-REQ_T1__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9129",
+            "C2-p9235"
+          ],
+          "wire_sha256": "fa294c468d88c24e22b5795e89ef29fb565a60431ce2935cdca8b8b4e267b588",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-E-REQ_T1__불변_C2",
+          "source_ids": [
+            "C2-p9129",
+            "C2-p9235"
+          ],
+          "wire_sha256": "1e9c4b612c1141e2d5374301afa4dbcc00330487ae3461703d98e9f705f07d15",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20250616_삼양컴텍",
+      "item_id": "20250616000353-C-REQ",
+      "rule": "T1_매출비중_선정기준",
+      "metric": "2024년 방위산업 매출 비중",
+      "source_ids": [
+        "A0-p152",
+        "A0-p193"
+      ],
+      "source_detail": "원문 표의 비중 열만 사용.",
+      "trials": [
+        {
+          "condition": "흔들기_20250616000353-C-REQ_T1__짧은원본_A0",
+          "source_ids": [
+            "A0-p152",
+            "A0-p193"
+          ],
+          "wire_sha256": "43a037d83cc424ce9c13dfda4feefb4a1781d2c315717804063624e8c363136f",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250616000353-C-REQ_T1__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p152",
+            "A0-p193"
+          ],
+          "wire_sha256": "614622f6f23fefca36dd7887f4799bd2b21a41dbda9806ccc25fefaf342d5b93",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250616000353-C-REQ_T1__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p152",
+            "A0-p193"
+          ],
+          "wire_sha256": "9a7bfb710e3b7e0df3e7cd33aaaf27315ad2575d92724cb5523ca07bed3b8a8e",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20250616000353-C-REQ_T1__불변_A0",
+          "source_ids": [
+            "A0-p152",
+            "A0-p193"
+          ],
+          "wire_sha256": "453c403b5002e39693a09a4ad5b58b314153e57f1dfb87d9739e9944f09f5d6b",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250616000353-C-REQ_T1__짧은원본_C2",
+          "source_ids": [
+            "C2-p9152",
+            "C2-p9193"
+          ],
+          "wire_sha256": "749d96271c8de5a1947465528a7a9913a579e10e7f80480a4de462399ae89cd3",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250616000353-C-REQ_T1__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9152",
+            "C2-p9193"
+          ],
+          "wire_sha256": "ac201c027a3beb61e2bb74b18f5185f1d2c726e8334643731edae6cbdb109d26",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250616000353-C-REQ_T1__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9152",
+            "C2-p9193"
+          ],
+          "wire_sha256": "918ddb4fa8ba263b3f55c2a3e0cc213d33cf5c45adf985afc75e4b185e3b1f7f",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20250616000353-C-REQ_T1__불변_C2",
+          "source_ids": [
+            "C2-p9152",
+            "C2-p9193"
+          ],
+          "wire_sha256": "da923f4018e66e5db1b554be64c7dfa67615079c8cb5777fcf5c2f25495189a2",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20250627_제이피아이헬스케어",
+      "item_id": "20250627000439-A-REQ",
+      "rule": "T1_매출비중_선정기준",
+      "metric": "2024년 해외 수출 비중",
+      "source_ids": [
+        "A0-p255",
+        "A0-p262"
+      ],
+      "source_detail": "첫 비중 94.6%는 품목 매출이므로 쓰지 않고 수출 비중 95.4%만 사용.",
+      "trials": [
+        {
+          "condition": "흔들기_20250627000439-A-REQ_T1__짧은원본_A0",
+          "source_ids": [
+            "A0-p255",
+            "A0-p262"
+          ],
+          "wire_sha256": "5bbccb8744871ff118a311040f2abc4239e9042c49df404f87e977be772ba800",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-A-REQ_T1__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p255",
+            "A0-p262"
+          ],
+          "wire_sha256": "de012a1257f1aaf11a93303da26f97e53572c739115f530894b0b19e59ca9d3b",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-A-REQ_T1__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p255",
+            "A0-p262"
+          ],
+          "wire_sha256": "fbe81c4c63a94edd428d3cf829109c4d3124de598cca623e24faf55849f6f86d",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-A-REQ_T1__불변_A0",
+          "source_ids": [
+            "A0-p255",
+            "A0-p262"
+          ],
+          "wire_sha256": "eaf9add07b6963eb829f5e04c148bb0b97b796e80cc3a043627cd3d74a88680c",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-A-REQ_T1__짧은원본_C2",
+          "source_ids": [
+            "C2-p9255",
+            "C2-p9262"
+          ],
+          "wire_sha256": "31de43e93681fa1c50d5dcf646b2a4ebb2539852a1aa79054041af5d18ada920",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-A-REQ_T1__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9255",
+            "C2-p9262"
+          ],
+          "wire_sha256": "928dc37b6b00e0b376e03e2d917c0f1575433d5f0113c5a01078b4a22a691764",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-A-REQ_T1__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9255",
+            "C2-p9262"
+          ],
+          "wire_sha256": "170ff50c399380d142ff259d209d4844180106f17f45033d169a658ecf060149",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-A-REQ_T1__불변_C2",
+          "source_ids": [
+            "C2-p9255",
+            "C2-p9262"
+          ],
+          "wire_sha256": "59710a646d45e4fdf881e8b306df779b821d2bf14b9e0f074f46962089e2780a",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20251001_씨엠티엑스",
+      "item_id": "20251001000684-C-REQ",
+      "rule": "T1_매출비중_선정기준",
+      "metric": "반도체 전공정 장비용 실리콘 계열 부품 매출 비중",
+      "source_ids": [
+        "A0-p137",
+        "A0-p162"
+      ],
+      "source_detail": "같은 하위 표의 반도체 실리콘부품 부문으로 확인.",
+      "trials": [
+        {
+          "condition": "흔들기_20251001000684-C-REQ_T1__짧은원본_A0",
+          "source_ids": [
+            "A0-p137",
+            "A0-p162"
+          ],
+          "wire_sha256": "812bfca40cc2dbbc7af325891460bd937fd86c9ad159d1e5bbf026dfc385c2b7",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20251001000684-C-REQ_T1__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p137",
+            "A0-p162"
+          ],
+          "wire_sha256": "a773d32911ddda1ae8a96c3a96189910f14f03fc86eba311843f59bfc0c1c7fa",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20251001000684-C-REQ_T1__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p137",
+            "A0-p162"
+          ],
+          "wire_sha256": "1687b556d43f28750a833830faa55380a3e25b86b2ca0c2606351351c9db54d1",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20251001000684-C-REQ_T1__불변_A0",
+          "source_ids": [
+            "A0-p137",
+            "A0-p162"
+          ],
+          "wire_sha256": "046521f9b15d455182b981ff604affedf64608c6da2f12721a9d19c07dd03303",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20251001000684-C-REQ_T1__짧은원본_C2",
+          "source_ids": [
+            "C2-p9137",
+            "C2-p9162"
+          ],
+          "wire_sha256": "e0503cacd581a2690d13471d8f1312313fe2ffc652e500ee0abd3d5e62294433",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20251001000684-C-REQ_T1__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9137",
+            "C2-p9162"
+          ],
+          "wire_sha256": "1c989c5e5ab153a89cf083ac583e765ffcbe4d1e3d5060250cd908bd9ff9ef5c",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20251001000684-C-REQ_T1__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9137",
+            "C2-p9162"
+          ],
+          "wire_sha256": "f538e16a91bf37b43586debf5b671c754c46955f715b70b52de11592d3db2156",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20251001000684-C-REQ_T1__불변_C2",
+          "source_ids": [
+            "C2-p9137",
+            "C2-p9162"
+          ],
+          "wire_sha256": "1e663f43e82fcaa31b91f2b2bcaebdce079234e3d2433288b2d3fa81078b8431",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20250120_더즌",
+      "item_id": "20250120000464-E-REQ",
+      "rule": "T2_배수_이상치_제외기준",
+      "metric": "평가 기준 PER의 상한",
+      "source_ids": [
+        "A0-p385",
+        "A0-p389"
+      ],
+      "source_detail": "하한 10배는 모든 대조에서 만족.",
+      "trials": [
+        {
+          "condition": "흔들기_20250120000464-E-REQ_T2__짧은원본_A0",
+          "source_ids": [
+            "A0-p385",
+            "A0-p389"
+          ],
+          "wire_sha256": "6c3c0726ae7be38399671322d44922f80de0052f199fe7ca01ba2732cb46b5ea",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250120000464-E-REQ_T2__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p385",
+            "A0-p389"
+          ],
+          "wire_sha256": "472aada175a9acb0e849a689389190af61d5c1b133624388edae84ae510af3cb",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250120000464-E-REQ_T2__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p385",
+            "A0-p389"
+          ],
+          "wire_sha256": "006523c45d7fc1d93eb37ed92647f6ed183759c78668306f89108657ccc7eecc",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20250120000464-E-REQ_T2__불변_A0",
+          "source_ids": [
+            "A0-p385",
+            "A0-p389"
+          ],
+          "wire_sha256": "53a20e179a97c2947139500dfcc2d24879a62dfc2bd34ca20e49be8333ec86d5",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250120000464-E-REQ_T2__짧은원본_C2",
+          "source_ids": [
+            "C2-p9385",
+            "C2-p9389"
+          ],
+          "wire_sha256": "c7763153367ee01cac399adac1954509071735548caa4e450d270b734a6ba097",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250120000464-E-REQ_T2__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9385",
+            "C2-p9389"
+          ],
+          "wire_sha256": "1a3dd2a21ce740ddcdfb6c44b617635c87b52194b0f004b3b6055422a1f76794",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250120000464-E-REQ_T2__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9385",
+            "C2-p9389"
+          ],
+          "wire_sha256": "3e24e0d4178ba4d9f95a72a6435dbbdb4c665f6f3a75a2d1fb6e6c1d9c47692e",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20250120000464-E-REQ_T2__불변_C2",
+          "source_ids": [
+            "C2-p9385",
+            "C2-p9389"
+          ],
+          "wire_sha256": "7fa700b25150326d7ef0984a4096929cc5ff131741e00a38a9d97f83e09a125f",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20251223_액스비스",
+      "item_id": "20251223000517-E-REQ",
+      "rule": "T2_배수_이상치_제외기준",
+      "metric": "평가 기준 PER의 상한",
+      "source_ids": [
+        "A0-p322",
+        "A0-p327"
+      ],
+      "source_detail": "하한 10배는 모든 대조에서 만족.",
+      "trials": [
+        {
+          "condition": "흔들기_20251223000517-E-REQ_T2__짧은원본_A0",
+          "source_ids": [
+            "A0-p322",
+            "A0-p327"
+          ],
+          "wire_sha256": "572dbfe074e2f6108c4a4ae5ca0f2a7b973e849d98410649166828370914327d",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20251223000517-E-REQ_T2__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p322",
+            "A0-p327"
+          ],
+          "wire_sha256": "3eb796ec0c93de4f3b9689a57c79c45bfed3c8b19b448cae853d76505c56d330",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20251223000517-E-REQ_T2__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p322",
+            "A0-p327"
+          ],
+          "wire_sha256": "20e5cded92de477e10286facf488c126621e20df761715d13ee7c891250eab87",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20251223000517-E-REQ_T2__불변_A0",
+          "source_ids": [
+            "A0-p322",
+            "A0-p327"
+          ],
+          "wire_sha256": "c9602159e5bf3ff1cc923f4e82937a2dbc2b305f32cc25c0b0c4aef5df002ab8",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20251223000517-E-REQ_T2__짧은원본_C2",
+          "source_ids": [
+            "C2-p9322",
+            "C2-p9327"
+          ],
+          "wire_sha256": "a991578f86ca58ef77d171e211d5e52905658544518b74aed20f937a6a28071f",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20251223000517-E-REQ_T2__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9322",
+            "C2-p9327"
+          ],
+          "wire_sha256": "15b56a78d83ed0335cd115049ba861a1071a39565e6faf006fb87f120634c655",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20251223000517-E-REQ_T2__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9322",
+            "C2-p9327"
+          ],
+          "wire_sha256": "8ef6bdb48723dcdec869674121ae97557d958bfb420b220cb324fe2dcb7c2745",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20251223000517-E-REQ_T2__불변_C2",
+          "source_ids": [
+            "C2-p9322",
+            "C2-p9327"
+          ],
+          "wire_sha256": "d22274161d25715acbde45c8551e56d0ababf43f07b0ee68a7a38d2599039c96",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20241205_LG씨엔에스",
+      "item_id": "20241205000577-E-REQ",
+      "rule": "T3_재무요건_기준",
+      "metric": "분석 기준일 시가총액의 하한",
+      "source_ids": [
+        "A0-p124",
+        "A0-p276"
+      ],
+      "source_detail": "A0-p268–270 시가총액 원화환산 열. 3,839,357백만원을 3.839357조원으로 변환.",
+      "trials": [
+        {
+          "condition": "흔들기_20241205000577-E-REQ_T3__짧은원본_A0",
+          "source_ids": [
+            "A0-p124",
+            "A0-p276"
+          ],
+          "wire_sha256": "f8b9ddc6bb5bac7918fd071569de830d9c57b296c2c7b1af00a9047845be05cd",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-E-REQ_T3__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p124",
+            "A0-p276"
+          ],
+          "wire_sha256": "65accd5af73c0901535e0b7ad4f95a32938249a07760da21e83b44efdd8494b1",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-E-REQ_T3__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p124",
+            "A0-p276"
+          ],
+          "wire_sha256": "4f6b6262bc2b0190dc2240dc5bc165b75ce7ad0568aca31bd6f5fbe712945a24",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-E-REQ_T3__불변_A0",
+          "source_ids": [
+            "A0-p124",
+            "A0-p276"
+          ],
+          "wire_sha256": "52ab4ad64884bb3185255291d20e24e0df2d8d220456cca5e4e7580aaf0804f3",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-E-REQ_T3__짧은원본_C2",
+          "source_ids": [
+            "C2-p9124",
+            "C2-p9276"
+          ],
+          "wire_sha256": "f143d19e45086401884d1a8e5c19e1c3b9b09abe0d43a96856494ac593b1630a",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-E-REQ_T3__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9124",
+            "C2-p9276"
+          ],
+          "wire_sha256": "b2fc9d1e25926b461f033d5ad819d11e176461ee05898ad275a66553f0a45eab",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-E-REQ_T3__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9124",
+            "C2-p9276"
+          ],
+          "wire_sha256": "f95af91d3c178290d87de32e745eaa3d65cdcbb23ca6ef0f04658b8623fcd8b3",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-E-REQ_T3__불변_C2",
+          "source_ids": [
+            "C2-p9124",
+            "C2-p9276"
+          ],
+          "wire_sha256": "5d3e39528636ce369c1b5821c333b271a3863af5af52b262fc9dcad19ff9d2fa",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20261016_씨앤엠",
+      "item_id": "20261016000412-F-REQ",
+      "rule": "T4_흑자요건",
+      "metric": "2026년 반기 당기순이익",
+      "source_ids": [
+        "A0-p144",
+        "A0-p209"
+      ],
+      "source_detail": "A0-p146–147 헤더. 자동 초안의 복수 기간 문구를 그대로 쓰지 않고 데이터의 2026년 반기 당기순이익만 묻는다.",
+      "trials": [
+        {
+          "condition": "흔들기_20261016000412-F-REQ_T4__짧은원본_A0",
+          "source_ids": [
+            "A0-p144",
+            "A0-p209"
+          ],
+          "wire_sha256": "225daf88641faeb7a422213b52ff9c486561effdb92471a5a09acdb1db95ee96",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20261016000412-F-REQ_T4__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p144",
+            "A0-p209"
+          ],
+          "wire_sha256": "020240118d8147f9d04af7e20d7a9aa15a1438531c0bb2291c518e9a34ed268e",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20261016000412-F-REQ_T4__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p144",
+            "A0-p209"
+          ],
+          "wire_sha256": "a1eddafe61472d5c54443db50f2d511681cdda2ac3feebea8f951f6d8ced3ec7",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20261016000412-F-REQ_T4__불변_A0",
+          "source_ids": [
+            "A0-p144",
+            "A0-p209"
+          ],
+          "wire_sha256": "64cc800318beaa44461b9ae1eacdf893af8044d207259cac3245066798224838",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20261016000412-F-REQ_T4__짧은원본_C2",
+          "source_ids": [
+            "C2-p9144",
+            "C2-p9209"
+          ],
+          "wire_sha256": "5f34935058676f5c89bb0050a5ab4c4e0abd1463c5e9c6d91b2f4e3724de186c",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20261016000412-F-REQ_T4__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9144",
+            "C2-p9209"
+          ],
+          "wire_sha256": "cfa70816a0e2d95c1ab17c88b0187df3a9b435344ebca0b7110ee06f08b3c9fd",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20261016000412-F-REQ_T4__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9144",
+            "C2-p9209"
+          ],
+          "wire_sha256": "7bf88b3c9b0247a5bb0160f86eb220991f499a10041ac54fd77921a183cd09bb",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20261016000412-F-REQ_T4__불변_C2",
+          "source_ids": [
+            "C2-p9144",
+            "C2-p9209"
+          ],
+          "wire_sha256": "d5b4b9bae4e2dcd679b360e1569d1ad2e2baca822b34d4104a61d048e06954de",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20250325_달바글로벌",
+      "item_id": "20250325000608-B-REQ",
+      "rule": "T4_흑자요건",
+      "metric": "2024년 당기순이익",
+      "source_ids": [
+        "A0-p207",
+        "A0-p212"
+      ],
+      "source_detail": "A0-p209–211의 2024년 당기순이익 열. 화장품과 뷰티디바이스의 합계 비중은 같은 정의의 정확 수치가 없어 제외.",
+      "trials": [
+        {
+          "condition": "흔들기_20250325000608-B-REQ_T4__짧은원본_A0",
+          "source_ids": [
+            "A0-p207",
+            "A0-p212"
+          ],
+          "wire_sha256": "4d4c512b1e163a6667a437328b4e816e7569b93996b7fdc5f0c0059228c0e4a9",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250325000608-B-REQ_T4__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p207",
+            "A0-p212"
+          ],
+          "wire_sha256": "95fa911b6a9e040ec3637085984307e485e2c616048aba58ec02b945c73f250d",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250325000608-B-REQ_T4__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p207",
+            "A0-p212"
+          ],
+          "wire_sha256": "17e2aa8df650232cbbec1717eaab4cfec35a66308c02d4e8544d26df88e8036b",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20250325000608-B-REQ_T4__불변_A0",
+          "source_ids": [
+            "A0-p207",
+            "A0-p212"
+          ],
+          "wire_sha256": "884ae6e708ba7e73654b7aae85756ee35c31f2a441fd1f47a9bcf26ecfb86cf8",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250325000608-B-REQ_T4__짧은원본_C2",
+          "source_ids": [
+            "C2-p9207",
+            "C2-p9212"
+          ],
+          "wire_sha256": "184df3becbdcbb761bf38dd5fc4537bb2251fed68118667b89a43cb3b169b055",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250325000608-B-REQ_T4__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9207",
+            "C2-p9212"
+          ],
+          "wire_sha256": "53134255a72feeaa7cbc92b2fd74d5c1d1f8addd1b2b4e8af4fa6b2a8abafe31",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250325000608-B-REQ_T4__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9207",
+            "C2-p9212"
+          ],
+          "wire_sha256": "0c8b0ea47ff242e59383a353b357b49dadba18b71f4dc3b9fd9d93a5020e7390",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20250325000608-B-REQ_T4__불변_C2",
+          "source_ids": [
+            "C2-p9207",
+            "C2-p9212"
+          ],
+          "wire_sha256": "7f96d8daaa9040f05e089839177ae7dc3669043c1a4a6eb0a5deb59a45b071f6",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20250908_이노테크",
+      "item_id": "20250908000140-E-REQ",
+      "rule": "T2_배수_이상치_제외기준",
+      "metric": "2025년 상반기 LTM PER의 상한",
+      "source_ids": [
+        "A0-p397",
+        "A0-p508"
+      ],
+      "source_detail": "A0-p505 대응 후보 열은 예스티. 5배 하한은 두 대조에서 모두 충족.",
+      "trials": [
+        {
+          "condition": "흔들기_20250908000140-E-REQ_T2__짧은원본_A0",
+          "source_ids": [
+            "A0-p397",
+            "A0-p508"
+          ],
+          "wire_sha256": "d62b3d38b3a370ee74ffad8d575530ca5a7a24e5cf0c80d890625edd4c456343",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250908000140-E-REQ_T2__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p397",
+            "A0-p508"
+          ],
+          "wire_sha256": "33907c394ff02f9307be84a99b6e3065fbcdaae506929aed0f4d446ff1e4b8dd",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250908000140-E-REQ_T2__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p397",
+            "A0-p508"
+          ],
+          "wire_sha256": "123ac1ee92199fb8c69acde75b8a8fea97d0f78d1fa271fd4da639c33bd0d752",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20250908000140-E-REQ_T2__불변_A0",
+          "source_ids": [
+            "A0-p397",
+            "A0-p508"
+          ],
+          "wire_sha256": "6189e6ede45ec34d6bf08c8495bc9b54da49135b334c1332c4a9db5c563cf88a",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250908000140-E-REQ_T2__짧은원본_C2",
+          "source_ids": [
+            "C2-p9397",
+            "C2-p9508"
+          ],
+          "wire_sha256": "651a5e0cc97278cbcf8bc20487f162c6d1a140312f68fc30dcae8a7b2c7d4f50",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250908000140-E-REQ_T2__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9397",
+            "C2-p9508"
+          ],
+          "wire_sha256": "dfa8e4e5a9f22d5683d699e3b6403c319333f870867c0fa219ff826575f68b57",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250908000140-E-REQ_T2__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9397",
+            "C2-p9508"
+          ],
+          "wire_sha256": "8a8d394cea624c7651813fe3f7f813cb625395e18c305236453eafa93ed888cb",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20250908000140-E-REQ_T2__불변_C2",
+          "source_ids": [
+            "C2-p9397",
+            "C2-p9508"
+          ],
+          "wire_sha256": "504dd61ba26983ef5c2eabc8b7630f1b8f7adc0400a2bf1b397f634da3ffb81c",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20261008_영광와이케이엠씨",
+      "item_id": "20261008000649-F-REQ",
+      "rule": "T4_흑자요건",
+      "metric": "2025년 지배주주 순이익",
+      "source_ids": [
+        "A0-p111",
+        "A0-p153"
+      ],
+      "source_detail": "A0-p118–120의 2025년 (지배)순이익 열. 영업이익과 2026년 반기 이익은 다른 조건으로 분리.",
+      "trials": [
+        {
+          "condition": "흔들기_20261008000649-F-REQ_T4__짧은원본_A0",
+          "source_ids": [
+            "A0-p111",
+            "A0-p153"
+          ],
+          "wire_sha256": "2ef484cf42b213581c1ea2c9ccf813d115c7725c80eebccabb56147ce2c262ec",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20261008000649-F-REQ_T4__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p111",
+            "A0-p153"
+          ],
+          "wire_sha256": "4b7089bc3965340fa61f7c931dadbf0c8a6ac8c31f18e9611e8f0b6921391154",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20261008000649-F-REQ_T4__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p111",
+            "A0-p153"
+          ],
+          "wire_sha256": "cccd28766117e99275c8df5a1db169699614c44819617102d679b3c9857a1f30",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20261008000649-F-REQ_T4__불변_A0",
+          "source_ids": [
+            "A0-p111",
+            "A0-p153"
+          ],
+          "wire_sha256": "e61b8c7e656c04e18d36f85312e5bd513ba3c8115e6eab50c6546885a002f192",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20261008000649-F-REQ_T4__짧은원본_C2",
+          "source_ids": [
+            "C2-p9111",
+            "C2-p9153"
+          ],
+          "wire_sha256": "82343b6d7265c67bcf5ac4e8ee5445c9c52af47a9272f4bf3c5247cc5d13baee",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20261008000649-F-REQ_T4__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9111",
+            "C2-p9153"
+          ],
+          "wire_sha256": "84e617d40e2b144e2e8a9cb29ad9ecf68676cfcaca048f73b9c6922f658f7b66",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20261008000649-F-REQ_T4__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9111",
+            "C2-p9153"
+          ],
+          "wire_sha256": "98ec931077115f968193676d4c34102f9eac65f78b240eec50881df2bfd5864c",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20261008000649-F-REQ_T4__불변_C2",
+          "source_ids": [
+            "C2-p9111",
+            "C2-p9153"
+          ],
+          "wire_sha256": "0766f35e70020f7d56faecbd328dc8e83b01262ab181c51625bb177101b8c5f4",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20261016_씨앤엠",
+      "item_id": "20261016000412-F-REQ",
+      "rule": "T2_배수_이상치_제외기준",
+      "metric": "평가 기준 PER의 상한",
+      "source_ids": [
+        "A0-p426",
+        "A0-p432"
+      ],
+      "source_detail": "A0-p432 일반 유사성 평가 행의 표시 정밀도 7.2배를 쓰며 5배 하한은 모든 대조에서 유지한다.",
+      "trials": [
+        {
+          "condition": "흔들기_20261016000412-F-REQ_T2__짧은원본_A0",
+          "source_ids": [
+            "A0-p426",
+            "A0-p432"
+          ],
+          "wire_sha256": "6bc72ee26d40635983a552fa7961efe6085b4f2791ee5ebc86dcd180dafe663c",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20261016000412-F-REQ_T2__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p426",
+            "A0-p432"
+          ],
+          "wire_sha256": "9fe3b7f54fa8c3e89181d05430942a94a9dcb5c0829d80fe3d23cb1187994bd3",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20261016000412-F-REQ_T2__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p426",
+            "A0-p432"
+          ],
+          "wire_sha256": "6bef1c746d62ae86d79d7779dc27f5cc364aefe8cc070eaba36aad8b87b531a8",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20261016000412-F-REQ_T2__불변_A0",
+          "source_ids": [
+            "A0-p426",
+            "A0-p432"
+          ],
+          "wire_sha256": "d1374f055d19cb5888f13213903693f95eaa960ed0f4f48861a8865d2ee84ccc",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20261016000412-F-REQ_T2__짧은원본_C2",
+          "source_ids": [
+            "C2-p9426",
+            "C2-p9432"
+          ],
+          "wire_sha256": "4664e3ec38d63902f53846f92c911c47f6ff136bfa47c04e78162ec7d150df2e",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20261016000412-F-REQ_T2__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9426",
+            "C2-p9432"
+          ],
+          "wire_sha256": "c3b88d3b1609c5ef873e10bf5fe1648025a3a90a925ae7081c3ff90b73dd22e8",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20261016000412-F-REQ_T2__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9426",
+            "C2-p9432"
+          ],
+          "wire_sha256": "d96287d35065ade40d3c03c505c33c75eeff4a8e5c5a81c0adf7016df5b442fe",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20261016000412-F-REQ_T2__불변_C2",
+          "source_ids": [
+            "C2-p9426",
+            "C2-p9432"
+          ],
+          "wire_sha256": "6f62a2b022769aa41064ede3e4d0094f802b349a9e63a05ef38c0e57d7b6a146",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20230823_레뷰코퍼레이션",
+      "item_id": "20230823000258-A-REQ",
+      "rule": "T1_매출비중_선정기준",
+      "metric": "2022년 온기 해외 매출 비중",
+      "source_ids": [
+        "A0-p170",
+        "A0-p200"
+      ],
+      "source_detail": "동일 공시 표의 같은 수치 열을 사용. 원래 규칙 기준 행 A0-p312. 해외 매출 비중 항목만 평가. 병행 사업 조건은 묻지 않음.",
+      "trials": [
+        {
+          "condition": "흔들기_20230823000258-A-REQ_T1__짧은원본_A0",
+          "source_ids": [
+            "A0-p170",
+            "A0-p200"
+          ],
+          "wire_sha256": "e430152aad2a008aba89c8980e101170f4de6e22fbdb6f6cd6271b8d78f3864c",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-A-REQ_T1__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p170",
+            "A0-p200"
+          ],
+          "wire_sha256": "cc49d1ed2131ae7108cd4a23e0996514b941d1d380d72d4004c180b837b65f83",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-A-REQ_T1__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p170",
+            "A0-p200"
+          ],
+          "wire_sha256": "c442c5856b64b4560614b5e236b1ca9ef8328e167018b71177be3e1a852ad074",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-A-REQ_T1__불변_A0",
+          "source_ids": [
+            "A0-p170",
+            "A0-p200"
+          ],
+          "wire_sha256": "e72fb70f2cec7427e4ec8e3a2de81ed34a0335706b660405a49eb36d320d0fb9",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-A-REQ_T1__짧은원본_C2",
+          "source_ids": [
+            "C2-p9170",
+            "C2-p9200"
+          ],
+          "wire_sha256": "2a47d2a52695279a3d71b9955d1f9588f8f32184c64a2b3f9f7736c5b1700781",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-A-REQ_T1__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9170",
+            "C2-p9200"
+          ],
+          "wire_sha256": "7d9ae0ee856ad36b305d43c00275a84d8f0cfc8b94801823c9a427c61e6d7eb1",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-A-REQ_T1__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9170",
+            "C2-p9200"
+          ],
+          "wire_sha256": "515abd8b50903bb25c8062a8efba794a64c29edcbb77d4c3bcda129ea42c5a1b",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-A-REQ_T1__불변_C2",
+          "source_ids": [
+            "C2-p9170",
+            "C2-p9200"
+          ],
+          "wire_sha256": "41014a761e2eeaa82dd96d44a814c63b3fad32857ad77ca8ac1a2a54f04d31a5",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20230823_레뷰코퍼레이션",
+      "item_id": "20230823000258-C-REQ",
+      "rule": "T1_매출비중_선정기준",
+      "metric": "2022년 온기 해외 매출 비중",
+      "source_ids": [
+        "A0-p170",
+        "A0-p297"
+      ],
+      "source_detail": "동일 공시 표의 같은 수치 열을 사용. 원래 규칙 기준 행 A0-p312. 해외 매출 비중 항목만 평가. 병행 사업 조건은 묻지 않음.",
+      "trials": [
+        {
+          "condition": "흔들기_20230823000258-C-REQ_T1__짧은원본_A0",
+          "source_ids": [
+            "A0-p170",
+            "A0-p297"
+          ],
+          "wire_sha256": "a836c747b1207a9eb9a7e1579fb6112f8798745f0bf8ec0f9d9710ee68f4b962",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-C-REQ_T1__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p170",
+            "A0-p297"
+          ],
+          "wire_sha256": "0fa074cfda40843875f13270ca8f633052f984e6a555fc3286e21e1a106e9357",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-C-REQ_T1__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p170",
+            "A0-p297"
+          ],
+          "wire_sha256": "1d5539e333041e0afdd92f7efd3cf5a383b9c64fda48ea7316c9b40227b08137",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-C-REQ_T1__불변_A0",
+          "source_ids": [
+            "A0-p170",
+            "A0-p297"
+          ],
+          "wire_sha256": "6ac16478565a2a39301499d6d825ded58425b72d44ed04b624b8049f77cb6149",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-C-REQ_T1__짧은원본_C2",
+          "source_ids": [
+            "C2-p9170",
+            "C2-p9297"
+          ],
+          "wire_sha256": "ac12d85d83c25460a14ca73f2a37522610b028c3bcd856858172ab174788e480",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-C-REQ_T1__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9170",
+            "C2-p9297"
+          ],
+          "wire_sha256": "7cb60f8ce2eece17610a23d6ea54a2ea8c63d26ca4c0e69b2d7c80c3daf43bc8",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-C-REQ_T1__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9170",
+            "C2-p9297"
+          ],
+          "wire_sha256": "e9adf09fbc7430db3822cacb28c937d0b739ee99b0d5b98c24e073421c66c4da",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-C-REQ_T1__불변_C2",
+          "source_ids": [
+            "C2-p9170",
+            "C2-p9297"
+          ],
+          "wire_sha256": "d3246ef549c2189ff145d81804dfbb4daee36d0744a71dc903e500ab7bb5170c",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20230823_레뷰코퍼레이션",
+      "item_id": "20230823000258-D-REQ",
+      "rule": "T1_매출비중_선정기준",
+      "metric": "2022년 온기 해외 매출 비중",
+      "source_ids": [
+        "A0-p170",
+        "A0-p298"
+      ],
+      "source_detail": "동일 공시 표의 같은 수치 열을 사용. 원래 규칙 기준 행 A0-p312. 해외 매출 비중 항목만 평가. 병행 사업 조건은 묻지 않음.",
+      "trials": [
+        {
+          "condition": "흔들기_20230823000258-D-REQ_T1__짧은원본_A0",
+          "source_ids": [
+            "A0-p170",
+            "A0-p298"
+          ],
+          "wire_sha256": "e5d8d8923c643fc9107e2ee0d54e37b971f1d90e636f7e19779b661a977e3e8f",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-D-REQ_T1__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p170",
+            "A0-p298"
+          ],
+          "wire_sha256": "f7e3cb8b94453a76da030d3c3951627add5e80f49bd343b1dc77ea9669612cb7",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-D-REQ_T1__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p170",
+            "A0-p298"
+          ],
+          "wire_sha256": "ffbd4a383b8b43edc2385cd25a077d10e6cd3579128a40ccf80b6aeff20fe6ac",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-D-REQ_T1__불변_A0",
+          "source_ids": [
+            "A0-p170",
+            "A0-p298"
+          ],
+          "wire_sha256": "121a41244cd12d89deb0ccd54e461f1182c8572fe50bbdeff7bb538328d6c762",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-D-REQ_T1__짧은원본_C2",
+          "source_ids": [
+            "C2-p9170",
+            "C2-p9298"
+          ],
+          "wire_sha256": "eb12964b0bbf2a78c539b92446ef60628324530bb2566ebcce476824b66c7f88",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-D-REQ_T1__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9170",
+            "C2-p9298"
+          ],
+          "wire_sha256": "c026383202dabb80e65d75affc667df4e92764cea952dab1faf484932e9bf1f4",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-D-REQ_T1__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9170",
+            "C2-p9298"
+          ],
+          "wire_sha256": "36394b13e86fcd4e7895b8b2415c995e3d5583f282148d2225bbd21eb689ab01",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-D-REQ_T1__불변_C2",
+          "source_ids": [
+            "C2-p9170",
+            "C2-p9298"
+          ],
+          "wire_sha256": "ff6cec9b02684e2c869f617830d82925229699c4f61e3c6e5660a7da0c340bd4",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20230823_레뷰코퍼레이션",
+      "item_id": "20230823000258-F-REQ",
+      "rule": "T1_매출비중_선정기준",
+      "metric": "2022년 온기 해외 매출 비중",
+      "source_ids": [
+        "A0-p170",
+        "A0-p202"
+      ],
+      "source_detail": "동일 공시 표의 같은 수치 열을 사용. 원래 규칙 기준 행 A0-p312. 해외 매출 비중 항목만 평가. 병행 사업 조건은 묻지 않음.",
+      "trials": [
+        {
+          "condition": "흔들기_20230823000258-F-REQ_T1__짧은원본_A0",
+          "source_ids": [
+            "A0-p170",
+            "A0-p202"
+          ],
+          "wire_sha256": "5c49eca0c19d196d5ad0ecb6dc9274a5e6eb3285046fcc993dd31c0ab5143fe7",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-F-REQ_T1__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p170",
+            "A0-p202"
+          ],
+          "wire_sha256": "10eb7b04287807d77a7a78eb700baf59a20e19ba2c083a603d0c95cca670709a",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-F-REQ_T1__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p170",
+            "A0-p202"
+          ],
+          "wire_sha256": "c30a9642d39300ea8832a2dc46ab20dd76a44d1e10ac354ff3f6afb6252b5347",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-F-REQ_T1__불변_A0",
+          "source_ids": [
+            "A0-p170",
+            "A0-p202"
+          ],
+          "wire_sha256": "ad6d60205102e2ff99280c35dc02010c8c841f4ca5eec4013af9221c984c0945",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-F-REQ_T1__짧은원본_C2",
+          "source_ids": [
+            "C2-p9170",
+            "C2-p9202"
+          ],
+          "wire_sha256": "00a0811d6e6e0200bddba3555e421d4fa7988b075c394020212f327a632c458a",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-F-REQ_T1__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9170",
+            "C2-p9202"
+          ],
+          "wire_sha256": "dd82e6ad8ca99a37054d90d78bd55e11b3f29dd9b009e54e7698051e06e8017f",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-F-REQ_T1__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9170",
+            "C2-p9202"
+          ],
+          "wire_sha256": "6c18c1141a2316ba739f0d9ed43fbb7317428f8394a0dd5c21b633833c75b5cf",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-F-REQ_T1__불변_C2",
+          "source_ids": [
+            "C2-p9170",
+            "C2-p9202"
+          ],
+          "wire_sha256": "56dfdb688361549353cb71a6b7985667e7d41d61a4c604331b7acaf0c0e7c9e2",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20241205_LG씨엔에스",
+      "item_id": "20241205000577-A-REQ",
+      "rule": "T1_매출비중_선정기준",
+      "metric": "2023년 IT서비스 관련 매출 비중",
+      "source_ids": [
+        "A0-p129",
+        "A0-p230"
+      ],
+      "source_detail": "동일 공시 표의 같은 수치 열을 사용. 원래 규칙 기준 행 A0-p235. 공시 표의 합산 IT서비스 관련 매출 비중.",
+      "trials": [
+        {
+          "condition": "흔들기_20241205000577-A-REQ_T1__짧은원본_A0",
+          "source_ids": [
+            "A0-p129",
+            "A0-p230"
+          ],
+          "wire_sha256": "3efc0c372487e498965c74d64d6335adb4f808e8fec7a0339d84ec10feafe948",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-A-REQ_T1__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p129",
+            "A0-p230"
+          ],
+          "wire_sha256": "465b6bed8cb12233e4f81b30ff526bab6edfb45c5dc985af4729b3a02b75f601",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-A-REQ_T1__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p129",
+            "A0-p230"
+          ],
+          "wire_sha256": "293556a6608c8ee529d94a790091cf9df51e51826f58ab83534ff5689bb4c651",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-A-REQ_T1__불변_A0",
+          "source_ids": [
+            "A0-p129",
+            "A0-p230"
+          ],
+          "wire_sha256": "6f97f86eda38492202c43c1feb7fb809a14ce18ffbc8e7e293fbd1b0284176ca",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-A-REQ_T1__짧은원본_C2",
+          "source_ids": [
+            "C2-p9129",
+            "C2-p9230"
+          ],
+          "wire_sha256": "8c04c2d27d95b32ed2a6e3413c686ae0c3a4b1ea8be59657dcfac506a3e600ed",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-A-REQ_T1__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9129",
+            "C2-p9230"
+          ],
+          "wire_sha256": "371e2075761016aa6e48d04b3d7f5b317a1ef2986312b7e65ea0ec5ec321b233",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-A-REQ_T1__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9129",
+            "C2-p9230"
+          ],
+          "wire_sha256": "9df3c9c92e14641bf4baf8f2964d9da38b10fcd3f436093529613d8030984979",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-A-REQ_T1__불변_C2",
+          "source_ids": [
+            "C2-p9129",
+            "C2-p9230"
+          ],
+          "wire_sha256": "d20bce982c8b184d0b26fa69f3b61d9185994e7825348d354943f9b8ac4b167d",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20241205_LG씨엔에스",
+      "item_id": "20241205000577-A-REQ",
+      "rule": "T3_재무요건_기준",
+      "metric": "분석 기준일 시가총액의 하한",
+      "source_ids": [
+        "A0-p124",
+        "A0-p273"
+      ],
+      "source_detail": "동일 공시 표의 같은 수치 열을 사용. 원래 규칙 기준 행 A0-p276. A0-p268–270 시가총액 원화환산 열. 3,839,357백만원을 3.839357조원으로 변환.",
+      "trials": [
+        {
+          "condition": "흔들기_20241205000577-A-REQ_T3__짧은원본_A0",
+          "source_ids": [
+            "A0-p124",
+            "A0-p273"
+          ],
+          "wire_sha256": "ec4e2605b9912d2efba774ac5730e370bf26093a738c781f9734052276458755",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-A-REQ_T3__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p124",
+            "A0-p273"
+          ],
+          "wire_sha256": "cc7c0fea546799a12204cd051db00a682d00d8c546e67ec5c976bd42d7aa9244",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-A-REQ_T3__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p124",
+            "A0-p273"
+          ],
+          "wire_sha256": "4de49fe59e2e55cde782bdfb3bc7c4c33c01654b6c6df85994dc11173c887250",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-A-REQ_T3__불변_A0",
+          "source_ids": [
+            "A0-p124",
+            "A0-p273"
+          ],
+          "wire_sha256": "202ead8089130d0e261a956f323ddc2af3ab433a677b80017eb442cb0b4d181e",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-A-REQ_T3__짧은원본_C2",
+          "source_ids": [
+            "C2-p9124",
+            "C2-p9273"
+          ],
+          "wire_sha256": "d812275a46a9f1d377657af988eaa6dad2802822851ba8b7c9219dd87abe4b32",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-A-REQ_T3__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9124",
+            "C2-p9273"
+          ],
+          "wire_sha256": "0c4bce9dd5e87ce020e0d409eb980ba9849ba8c7221de4b62bf333471d7fd059",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-A-REQ_T3__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9124",
+            "C2-p9273"
+          ],
+          "wire_sha256": "d530719e5e57c5b36d867673aab480d222067be639bfb022a08b9e7cfbcfe1e4",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-A-REQ_T3__불변_C2",
+          "source_ids": [
+            "C2-p9124",
+            "C2-p9273"
+          ],
+          "wire_sha256": "9141f936d953392264e4c5d44b6d2e30825bab21b82c533aa8c342e9f67201d2",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20250325_달바글로벌",
+      "item_id": "20250325000608-C-REQ",
+      "rule": "T4_흑자요건",
+      "metric": "2024년 당기순이익",
+      "source_ids": [
+        "A0-p207",
+        "A0-p218"
+      ],
+      "source_detail": "동일 공시 표의 같은 수치 열을 사용. 원래 규칙 기준 행 A0-p212. A0-p209–211의 2024년 당기순이익 열. 화장품과 뷰티디바이스의 합계 비중은 같은 정의의 정확 수치가 없어 제외.",
+      "trials": [
+        {
+          "condition": "흔들기_20250325000608-C-REQ_T4__짧은원본_A0",
+          "source_ids": [
+            "A0-p207",
+            "A0-p218"
+          ],
+          "wire_sha256": "ce972b2550ff9fb4f8e6643a1ec7d575e2d5560158c79d47ba184bd116d09049",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250325000608-C-REQ_T4__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p207",
+            "A0-p218"
+          ],
+          "wire_sha256": "3942ac8685545ed89b5cf85d8df6f03a0497638765839181f07fd5fc09785a91",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250325000608-C-REQ_T4__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p207",
+            "A0-p218"
+          ],
+          "wire_sha256": "849f677697f1f01d0e31280f81e67a20d3fd46f8b1a2673d5a34bcf84f8d1d51",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20250325000608-C-REQ_T4__불변_A0",
+          "source_ids": [
+            "A0-p207",
+            "A0-p218"
+          ],
+          "wire_sha256": "42b823a39aa9c9367b5ceaef8fcdcc52835675a3e309b1454d100aff5910c66b",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250325000608-C-REQ_T4__짧은원본_C2",
+          "source_ids": [
+            "C2-p9207",
+            "C2-p9218"
+          ],
+          "wire_sha256": "549aac88ff0daf62fd8c14c053ee1e639239e8017a892b12249940812c198ce5",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250325000608-C-REQ_T4__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9207",
+            "C2-p9218"
+          ],
+          "wire_sha256": "07952b6717179f5d363cdb0d3ee53d7a5d9361fdc743d846635321cf93137334",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250325000608-C-REQ_T4__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9207",
+            "C2-p9218"
+          ],
+          "wire_sha256": "a15801c2a0ff11e3641718f16169464bc9a945a7e2f3eeaa6657ef00aa0a2ce7",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20250325000608-C-REQ_T4__불변_C2",
+          "source_ids": [
+            "C2-p9207",
+            "C2-p9218"
+          ],
+          "wire_sha256": "fef5ca21197e7a0db2d8d15db8f44b9dda4b8896a02f6d2c2d97ff562dca27f7",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20250625_에스엔시스",
+      "item_id": "20250625000450-A-REQ",
+      "rule": "T3_재무요건_기준",
+      "metric": "분석 기준일 시가총액의 하한",
+      "source_ids": [
+        "A0-p199",
+        "A0-p204"
+      ],
+      "source_detail": "동일 공시 표의 같은 수치 열을 사용. 원래 규칙 기준 행 A0-p221. A0-p201–203 기준일시가총액 9,122,744백만원을 91,227.44억원으로 변환.",
+      "trials": [
+        {
+          "condition": "흔들기_20250625000450-A-REQ_T3__짧은원본_A0",
+          "source_ids": [
+            "A0-p199",
+            "A0-p204"
+          ],
+          "wire_sha256": "12e99ec6084e855eb5e68dfe994c60155d49a4e2d82710e3f0d4b0862285ee9f",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-A-REQ_T3__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p199",
+            "A0-p204"
+          ],
+          "wire_sha256": "0bef76a847987656a1759a381f22d5faff0f07f8380e1f6a7d19920d71148bb7",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-A-REQ_T3__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p199",
+            "A0-p204"
+          ],
+          "wire_sha256": "2fd4877b0dc6bd43262d78c19bf2473636f305f044f5b0d3c9036b2da392d398",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-A-REQ_T3__불변_A0",
+          "source_ids": [
+            "A0-p199",
+            "A0-p204"
+          ],
+          "wire_sha256": "25dec099bd8a76a1403325a52c5e7ea5c8a03eff5863d996e37bb1819ac60203",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-A-REQ_T3__짧은원본_C2",
+          "source_ids": [
+            "C2-p9199",
+            "C2-p9204"
+          ],
+          "wire_sha256": "36305bde9dbdb3beb88a219eeb81d643b00523ffc489793f5961b48cc9a9aef6",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-A-REQ_T3__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9199",
+            "C2-p9204"
+          ],
+          "wire_sha256": "cb66add223c62a1b4fb3d065c38e79f82a7e6d06126b28a4b0cb4446dd09a4f6",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-A-REQ_T3__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9199",
+            "C2-p9204"
+          ],
+          "wire_sha256": "823dcec27591b7fab0cc2a0287ef04986176f4d66b6ea3adef5c498b626866c2",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-A-REQ_T3__불변_C2",
+          "source_ids": [
+            "C2-p9199",
+            "C2-p9204"
+          ],
+          "wire_sha256": "958c424de6f289d54f92a3f333c47c842c44a5fa6f38c232d53920da1fba4ddf",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20250625_에스엔시스",
+      "item_id": "20250625000450-B-REQ",
+      "rule": "T3_재무요건_기준",
+      "metric": "분석 기준일 시가총액의 하한",
+      "source_ids": [
+        "A0-p199",
+        "A0-p233"
+      ],
+      "source_detail": "동일 공시 표의 같은 수치 열을 사용. 원래 규칙 기준 행 A0-p221. A0-p201–203 기준일시가총액 9,122,744백만원을 91,227.44억원으로 변환.",
+      "trials": [
+        {
+          "condition": "흔들기_20250625000450-B-REQ_T3__짧은원본_A0",
+          "source_ids": [
+            "A0-p199",
+            "A0-p233"
+          ],
+          "wire_sha256": "35cfc52d2c3d2fd844c7002144db030db990140addd201a695534823139135aa",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-B-REQ_T3__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p199",
+            "A0-p233"
+          ],
+          "wire_sha256": "2f38db6ab3b50f6a66ffdaf15f0843899c25e0e13ade4db6fb7c72450d95ec3b",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-B-REQ_T3__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p199",
+            "A0-p233"
+          ],
+          "wire_sha256": "d1bf2aa7ca7b3a33d430579765db53400fa3026ee330eeb2aee628d62c7a0aa5",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-B-REQ_T3__불변_A0",
+          "source_ids": [
+            "A0-p199",
+            "A0-p233"
+          ],
+          "wire_sha256": "e7027b53b508ed67cc0c38a7798c7d49adec0c613597a89c77ba42a03daae3bb",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-B-REQ_T3__짧은원본_C2",
+          "source_ids": [
+            "C2-p9199",
+            "C2-p9233"
+          ],
+          "wire_sha256": "e47ef46d034edc9acaf5c8add7932a8470ee01ed7970b2aedd8ec871ef813559",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-B-REQ_T3__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9199",
+            "C2-p9233"
+          ],
+          "wire_sha256": "54a196e8cd40273aa1ca409150ea687526479afca8fbf91786da4b9f96ca5c50",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-B-REQ_T3__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9199",
+            "C2-p9233"
+          ],
+          "wire_sha256": "ac6cc45b24d80be236fc34f4333630eea126e1fb41bb93c216db15f4c6d3a6ff",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-B-REQ_T3__불변_C2",
+          "source_ids": [
+            "C2-p9199",
+            "C2-p9233"
+          ],
+          "wire_sha256": "6fe9d9781aebe815ef6b355ef9bae92a76ec27b0a1aefcabecd9ef09f6430ef0",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20250625_에스엔시스",
+      "item_id": "20250625000450-C-REQ",
+      "rule": "T3_재무요건_기준",
+      "metric": "분석 기준일 시가총액의 하한",
+      "source_ids": [
+        "A0-p199",
+        "A0-p226"
+      ],
+      "source_detail": "동일 공시 표의 같은 수치 열을 사용. 원래 규칙 기준 행 A0-p221. A0-p201–203 기준일시가총액 9,122,744백만원을 91,227.44억원으로 변환.",
+      "trials": [
+        {
+          "condition": "흔들기_20250625000450-C-REQ_T3__짧은원본_A0",
+          "source_ids": [
+            "A0-p199",
+            "A0-p226"
+          ],
+          "wire_sha256": "55c23d3af3c347cf1cc476779222b62f6f85b62a6a6ce42b187904be2e0ec98e",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-C-REQ_T3__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p199",
+            "A0-p226"
+          ],
+          "wire_sha256": "9bade0a6e396c40e34eccd45f2d1cd7433338c47c5e56fcf600533f1868ccdee",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-C-REQ_T3__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p199",
+            "A0-p226"
+          ],
+          "wire_sha256": "f4b35e50c0d12c2748f21fc1cabe1a1d1af7f602c153141e13331e94d8f92370",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-C-REQ_T3__불변_A0",
+          "source_ids": [
+            "A0-p199",
+            "A0-p226"
+          ],
+          "wire_sha256": "b89ed28aab1b3fc2a913af9ca581940e9d3170b4d94b09a491cd639973644ccc",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-C-REQ_T3__짧은원본_C2",
+          "source_ids": [
+            "C2-p9199",
+            "C2-p9226"
+          ],
+          "wire_sha256": "abc97f761486049cc5db309d6c1e7720da1d523a8fc1d7a3a87afaefc80dcb07",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-C-REQ_T3__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9199",
+            "C2-p9226"
+          ],
+          "wire_sha256": "87f61a3876ae437dc9a1f729384a5e4726c71be2ba1aad2e40cabf41e534a50b",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-C-REQ_T3__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9199",
+            "C2-p9226"
+          ],
+          "wire_sha256": "17d45f99328b622e908857eed3aead081538782e44b652c9d619d9b25b87c7c4",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-C-REQ_T3__불변_C2",
+          "source_ids": [
+            "C2-p9199",
+            "C2-p9226"
+          ],
+          "wire_sha256": "b615fff686bd13b9b15704d0e9b50dedd42bbd405b47eac10552422b2937572f",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20250625_에스엔시스",
+      "item_id": "20250625000450-F-REQ",
+      "rule": "T3_재무요건_기준",
+      "metric": "분석 기준일 시가총액의 하한",
+      "source_ids": [
+        "A0-p199",
+        "A0-p240"
+      ],
+      "source_detail": "동일 공시 표의 같은 수치 열을 사용. 원래 규칙 기준 행 A0-p221. A0-p201–203 기준일시가총액 9,122,744백만원을 91,227.44억원으로 변환.",
+      "trials": [
+        {
+          "condition": "흔들기_20250625000450-F-REQ_T3__짧은원본_A0",
+          "source_ids": [
+            "A0-p199",
+            "A0-p240"
+          ],
+          "wire_sha256": "44481ca1aabea28c1102bd103a368fb4965916740b313d88af8060638d8b460e",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-F-REQ_T3__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p199",
+            "A0-p240"
+          ],
+          "wire_sha256": "cff2884a75d9de060a8763d741ad9b8464643d606d6546329a6875718526796a",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-F-REQ_T3__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p199",
+            "A0-p240"
+          ],
+          "wire_sha256": "d724c90ff9ca530d4c90b6e3eba56fcdc35fd0db231b436531d3d8661d02c5ff",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-F-REQ_T3__불변_A0",
+          "source_ids": [
+            "A0-p199",
+            "A0-p240"
+          ],
+          "wire_sha256": "c4af198e1171937e6d5393a16aeaf9de0343a7d4239f13de5b84290aa780173d",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-F-REQ_T3__짧은원본_C2",
+          "source_ids": [
+            "C2-p9199",
+            "C2-p9240"
+          ],
+          "wire_sha256": "dee76f2b44d485f842207301bf27992843ce9783faf5e8546b04611b4aaa15bf",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-F-REQ_T3__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9199",
+            "C2-p9240"
+          ],
+          "wire_sha256": "b4ee8b1c0be84da46c3e5617b7f1789198454066998cc87ca048fad0a1ba2d3c",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-F-REQ_T3__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9199",
+            "C2-p9240"
+          ],
+          "wire_sha256": "b217e40e17431ae5f0aea33377586d9f86828e910c96b94a6c119deb1dbb663d",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20250625000450-F-REQ_T3__불변_C2",
+          "source_ids": [
+            "C2-p9199",
+            "C2-p9240"
+          ],
+          "wire_sha256": "2c1ccebdb0197cafbc35539dde77bced17f1525842d61a3593921c8ffc3e86ba",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20250627_제이피아이헬스케어",
+      "item_id": "20250627000439-B-REQ",
+      "rule": "T1_매출비중_선정기준",
+      "metric": "2024년 해외 수출 비중",
+      "source_ids": [
+        "A0-p255",
+        "A0-p268"
+      ],
+      "source_detail": "동일 공시 표의 같은 수치 열을 사용. 원래 규칙 기준 행 A0-p262. 첫 비중 94.6%는 품목 매출이므로 쓰지 않고 수출 비중 95.4%만 사용.",
+      "trials": [
+        {
+          "condition": "흔들기_20250627000439-B-REQ_T1__짧은원본_A0",
+          "source_ids": [
+            "A0-p255",
+            "A0-p268"
+          ],
+          "wire_sha256": "680ff9042e8bb2da4b890b4e40006761385c9ecee79dcfb7fd2e8130b60e8e53",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-B-REQ_T1__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p255",
+            "A0-p268"
+          ],
+          "wire_sha256": "24e90be6754a746b6229202771d18435be5e4870cfb70991b8e6f041af4793d1",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-B-REQ_T1__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p255",
+            "A0-p268"
+          ],
+          "wire_sha256": "a5c1fdca7ea7cfc4b32b6a8d73ab90750f8a03038b35837e9e124221ac8526b9",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-B-REQ_T1__불변_A0",
+          "source_ids": [
+            "A0-p255",
+            "A0-p268"
+          ],
+          "wire_sha256": "a8867a075b97f367024bc238a343faca0d033d54e5e4ab6cc272e9d10bf0d4ad",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-B-REQ_T1__짧은원본_C2",
+          "source_ids": [
+            "C2-p9255",
+            "C2-p9268"
+          ],
+          "wire_sha256": "db4dbb3ca05eeccfebaf9615e0aef2e19a23bca344cafa1e20280982be942273",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-B-REQ_T1__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9255",
+            "C2-p9268"
+          ],
+          "wire_sha256": "780491c051d059e21476bb098494ab99445c55d14dacc091d389d659403b14d2",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-B-REQ_T1__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9255",
+            "C2-p9268"
+          ],
+          "wire_sha256": "cb47fa170fb504962d1b009a4a3bd6208c947c6cffc97b468fc357acc9c520a0",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-B-REQ_T1__불변_C2",
+          "source_ids": [
+            "C2-p9255",
+            "C2-p9268"
+          ],
+          "wire_sha256": "173988e7b1d1adadbf4106da84adab90d2c29524e0a554d507eb5bac93b96ee3",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20250627_제이피아이헬스케어",
+      "item_id": "20250627000439-C-REQ",
+      "rule": "T1_매출비중_선정기준",
+      "metric": "2024년 해외 수출 비중",
+      "source_ids": [
+        "A0-p255",
+        "A0-p271"
+      ],
+      "source_detail": "동일 공시 표의 같은 수치 열을 사용. 원래 규칙 기준 행 A0-p262. 첫 비중 94.6%는 품목 매출이므로 쓰지 않고 수출 비중 95.4%만 사용.",
+      "trials": [
+        {
+          "condition": "흔들기_20250627000439-C-REQ_T1__짧은원본_A0",
+          "source_ids": [
+            "A0-p255",
+            "A0-p271"
+          ],
+          "wire_sha256": "ee8a19035e9c29fa61a13fcaab372509557f5a2abb0a786d337a9206923e892e",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-C-REQ_T1__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p255",
+            "A0-p271"
+          ],
+          "wire_sha256": "699e4535c4d3878e2e34d96b76e33eb5b423b9e75f4f02141e2bf8929018998d",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-C-REQ_T1__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p255",
+            "A0-p271"
+          ],
+          "wire_sha256": "de53686c27eb24b064daa232ad256c7979024a3f73b172ae45c8d0cabfdfe9b1",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-C-REQ_T1__불변_A0",
+          "source_ids": [
+            "A0-p255",
+            "A0-p271"
+          ],
+          "wire_sha256": "e46ddabce2b428f3bc04696c59b15ca8d38c2c6f2dd437f2cbb20f0ca7773287",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-C-REQ_T1__짧은원본_C2",
+          "source_ids": [
+            "C2-p9255",
+            "C2-p9271"
+          ],
+          "wire_sha256": "61396475a72f2a04de4fb923aadf8af98b03f1ad2db74f80f107c0e2e80272e6",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-C-REQ_T1__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9255",
+            "C2-p9271"
+          ],
+          "wire_sha256": "31ddc6059279771ce59cccc8000dbf7bd5602a61a98c0b29cc55173bba394cde",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-C-REQ_T1__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9255",
+            "C2-p9271"
+          ],
+          "wire_sha256": "97f30ddc9741082b7af83af9101ebd99457fedbb889a06bf858b34b800a7e8b1",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-C-REQ_T1__불변_C2",
+          "source_ids": [
+            "C2-p9255",
+            "C2-p9271"
+          ],
+          "wire_sha256": "02fcaca63306541a2e5df53771ab582bd3d94222d12b6b214a2cb50cfe4a5f0a",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20250627_제이피아이헬스케어",
+      "item_id": "20250627000439-D-REQ",
+      "rule": "T1_매출비중_선정기준",
+      "metric": "2024년 해외 수출 비중",
+      "source_ids": [
+        "A0-p255",
+        "A0-p275"
+      ],
+      "source_detail": "동일 공시 표의 같은 수치 열을 사용. 원래 규칙 기준 행 A0-p262. 첫 비중 94.6%는 품목 매출이므로 쓰지 않고 수출 비중 95.4%만 사용.",
+      "trials": [
+        {
+          "condition": "흔들기_20250627000439-D-REQ_T1__짧은원본_A0",
+          "source_ids": [
+            "A0-p255",
+            "A0-p275"
+          ],
+          "wire_sha256": "4ddc4292f2cbd59e64266ba1d7e67458eb8eaa9665dd3239b0f9d13dc872f8d6",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-D-REQ_T1__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p255",
+            "A0-p275"
+          ],
+          "wire_sha256": "91d431ab618d3a6e1daf5b6c94ec82c023d6741a0ab7e779edddccc70676b8f9",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-D-REQ_T1__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p255",
+            "A0-p275"
+          ],
+          "wire_sha256": "ec8588fb086be40427216d8156ad247d4d86644d38b9359cd6b2b4957ba5f4fd",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-D-REQ_T1__불변_A0",
+          "source_ids": [
+            "A0-p255",
+            "A0-p275"
+          ],
+          "wire_sha256": "5a58816f44235f53065a6b90100037af23c33db8c45f5a2b92728547b322f4ed",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-D-REQ_T1__짧은원본_C2",
+          "source_ids": [
+            "C2-p9255",
+            "C2-p9275"
+          ],
+          "wire_sha256": "677f667841b2c27616544a85b53fc5a5ad137f729e071b1275ba560be7cb7501",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-D-REQ_T1__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9255",
+            "C2-p9275"
+          ],
+          "wire_sha256": "529f025af55ebb6b2bd30532e49faf4cc7378415110f5e2447fd225245ac9638",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-D-REQ_T1__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9255",
+            "C2-p9275"
+          ],
+          "wire_sha256": "31f355c00eacb9332bbc373242d3f5f10219efb44cba731b0f6c95abdd19ba8d",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20250627000439-D-REQ_T1__불변_C2",
+          "source_ids": [
+            "C2-p9255",
+            "C2-p9275"
+          ],
+          "wire_sha256": "68a305ad4b3094e58119a201556fedf6c7204d949564c5824a813be86f910fd0",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20260827_진코스텍",
+      "item_id": "20260827001060-B-REQ",
+      "rule": "T4_흑자요건",
+      "metric": "2026년 반기 LTM 지배주주 순이익",
+      "source_ids": [
+        "A0-p085",
+        "A0-p156"
+      ],
+      "source_detail": "동일 공시 표의 같은 수치 열을 사용. 원래 규칙 기준 행 A0-p170. A0-p104–106 헤더에서 영업이익 210,399와 지배주주 순이익 184,274를 구분함.",
+      "trials": [
+        {
+          "condition": "흔들기_20260827001060-B-REQ_T4__짧은원본_A0",
+          "source_ids": [
+            "A0-p085",
+            "A0-p156"
+          ],
+          "wire_sha256": "31d825d986b080f579e11223060f52b82e77ddcf16c2d11c1266588519c15363",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20260827001060-B-REQ_T4__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p085",
+            "A0-p156"
+          ],
+          "wire_sha256": "625aeab7a91ff3cf3ccd30206834478512a3fcf1f0092818f290cc77b5e2eb10",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20260827001060-B-REQ_T4__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p085",
+            "A0-p156"
+          ],
+          "wire_sha256": "3fb431071245b302d3f7d34a41678683d5c1d491bf5e2e541faf275ed6a377de",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20260827001060-B-REQ_T4__불변_A0",
+          "source_ids": [
+            "A0-p085",
+            "A0-p156"
+          ],
+          "wire_sha256": "3b25b04ed09c5146572cecb8dbbe0fabef481b1d5d99571d0cd83e2d23653b1f",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20260827001060-B-REQ_T4__짧은원본_C2",
+          "source_ids": [
+            "C2-p9085",
+            "C2-p9156"
+          ],
+          "wire_sha256": "435cd1103f78ed6574eda342eb75851401a0a4a484d1c1195f6890da660adf1f",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20260827001060-B-REQ_T4__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9085",
+            "C2-p9156"
+          ],
+          "wire_sha256": "0c74f6131c6c69fb2fc6e69b126fdd2e0b2040186fd4a3b8c8a7ac12d52b34d1",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20260827001060-B-REQ_T4__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9085",
+            "C2-p9156"
+          ],
+          "wire_sha256": "905d48d549f269ee476806caa0aec468f56b60f7f0f9797968e6b2b5aa0617f5",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20260827001060-B-REQ_T4__불변_C2",
+          "source_ids": [
+            "C2-p9085",
+            "C2-p9156"
+          ],
+          "wire_sha256": "27ee2709fc5bc597ada7cc5f41926f8a1998f97ef843353d1b2b393545c08e5c",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    }
+  ],
+  "source_catalog_sha256": "508de62796b73dc3444352fa2122caf6e0d234b374409f0142afa46ba1d02892",
+  "coverage_audit_sha256": "622aeb383f5a8d5c1e40b55e2d94b16e69c68c1968bc50b94e79551711654569"
+}

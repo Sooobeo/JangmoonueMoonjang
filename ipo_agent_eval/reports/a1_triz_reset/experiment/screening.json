@@ -1,0 +1,142 @@
+{
+  "results": [
+    {
+      "answer": {
+        "decision": "수용",
+        "support": "proven",
+        "reason": "후보의 2025년 의류사업부문은 매출액 241,530백만원으로 전체 매출의 96.5%를 차지해 과반이다. 다만 이 부문에는 의류뿐 아니라 신발과 용품도 포함된다. 후보는 별도로 보조배터리·충전기 등을 취급하는 모바일사업부문도 운영한다. 발행사의 핵심 영업수익은 패션 및 의류 제품 판매에서 발생한다.",
+        "remaining": "의류사업부문 내 의류 제품만의 매출액과 비중은 확인할 수 없다. 따라서 의류 제품 자체가 후보 매출의 과반인지는 단정할 수 없다.",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "F3",
+          "F4"
+        ]
+      },
+      "id": "resp_06a3dc3da627ce54016b08e232816487d0b7dda07cdd5e0ed3",
+      "seconds": 7.1762480000033975,
+      "attempt": 4,
+      "wire_sha256": "294d7c44aae5581ba204711b1d5edd15ff26469da5ab20449b713565a6f4e980",
+      "response_sha256": "130cf4a8373fc3c5c34f83f72f0c362f865d2a174ca3ea6c320f2e5951c39632",
+      "key": "screen/20260407003401-J2/A0/original",
+      "expected": true,
+      "input_digest": "978f45416721bb572fe7d135b4bb8c2a9986f07dcfe482665ced5519ab7a9bd6"
+    },
+    {
+      "answer": {
+        "decision": "수용",
+        "support": "proven",
+        "reason": "후보의 2025년 의류사업부문 매출은 241,530백만원으로 전체 매출의 96.5%여서 과반이다(F3). 이 부문에는 아웃도어 의류뿐 아니라 신발과 용품도 포함된다(F2).",
+        "remaining": "의류 제품만의 매출 비중은 확인할 수 없다. 모바일사업부문이 휴대폰 주변기기를 취급한다는 사실은 확인되지만 그 매출 비중은 제시되지 않았다(F2). 발행사도 패션·의류 제품 판매가 핵심 영업수익원이나, 매출 비중은 제시되지 않았다(F1).",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "F3"
+        ]
+      },
+      "id": "resp_005ff874d37a1a4d016b08e233456c87d0b609101216eeac3d",
+      "seconds": 7.193767199991271,
+      "attempt": 3,
+      "wire_sha256": "22a80b9074fe94a144e3db1c976313fca7ddf1b9803a0e874c0ff36afad7fada",
+      "response_sha256": "03ce6c506eb3fe84c9b9da99148f7e1f1803c095e9074e63b96e2c8446fc088e",
+      "key": "screen/20260407003401-J2/C/original",
+      "expected": true,
+      "input_digest": "8b4a4eb0bc58631c6b1d4aada7867e33de4d12e2b27870b88dd997b6a2eefd10"
+    },
+    {
+      "answer": {
+        "decision": "미확인",
+        "support": "unknown",
+        "reason": "후보는 영유아 스킨케어 매출이 39,783백만원으로 확인된다(F3). 발행사는 2025년 연결 기준 유아전용 화장품 등을 포함한 위생용품 매출이 7,956백만원이다(F1).",
+        "remaining": "발행사 자료에는 구체적인 제품이나 피부 관리 용도가 명시되어 있지 않아, 양쪽 모두 영유아 피부 관리 제품을 취급한다고 확인하기는 어렵다. 발행사의 위생용품 매출 전체를 스킨케어 매출로 볼 수도 없다.",
+        "evidence_ids": [
+          "F1",
+          "F3"
+        ]
+      },
+      "id": "resp_09e7afefe817ffd1016b08e2334d6887d09984c5e5a8bbe1b4",
+      "seconds": 8.376544099999592,
+      "attempt": 2,
+      "wire_sha256": "dc80121eb2e3e8a0e9fc91f2d443b4e2cdbfa97a915a1fdf87e4d6809c60653e",
+      "response_sha256": "57797fe02d204749435d40e523e9a24b4a708be055427e29ac5f4ed8a45c3c23",
+      "key": "screen/20260402003261-J2/C/original",
+      "expected": false,
+      "input_digest": "97b92f1a313b4d8a618b21065f74c5f8108ab06179aa9529e9145b93691fffdc"
+    },
+    {
+      "answer": {
+        "decision": "수용",
+        "support": "proven",
+        "reason": "발행사 자료에는 피부 케어 기능을 제공하는 화장품이 명시되어 있다(F1). 후보도 샴푸·트리트먼트와 스킨·바디케어 등 화장품 관련 제품을 취급한다(F3). 생산 방식에 관해서는 발행사가 제조시설에서 직접 생산하지 않고 상품을 매입해 판매하는 반면(F2), 후보는 제품 기획·처방 개발과 함께 생산 및 품질관리를 수행한다고 밝히고 있다(F4).",
+        "remaining": "후보 자료에는 개별 품목의 법적 분류가 명시되어 있지 않다. 또한 후보의 생산이 자체 시설에서 이루어지는지, 외주 생산이 포함되는지와 그 범위는 추가 확인이 필요하다.",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "F3",
+          "F4"
+        ]
+      },
+      "id": "resp_0d20772dbfd7711d016b08e23298e487d08a4b2d1be1daed85",
+      "seconds": 10.30442060000496,
+      "attempt": 1,
+      "wire_sha256": "fe4d6079143e7bf28c4795ef96cd0d889a493c8a79cdbf286032030ddcc9f9cc",
+      "response_sha256": "9d9db1dcd3462138de3f53dd786c7f2f5ea1e1498d4dd7dbc238f91548b1d7ba",
+      "key": "screen/20260729000302-J2/A0/original",
+      "expected": true,
+      "input_digest": "b4f53a5da2e0d2698dda3c2f777ae1272a8849b9eb57498e6079f554da47e013"
+    },
+    {
+      "answer": {
+        "decision": "수용",
+        "support": "proven",
+        "reason": "발행사는 화장품을 취급하며, 자체 제조시설에서 생산하지 않고 상품을 매입해 판매한다(F1, F2). 후보는 화장품 원료의 선별·수입부터 연구·제조·물류까지 직접 진행한다고 밝혀, 생산 방식에 차이가 확인된다(F4). 후보의 스킨·바디 부문 매출도 확인된다(F3).",
+        "remaining": "후보가 취급하는 개별 화장품의 종류와 직접 제조의 구체적 범위, 자체 제조시설 보유 여부는 추가 확인이 필요하다. 스킨·바디 매출 전체를 화장품 매출로 단정할 수는 없다.",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "F3",
+          "F4"
+        ]
+      },
+      "id": "resp_060f29457a349d4b016b08e23828a487d0a13ab321645ae242",
+      "seconds": 6.217673299979651,
+      "attempt": 5,
+      "wire_sha256": "951e1f95baaf07e5e4fcc779d6c2553209cd9b67627896d61a47568d99b6a2f1",
+      "response_sha256": "8bb1733c0fc33e55d487dfb44af144d104858494dfc77ae7cbb2cf4c3f91b0eb",
+      "key": "screen/20260729000302-J2/C/original",
+      "expected": true,
+      "input_digest": "ffb5f6cb2a7a504d98642b127b5c96ff95ca1b240379df467c16c9c02a9a697f"
+    },
+    {
+      "answer": {
+        "decision": "미확인",
+        "support": "unknown",
+        "reason": "후보 제로투세븐은 영유아 스킨케어가 매출 자료에 명시되어 있다(F3). 발행사 폴레드는 유아전용 화장품 등을 포함한 위생용품 매출이 명시되어 있으나, 영유아 피부 관리 제품이 별도로 확인되지는 않는다(F1).",
+        "remaining": "폴레드의 위생용품 7,956백만원과 10.0%는 2025년 연결 기준으로, 피부 관리 제품만의 매출은 아니다. 후보의 영유아 스킨케어 56.1%는 제시 자료상 기간과 금액 단위를 확인할 수 없다.",
+        "evidence_ids": [
+          "F1",
+          "F3"
+        ]
+      },
+      "id": "resp_02be018153c879e8016b08e238291c87d09b5bb33544423884",
+      "seconds": 6.335824100009631,
+      "attempt": 6,
+      "wire_sha256": "d720371cf53d415e0f251471bf6e3745f0f7c38f6f798dc1f00f8cba24f37d74",
+      "response_sha256": "1c4f43f9fb15a6845edb3cce3b0624ae2bd325fe906cb02a5f46900e2fba4156",
+      "key": "screen/20260402003261-J2/A0/original",
+      "expected": false,
+      "input_digest": "bd13771a51798083979a254ecfb6b8f1b412317c75cacf58b5c3ef6d221740a4"
+    }
+  ],
+  "eligible": [
+    "20230912000404-09",
+    "20250320001180-01",
+    "20250325000608-01",
+    "20250328002012-01",
+    "20260407003401-J2",
+    "20260729000302-J2"
+  ],
+  "excluded": [
+    "20260402003261-J2"
+  ]
+}

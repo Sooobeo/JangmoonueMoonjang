@@ -1,0 +1,344 @@
+{
+  "case": "20260907000305",
+  "selector_condition": "TERRA",
+  "mandatory": [],
+  "common_item_count": 11,
+  "rule": {
+    "items": [
+      {
+        "item_id": "20260907000305-01",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260907000305-02",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260907000305-03",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260907000305-04",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260907000305-05",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260907000305-06",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260907000305-07",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260907000305-08",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260907000305-09",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260907000305-10",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260907000305-11",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      }
+    ],
+    "fixed_k": [
+      "20260907000305-01"
+    ],
+    "operational": [],
+    "waiting": []
+  },
+  "ai": {
+    "items": [
+      {
+        "item_id": "20260907000305-09",
+        "action": "사람 검토",
+        "priority": 92,
+        "reason": "전량 전환으로 향후 관련 평가손실이 발생하지 않는다는 원문의 조정 근거는 확인된다. 다만 평가손실 1,943,835,606원을 당기순이익에 가산하면서 세효과를 어떻게 처리했는지는 명시되지 않았다. 조정액은 적용이익의 약 23.1%이므로 확인이 중요하나 오류로 확정할 수는 없다.",
+        "evidence_ids": [
+          "PDF-251"
+        ],
+        "question_or_request": "LTM 파생상품평가손실을 순이익에 가산할 때 관련 법인세 효과를 어떻게 검토·반영했는가?",
+        "tie_key": "92",
+        "eligible": true
+      },
+      {
+        "item_id": "20260907000305-11",
+        "action": "자료 요청",
+        "priority": 90,
+        "reason": "메디톡스의 2026년 반기 매출 중 보툴리눔톡신·필러는 87.4%다. 의료 제품과 자체 제조는 접점이나 발행사의 구체적 제품별 매출 구성이 없어 동일 범위의 사업 비교가 어렵다. 32.71배는 확인되지만 제품 차이만으로 선정 오류를 확정할 수 없다.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E14",
+          "E16",
+          "PDF-250",
+          "PDF-262"
+        ],
+        "question_or_request": "발행사의 제품별 매출 구성과 메디톡스의 보툴리눔톡신·필러 중심 사업을 발행사와 비교 가능하다고 판단한 검토자료를 제공해 달라.",
+        "tie_key": "90",
+        "eligible": false
+      },
+      {
+        "item_id": "20260907000305-10",
+        "action": "자료 요청",
+        "priority": 87,
+        "reason": "녹십자웰빙은 병의원 거래와 의료기기 판매에서 접점이 있으나 전문의약품과 비급여 주사제도 영위한다. 발행사의 구체적인 제품별 매출과 급여·비급여 구성이 없어 사업범위를 맞춘 비교가 어렵다. 29.06배는 확인되지만 선정 부적합으로 단정할 수 없다.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E6",
+          "E7",
+          "PDF-250",
+          "PDF-262"
+        ],
+        "question_or_request": "발행사의 제품별 매출 및 급여·비급여 비중과 녹십자웰빙을 사업상 비교기업으로 선정한 검토자료를 제공해 달라.",
+        "tie_key": "87",
+        "eligible": false
+      },
+      {
+        "item_id": "20260907000305-08",
+        "action": "사람 검토",
+        "priority": 85,
+        "reason": "RCPS 전량의 보통주 전환은 향후 관련 비용 제거의 근거지만, 유효이자 585,761,306원 전액이 현금흐름과 무관한지는 원문만으로 확인되지 않는다. 비용을 당기순이익에 가산할 때 세효과 처리도 명시되지 않았다. 조정액은 적용이익의 약 6.9%로, 자료 부족만으로 오류를 확정하지 않는다.",
+        "evidence_ids": [
+          "PDF-251"
+        ],
+        "question_or_request": "LTM 유효이자비용 전액을 순이익에 가산한 근거는 무엇이며, 해당 비용의 현금흐름 성격과 법인세 효과는 어떻게 검토·반영했는가?",
+        "tie_key": "85",
+        "eligible": true
+      },
+      {
+        "item_id": "20260907000305-05",
+        "action": "기록 보관",
+        "priority": 18,
+        "reason": "상세표의 네 주식수 합계는 27,866,050주로 B 검산과 일치한다. 일반 산식 설명에는 희석가능주식이 열거되지 않지만 상세표에는 663,400주가 포함되어 실제 적용 분모를 확인할 수 있다. 일반 설명과 상세표의 차이는 기재상 유의점이다.",
+        "evidence_ids": [
+          "PDF-249",
+          "PDF-251",
+          "PDF-252"
+        ],
+        "question_or_request": "",
+        "tie_key": "18",
+        "eligible": false
+      },
+      {
+        "item_id": "20260907000305-06",
+        "action": "기록 보관",
+        "priority": 15,
+        "reason": "표시 EPS 303원과 표시 PER을 단순 곱한 값만으로 오류라고 볼 수 없다. B의 적용이익·주식수·PER 검산은 표시 정밀도에서 공시 평가가액 9,347원과 일치한다. 표시 전 정밀 수치를 실제 사용했는지는 단정할 수 없다.",
+        "evidence_ids": [
+          "PDF-251"
+        ],
+        "question_or_request": "",
+        "tie_key": "15",
+        "eligible": false
+      },
+      {
+        "item_id": "20260907000305-02",
+        "action": "기록 보관",
+        "priority": 14,
+        "reason": "2026년 반기 LTM 비교표에서 발행사는 K-IFRS 개별, 당기순이익은 5,903백만원이며 평가표의 기준이익과 표시 정밀도에서 일치한다. 비교기업 연결법인에는 지배주주순이익을 적용한다고 별도로 명시해 C의 귀속 범위 미확인을 해소한다.",
+        "evidence_ids": [
+          "PDF-262",
+          "PDF-251",
+          "PDF-250"
+        ],
+        "question_or_request": "",
+        "tie_key": "14",
+        "eligible": false
+      },
+      {
+        "item_id": "20260907000305-01",
+        "action": "기록 보관",
+        "priority": 12,
+        "reason": "원문은 2025년 온기에서 2025년 반기를 빼고 2026년 반기를 더해 LTM 순이익 5,903,111,643원을 산출한다. C가 제시한 2025년 완결 연도와는 평가기간이 달라 갈림이 해소된다.",
+        "evidence_ids": [
+          "PDF-251",
+          "E4",
+          "E5"
+        ],
+        "question_or_request": "",
+        "tie_key": "12",
+        "eligible": false
+      },
+      {
+        "item_id": "20260907000305-04",
+        "action": "기록 보관",
+        "priority": 11,
+        "reason": "비교기업의 동일 LTM 순이익으로 산출한 PER의 산술평균을 적용한다. 두 표시 PER의 평균 30.885배는 공시된 30.89배와 표시 정밀도에서 일치한다.",
+        "evidence_ids": [
+          "PDF-249",
+          "PDF-250"
+        ],
+        "question_or_request": "",
+        "tie_key": "11",
+        "eligible": false
+      },
+      {
+        "item_id": "20260907000305-03",
+        "action": "기록 보관",
+        "priority": 10,
+        "reason": "원문에 분석기준일 종가와 직전 1주일·1개월 종가 산술평균 중 최솟값을 선택한다고 명시되어 있다.",
+        "evidence_ids": [
+          "PDF-250"
+        ],
+        "question_or_request": "",
+        "tie_key": "10",
+        "eligible": false
+      },
+      {
+        "item_id": "20260907000305-07",
+        "action": "기록 보관",
+        "priority": 10,
+        "reason": "원문에 할인율 27.25%~16.55%와 희망공모가 6,800~7,800원이 명시되어 있으며, B의 할인율 역산도 표시 정밀도에서 일치한다.",
+        "evidence_ids": [
+          "PDF-253"
+        ],
+        "question_or_request": "",
+        "tie_key": "10",
+        "eligible": false
+      }
+    ],
+    "fixed_k": [
+      "20260907000305-09"
+    ],
+    "operational": [
+      "20260907000305-09"
+    ],
+    "waiting": [
+      "20260907000305-08"
+    ]
+  },
+  "triz": [],
+  "lookup_pages": [
+    251,
+    219,
+    262,
+    240
+  ],
+  "initial_refs": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A10",
+    "A11",
+    "D249.a632f8ac1f",
+    "D250.2f2c95d592",
+    "D250.6a4ed52715",
+    "D251.1ce60e32be",
+    "D251.4478f76100",
+    "D251.79b4bb17bf",
+    "D251.c8f7eb112f",
+    "D252.a0fd79a710",
+    "D253.bf23a68d4b",
+    "D262.338b0f0f96",
+    "E1",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E17",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "PDF-249",
+    "PDF-250",
+    "PDF-251",
+    "PDF-252",
+    "PDF-253",
+    "PDF-262"
+  ],
+  "lookup_refs": [
+    "PDF-251",
+    "PDF-219",
+    "PDF-262",
+    "PDF-240"
+  ],
+  "presented_refs": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A10",
+    "A11",
+    "D249.a632f8ac1f",
+    "D250.2f2c95d592",
+    "D250.6a4ed52715",
+    "D251.1ce60e32be",
+    "D251.4478f76100",
+    "D251.79b4bb17bf",
+    "D251.c8f7eb112f",
+    "D252.a0fd79a710",
+    "D253.bf23a68d4b",
+    "D262.338b0f0f96",
+    "E1",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E17",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "PDF-219",
+    "PDF-240",
+    "PDF-249",
+    "PDF-250",
+    "PDF-251",
+    "PDF-252",
+    "PDF-253",
+    "PDF-262"
+  ],
+  "lookup_run": 27,
+  "decision_run": 28,
+  "selector_seconds": 40.87935569998808,
+  "arm": "A1-N",
+  "empty_repeat": true
+}

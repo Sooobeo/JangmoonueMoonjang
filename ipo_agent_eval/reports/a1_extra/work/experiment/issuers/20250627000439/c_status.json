@@ -1,0 +1,21 @@
+{
+  "receipt": "20250627000439",
+  "ready": true,
+  "original_j2": 6,
+  "original_with_business": 5,
+  "issuer_excerpts": 5,
+  "supplementary_ticker": "006140",
+  "excluded_j2": [
+    {
+      "item_id": "20250627000439-08",
+      "name": "피앤에스미케닉스",
+      "reason": "unique domestic ticker unavailable"
+    }
+  ],
+  "reasons": [],
+  "candidate_count": 6,
+  "sources": 29,
+  "selection_rule": "canonical_historical_order",
+  "canonical_reasons": [],
+  "sha256": "fda03567258886d6c9aa55bedfdce9d4049e8bdbd13471390d16c4bec3729b56"
+}

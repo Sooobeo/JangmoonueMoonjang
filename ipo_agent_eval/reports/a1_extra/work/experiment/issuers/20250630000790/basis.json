@@ -1,0 +1,331 @@
+{
+  "receipt": "20250630000790",
+  "issuer": "한라캐스트",
+  "source_pdf": "reports/a1_extra/work/enrollment/originals/20250630000790.pdf",
+  "sha256": "9847e7688ac0b445be66b3bdf11fc53d00ce4ab96b657f1194209483c07a22dc",
+  "items": [
+    {
+      "id": "20250630000790-01",
+      "family": "J1",
+      "target": "한라캐스트",
+      "question": "발행사 적용 이익의 기간",
+      "choice": "2025년 1분기 기준 최근 4개 분기",
+      "category": "TRAILING_FOUR_QUARTERS",
+      "quote": "적용순이익은 2025년 1분기 기준 최근 4개분기의 당기순이익 7,075백만원에 파생상품 평",
+      "pages": [
+        174,
+        156
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250630000790-02",
+      "family": "J1",
+      "target": "한라캐스트",
+      "question": "이익의 회계상 귀속 범위",
+      "choice": "지배주주 귀속 당기순이익",
+      "category": "CONSOLIDATED_PARENT",
+      "quote": "적용근거 지배주주 당기순이익",
+      "pages": [
+        156,
+        189
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250630000790-03",
+      "family": "J3",
+      "target": "한라캐스트",
+      "question": "비교기업 기준주가의 관측기간·선택",
+      "choice": "1주일·1개월·3개월·6개월 종가 산술평균 중 최솟값",
+      "category": null,
+      "quote": "(MIN([(A),(B),(C),(D)])",
+      "pages": [
+        169,
+        168,
+        173
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250630000790-04",
+      "family": "J3",
+      "target": "한라캐스트",
+      "question": "비교기업 PER의 집계 방식",
+      "choice": "최종 비교기업 5개사의 PER 평균",
+      "category": null,
+      "quote": "5개사 평균 PER 25.61배(시가총액은 25.06.17 / 순이익은 25년",
+      "pages": [
+        189,
+        173
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250630000790-05",
+      "family": "J3",
+      "target": "한라캐스트",
+      "question": "발행사 적용 주식 수",
+      "choice": "발행주식총수, 공모 신주 및 의무인수 주식 합계 36,526,017주",
+      "category": null,
+      "quote": "합계 36,526,017 주 -",
+      "pages": [
+        174,
+        172
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250630000790-06",
+      "family": "J3",
+      "target": "한라캐스트",
+      "question": "주당 평가가액 계산",
+      "choice": "할인 전 주당 평가가액 6,948원",
+      "category": null,
+      "quote": "주당 평가가액 6,948 원 (E) = (C) X (D)",
+      "pages": [
+        174
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250630000790-07",
+      "family": "J3",
+      "target": "한라캐스트",
+      "question": "공모가 할인율과 밴드",
+      "choice": "할인율 26.60%~16.52%, 희망공모가 밴드 5,100원~5,800원",
+      "category": null,
+      "quote": "가가액을 기초로 하여 26.60% ~ 16.52%의 할인율을 적용하여 공모희망가액을 5,100원 ~",
+      "pages": [
+        177,
+        175
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250630000790-08",
+      "family": "J1",
+      "target": "파생상품 평가손실 및 전환사채 관련 손실",
+      "question": "파생상품 평가손실 및 전환사채 관련 손실의 적용 이익 조정 근거",
+      "choice": "비경상적 비용 2,835백만원을 최근 4개 분기 당기순이익에 가산",
+      "category": null,
+      "quote": "가손실 및 전환사채 관련 손실 2,835백만원을 가산하여 산출하였습니다. 동사는 과거 발행",
+      "pages": [
+        174
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250630000790-09",
+      "family": "J2",
+      "target": "삼현",
+      "question": "삼현의 사업 비교 적합성",
+      "choice": "최종 적용 PER 42.73배",
+      "category": null,
+      "quote": "삼현 8,929 31,707,567 282 12,033 42.73",
+      "pages": [
+        173,
+        167
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250630000790-10",
+      "family": "J2",
+      "target": "알루코",
+      "question": "알루코의 사업 비교 적합성",
+      "choice": "최종 적용 PER 11.31배",
+      "category": null,
+      "quote": "알루코 18,626 96,830,132 192 2,176 11.31",
+      "pages": [
+        173,
+        167
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250630000790-11",
+      "family": "J2",
+      "target": "조일알미늄",
+      "question": "조일알미늄의 사업 비교 적합성",
+      "choice": "최종 적용 PER 11.61배",
+      "category": null,
+      "quote": "조일알미늄 16,823 126,631,721 133 1,542 11.61 25.61",
+      "pages": [
+        173,
+        167
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250630000790-12",
+      "family": "J2",
+      "target": "서진시스템",
+      "question": "서진시스템의 사업 비교 적합성",
+      "choice": "최종 적용 PER 24.33배",
+      "category": null,
+      "quote": "서진시스템 48,087 56,247,954 855 20,800 24.33",
+      "pages": [
+        173,
+        167
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250630000790-13",
+      "family": "J2",
+      "target": "파워로직스",
+      "question": "파워로직스의 사업 비교 적합성",
+      "choice": "최종 적용 PER 38.06배",
+      "category": null,
+      "quote": "파워로직스 4,384 36,610,755 120 4,557 38.06",
+      "pages": [
+        173,
+        167
+      ],
+      "impact": null,
+      "mandatory": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "주당 평가가액",
+      "calculated": "6948.337673938004245028961137",
+      "published": "6948",
+      "delta": "0.337673938004245028961137",
+      "status": "통과",
+      "source": {
+        "income": {
+          "value": "9,910",
+          "unit": "백만원",
+          "ref": "174.8"
+        },
+        "multiple": {
+          "value": "25.61",
+          "unit": "배",
+          "ref": "174.11"
+        },
+        "shares": {
+          "value": "36,526,017",
+          "unit": "주",
+          "ref": "174.9"
+        },
+        "price": {
+          "value": "6,948",
+          "unit": "원",
+          "ref": "174.12"
+        }
+      }
+    },
+    {
+      "name": "할인율 역산 low",
+      "calculated": "26.59758203799654576856649396",
+      "published": "26.60",
+      "delta": "-0.00241796200345423143350604",
+      "status": "통과",
+      "source": {
+        "band_low": {
+          "value": "5,100",
+          "unit": "원",
+          "ref": "175.5"
+        },
+        "price": {
+          "value": "6,948",
+          "unit": "원",
+          "ref": "174.12"
+        },
+        "discount_low_band": {
+          "value": "26.60",
+          "unit": "%",
+          "ref": "175.4"
+        }
+      }
+    },
+    {
+      "name": "할인율 역산 high",
+      "calculated": "16.52274035693724812895797352",
+      "published": "16.52",
+      "delta": "0.00274035693724812895797352",
+      "status": "통과",
+      "source": {
+        "band_high": {
+          "value": "5,800",
+          "unit": "원",
+          "ref": "175.5"
+        },
+        "price": {
+          "value": "6,948",
+          "unit": "원",
+          "ref": "174.12"
+        },
+        "discount_high_band": {
+          "value": "16.52",
+          "unit": "%",
+          "ref": "175.4"
+        }
+      }
+    }
+  ],
+  "source_numbers": {
+    "income": {
+      "value": "9,910",
+      "unit": "백만원",
+      "ref": "174.8"
+    },
+    "multiple": {
+      "value": "25.61",
+      "unit": "배",
+      "ref": "174.11"
+    },
+    "shares": {
+      "value": "36,526,017",
+      "unit": "주",
+      "ref": "174.9"
+    },
+    "price": {
+      "value": "6,948",
+      "unit": "원",
+      "ref": "174.12"
+    },
+    "band_low": {
+      "value": "5,100",
+      "unit": "원",
+      "ref": "175.5"
+    },
+    "band_high": {
+      "value": "5,800",
+      "unit": "원",
+      "ref": "175.5"
+    },
+    "discount_low_band": {
+      "value": "26.60",
+      "unit": "%",
+      "ref": "175.4"
+    },
+    "discount_high_band": {
+      "value": "16.52",
+      "unit": "%",
+      "ref": "175.4"
+    }
+  },
+  "editor_notes": [
+    "172.18~172.20은 2026년 추정이익 적용을 서술하지만, 실제 희망공모가 계산표와 요약표는 2025년 1분기 LTM 실적을 적용한다.",
+    "서진시스템 기준주가는 169.4에 20,500원으로 기재된 반면 실제 PER 산출표 173.33에는 20,800원이 적용되어 있다. 167.33~167.35의 기준일 종가 포함 방식도 169.5의 4개 평균 최솟값 방식과 다르다.",
+    "조정액은 파생상품 평가손실과 전환사채 관련 손실을 합산하여 제시하며 개별 금액은 구분되지 않는다.",
+    "의무인수 주식은 174.26에서 ‘발행사’ 의무인수로, 172.27에서 상장주선인 의무인수로 기재되어 있다."
+  ],
+  "editor_attempt": 1,
+  "B_scope": "적용 이익·주식수·배수의 원문 행과 주당가·밴드 표시값 검산. 미확인 또는 반올림 차이는 공통필수 선정 전 별도 원문 검토."
+}

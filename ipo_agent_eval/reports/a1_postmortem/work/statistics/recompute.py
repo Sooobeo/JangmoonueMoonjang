@@ -134,6 +134,8 @@ def main():
             "delta_fraction": None, "delta": None, "rule_top_eligible_tie_count": None,
             "rule_top_eligible_tie_group": None, "operating_rule": None, "operating_ai": None,
             "operating_material_rule": None, "operating_material_ai": None,
+            "common_review_candidates": None, "material_in_common_review": None,
+            "pending_outside_common_review": None, "known_material_one_slot_limit": None,
             "tie_policy_operating": None, "tie_policy_material": None,
             "pending_excluded": None, "dart_filing": roster[c]["dart_url"],
             "fallback": flow["selection"].get("fallback") if isinstance(flow["selection"], dict) else None,
@@ -153,6 +155,14 @@ def main():
         m = {k for k, grade in grades.items() if grade == MATERIAL}
         known_other = {k for k, grade in grades.items() if grade in (ACCEPT, MINOR)}
         optional = set(reg) - set(mandatory)
+        eligible = {arm: {item["item_id"] for item in rank[arm]["items"] if item["eligible"]}
+                    for arm in ARMS}
+        common_review = set(mandatory) | (eligible["rule"] & eligible["ai"])
+        row.update(common_review_candidates=sorted(common_review),
+                   material_in_common_review=sorted(m & common_review),
+                   pending_outside_common_review=sum(grade == UNKNOWN for item, grade in grades.items()
+                                                     if item not in common_review),
+                   known_material_one_slot_limit=len(m & set(mandatory)) + min(1, len(m & optional)))
         both_classes = bool(m & optional) and bool(known_other & optional)
         t = tie_groups[strata]
         t["완료 기업"] += 1
@@ -312,6 +322,10 @@ def save_company_csv(rows):
             "AI 실제 이관 문항": display_list(row["operating_ai"]),
             "규칙 이관 중 확정 중대": display_list(row["operating_material_rule"]),
             "AI 이관 중 확정 중대": display_list(row["operating_material_ai"]),
+            "두 방식 공통 검토 후보 문항": display_list(row["common_review_candidates"]),
+            "공통 검토 후보의 확정 중대": display_list(row["material_in_common_review"]),
+            "공통 검토 후보 밖 판정 유보 수": row["pending_outside_common_review"],
+            "한 자리에서 가능한 확정 중대 최대 수": row["known_material_one_slot_limit"],
             "동률 중 AI 선택 사후 재생 이관": display_list(row["tie_policy_operating"]),
             "사후 재생 이관 중 확정 중대": display_list(row["tie_policy_material"]),
             "최초 신고서 원문": row["dart_filing"],

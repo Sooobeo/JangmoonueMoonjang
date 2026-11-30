@@ -1,0 +1,23 @@
+{
+  "canonical_a0_sha256": "be357dd9bb3c4d9c540254872fd70bb39a9174ae8e14e858dee82c395ad9004f",
+  "canonical_a0_response_id": "resp_08152b043a8be561016b09360f331087d092cbd9cda6bce250",
+  "canonical_registry_sha256": "07472572cb26e33c939bf97e61e0b1bf62d59249e56ef0d9fa39769a04c78245",
+  "canonical_grade_path": "blind/20260202000606/sealed.json",
+  "exploratory_c_sha256": "c786ec4602c518416dad824831304a6a2027d22ce0d0c8fff532190e07247626",
+  "c_scope": null,
+  "canonical_c_gate": {
+    "receipt": "20260202000606",
+    "ready": false,
+    "original_j2": 3,
+    "original_with_business": 3,
+    "issuer_excerpts": 5,
+    "supplementary_ticker": null,
+    "excluded_j2": [],
+    "reasons": [
+      "no same-market candidate with verifiable earlier business material",
+      "could not determine industry of lower ticker-code companies at filing date"
+    ],
+    "candidate_count": 3,
+    "sources": 17
+  }
+}

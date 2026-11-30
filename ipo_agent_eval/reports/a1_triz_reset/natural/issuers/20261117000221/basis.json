@@ -1,0 +1,277 @@
+{
+  "issuer": "엠디에스코리아",
+  "receipt": "20261117000221",
+  "corp_code": "00566418",
+  "doc": "11663692",
+  "source_pdf": "reports/a1_triz_reset/reviews/natural/filings_source/20261117000221.pdf",
+  "source_url": "https://dart.fss.or.kr/pdf/download/pdf.do?rcp_no=20261117000221&dcm_no=11663692",
+  "sha256": "9938d65c2d1bdb2ae7c8d5e6e0da2b8a10eb72b23f8b10b29854b8156669dae4",
+  "items": [
+    {
+      "family": "J1",
+      "question": "발행사 적용 이익의 기간",
+      "target": "엠디에스코리아",
+      "choice": "적용 재무수치 실적치(2026년 3분기말 기준 직전 4분기(LTM) 당기순이익)",
+      "category": "TRAILING_FOUR_QUARTERS",
+      "pages": [
+        214,
+        230,
+        322,
+        327
+      ],
+      "quote": "적용 재무수치 실적치(2026년 3분기말 기준 직전 4분기(LTM) 당기순이익)",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261117000221-01"
+    },
+    {
+      "family": "J1",
+      "question": "이익의 회계상 귀속 범위",
+      "target": "엠디에스코리아",
+      "choice": "당사는 증권신고서 제출일 현재 연결재무제표 작성 대상 법인이 아니므로 해당사항이 없습",
+      "category": "STANDALONE",
+      "pages": [
+        324,
+        325,
+        327,
+        230
+      ],
+      "quote": "당사는 증권신고서 제출일 현재 연결재무제표 작성 대상 법인이 아니므로 해당사항이 없습",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261117000221-02"
+    },
+    {
+      "family": "J3",
+      "question": "비교기업 기준주가의 관측기간·선택",
+      "target": "최종 비교기업",
+      "choice": "기준주가 = Min(분석기준일로부터 1개월(2026.10.13~2026.11.12) 간 종가 산술평균, 분석기준일",
+      "category": null,
+      "pages": [
+        230,
+        228,
+        229
+      ],
+      "quote": "기준주가 = Min(분석기준일로부터 1개월(2026.10.13~2026.11.12) 간 종가 산술평균, 분석기준일",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261117000221-03"
+    },
+    {
+      "family": "J3",
+      "question": "비교기업 PER의 집계 방식",
+      "target": "최종 비교기업",
+      "choice": "평균 PER(배) - 13.6",
+      "category": null,
+      "pages": [
+        230,
+        224,
+        229
+      ],
+      "quote": "평균 PER(배) - 13.6",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261117000221-04"
+    },
+    {
+      "family": "J3",
+      "question": "발행사 적용 주식 수",
+      "target": "엠디에스코리아",
+      "choice": "적용주식수 (D) 7,067,500주 주2",
+      "category": null,
+      "pages": [
+        230,
+        215
+      ],
+      "quote": "적용주식수 (D) 7,067,500주 주2",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261117000221-05"
+    },
+    {
+      "family": "J3",
+      "question": "주당 평가가액 계산",
+      "target": "엠디에스코리아",
+      "choice": "주당 평가가액 (G) = (E) X (F) 13,648원 -",
+      "category": null,
+      "pages": [
+        230,
+        215,
+        229
+      ],
+      "quote": "주당 평가가액 (G) = (E) X (F) 13,648원 -",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261117000221-06"
+    },
+    {
+      "family": "J3",
+      "question": "공모가 할인율과 밴드",
+      "target": "엠디에스코리아",
+      "choice": "희망공모가액 밴드 9,500원 ~ 11,500원 -",
+      "category": null,
+      "pages": [
+        230,
+        215,
+        231
+      ],
+      "quote": "희망공모가액 밴드 9,500원 ~ 11,500원 -",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261117000221-07"
+    },
+    {
+      "family": "J2",
+      "question": "삼양식품의 사업 비교 적합성",
+      "target": "삼양식품",
+      "choice": "공시 최종 PER 산정에 포함",
+      "category": null,
+      "pages": [
+        225,
+        226,
+        218,
+        223,
+        224,
+        229,
+        230,
+        295,
+        302
+      ],
+      "quote": "삼양식품은 1961년 설립되어 1963년 국내 최초로 라면을 출시한 라면 제조기업으로, 봉지",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261117000221-08"
+    },
+    {
+      "family": "J2",
+      "question": "농심의 사업 비교 적합성",
+      "target": "농심",
+      "choice": "공시 최종 PER 산정에 포함",
+      "category": null,
+      "pages": [
+        226,
+        227,
+        218,
+        223,
+        224,
+        229,
+        230,
+        295,
+        302
+      ],
+      "quote": "농심은 라면과 스낵을 중심으로 음료, 기타 식품을 제조·판매하는 종합식품기업입니다.",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261117000221-09"
+    },
+    {
+      "family": "J2",
+      "question": "삼진식품의 사업 비교 적합성",
+      "target": "삼진식품",
+      "choice": "공시 최종 PER 산정에 포함",
+      "category": null,
+      "pages": [
+        226,
+        227,
+        218,
+        223,
+        224,
+        229,
+        230,
+        295,
+        302
+      ],
+      "quote": "(다) 삼진식품",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261117000221-10"
+    }
+  ],
+  "checks": [
+    {
+      "name": "기간·귀속·조정",
+      "pages": [
+        214,
+        230,
+        322,
+        324,
+        327
+      ],
+      "result": "공시가 2026년 3분기 LTM 별도 순이익 7,092,271,182원을 적용했다. 327쪽에는 2025년 온기와 2026년 3분기 누적이 있고 이 표의 2025년 3분기 누적 자료는 별도로 제시하지 않았다. LTM의 독립 재합산은 미확인.",
+      "scope": "적용 산식에는 이익 조정 가감 항목이 제시되지 않았다."
+    },
+    {
+      "name": "비교기업 평균 PER",
+      "pages": [
+        230,
+        224,
+        229
+      ],
+      "per_by_company": {
+        "삼양식품": 19.2,
+        "농심": 13.3,
+        "삼진식품": 8.3
+      },
+      "mean": 13.6,
+      "published": "13.6",
+      "result": "표시 정밀도 안에서 일치"
+    },
+    {
+      "name": "주식 수",
+      "pages": [
+        230,
+        215
+      ],
+      "components_shares": [
+        5000000,
+        2000000,
+        67500
+      ],
+      "sum": 7067500,
+      "result": "합계 일치"
+    },
+    {
+      "name": "주당 평가가액",
+      "pages": [
+        230,
+        215,
+        229
+      ],
+      "income_krw": 7092271182,
+      "published_per": "13.6",
+      "applied_shares": 7067500,
+      "published_value_krw": 13648,
+      "recalculated_krw": 13647.66721969579,
+      "using_unrounded_per_interval_krw": [
+        13597.491972564556,
+        13697.842466827025
+      ],
+      "result": "원 반올림 일치"
+    },
+    {
+      "name": "할인·밴드",
+      "pages": [
+        230,
+        215,
+        231
+      ],
+      "rate_percent_lower_and_upper": [
+        "30.4",
+        "15.7"
+      ],
+      "band_krw": [
+        9500,
+        11500
+      ],
+      "reverse_discount_percent": [
+        30.392731535756155,
+        15.738569753810083
+      ],
+      "band_at_displayed_rate_krw": [
+        9499.008,
+        11505.264
+      ],
+      "result": "표시 할인율 반올림 범위 일치"
+    }
+  ]
+}

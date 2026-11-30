@@ -47,12 +47,17 @@ def main():
     slot_count = hit_count = changed = 0
     material = read(OUT / "material_issues.json")
     labels = Counter()
+    common_grades = Counter()
+    outside_grades = Counter()
+    one_slot_limit = 0
     scores = {}
     for company in registry:
         c = company["receipt"]
         issuer = company["issuer"]
         csv_row = csv_by_issuer[issuer]
         if csv_row["완료 쌍"] != "완료":
+            assert csv_row["두 방식 공통 검토 후보 문항"] == "미산출"
+            assert csv_row["한 자리에서 가능한 확정 중대 최대 수"] == "미산출"
             continue
         ranks = read(BASE / "terra" / c / "ranking.json")
         gradebook = read(BASE / "blind" / c / "sealed.json")["grades"]
@@ -75,6 +80,21 @@ def main():
             assert abs(float(csv_row["순위 차이(AI − 규칙)"]) - float(scores[issuer])) <= 0.0000005
         baseline = set(ranks["rule"]["operational"])
         protected = set(ranks["mandatory"])
+        rule_ids = {r["item_id"] for r in ranks["rule"]["items"] if r["eligible"]}
+        ai_ids = {r["item_id"] for r in ranks["ai"]["items"] if r["action"] == "사람 검토"}
+        candidates = protected | (rule_ids & ai_ids)
+        confirmed = {i for i in candidates if gradebook[i] == POS}
+        for label, ids in (("두 방식 공통 검토 후보 문항", candidates), ("공통 검토 후보의 확정 중대", confirmed)):
+            listed = ", ".join("문항 " + k[-2:] for k in sorted(ids)) if ids else "없음"
+            assert csv_row[label] == listed
+        common_grades.update(gradebook[i] for i in candidates)
+        outside = Counter(grade for i, grade in gradebook.items() if i not in candidates)
+        outside_grades.update(outside)
+        assert int(csv_row["공통 검토 후보 밖 판정 유보 수"]) == outside["판정 유보"]
+        limit = sum(gradebook[i] == POS for i in protected) + int(
+            any(grade == POS for i, grade in gradebook.items() if i not in protected))
+        one_slot_limit += limit
+        assert int(csv_row["한 자리에서 가능한 확정 중대 최대 수"]) == limit
         discretionary = baseline - protected
         if discretionary:
             assert len(discretionary) == 1
@@ -95,6 +115,9 @@ def main():
         for doc in (m for m in material if m["receipt"] == c):
             assert doc["tie_policy_sent"] == (doc["id"] in protected)
     assert (slot_count, hit_count, changed) == (23, 5, 9)
+    assert common_grades == {"중대 쟁점": 8, "수용 가능": 5, "비중대 쟁점": 12, "판정 유보": 19}
+    assert sum(outside_grades.values()) == 247 and outside_grades[POS] == 0
+    assert outside_grades["판정 유보"] == 46 and one_slot_limit == 6
     assert labels == summary["grade_of_routed_items_in_27"]["tie_policy"]
     assert Fraction(summary["equal_company_weight_mean_delta"]) == mean(scores.values())
     for row in summary["leave_one_out"]:

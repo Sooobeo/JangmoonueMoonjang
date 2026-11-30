@@ -1,0 +1,45 @@
+{
+  "canonical_a0_sha256": "95a12e4fcc60f77f018dfdf13638cf6f36240f6e1ffc7910576666bd4d57d82a",
+  "canonical_a0_response_id": "resp_095e1c09d84147aa016b09369f1bf087d0b00d185486a363a4",
+  "canonical_registry_sha256": "0c5f3a0bf300346414844bbf2b80038bf15b23700f20ac7340c6d220191b5fb6",
+  "canonical_grade_path": "blind/20250314001121/sealed.json",
+  "exploratory_c_sha256": "44161ca9b37212b5c75a83a4b486a082daee83d0716d216f24b0fd190100c5af",
+  "c_scope": null,
+  "canonical_c_gate": {
+    "receipt": "20250314001121",
+    "ready": false,
+    "original_j2": 4,
+    "original_with_business": 0,
+    "issuer_excerpts": 5,
+    "supplementary_ticker": "000490",
+    "excluded_j2": [
+      {
+        "item_id": "20250314001121-09",
+        "name": "DMG MORI Aktiengesellschaft",
+        "reason": "unique domestic ticker unavailable"
+      },
+      {
+        "item_id": "20250314001121-10",
+        "name": "Okuma Corporation",
+        "reason": "unique domestic ticker unavailable"
+      },
+      {
+        "item_id": "20250314001121-11",
+        "name": "Fanuc Corporation",
+        "reason": "unique domestic ticker unavailable"
+      },
+      {
+        "item_id": "20250314001121-12",
+        "name": "엘에스일렉트릭㈜",
+        "reason": "filing did not verify the original peer legal code"
+      }
+    ],
+    "reasons": [
+      "no verified original peer business excerpt"
+    ],
+    "candidate_count": 1,
+    "sources": 9,
+    "selection_rule": "canonical_historical_order",
+    "canonical_reasons": []
+  }
+}

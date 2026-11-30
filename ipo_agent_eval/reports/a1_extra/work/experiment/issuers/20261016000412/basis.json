@@ -1,0 +1,307 @@
+{
+  "receipt": "20261016000412",
+  "issuer": "씨앤엠",
+  "source_pdf": "reports/a1_extra/work/enrollment/originals/20261016000412.pdf",
+  "sha256": "802f8a3fdfcf55d232e4a6578d33ff54a14ca996d5153716a83fd2408b0b18c5",
+  "items": [
+    {
+      "id": "20261016000412-01",
+      "family": "J1",
+      "target": "씨앤엠",
+      "question": "발행사 적용 이익의 기간",
+      "choice": "2026년 반기 당기순이익을 2배 연환산",
+      "category": "ANNUALIZED_INTERIM",
+      "quote": "적용 당기순이익 F=E×2 18,990 주3)",
+      "pages": [
+        247,
+        248
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261016000412-02",
+      "family": "J1",
+      "target": "씨앤엠",
+      "question": "이익의 회계상 귀속 범위",
+      "choice": "연결 당기순이익 적용; 종속기업 지분을 100% 보유하여 비지배지분 없음",
+      "category": "CONSOLIDATED_PARENT",
+      "quote": "주3) 동사의 적용 당기순이익은 2026년 반기 연결 당기순이익(9,495,214천원)을 연환산(×2)한 값입니다. 동사는 연결대",
+      "pages": [
+        248,
+        247,
+        384
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261016000412-03",
+      "family": "J3",
+      "target": "씨앤엠",
+      "question": "비교기업 기준주가의 관측기간·선택",
+      "choice": "분석기준일, 5영업일 평균, 20영업일 평균 시가총액 중 최저값",
+      "category": null,
+      "quote": "평균 시가총액 및 20영업일 평균 시가총액 중 가장 낮은 값을 적용하였습니다.",
+      "pages": [
+        243,
+        244,
+        247
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261016000412-04",
+      "family": "J3",
+      "target": "씨앤엠",
+      "question": "비교기업 PER의 집계 방식",
+      "choice": "비교기업 4개사 PER의 산술평균",
+      "category": null,
+      "quote": "적용 PER(배) D 24.96 C의 산술평균",
+      "pages": [
+        247,
+        246
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261016000412-05",
+      "family": "J3",
+      "target": "씨앤엠",
+      "question": "발행사 적용 주식 수",
+      "choice": "적용주식수 29,550,000주",
+      "category": null,
+      "quote": "적용주식수 29,550,000 -",
+      "pages": [
+        248,
+        246,
+        247
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261016000412-06",
+      "family": "J3",
+      "target": "씨앤엠",
+      "question": "주당 평가가액 계산",
+      "choice": "할인 전 주당 평가가액 16,041원",
+      "category": null,
+      "quote": "주당 평가가액(원) I=G÷H 16,041 -",
+      "pages": [
+        247
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261016000412-07",
+      "family": "J3",
+      "target": "씨앤엠",
+      "question": "공모가 할인율과 밴드",
+      "choice": "희망공모가 10,000~13,000원, 대응 할인율 37.66%~18.96%",
+      "category": null,
+      "quote": "희망공모가액 밴드 10,000원 ~ 13,000원 -",
+      "pages": [
+        250,
+        249,
+        253
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261016000412-08",
+      "family": "J2",
+      "target": "SNT모티브",
+      "question": "SNT모티브의 사업 비교 적합성",
+      "choice": "최종 비교기업; PER 7.18배",
+      "category": null,
+      "quote": "SNT모티브 69,628 48,688 97,377",
+      "pages": [
+        247,
+        242,
+        246
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261016000412-09",
+      "family": "J2",
+      "target": "네오티스",
+      "question": "네오티스의 사업 비교 적합성",
+      "choice": "최종 비교기업; PER 19.73배",
+      "category": null,
+      "quote": "네오티스 4,246 5,423 10,846",
+      "pages": [
+        247,
+        242,
+        246
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261016000412-10",
+      "family": "J2",
+      "target": "신성델타테크",
+      "question": "신성델타테크의 사업 비교 적합성",
+      "choice": "최종 비교기업; PER 28.15배",
+      "category": null,
+      "quote": "신성델타테크 21,716 15,289 30,578",
+      "pages": [
+        247,
+        242,
+        246
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261016000412-11",
+      "family": "J2",
+      "target": "이랜시스",
+      "question": "이랜시스의 사업 비교 적합성",
+      "choice": "최종 비교기업; PER 44.78배",
+      "category": null,
+      "quote": "이랜시스 4,241 1,944 3,888",
+      "pages": [
+        247,
+        242,
+        246
+      ],
+      "impact": null,
+      "mandatory": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "주당 평가가액",
+      "calculated": "16040.28426395939086294416244",
+      "published": "16041",
+      "delta": "-0.71573604060913705583756",
+      "status": "표시값 차이·반올림 및 원문 검토",
+      "source": {
+        "income": {
+          "value": "18,990",
+          "unit": "백만원",
+          "ref": "247.18"
+        },
+        "multiple": {
+          "value": "24.96",
+          "unit": "배",
+          "ref": "247.14"
+        },
+        "shares": {
+          "value": "29,550,000",
+          "unit": "주",
+          "ref": "248.21"
+        },
+        "price": {
+          "value": "16,041",
+          "unit": "원",
+          "ref": "247.22"
+        }
+      }
+    },
+    {
+      "name": "할인율 역산 low",
+      "calculated": "37.65974689857240820397730815",
+      "published": "37.66",
+      "delta": "-0.00025310142759179602269185",
+      "status": "통과",
+      "source": {
+        "band_low": {
+          "value": "10,000",
+          "unit": "원",
+          "ref": "250.2"
+        },
+        "price": {
+          "value": "16,041",
+          "unit": "원",
+          "ref": "247.22"
+        },
+        "discount_low_band": {
+          "value": "37.66",
+          "unit": "%",
+          "ref": "250.1"
+        }
+      }
+    },
+    {
+      "name": "할인율 역산 high",
+      "calculated": "18.95767096814413066517050059",
+      "published": "18.96",
+      "delta": "-0.00232903185586933482949941",
+      "status": "통과",
+      "source": {
+        "band_high": {
+          "value": "13,000",
+          "unit": "원",
+          "ref": "250.2"
+        },
+        "price": {
+          "value": "16,041",
+          "unit": "원",
+          "ref": "247.22"
+        },
+        "discount_high_band": {
+          "value": "18.96",
+          "unit": "%",
+          "ref": "250.1"
+        }
+      }
+    }
+  ],
+  "source_numbers": {
+    "income": {
+      "value": "18,990",
+      "unit": "백만원",
+      "ref": "247.18"
+    },
+    "multiple": {
+      "value": "24.96",
+      "unit": "배",
+      "ref": "247.14"
+    },
+    "shares": {
+      "value": "29,550,000",
+      "unit": "주",
+      "ref": "248.21"
+    },
+    "price": {
+      "value": "16,041",
+      "unit": "원",
+      "ref": "247.22"
+    },
+    "band_low": {
+      "value": "10,000",
+      "unit": "원",
+      "ref": "250.2"
+    },
+    "band_high": {
+      "value": "13,000",
+      "unit": "원",
+      "ref": "250.2"
+    },
+    "discount_low_band": {
+      "value": "37.66",
+      "unit": "%",
+      "ref": "250.1"
+    },
+    "discount_high_band": {
+      "value": "18.96",
+      "unit": "%",
+      "ref": "250.1"
+    }
+  },
+  "editor_notes": [
+    "요약표는 적용이익을 ‘연환산 조정 당기순이익’이라 부르나, 상세 산식에는 반기 연결 당기순이익의 2배 외 개별 손익 조정이 확인되지 않는다.",
+    "적용주식수에는 기발행주식 26,500,000주, 공모 신주 2,950,000주 및 상장주선인 신주인수권 100,000주가 포함된다."
+  ],
+  "editor_attempt": 1,
+  "B_scope": "적용 이익·주식수·배수의 원문 행과 주당가·밴드 표시값 검산. 미확인 또는 반올림 차이는 공통필수 선정 전 별도 원문 검토."
+}

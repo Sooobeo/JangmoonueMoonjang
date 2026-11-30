@@ -1,0 +1,40 @@
+{
+  "records": {
+    "20260202000606-01": {
+      "common_fact": null,
+      "item_id": "20260202000606-01",
+      "reason": "E4·E5는 연결손익계산서에 2025년 9개월과 2024년 온기 순이익이 표시됐다는 사실만 뒷받침한다. A0가 인용한 평가 주석은 2025년 3분기 조정 순이익을 4/3로 연환산해 적용했다고 명시하므로 C의 2024년 온기 선택과 충돌한다.",
+      "status": "citation_mismatch",
+      "unresolved_counterevidence": true
+    },
+    "20260202000606-02": {
+      "common_fact": null,
+      "item_id": "20260202000606-02",
+      "reason": "E4·E5에는 연결 당기순이익만 표시되어 있어 이 인용만으로는 적용 이익의 귀속 범위를 판별하기 어렵다. A0가 인용한 평가 주석은 지배주주귀속 당기순이익이라고 명시하므로 C의 미확정 판단에는 직접적인 반대 근거가 있다.",
+      "status": "insufficient",
+      "unresolved_counterevidence": true
+    },
+    "20260202000606-09": {
+      "common_fact": null,
+      "item_id": "20260202000606-09",
+      "reason": "E1·E2와 E6은 발행사의 모바일월렛·선불카드와 갤럭시아머니트리의 간편결제·선불결제 간 접점을 보여준다. E8·E9의 전자결제사업 매출 비중 75.4%와 O2O사업 비중 15.9%는 송금 관련 매출과 고객 구성을 더 살펴보자는 REVIEW 판단을 뒷받침한다. A0가 인용한 사실은 PER 34.14배다.",
+      "status": "verified",
+      "unresolved_counterevidence": false
+    },
+    "20260202000606-10": {
+      "common_fact": null,
+      "item_id": "20260202000606-10",
+      "reason": "E1·E2와 E14~E17은 발행사의 송금과 더즌의 크로스보더 자금정산 간 접점, 더즌 디지털 뱅킹의 기업 자금업무 용도를 보여준다. 2025년 3분기 디지털 뱅킹과 FX 솔루션의 매출 비중이 각각 35.52%, 20.86%라는 인용은 나머지 매출 구성까지 확인하자는 REVIEW 판단을 뒷받침한다. A0가 인용한 사실은 PER 23.81배다.",
+      "status": "verified",
+      "unresolved_counterevidence": false
+    },
+    "20260202000606-11": {
+      "common_fact": null,
+      "item_id": "20260202000606-11",
+      "reason": "E10·E11은 핑거의 금융기관 대상 플랫폼 구축 사업을 보여주지만, 플랫폼 매출 비중 76.21%는 C가 실제 인용한 E11 발췌 범위 밖에 있다. E12의 3.34%는 수수료 사업 전체의 매출 비중이다. E11에 인용된 결제 서비스와 누적 2,100억원 이상의 소액해외송금 경험이 매출에 얼마나 기여했는지 확인되지 않아 EXCLUDE 판단은 조건부다. A0가 인용한 사실은 PER 29.33배다.",
+      "status": "conditional",
+      "unresolved_counterevidence": true
+    }
+  },
+  "roles_sha256": "748a56a2c965cf413abda454aed63b65572ef0bd4a8434499e2fde7c37f98613"
+}

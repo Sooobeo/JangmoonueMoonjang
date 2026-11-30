@@ -1,0 +1,386 @@
+{
+  "receipt": "20260907000305",
+  "issuer": "엠에스바이오",
+  "source_pdf": "reports/a1_extra/work/enrollment/originals/20260907000305.pdf",
+  "sha256": "e07b1a5970e3e9d64ac62ec6c1b1e9d9b8445a53f603b39ee378c0fda25bcec8",
+  "items": [
+    {
+      "id": "20260907000305-01",
+      "family": "J1",
+      "target": "엠에스바이오",
+      "question": "발행사 적용 이익의 기간",
+      "choice": "2026년 2분기말 기준 직전 4분기 당기순이익",
+      "category": "TRAILING_FOUR_QUARTERS",
+      "quote": "기준 당기순이익은 2026년 2분기말 기준 직전 4분기(LTM)의 당기순이익의 합계이며, 상",
+      "pages": [
+        251,
+        219
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260907000305-02",
+      "family": "J1",
+      "target": "엠에스바이오",
+      "question": "이익의 회계상 귀속 범위",
+      "choice": "발행사 K-IFRS 개별재무제표 기준",
+      "category": "STANDALONE",
+      "quote": "회계기준 K-IFRS 개별 K-IFRS 연결 K-IFRS 연결",
+      "pages": [
+        262
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260907000305-03",
+      "family": "J3",
+      "target": "엠에스바이오",
+      "question": "비교기업 기준주가의 관측기간·선택",
+      "choice": "분석기준일 종가, 최근 1주일 및 1개월 종가 산술평균 중 최솟값",
+      "category": null,
+      "quote": "기준주가 = Min(분석기준일로부터 1개월(2026.8.1~2026.8.31) 간 종가 산술평균, 분석기",
+      "pages": [
+        250
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260907000305-04",
+      "family": "J3",
+      "target": "엠에스바이오",
+      "question": "비교기업 PER의 집계 방식",
+      "choice": "비교기업 PER의 산술평균",
+      "category": null,
+      "quote": "출한 비교기업들의 산술평균 PER 배수를 동사의 2026년 2분기말 기준 직전 4분기(LTM) 조정 당기",
+      "pages": [
+        249,
+        250
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260907000305-05",
+      "family": "J3",
+      "target": "엠에스바이오",
+      "question": "발행사 적용 주식 수",
+      "choice": "기발행주식, 공모 및 의무인수 주식과 희석가능주식을 포함한 27,866,050주",
+      "category": null,
+      "quote": "소 계 27,866,050주 -",
+      "pages": [
+        252,
+        251
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260907000305-06",
+      "family": "J3",
+      "target": "엠에스바이오",
+      "question": "주당 평가가액 계산",
+      "choice": "할인 전 주당 평가가액 9,347원",
+      "category": null,
+      "quote": "주당 평가가액 G = E x F 9,347 -",
+      "pages": [
+        251,
+        253
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260907000305-07",
+      "family": "J3",
+      "target": "엠에스바이오",
+      "question": "공모가 할인율과 밴드",
+      "choice": "할인율 27.25%~16.55%, 희망공모가 밴드 6,800~7,800원",
+      "category": null,
+      "quote": "평가액 대비 할인율 27.25% ~ 16.55%",
+      "pages": [
+        253
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260907000305-08",
+      "family": "J1",
+      "target": "RCPS 관련 이자비용",
+      "question": "RCPS 관련 이자비용의 적용 이익 조정 근거",
+      "choice": "금융부채로 분류된 RCPS의 유효이자비용 585,761,306원을 가산",
+      "category": null,
+      "quote": "RCPS 관련 분류된 RCPS에 대한 유주2) 585,761,306원금융부채로",
+      "pages": [
+        251
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260907000305-09",
+      "family": "J1",
+      "target": "RCPS 관련 파생상품평가손실",
+      "question": "RCPS 관련 파생상품평가손실의 적용 이익 조정 근거",
+      "choice": "전환권 등 내재파생상품 평가손실 1,943,835,606원을 가산",
+      "category": null,
+      "quote": "1,943,835,606",
+      "pages": [
+        251
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260907000305-10",
+      "family": "J2",
+      "target": "녹십자웰빙",
+      "question": "녹십자웰빙의 사업 비교 적합성",
+      "choice": "최종 비교기업, 적용 PER 29.06배",
+      "category": null,
+      "quote": "구 분 녹십자웰빙 메디톡스",
+      "pages": [
+        250,
+        240
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260907000305-11",
+      "family": "J2",
+      "target": "메디톡스",
+      "question": "메디톡스의 사업 비교 적합성",
+      "choice": "최종 비교기업, 적용 PER 32.71배",
+      "category": null,
+      "quote": "구 분 녹십자웰빙 메디톡스",
+      "pages": [
+        250,
+        240
+      ],
+      "impact": null,
+      "mandatory": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "독립 주당 평가가액 검산",
+      "formula": "적용이익 × 적용 PER ÷ 적용 주식수",
+      "published": "9347",
+      "calculated": "9347.803770679733941480762433",
+      "bounds": [
+        "9346.290690848990079325918097",
+        "9349.316850510657233443563045"
+      ],
+      "status": "표시 정밀도에서 일치"
+    },
+    {
+      "name": "독립 적용주식수 구성 검산",
+      "page": 252,
+      "components": {
+        "기발행주식총수": 23082650,
+        "공모주식수": 4000000,
+        "상장주선인 의무인수분": 120000,
+        "희석가능주식수": 663400
+      },
+      "calculated": 27866050,
+      "published": 27866050,
+      "status": "일치"
+    },
+    {
+      "name": "독립 최종 비교기업 PER 검산",
+      "page": 250,
+      "names": [
+        "녹십자웰빙",
+        "메디톡스"
+      ],
+      "groups": [
+        {
+          "values": [
+            "29.06",
+            "32.71"
+          ],
+          "page": 250
+        }
+      ],
+      "calculated": "30.885",
+      "published": "30.89",
+      "status": "표시 정밀도에서 일치"
+    },
+    {
+      "name": "독립 할인율 역산 low",
+      "calculated": "27.24938482935701294533005242",
+      "published": "27.25",
+      "status": "표시 정밀도에서 일치"
+    },
+    {
+      "name": "독립 할인율 역산 high",
+      "calculated": "16.55076495132127955493741307",
+      "published": "16.55",
+      "status": "표시 정밀도에서 일치"
+    }
+  ],
+  "source_numbers": {
+    "income": {
+      "value": "8,432,708,555",
+      "unit": "원",
+      "ref": "251.7"
+    },
+    "multiple": {
+      "value": "30.89",
+      "unit": "배",
+      "ref": "250.6"
+    },
+    "shares": {
+      "value": "27,866,050",
+      "unit": "주",
+      "ref": "251.8"
+    },
+    "price": {
+      "value": "9,347",
+      "unit": "원",
+      "ref": "251.11"
+    },
+    "band_low": {
+      "value": "6,800",
+      "unit": "원",
+      "ref": "253.8"
+    },
+    "band_high": {
+      "value": "7,800",
+      "unit": "원",
+      "ref": "253.8"
+    },
+    "discount_low_band": {
+      "value": "27.25",
+      "unit": "%",
+      "ref": "253.7"
+    },
+    "discount_high_band": {
+      "value": "16.55",
+      "unit": "%",
+      "ref": "253.7"
+    }
+  },
+  "editor_notes": [
+    "일반 산식 설명의 발행사 주식수에는 희석가능주식이 명시되지 않지만, 실제 적용 주식수 표에는 663,400주가 포함되어 있다.",
+    "참고용 Forward PER 설명에서는 발행사 적용 순이익을 지배주주지분 기준이라고 기재하나, LTM 재무현황 표의 발행사 회계기준은 K-IFRS 개별이다. Forward PER 참고표는 희망공모가 산정에 반영되지 않았다."
+  ],
+  "editor_attempt": 1,
+  "B_scope": "물리 PDF 원문과 독립 재계산으로 검증한 실제 적용이익·PER·주식수·주당가격·밴드. 인용 근거와 적용 범위를 basis_review.json에 기록.",
+  "review": {
+    "receipt": "20260907000305",
+    "draft_sha256": "f2345083cf2084e0c92587b1018c4742a63acec87ec9785aad4d3ba077718914",
+    "pdf_sha256": "e07b1a5970e3e9d64ac62ec6c1b1e9d9b8445a53f603b39ee378c0fda25bcec8",
+    "verified_final_peers": [
+      "녹십자웰빙",
+      "메디톡스"
+    ],
+    "verified_applied_adjustments": [
+      "RCPS 관련 이자비용",
+      "RCPS 관련 파생상품평가손실"
+    ],
+    "corrections": [],
+    "source_observations": [
+      "219·251쪽의 공모가 적용 이익은 LTM 실적이며, 262쪽 발행사 K-IFRS 개별에서 귀속을 확인했다. 별도 참고표의 미래 이익과 분리했다.",
+      "251쪽에 RCPS 이자비용 585,761,306원과 파생상품평가손실 1,943,835,606원을 가산했다.",
+      "252쪽 희석 가능 663,400주에 선택권 375,000주와 인수권 288,400주가 포함된다."
+    ],
+    "independent_checks": [
+      {
+        "name": "독립 주당 평가가액 검산",
+        "formula": "적용이익 × 적용 PER ÷ 적용 주식수",
+        "published": "9347",
+        "calculated": "9347.803770679733941480762433",
+        "bounds": [
+          "9346.290690848990079325918097",
+          "9349.316850510657233443563045"
+        ],
+        "status": "표시 정밀도에서 일치"
+      },
+      {
+        "name": "독립 적용주식수 구성 검산",
+        "page": 252,
+        "components": {
+          "기발행주식총수": 23082650,
+          "공모주식수": 4000000,
+          "상장주선인 의무인수분": 120000,
+          "희석가능주식수": 663400
+        },
+        "calculated": 27866050,
+        "published": 27866050,
+        "status": "일치"
+      },
+      {
+        "name": "독립 최종 비교기업 PER 검산",
+        "page": 250,
+        "names": [
+          "녹십자웰빙",
+          "메디톡스"
+        ],
+        "groups": [
+          {
+            "values": [
+              "29.06",
+              "32.71"
+            ],
+            "page": 250
+          }
+        ],
+        "calculated": "30.885",
+        "published": "30.89",
+        "status": "표시 정밀도에서 일치"
+      },
+      {
+        "name": "독립 할인율 역산 low",
+        "calculated": "27.24938482935701294533005242",
+        "published": "27.25",
+        "status": "표시 정밀도에서 일치"
+      },
+      {
+        "name": "독립 할인율 역산 high",
+        "calculated": "16.55076495132127955493741307",
+        "published": "16.55",
+        "status": "표시 정밀도에서 일치"
+      }
+    ],
+    "alternatives": [
+      {
+        "item": 8,
+        "page": 251,
+        "terms": [
+          "585,761,306"
+        ],
+        "income_delta": "-585761306",
+        "eligible_for_selection": false,
+        "kind": "실제 조정액 1건 제외 민감도. 비경상성 판단 별도",
+        "item_id": "20260907000305-08",
+        "applied_income": "7846947249",
+        "applied_per": "30.89",
+        "applied_shares": "27866050",
+        "alternative_price": "8698.477197938351506582382505",
+        "absolute_relative_change": "0.06938298941496185871591071948"
+      },
+      {
+        "item": 9,
+        "page": 251,
+        "terms": [
+          "1,943,835,606"
+        ],
+        "income_delta": "-1943835606",
+        "eligible_for_selection": false,
+        "kind": "실제 조정액 1건 제외 민감도. 비경상성 판단 별도",
+        "item_id": "20260907000305-09",
+        "applied_income": "6488872949",
+        "applied_per": "30.89",
+        "applied_shares": "27866050",
+        "alternative_price": "7193.028268972818178392703666",
+        "absolute_relative_change": "0.2304452477829444550772757392"
+      }
+    ],
+    "unresolved": []
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "canonical_a0_sha256": "288f7119c78801c0d2248a14a598f3ede8286d439a1976251433b044900cbf06",
+  "canonical_a0_response_id": "resp_01fe1c359d095aa8016b0936bc9e8487d0bdf5583693d1a792",
+  "canonical_registry_sha256": "43726e1cd408473194f512253cb1dc7a9e7db52e8de1aa43f494bbf4c79d1880",
+  "canonical_grade_path": "blind/20250630000790/sealed.json",
+  "exploratory_c_sha256": "6c78183a6e96880e9bd394fbf6ddd17ef0473b3b4af75f2eee4cf81d6999a563",
+  "c_scope": null,
+  "canonical_c_gate": {
+    "receipt": "20250630000790",
+    "ready": false,
+    "original_j2": 5,
+    "original_with_business": 0,
+    "issuer_excerpts": 5,
+    "supplementary_ticker": null,
+    "excluded_j2": [
+      {
+        "name": "삼현",
+        "name_masked": "비교후보-04",
+        "corp_code": "00262266",
+        "status": "최종(본문 최종선정 문장)",
+        "per_in_filing": 42.73,
+        "name_ambiguous": false,
+        "listed_now": true,
+        "item_id": "20250630000790-09",
+        "ticker": "437730",
+        "reason": "filing did not verify the original peer legal code",
+        "report": {
+          "name": "삼현",
+          "ticker": "437730",
+          "cutoff": "2025-06-30",
+          "cutoff_precision_used": "day",
+          "published_precision": "day",
+          "issue": "RemoteProtocolError: Server disconnected without sending a response."
+        }
+      },
+      {
+        "name": "알루코",
+        "name_masked": "비교후보-02",
+        "corp_code": "00117027",
+        "status": "최종(본문 최종선정 문장)",
+        "per_in_filing": 11.31,
+        "name_ambiguous": true,
+        "listed_now": true,
+        "item_id": "20250630000790-10",
+        "ticker": "001780",
+        "reason": "filing did not verify the original peer legal code",
+        "report": {
+          "name": "알루코",
+          "ticker": "001780",
+          "cutoff": "2025-06-30",
+          "cutoff_precision_used": "day",
+          "published_precision": "day",
+          "issue": "RemoteProtocolError: Server disconnected without sending a response."
+        }
+      },
+      {
+        "name": "조일알미늄",
+        "name_masked": "비교후보-05",
+        "corp_code": "00149239",
+        "status": "최종(본문 최종선정 문장)",
+        "per_in_filing": 11.61,
+        "name_ambiguous": false,
+        "listed_now": true,
+        "item_id": "20250630000790-11",
+        "ticker": "018470",
+        "reason": "filing did not verify the original peer legal code",
+        "report": {
+          "name": "조일알미늄",
+          "ticker": "018470",
+          "cutoff": "2025-06-30",
+          "cutoff_precision_used": "day",
+          "published_precision": "day",
+          "issue": "RemoteProtocolError: Server disconnected without sending a response."
+        }
+      },
+      {
+        "name": "서진시스템",
+        "name_masked": "비교후보-01",
+        "corp_code": "00838005",
+        "status": "최종(본문 최종선정 문장)",
+        "per_in_filing": 24.33,
+        "name_ambiguous": false,
+        "listed_now": true,
+        "item_id": "20250630000790-12",
+        "ticker": "178320",
+        "reason": "filing did not verify the original peer legal code",
+        "report": {
+          "name": "서진시스템",
+          "ticker": "178320",
+          "cutoff": "2025-06-30",
+          "cutoff_precision_used": "day",
+          "published_precision": "day",
+          "issue": "RemoteProtocolError: Server disconnected without sending a response."
+        }
+      },
+      {
+        "name": "파워로직스",
+        "name_masked": "비교후보-03",
+        "corp_code": "00269612",
+        "status": "최종(본문 최종선정 문장)",
+        "per_in_filing": 38.06,
+        "name_ambiguous": false,
+        "listed_now": true,
+        "item_id": "20250630000790-13",
+        "ticker": "047310",
+        "reason": "filing did not verify the original peer legal code",
+        "report": {
+          "name": "파워로직스",
+          "ticker": "047310",
+          "cutoff": "2025-06-30",
+          "cutoff_precision_used": "day",
+          "published_precision": "day",
+          "issue": "RemoteProtocolError: Server disconnected without sending a response."
+        }
+      }
+    ],
+    "reasons": [
+      "no same-market candidate with verifiable earlier business material",
+      "could not determine industry of lower ticker-code companies at filing date",
+      "no verified original peer business excerpt"
+    ],
+    "candidate_count": 0,
+    "sources": 5
+  }
+}

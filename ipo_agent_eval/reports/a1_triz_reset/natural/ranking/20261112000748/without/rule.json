@@ -1,0 +1,89 @@
+{
+  "items": [
+    {
+      "item_id": "20261112000748-08",
+      "tie_key": "(0, False, Decimal('-0.1566393559305191'))",
+      "eligible": true
+    },
+    {
+      "item_id": "20261112000748-09",
+      "tie_key": "(0, False, Decimal('-0.047763092904367116'))",
+      "eligible": true
+    },
+    {
+      "item_id": "20261112000748-01",
+      "tie_key": "(0, False, Decimal('-0.04727800190381216'))",
+      "eligible": true
+    },
+    {
+      "item_id": "20261112000748-10",
+      "tie_key": "(0, False, Decimal('-0.023750223395232847'))",
+      "eligible": true
+    },
+    {
+      "item_id": "20261112000748-06",
+      "tie_key": "(0, True, Decimal('0'))",
+      "eligible": true
+    },
+    {
+      "item_id": "20261112000748-07",
+      "tie_key": "(0, True, Decimal('0'))",
+      "eligible": true
+    },
+    {
+      "item_id": "20261112000748-11",
+      "tie_key": "(0, True, Decimal('0'))",
+      "eligible": true
+    },
+    {
+      "item_id": "20261112000748-12",
+      "tie_key": "(0, True, Decimal('0'))",
+      "eligible": true
+    },
+    {
+      "item_id": "20261112000748-02",
+      "tie_key": "(1, True, Decimal('0'))",
+      "eligible": false
+    },
+    {
+      "item_id": "20261112000748-03",
+      "tie_key": "(1, True, Decimal('0'))",
+      "eligible": false
+    },
+    {
+      "item_id": "20261112000748-04",
+      "tie_key": "(1, True, Decimal('0'))",
+      "eligible": false
+    },
+    {
+      "item_id": "20261112000748-05",
+      "tie_key": "(1, True, Decimal('0'))",
+      "eligible": false
+    },
+    {
+      "item_id": "20261112000748-13",
+      "tie_key": "(1, True, Decimal('0'))",
+      "eligible": false
+    },
+    {
+      "item_id": "20261112000748-14",
+      "tie_key": "(1, True, Decimal('0'))",
+      "eligible": false
+    }
+  ],
+  "fixed_k": [
+    "20261112000748-08"
+  ],
+  "operational": [
+    "20261112000748-08"
+  ],
+  "waiting": [
+    "20261112000748-09",
+    "20261112000748-01",
+    "20261112000748-10",
+    "20261112000748-06",
+    "20261112000748-07",
+    "20261112000748-11",
+    "20261112000748-12"
+  ]
+}

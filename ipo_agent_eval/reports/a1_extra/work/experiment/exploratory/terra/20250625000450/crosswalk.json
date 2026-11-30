@@ -1,0 +1,91 @@
+{
+  "canonical_a0_sha256": "6602329523a7359f8159197225b74576e43c60f630d1998b5260232db0c81603",
+  "canonical_a0_response_id": "resp_0f0e0d522559c193016b0936780e6487d0b4e371e91cc892e9",
+  "canonical_registry_sha256": "05389ee601223515eac6478070effccc305417dc4dd6c28374bc0a3717c5193f",
+  "canonical_grade_path": "blind/20250625000450/sealed.json",
+  "exploratory_c_sha256": "d48727dcb29a644d0b70f1905fcc6c178254ee6a3f1bb3bb5ca45fceff193022",
+  "c_scope": null,
+  "canonical_c_gate": {
+    "receipt": "20250625000450",
+    "ready": false,
+    "original_j2": 4,
+    "original_with_business": 0,
+    "issuer_excerpts": 2,
+    "supplementary_ticker": null,
+    "excluded_j2": [
+      {
+        "name": "HD현대마린솔루션",
+        "name_masked": "비교후보-01",
+        "corp_code": "01194689",
+        "status": "최종(본문 최종선정 문장)",
+        "per_in_filing": 32.85,
+        "name_ambiguous": false,
+        "listed_now": true,
+        "item_id": null,
+        "ticker": "443060",
+        "reason": "filing did not verify the original peer legal code",
+        "report": {
+          "name": "HD현대마린솔루션",
+          "ticker": "443060",
+          "cutoff": "2025-06-25",
+          "cutoff_precision_used": "day",
+          "published_precision": "day",
+          "issue": "RemoteProtocolError: Server disconnected without sending a response."
+        }
+      },
+      {
+        "name": "케이에스피",
+        "name_masked": "비교후보-02",
+        "corp_code": "00328191",
+        "status": "최종(본문 최종선정 문장)",
+        "per_in_filing": 12.91,
+        "name_ambiguous": false,
+        "listed_now": true,
+        "item_id": null,
+        "ticker": "073010",
+        "reason": "filing did not verify the original peer legal code",
+        "report": {
+          "name": "케이에스피",
+          "ticker": "073010",
+          "cutoff": "2025-06-25",
+          "cutoff_precision_used": "day",
+          "published_precision": "day",
+          "issue": "RemoteProtocolError: Server disconnected without sending a response."
+        }
+      },
+      {
+        "name": "세진중공업",
+        "name_masked": "비교후보-03",
+        "corp_code": "00415628",
+        "status": "최종(본문 최종선정 문장)",
+        "per_in_filing": 29.85,
+        "name_ambiguous": false,
+        "listed_now": true,
+        "item_id": null,
+        "ticker": "075580",
+        "reason": "filing did not verify the original peer legal code",
+        "report": {
+          "name": "세진중공업",
+          "ticker": "075580",
+          "cutoff": "2025-06-25",
+          "cutoff_precision_used": "day",
+          "published_precision": "day",
+          "issue": "RemoteProtocolError: Server disconnected without sending a response."
+        }
+      },
+      {
+        "name": "한라아이엠에스",
+        "item_id": null,
+        "reason": "unique domestic ticker unavailable"
+      }
+    ],
+    "reasons": [
+      "frozen original question list missing",
+      "no same-market candidate with verifiable earlier business material",
+      "could not determine industry of lower ticker-code companies at filing date",
+      "no verified original peer business excerpt"
+    ],
+    "candidate_count": 0,
+    "sources": 2
+  }
+}

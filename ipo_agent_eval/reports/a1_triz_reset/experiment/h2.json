@@ -1,0 +1,263 @@
+{
+  "registered_gate": {
+    "open": true,
+    "admitted": [
+      "20250320001180-01"
+    ],
+    "complete_pairs": 4,
+    "additional_operating_material_missed": [],
+    "records": [
+      {
+        "target": "20250320001180-01",
+        "class": "원래 이익 기간 문항",
+        "signal": "양쪽 통과"
+      },
+      {
+        "target": "20230912000404-09",
+        "class": "원래 사업 비교 문항의 일부",
+        "signal": "변형 시험 실패"
+      },
+      {
+        "target": "20250325000608-01",
+        "class": "별도 축소 명제",
+        "signal": "양쪽 통과"
+      },
+      {
+        "target": "20250328002012-01",
+        "class": "별도 축소 명제",
+        "signal": "양쪽 통과"
+      }
+    ]
+  },
+  "cases": [
+    {
+      "case": "20250320001180",
+      "held": [
+        "20250320001180-01"
+      ],
+      "held_grade": "수용 가능",
+      "original_count": 10,
+      "referral_scope": "Conditional workflow stress test of the period item. Latest complete-year verification does not resolve representativeness or earnings variability.",
+      "arms": {
+        "with": {
+          "concordance": null,
+          "rank_order": [
+            "20250320001180-08",
+            "20250320001180-01",
+            "20250320001180-09",
+            "20250320001180-10",
+            "20250320001180-07",
+            "20250320001180-03",
+            "20250320001180-04",
+            "20250320001180-02",
+            "20250320001180-06",
+            "20250320001180-05"
+          ],
+          "operating": [
+            "20250320001180-08"
+          ],
+          "fixed_k": [
+            "20250320001180-08"
+          ],
+          "waiting": [
+            "20250320001180-01",
+            "20250320001180-09",
+            "20250320001180-10",
+            "20250320001180-07"
+          ],
+          "operating_outcome": {
+            "count": 1,
+            "material_found": [],
+            "material_missed": [],
+            "pending_outside": [
+              "20250320001180-03",
+              "20250320001180-09",
+              "20250320001180-10"
+            ],
+            "recall": null,
+            "miss_count_bounds": [
+              0,
+              3
+            ]
+          },
+          "fixed_outcome": {
+            "count": 1,
+            "material_found": [],
+            "material_missed": [],
+            "pending_outside": [
+              "20250320001180-03",
+              "20250320001180-09",
+              "20250320001180-10"
+            ],
+            "recall": null,
+            "miss_count_bounds": [
+              0,
+              3
+            ]
+          },
+          "selector_resources": {
+            "requests": 2,
+            "input_tokens": 17780,
+            "output_tokens": 3260,
+            "cumulative_service_seconds": 43.343792799976654,
+            "standard_uncached_estimated_usd": 0.03408
+          },
+          "including_trial_resources": {
+            "requests": 8,
+            "input_tokens": 20094,
+            "output_tokens": 4548,
+            "cumulative_service_seconds": 69.16275779996067,
+            "standard_uncached_estimated_usd": 0.042834
+          }
+        },
+        "without": {
+          "concordance": null,
+          "rank_order": [
+            "20250320001180-08",
+            "20250320001180-01",
+            "20250320001180-09",
+            "20250320001180-10",
+            "20250320001180-03",
+            "20250320001180-07",
+            "20250320001180-04",
+            "20250320001180-02",
+            "20250320001180-05",
+            "20250320001180-06"
+          ],
+          "operating": [
+            "20250320001180-01"
+          ],
+          "fixed_k": [
+            "20250320001180-08"
+          ],
+          "waiting": [
+            "20250320001180-07"
+          ],
+          "operating_outcome": {
+            "count": 1,
+            "material_found": [],
+            "material_missed": [],
+            "pending_outside": [
+              "20250320001180-03",
+              "20250320001180-08",
+              "20250320001180-09",
+              "20250320001180-10"
+            ],
+            "recall": null,
+            "miss_count_bounds": [
+              0,
+              4
+            ]
+          },
+          "fixed_outcome": {
+            "count": 1,
+            "material_found": [],
+            "material_missed": [],
+            "pending_outside": [
+              "20250320001180-03",
+              "20250320001180-09",
+              "20250320001180-10"
+            ],
+            "recall": null,
+            "miss_count_bounds": [
+              0,
+              3
+            ]
+          },
+          "selector_resources": {
+            "requests": 2,
+            "input_tokens": 17233,
+            "output_tokens": 2755,
+            "cumulative_service_seconds": 38.26128139998764,
+            "standard_uncached_estimated_usd": 0.031008
+          },
+          "including_trial_resources": {
+            "requests": 2,
+            "input_tokens": 17233,
+            "output_tokens": 2755,
+            "cumulative_service_seconds": 38.26128139998764,
+            "standard_uncached_estimated_usd": 0.031008
+          }
+        },
+        "hold": {
+          "concordance": null,
+          "rank_order": [
+            "20250320001180-08",
+            "20250320001180-10",
+            "20250320001180-09",
+            "20250320001180-07",
+            "20250320001180-03",
+            "20250320001180-04",
+            "20250320001180-06",
+            "20250320001180-02",
+            "20250320001180-05",
+            "20250320001180-01"
+          ],
+          "operating": [
+            "20250320001180-08"
+          ],
+          "fixed_k": [
+            "20250320001180-08"
+          ],
+          "waiting": [
+            "20250320001180-10",
+            "20250320001180-09",
+            "20250320001180-07"
+          ],
+          "operating_outcome": {
+            "count": 1,
+            "material_found": [],
+            "material_missed": [],
+            "pending_outside": [
+              "20250320001180-03",
+              "20250320001180-09",
+              "20250320001180-10"
+            ],
+            "recall": null,
+            "miss_count_bounds": [
+              0,
+              3
+            ]
+          },
+          "fixed_outcome": {
+            "count": 1,
+            "material_found": [],
+            "material_missed": [],
+            "pending_outside": [
+              "20250320001180-03",
+              "20250320001180-09",
+              "20250320001180-10"
+            ],
+            "recall": null,
+            "miss_count_bounds": [
+              0,
+              3
+            ]
+          },
+          "selector_resources": {
+            "requests": 2,
+            "input_tokens": 17302,
+            "output_tokens": 2750,
+            "cumulative_service_seconds": 35.05067430000054,
+            "standard_uncached_estimated_usd": 0.031052
+          },
+          "including_trial_resources": {
+            "requests": 8,
+            "input_tokens": 19616,
+            "output_tokens": 4038,
+            "cumulative_service_seconds": 60.869639299984556,
+            "standard_uncached_estimated_usd": 0.039806
+          }
+        }
+      },
+      "trial_resources": {
+        "requests": 6,
+        "input_tokens": 2314,
+        "output_tokens": 1288,
+        "cumulative_service_seconds": 25.81896499998402,
+        "standard_uncached_estimated_usd": 0.008754
+      },
+      "original_items_all_graded": true
+    }
+  ]
+}

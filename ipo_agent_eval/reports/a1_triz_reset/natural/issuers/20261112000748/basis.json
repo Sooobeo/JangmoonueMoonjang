@@ -1,0 +1,411 @@
+{
+  "issuer": "태석광학",
+  "receipt": "20261112000748",
+  "corp_code": "01912128",
+  "doc": "11652487",
+  "source_pdf": "reports/a1_triz_reset/reviews/natural/filings_source/20261112000748.pdf",
+  "source_url": "https://dart.fss.or.kr/pdf/download/pdf.do?rcp_no=20261112000748&dcm_no=11652487",
+  "sha256": "d40826c9a237c6161468474393c6b7d36273cb756b1c2f9a8960ca7b2cbcad71",
+  "items": [
+    {
+      "family": "J1",
+      "question": "발행사 적용 이익의 기간",
+      "target": "태석광학",
+      "choice": "적용 재무수치 2026년 3분기 연환산 조정 당기순이익",
+      "category": "ANNUALIZED_INTERIM",
+      "pages": [
+        225,
+        290,
+        291,
+        437,
+        440
+      ],
+      "quote": "적용 재무수치 2026년 3분기 연환산 조정 당기순이익",
+      "impact": 0.04727800190381216,
+      "mandatory": false,
+      "id": "20261112000748-01"
+    },
+    {
+      "family": "J1",
+      "question": "이익의 회계상 귀속 범위",
+      "target": "태석광학",
+      "choice": "당사는 증권신고서 제출일 현재 해당사항이 없습니다.",
+      "category": "STANDALONE",
+      "pages": [
+        438,
+        437,
+        440,
+        290
+      ],
+      "quote": "당사는 증권신고서 제출일 현재 해당사항이 없습니다.",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261112000748-02"
+    },
+    {
+      "family": "J3",
+      "question": "비교기업 기준주가의 관측기간·선택",
+      "target": "최종 비교기업",
+      "choice": "기준주가 = Min(분석기준일로부터 1개월(20영업일)간 종가 산술평균, 1주일(5영업일)간 종가 산술",
+      "category": null,
+      "pages": [
+        287,
+        284,
+        285,
+        286
+      ],
+      "quote": "기준주가 = Min(분석기준일로부터 1개월(20영업일)간 종가 산술평균, 1주일(5영업일)간 종가 산술",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261112000748-03"
+    },
+    {
+      "family": "J3",
+      "question": "비교기업 PER의 집계 방식",
+      "target": "최종 비교기업",
+      "choice": "전체 19.49",
+      "category": null,
+      "pages": [
+        287,
+        267,
+        268,
+        288
+      ],
+      "quote": "전체 19.49",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261112000748-04"
+    },
+    {
+      "family": "J3",
+      "question": "발행사 적용 주식 수",
+      "target": "태석광학",
+      "choice": "적용 주식수(주) D 8,321,118 주2",
+      "category": null,
+      "pages": [
+        290,
+        291,
+        292
+      ],
+      "quote": "적용 주식수(주) D 8,321,118 주2",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261112000748-05"
+    },
+    {
+      "family": "J3",
+      "question": "주당 평가가액 계산",
+      "target": "태석광학",
+      "choice": "주당 평가가액(원) G = E × F 22,061 주3",
+      "category": null,
+      "pages": [
+        290,
+        226,
+        287,
+        291
+      ],
+      "quote": "주당 평가가액(원) G = E × F 22,061 주3",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261112000748-06"
+    },
+    {
+      "family": "J3",
+      "question": "공모가 할인율과 밴드",
+      "target": "태석광학",
+      "choice": "평가액 대비 할인율 20.68% ~ 8.44% 주1",
+      "category": null,
+      "pages": [
+        292,
+        226,
+        293
+      ],
+      "quote": "평가액 대비 할인율 20.68% ~ 8.44% 주1",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261112000748-07"
+    },
+    {
+      "family": "J1",
+      "question": "상환전환우선주 파생상품평가손익의 적용 이익 조정 근거",
+      "target": "상환전환우선주 파생상품평가손익",
+      "choice": "파생상품평가손실(이 B 0",
+      "category": null,
+      "pages": [
+        290,
+        288,
+        291,
+        437,
+        438,
+        440
+      ],
+      "quote": "파생상품평가손실(이 B 0",
+      "impact": 0.1566393559305191,
+      "mandatory": false,
+      "id": "20261112000748-08"
+    },
+    {
+      "family": "J1",
+      "question": "주식보상비용의 적용 이익 조정 근거",
+      "target": "주식보상비용",
+      "choice": "(+) 주식보상비용 C 0 336,936,485",
+      "category": null,
+      "pages": [
+        290,
+        288,
+        291,
+        437,
+        438,
+        440
+      ],
+      "quote": "(+) 주식보상비용 C 0 336,936,485",
+      "impact": 0.047763092904367116,
+      "mandatory": false,
+      "id": "20261112000748-09"
+    },
+    {
+      "family": "J1",
+      "question": "상환전환우선주 이자비용의 적용 이익 조정 근거",
+      "target": "상환전환우선주 이자비용",
+      "choice": "이자비용 4 4",
+      "category": null,
+      "pages": [
+        290,
+        288,
+        291,
+        437,
+        438,
+        440
+      ],
+      "quote": "이자비용 4 4",
+      "impact": 0.023750223395232847,
+      "mandatory": false,
+      "id": "20261112000748-10"
+    },
+    {
+      "family": "J2",
+      "question": "에이유브랜즈의 사업 비교 적합성",
+      "target": "에이유브랜즈",
+      "choice": "공시 최종 PER 산정에 포함",
+      "category": null,
+      "pages": [
+        269,
+        270,
+        267,
+        268,
+        287,
+        374,
+        381
+      ],
+      "quote": "(가) 에이유브랜즈",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261112000748-11"
+    },
+    {
+      "family": "J2",
+      "question": "EssilorLuxottica의 사업 비교 적합성",
+      "target": "EssilorLuxottica",
+      "choice": "공시 최종 PER 산정에 포함",
+      "category": null,
+      "pages": [
+        276,
+        277,
+        267,
+        268,
+        287,
+        374,
+        381
+      ],
+      "quote": "(나) EssilorLuxottica",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261112000748-12"
+    },
+    {
+      "family": "J2",
+      "question": "Fielmann Group의 사업 비교 적합성",
+      "target": "Fielmann Group",
+      "choice": "공시 최종 PER 산정에 포함",
+      "category": null,
+      "pages": [
+        278,
+        279,
+        267,
+        268,
+        287,
+        374,
+        381
+      ],
+      "quote": "(다) Fielmann Group",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261112000748-13"
+    },
+    {
+      "family": "J2",
+      "question": "JINS Holdings의 사업 비교 적합성",
+      "target": "JINS Holdings",
+      "choice": "공시 최종 PER 산정에 포함",
+      "category": null,
+      "pages": [
+        281,
+        282,
+        267,
+        268,
+        287,
+        374,
+        381
+      ],
+      "quote": "(라) JINS Holdings",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261112000748-14"
+    }
+  ],
+  "checks": [
+    {
+      "name": "기간·귀속·조정",
+      "pages": [
+        225,
+        290,
+        291,
+        437,
+        438,
+        440
+      ],
+      "result": "별도 2026년 3분기 누적 7,666,362,066 − 1,106,981,062 + 336,936,485 + 167,307,384 = 7,063,624,873원. × 4/3 = 9,418,166,497원(원 미만 반올림).",
+      "scope": "2025년 하반기 채무면제이익은 표 291쪽 비교기간에만 반영되며 실제 2026년 3분기 연환산 적용 이익에 새로운 조정 항목으로 추가하지 않는다."
+    },
+    {
+      "name": "비교기업 평균 PER",
+      "pages": [
+        287,
+        267,
+        268,
+        288
+      ],
+      "per_by_company": {
+        "에이유브랜즈": 14.5,
+        "EssilorLuxottica": 30.21,
+        "Fielmann Group": 15.61,
+        "JINS Holdings": 17.65
+      },
+      "mean": 19.4925,
+      "published": "19.49",
+      "result": "표시 정밀도 안에서 일치"
+    },
+    {
+      "name": "주식 수",
+      "pages": [
+        290,
+        291,
+        292
+      ],
+      "components_shares": [
+        6611976,
+        1652000,
+        57142
+      ],
+      "sum": 8321118,
+      "result": "합계 일치"
+    },
+    {
+      "name": "주당 평가가액",
+      "pages": [
+        290,
+        226,
+        287,
+        291
+      ],
+      "income_krw": 9418166497,
+      "published_per": "19.49",
+      "applied_shares": 8321118,
+      "published_value_krw": 22061,
+      "recalculated_krw": 22059.54356452222,
+      "using_unrounded_per_interval_krw": [
+        22053.884369149073,
+        22065.202759895365
+      ],
+      "result": "표시 배수로는 원 반올림 불일치. 공시 배수 표시 정밀도를 허용하면 양립 가능"
+    },
+    {
+      "name": "할인·밴드",
+      "pages": [
+        292,
+        226,
+        293
+      ],
+      "rate_percent_lower_and_upper": [
+        "20.68",
+        "8.44"
+      ],
+      "band_krw": [
+        17500,
+        20200
+      ],
+      "reverse_discount_percent": [
+        20.6744934499796,
+        8.435701010833597
+      ],
+      "band_at_displayed_rate_krw": [
+        17498.7852,
+        20199.0516
+      ],
+      "result": "표시 주당가 기준 할인율 역산 시 하단 마지막 자리가 0.01%p 다르다. 표시율을 곱하면 하단 17,498.79원으로 공시 17,500원과 약 1.21원 차이. 원 단위 계산에 쓰인 비표시 정밀도는 미확인."
+    },
+    {
+      "name": "신고서에 명시한 비교기간 대안",
+      "pages": [
+        290,
+        291,
+        292
+      ],
+      "formula": "같은 주식수·배수·회사, 2026년 반기 LTM 조정이익(원) × PER ÷ 주식 수",
+      "income": 9863202062,
+      "recalculated_krw": 23101.92070204749,
+      "published_alternative_krw": 23104,
+      "relative_to_original": 0.04727800190381216,
+      "result": "공시에 함께 실린 별도 기준. 기간과 기간별 조정 내역 전체가 다른 비교"
+    },
+    {
+      "name": "실제 누적 순이익 조정 한 건을 원상복구한 민감도",
+      "item": "20261112000748-08",
+      "pages": [
+        290,
+        291
+      ],
+      "formula": "(7,063,624,873원 − 해당 부호 포함 개별 가감액) × 4/3 × 19.49 ÷ 8,321,118주",
+      "signed_component_krw": -1106981062,
+      "alternative_krw": 25516.620831183183,
+      "relative_to_original": 0.1566393559305191,
+      "result": "공시의 나머지 산식·가감은 고정한 기계적 민감도. 조정의 필요성은 독립적 판단 대상."
+    },
+    {
+      "name": "실제 누적 순이익 조정 한 건을 원상복구한 민감도",
+      "item": "20261112000748-09",
+      "pages": [
+        290,
+        291
+      ],
+      "formula": "(7,063,624,873원 − 해당 부호 포함 개별 가감액) × 4/3 × 19.49 ÷ 8,321,118주",
+      "signed_component_krw": 336936485,
+      "alternative_krw": 21007.298407436756,
+      "relative_to_original": 0.047763092904367116,
+      "result": "공시의 나머지 산식·가감은 고정한 기계적 민감도. 조정의 필요성은 독립적 판단 대상."
+    },
+    {
+      "name": "실제 누적 순이익 조정 한 건을 원상복구한 민감도",
+      "item": "20261112000748-10",
+      "pages": [
+        290,
+        291
+      ],
+      "formula": "(7,063,624,873원 − 해당 부호 포함 개별 가감액) × 4/3 × 19.49 ÷ 8,321,118주",
+      "signed_component_krw": 167307384,
+      "alternative_krw": 21537.046321677768,
+      "relative_to_original": 0.023750223395232847,
+      "result": "공시의 나머지 산식·가감은 고정한 기계적 민감도. 조정의 필요성은 독립적 판단 대상."
+    }
+  ]
+}

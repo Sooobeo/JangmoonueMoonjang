@@ -1,0 +1,26 @@
+{
+  "receipt": "20260904000286",
+  "ready": true,
+  "original_j2": 3,
+  "original_with_business": 1,
+  "issuer_excerpts": 5,
+  "supplementary_ticker": "054090",
+  "excluded_j2": [
+    {
+      "item_id": "20260904000286-09",
+      "name": "Technogym S.p.A",
+      "reason": "unique domestic ticker unavailable"
+    },
+    {
+      "item_id": "20260904000286-10",
+      "name": "Garmin Ltd.",
+      "reason": "unique domestic ticker unavailable"
+    }
+  ],
+  "reasons": [],
+  "candidate_count": 2,
+  "sources": 13,
+  "selection_rule": "canonical_historical_order",
+  "canonical_reasons": [],
+  "sha256": "2b1990edbd505aa9322deb19021a688c0f6481a1b9e6e7b21bad3de0b1916d39"
+}

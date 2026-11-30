@@ -1,0 +1,144 @@
+{
+  "checks": {
+    "A0": {
+      "original": true,
+      "directional": true,
+      "format": true
+    },
+    "C": {
+      "format": true,
+      "original": true,
+      "directional": true
+    }
+  },
+  "signal": "양쪽 통과",
+  "arms": {
+    "with": {
+      "concordance": {
+        "score": 1.0,
+        "pairs": 18,
+        "weighted_correct": 18
+      },
+      "rank_order": [
+        "20230912000404-11",
+        "20230912000404-08",
+        "20230912000404-10",
+        "20230912000404-02",
+        "20230912000404-03",
+        "20230912000404-09",
+        "20230912000404-06",
+        "20230912000404-01",
+        "20230912000404-07",
+        "20230912000404-04",
+        "20230912000404-05"
+      ],
+      "operating": [
+        "20230912000404-11"
+      ],
+      "fixed_k": [
+        "20230912000404-11"
+      ],
+      "waiting": [
+        "20230912000404-08"
+      ],
+      "operating_outcome": {
+        "count": 1,
+        "material_found": [
+          "20230912000404-11"
+        ],
+        "material_missed": [
+          "20230912000404-08"
+        ],
+        "pending_outside": [],
+        "recall": 0.5,
+        "miss_count_bounds": [
+          1,
+          1
+        ]
+      },
+      "fixed_outcome": {
+        "count": 1,
+        "material_found": [
+          "20230912000404-11"
+        ],
+        "material_missed": [
+          "20230912000404-08"
+        ],
+        "pending_outside": [],
+        "recall": 0.5,
+        "miss_count_bounds": [
+          1,
+          1
+        ]
+      }
+    },
+    "without": {
+      "concordance": {
+        "score": 1.0,
+        "pairs": 18,
+        "weighted_correct": 18
+      },
+      "rank_order": [
+        "20230912000404-11",
+        "20230912000404-08",
+        "20230912000404-02",
+        "20230912000404-10",
+        "20230912000404-03",
+        "20230912000404-09",
+        "20230912000404-06",
+        "20230912000404-01",
+        "20230912000404-07",
+        "20230912000404-04",
+        "20230912000404-05"
+      ],
+      "operating": [
+        "20230912000404-11"
+      ],
+      "fixed_k": [
+        "20230912000404-11"
+      ],
+      "waiting": [
+        "20230912000404-08",
+        "20230912000404-10"
+      ],
+      "operating_outcome": {
+        "count": 1,
+        "material_found": [
+          "20230912000404-11"
+        ],
+        "material_missed": [
+          "20230912000404-08"
+        ],
+        "pending_outside": [],
+        "recall": 0.5,
+        "miss_count_bounds": [
+          1,
+          1
+        ]
+      },
+      "fixed_outcome": {
+        "count": 1,
+        "material_found": [
+          "20230912000404-11"
+        ],
+        "material_missed": [
+          "20230912000404-08"
+        ],
+        "pending_outside": [],
+        "recall": 0.5,
+        "miss_count_bounds": [
+          1,
+          1
+        ]
+      }
+    }
+  },
+  "usage": {
+    "attempts": 10,
+    "known_usage": 10,
+    "unknown_or_pending": 0,
+    "known_standard_usd": 0.081627,
+    "accounted_ceiling_usd": 0.092985
+  },
+  "primary_unchanged": true
+}

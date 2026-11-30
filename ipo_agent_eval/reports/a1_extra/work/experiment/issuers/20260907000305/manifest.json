@@ -1,0 +1,39 @@
+{
+  "input_sha256": {
+    "a0": "56f7e7402854f30abaabbe29733dba6148e2678131cfdd6fbb6004f85c4b08dd",
+    "items": "64e4d915380b82e59079d5c7736b9f2625c62e7358f307120a2eb60cd8afee7e",
+    "b": "863228646db454b99fb2809d1ec22abb7033e5e0364d803bed6e4d7a14fd228c",
+    "catalog": "01140f74b669b63ebf1caaf5ea5a15f6c68fee93fd668390e27bc78c207d31bb",
+    "c": "a72784fecaf64fe92e32b3969c68523612d4fea9902217f00171b61777d71951",
+    "c_private": "b88800cb764de20c188f6ddbe4f4a9237720d0c3cea7f7b192dba31b1efdbafa",
+    "c_status": "238823dfa53e4b2f947d01553d271f8f634c6cfde531010e59d66e1246f7d7a5",
+    "grading": "5b1c568f02840d43d2742cbf5d7ff72aaa9d277466bbbb89702df4c38d629cf0",
+    "basis": "f2345083cf2084e0c92587b1018c4742a63acec87ec9785aad4d3ba077718914",
+    "basis_review": "04dfb1b81a61ec50c4900caf42bae60f2b9c3d338133e67dbe8c1d5896b38294",
+    "basis_release": "620754ddf83b8f1aedff5109b605f6851e8622511b9d52e505722b4b4ff4fbd2"
+  },
+  "source_pdf_sha256": "e07b1a5970e3e9d64ac62ec6c1b1e9d9b8445a53f603b39ee378c0fda25bcec8",
+  "private_item_map": {
+    "C1": {
+      "name": "녹십자웰빙",
+      "ticker": "234690",
+      "item_id": "20260907000305-10",
+      "supplementary": false,
+      "peer": "녹십자웰빙"
+    },
+    "C2": {
+      "name": "제이피아이헬스케어",
+      "ticker": "0010V0",
+      "item_id": null,
+      "supplementary": true,
+      "peer": "제이피아이헬스케어"
+    },
+    "C3": {
+      "name": "메디톡스",
+      "ticker": "086900",
+      "item_id": "20260907000305-11",
+      "supplementary": false,
+      "peer": "메디톡스"
+    }
+  }
+}

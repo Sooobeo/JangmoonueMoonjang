@@ -1,0 +1,286 @@
+{
+  "stage": "extension_masked",
+  "baseline": "first",
+  "expected_model": "gpt-6.1-terra",
+  "counts": {
+    "planned": 145,
+    "attempts": 145,
+    "usage_recorded": 145,
+    "input_tokens": 4503285,
+    "output_tokens": 384442,
+    "cached_input_tokens": 929891,
+    "reasoning_output_tokens": 130648,
+    "accepted": 145,
+    "reused": 1
+  },
+  "by_condition": {
+    "C2_가짜이름": {
+      "planned": 29,
+      "attempts": 29,
+      "usage_recorded": 29,
+      "input_tokens": 911992,
+      "output_tokens": 79287,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 18860,
+      "accepted": 29
+    },
+    "C2_기본_1": {
+      "planned": 29,
+      "attempts": 29,
+      "usage_recorded": 29,
+      "input_tokens": 898563,
+      "output_tokens": 78894,
+      "cached_input_tokens": 365409,
+      "reasoning_output_tokens": 19889,
+      "accepted": 29
+    },
+    "C2_기본_2": {
+      "planned": 29,
+      "attempts": 29,
+      "usage_recorded": 29,
+      "input_tokens": 898563,
+      "output_tokens": 80139,
+      "cached_input_tokens": 533067,
+      "reasoning_output_tokens": 20275,
+      "accepted": 29
+    },
+    "C2_진짜이름": {
+      "planned": 29,
+      "attempts": 29,
+      "usage_recorded": 29,
+      "input_tokens": 918714,
+      "output_tokens": 80370,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 20601,
+      "accepted": 29
+    },
+    "재식별": {
+      "planned": 29,
+      "attempts": 29,
+      "usage_recorded": 29,
+      "input_tokens": 875453,
+      "output_tokens": 65752,
+      "cached_input_tokens": 31415,
+      "reasoning_output_tokens": 51023,
+      "accepted": 29,
+      "reused": 1
+    }
+  },
+  "observed_response_ids": 146,
+  "max_observed_input_tokens": 63357,
+  "max_observed_output_tokens": 5273,
+  "usage_cost_usd_at_project_standard_rates": 6.425495,
+  "first_attempt_estimate_at_full_output_limit_usd": 16.108114,
+  "rates_per_million_tokens_usd": {
+    "input": 1.0,
+    "output": 5.0
+  },
+  "pricing_note": "Project standard approximation at uncached input/output rates. Unknown usage, actual invoices, separate perturbation requests and previously booked reused requests are not included.",
+  "verified_initial_requests": {
+    "20260105_카나프테라퓨틱스": [
+      "재식별",
+      "C2_가짜이름",
+      "C2_기본_1",
+      "C2_진짜이름",
+      "C2_기본_2"
+    ],
+    "20260109_리센스메디컬": [
+      "재식별",
+      "C2_기본_2",
+      "C2_진짜이름",
+      "C2_기본_1",
+      "C2_가짜이름"
+    ],
+    "20260113_케이뱅크": [
+      "재식별",
+      "C2_진짜이름",
+      "C2_가짜이름",
+      "C2_기본_2",
+      "C2_기본_1"
+    ],
+    "20260119_아이엠바이오로직스": [
+      "재식별",
+      "C2_기본_1",
+      "C2_기본_2",
+      "C2_가짜이름",
+      "C2_진짜이름"
+    ],
+    "20260119_에스팀": [
+      "재식별",
+      "C2_기본_1",
+      "C2_가짜이름",
+      "C2_기본_2",
+      "C2_진짜이름"
+    ],
+    "20260120_메쥬": [
+      "재식별",
+      "C2_진짜이름",
+      "C2_가짜이름",
+      "C2_기본_1",
+      "C2_기본_2"
+    ],
+    "20260130_인벤테라": [
+      "재식별",
+      "C2_가짜이름",
+      "C2_기본_1",
+      "C2_진짜이름",
+      "C2_기본_2"
+    ],
+    "20260211_코스모로보틱스": [
+      "재식별",
+      "C2_진짜이름",
+      "C2_기본_1",
+      "C2_기본_2",
+      "C2_가짜이름"
+    ],
+    "20260325_마키나락스": [
+      "재식별",
+      "C2_기본_2",
+      "C2_가짜이름",
+      "C2_기본_1",
+      "C2_진짜이름"
+    ],
+    "20260402_폴레드": [
+      "재식별",
+      "C2_기본_1",
+      "C2_기본_2",
+      "C2_진짜이름",
+      "C2_가짜이름"
+    ],
+    "20260522_레메디": [
+      "재식별",
+      "C2_기본_2",
+      "C2_기본_1",
+      "C2_가짜이름",
+      "C2_진짜이름"
+    ],
+    "20260616_에이치엘지노믹스": [
+      "재식별",
+      "C2_기본_2",
+      "C2_진짜이름",
+      "C2_가짜이름",
+      "C2_기본_1"
+    ],
+    "20260624_딜리셔스": [
+      "재식별",
+      "C2_진짜이름",
+      "C2_가짜이름",
+      "C2_기본_1",
+      "C2_기본_2"
+    ],
+    "20260626_해치텍": [
+      "재식별",
+      "C2_기본_2",
+      "C2_기본_1",
+      "C2_진짜이름",
+      "C2_가짜이름"
+    ],
+    "20260821_멜콘": [
+      "C2_기본_2",
+      "C2_기본_1",
+      "C2_진짜이름",
+      "C2_가짜이름"
+    ],
+    "20260821_엘리스": [
+      "재식별",
+      "C2_기본_2",
+      "C2_기본_1",
+      "C2_진짜이름",
+      "C2_가짜이름"
+    ],
+    "20260825_래블업": [
+      "재식별",
+      "C2_기본_2",
+      "C2_가짜이름",
+      "C2_진짜이름",
+      "C2_기본_1"
+    ],
+    "20260828_엠비디": [
+      "재식별",
+      "C2_기본_1",
+      "C2_진짜이름",
+      "C2_가짜이름",
+      "C2_기본_2"
+    ],
+    "20260903_티앤이코리아": [
+      "재식별",
+      "C2_진짜이름",
+      "C2_가짜이름",
+      "C2_기본_2",
+      "C2_기본_1"
+    ],
+    "20260908_바로팜": [
+      "재식별",
+      "C2_기본_2",
+      "C2_기본_1",
+      "C2_진짜이름",
+      "C2_가짜이름"
+    ],
+    "20260911_디티에스": [
+      "재식별",
+      "C2_기본_1",
+      "C2_진짜이름",
+      "C2_가짜이름",
+      "C2_기본_2"
+    ],
+    "20260921_에이엘로봇": [
+      "재식별",
+      "C2_기본_1",
+      "C2_진짜이름",
+      "C2_기본_2",
+      "C2_가짜이름"
+    ],
+    "20260921_이에스티": [
+      "재식별",
+      "C2_진짜이름",
+      "C2_가짜이름",
+      "C2_기본_1",
+      "C2_기본_2"
+    ],
+    "20260921_영광": [
+      "재식별",
+      "C2_기본_1",
+      "C2_가짜이름",
+      "C2_진짜이름",
+      "C2_기본_2"
+    ],
+    "20260921_하나에어로": [
+      "재식별",
+      "C2_가짜이름",
+      "C2_기본_2",
+      "C2_기본_1",
+      "C2_진짜이름"
+    ],
+    "20260928_넥스아이": [
+      "재식별",
+      "C2_진짜이름",
+      "C2_기본_1",
+      "C2_가짜이름",
+      "C2_기본_2"
+    ],
+    "20260929_옵토닉스": [
+      "재식별",
+      "C2_가짜이름",
+      "C2_기본_1",
+      "C2_진짜이름",
+      "C2_기본_2"
+    ],
+    "20261016_제이앤티지": [
+      "재식별",
+      "C2_기본_1",
+      "C2_기본_2",
+      "C2_진짜이름",
+      "C2_가짜이름"
+    ],
+    "20261019_에스에프씨": [
+      "재식별",
+      "C2_기본_1",
+      "C2_기본_2",
+      "C2_가짜이름",
+      "C2_진짜이름"
+    ]
+  },
+  "pending_attempts": [],
+  "missing_results": [],
+  "integrity_issues": []
+}

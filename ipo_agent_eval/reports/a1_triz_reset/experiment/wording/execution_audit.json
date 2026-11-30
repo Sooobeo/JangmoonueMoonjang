@@ -1,0 +1,45 @@
+{
+  "groups": {
+    "trials": {
+      "requests": 6,
+      "input_tokens": 2746,
+      "output_tokens": 1572,
+      "cumulative_service_seconds": 29.82398970000213,
+      "standard_uncached_estimated_usd": 0.010606
+    },
+    "with": {
+      "requests": 2,
+      "input_tokens": 21442,
+      "output_tokens": 2775,
+      "cumulative_service_seconds": 37.22935880001751,
+      "standard_uncached_estimated_usd": 0.035317
+    },
+    "without": {
+      "requests": 2,
+      "input_tokens": 21244,
+      "output_tokens": 2892,
+      "cumulative_service_seconds": 37.370178899989696,
+      "standard_uncached_estimated_usd": 0.035704
+    }
+  },
+  "verified_wire_hashes": 10,
+  "separate_ids": [
+    "resp_003d98f19d4d667b016b08e2e4c0b887d08850769d469c9b20",
+    "resp_00f9abac59b1dc35016b08e2e4751487d0b75fec57758a348a",
+    "resp_034ba97236f16790016b08e2f2a02087d093472aae184f629f",
+    "resp_03769000785c6531016b08e2e4868887d09b7caf54c67db6f6",
+    "resp_03bd0b6bcdae8067016b08e312f08487d087854621339fd4ba",
+    "resp_062bf37a25bd9d67016b08e2edac6c87d0984efb4996765ace",
+    "resp_0823e77587f5951c016b08e2e8dbb087d093b22a8d29c59d98",
+    "resp_0888eb1bc0b5f98b016b08e2e4cd0c87d08e7fdfec658c2ab4",
+    "resp_0ac682ca177b381b016b08e2e985a487d0b3cc890a0b45afa2",
+    "resp_0f4909d438402967016b08e3171dc887d09d06db366d7de125"
+  ],
+  "usage": {
+    "attempts": 10,
+    "known_usage": 10,
+    "unknown_or_pending": 0,
+    "known_standard_usd": 0.081627,
+    "accounted_ceiling_usd": 0.092985
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "cohorts": [
+    {
+      "directory": "experiment",
+      "requests": 60,
+      "input_tokens": 185132,
+      "output_tokens": 39631,
+      "standard_uncached_estimated_usd": 0.383287
+    },
+    {
+      "directory": "experiment/wording",
+      "requests": 10,
+      "input_tokens": 45432,
+      "output_tokens": 7239,
+      "standard_uncached_estimated_usd": 0.081627
+    },
+    {
+      "directory": "natural",
+      "requests": 49,
+      "input_tokens": 299985,
+      "output_tokens": 48942,
+      "standard_uncached_estimated_usd": 0.544695
+    },
+    {
+      "directory": "natural/agreement/header_sensitivity",
+      "requests": 20,
+      "input_tokens": 111227,
+      "output_tokens": 16143,
+      "standard_uncached_estimated_usd": 0.191942
+    }
+  ],
+  "distinct_responses": 139,
+  "tokens": {
+    "input": 641776,
+    "output": 111955
+  },
+  "known_uncached_estimated_usd": 1.201551,
+  "cost_basis": "프로젝트 동결 단가, 100만 입력당 $1 및 100만 출력당 $5. 세금·외부 청구서·Codex 대행 비용·자료 조사 비용 제외.",
+  "original_historical_results_unchanged": "236d44e250052d85e8b9ba34abb827140eaffb02c79051e977ffc0737c71efb7"
+}

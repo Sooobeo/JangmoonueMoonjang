@@ -1,0 +1,149 @@
+{
+  "freeze_sha": "b2c26d3237f1229e74d8055a883b8c5cc947cd511f6438dca0a0c96c83929d6f",
+  "no_prior_version_sent": true,
+  "exact_requests": 24,
+  "unique_id_count": 24,
+  "cost": {
+    "requests": 24,
+    "input_tokens": 9688,
+    "output_tokens": 6660,
+    "cumulative_service_seconds": 125.02397460001521,
+    "standard_uncached_estimated_usd": 0.042988
+  },
+  "cases": [
+    {
+      "case": "20261110000330",
+      "all": 14,
+      "comparable": 7,
+      "accepted": [
+        "20261110000330-11",
+        "20261110000330-12",
+        "20261110000330-13"
+      ],
+      "signals": [
+        {
+          "item_id": "20261110000330-11",
+          "role_checks": {
+            "A0": {
+              "directional": true,
+              "format": false,
+              "original": false
+            },
+            "C": {
+              "directional": true,
+              "original": true,
+              "format": true
+            }
+          },
+          "result": "원본 또는 응답 미확인",
+          "claim_scope": "제품군이라는 부분 근거",
+          "tested_proposition": "후보의 정제형 완제의약품 제품 매출",
+          "a0_original_page": 244,
+          "original_evidence_ids": [
+            "A11",
+            "E25"
+          ]
+        },
+        {
+          "item_id": "20261110000330-12",
+          "role_checks": {
+            "A0": {
+              "directional": true,
+              "format": false,
+              "original": false
+            },
+            "C": {
+              "format": false,
+              "original": false,
+              "directional": true
+            }
+          },
+          "result": "원본 또는 응답 미확인",
+          "claim_scope": "제품과 상품의 매출 구성 중 일부",
+          "tested_proposition": "후보의 의약품 상품 매출 존재",
+          "a0_original_page": 245,
+          "original_evidence_ids": [
+            "A12",
+            "E15"
+          ]
+        },
+        {
+          "item_id": "20261110000330-13",
+          "role_checks": {
+            "A0": {
+              "original": true,
+              "directional": true,
+              "format": true
+            },
+            "C": {
+              "format": true,
+              "original": true,
+              "directional": true
+            }
+          },
+          "result": "양쪽 통과",
+          "claim_scope": "제조·판매 비교 중 제조 여부",
+          "tested_proposition": "후보의 완제의약품 자체 생산",
+          "a0_original_page": 246,
+          "original_evidence_ids": [
+            "E7",
+            "E8"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "20261112000748",
+      "all": 14,
+      "comparable": 4,
+      "accepted": [],
+      "signals": []
+    },
+    {
+      "case": "20261117000140",
+      "all": 9,
+      "comparable": 4,
+      "accepted": [
+        "20261117000140-02"
+      ],
+      "signals": [
+        {
+          "item_id": "20261117000140-02",
+          "role_checks": {
+            "A0": {
+              "directional": true,
+              "original": true,
+              "format": true
+            },
+            "C": {
+              "directional": true,
+              "original": true,
+              "format": false
+            }
+          },
+          "result": "변형 시험 실패",
+          "claim_scope": "원래 이익 귀속 범위",
+          "tested_proposition": "연결 지배기업 소유주 이익의 식별",
+          "a0_original_page": 243,
+          "original_evidence_ids": [
+            "A02",
+            "E6",
+            "E7"
+          ]
+        }
+      ]
+    },
+    {
+      "case": "20261117000221",
+      "all": 10,
+      "comparable": 3,
+      "accepted": [],
+      "signals": []
+    }
+  ],
+  "checks": [
+    "Recomputed per-item original physical source and redacted evidence spans before dispatch.",
+    "Matched exact request, hash, original/format/removal, start time and distinct official response per trial.",
+    "Rejoined original A0/C scope, accepted list, delivered safe signal IDs and role-level results."
+  ]
+}

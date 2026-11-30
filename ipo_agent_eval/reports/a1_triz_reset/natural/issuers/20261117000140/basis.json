@@ -1,0 +1,252 @@
+{
+  "issuer": "이나인페이",
+  "receipt": "20261117000140",
+  "corp_code": "01044092",
+  "doc": "11663374",
+  "source_pdf": "reports/a1_triz_reset/reviews/natural/filings_source/20261117000140.pdf",
+  "source_url": "https://dart.fss.or.kr/pdf/download/pdf.do?rcp_no=20261117000140&dcm_no=11663374",
+  "sha256": "1dd941fb3b85c49973af90a0a1906b36c586987a0a20611fd728adb59e15f531",
+  "items": [
+    {
+      "family": "J1",
+      "question": "발행사 적용 이익의 기간",
+      "target": "이나인페이",
+      "choice": "적용 재무수치 실적치(2026년 3분기 기준 LTM 당기순이익)",
+      "category": "TRAILING_FOUR_QUARTERS",
+      "pages": [
+        219,
+        243,
+        338,
+        341
+      ],
+      "quote": "적용 재무수치 실적치(2026년 3분기 기준 LTM 당기순이익)",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261117000140-01"
+    },
+    {
+      "family": "J1",
+      "question": "이익의 회계상 귀속 범위",
+      "target": "이나인페이",
+      "choice": "적용 순이익은 2026년 3분기 기준 최근 4개분기의 지배주주 당기순이익의 합계이며, 상세",
+      "category": "CONSOLIDATED_PARENT",
+      "pages": [
+        243,
+        338,
+        341
+      ],
+      "quote": "적용 순이익은 2026년 3분기 기준 최근 4개분기의 지배주주 당기순이익의 합계이며, 상세",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261117000140-02"
+    },
+    {
+      "family": "J3",
+      "question": "비교기업 기준주가의 관측기간·선택",
+      "target": "최종 비교기업",
+      "choice": "일 평균 시가총액 중 가장 낮은 값입니다.",
+      "category": null,
+      "pages": [
+        243,
+        241,
+        242
+      ],
+      "quote": "일 평균 시가총액 중 가장 낮은 값입니다.",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261117000140-03"
+    },
+    {
+      "family": "J3",
+      "question": "비교기업 PER의 집계 방식",
+      "target": "최종 비교기업",
+      "choice": "적용 PER(배) 평균 16.35",
+      "category": null,
+      "pages": [
+        243,
+        238,
+        242
+      ],
+      "quote": "적용 PER(배) 평균 16.35",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261117000140-04"
+    },
+    {
+      "family": "J3",
+      "question": "발행사 적용 주식 수",
+      "target": "이나인페이",
+      "choice": "적용주식수 (B) 24,120,388 주 주2)",
+      "category": null,
+      "pages": [
+        243,
+        219
+      ],
+      "quote": "적용주식수 (B) 24,120,388 주 주2)",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261117000140-05"
+    },
+    {
+      "family": "J3",
+      "question": "주당 평가가액 계산",
+      "target": "이나인페이",
+      "choice": "주당 평가가액 (E) = (C) X (D) 11,800 원 -",
+      "category": null,
+      "pages": [
+        243,
+        219,
+        220,
+        242
+      ],
+      "quote": "주당 평가가액 (E) = (C) X (D) 11,800 원 -",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261117000140-06"
+    },
+    {
+      "family": "J3",
+      "question": "공모가 할인율과 밴드",
+      "target": "이나인페이",
+      "choice": "평가액 대비 할인율 36.44% ~ 11.02% 주1)",
+      "category": null,
+      "pages": [
+        244,
+        220
+      ],
+      "quote": "평가액 대비 할인율 36.44% ~ 11.02% 주1)",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261117000140-07"
+    },
+    {
+      "family": "J2",
+      "question": "갤럭시아머니트리의 사업 비교 적합성",
+      "target": "갤럭시아머니트리",
+      "choice": "공시 최종 PER 산정에 포함",
+      "category": null,
+      "pages": [
+        238,
+        239,
+        235,
+        236,
+        237,
+        242,
+        243,
+        301,
+        303
+      ],
+      "quote": "갤럭시아머니트리, 헥토파이낸셜",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261117000140-08"
+    },
+    {
+      "family": "J2",
+      "question": "헥토파이낸셜의 사업 비교 적합성",
+      "target": "헥토파이낸셜",
+      "choice": "공시 최종 PER 산정에 포함",
+      "category": null,
+      "pages": [
+        239,
+        240,
+        235,
+        236,
+        237,
+        238,
+        242,
+        243,
+        301,
+        303
+      ],
+      "quote": "헥토파이낸셜은 가상계좌, 간편현금결제, 펌뱅킹 및 PG 등 전자금융 및 지급결제 관련 서비",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261117000140-09"
+    }
+  ],
+  "checks": [
+    {
+      "name": "기간·귀속·조정",
+      "pages": [
+        219,
+        243,
+        338
+      ],
+      "result": "19,586,095,421 − 14,196,178,265 + 12,017,949,387 = 17,407,866,543원. 2025년 온기, 전년 3분기 누적과 2026년 3분기 누적 지배주주 순이익.",
+      "scope": "기간 간 실적을 이어 붙인 산식 이외에 적용 이익의 별도 가감 항목은 발견되지 않았다."
+    },
+    {
+      "name": "비교기업 평균 PER",
+      "pages": [
+        243,
+        238,
+        242
+      ],
+      "per_by_company": {
+        "갤럭시아머니트리": 19.2,
+        "헥토파이낸셜": 13.5
+      },
+      "mean": 16.35,
+      "published": "16.35",
+      "result": "표시 정밀도 안에서 일치"
+    },
+    {
+      "name": "주식 수",
+      "pages": [
+        243,
+        219
+      ],
+      "components_shares": [
+        20487055,
+        3500000,
+        133333
+      ],
+      "sum": 24120388,
+      "result": "합계 일치"
+    },
+    {
+      "name": "주당 평가가액",
+      "pages": [
+        243,
+        219,
+        220,
+        242
+      ],
+      "income_krw": 17407866543,
+      "published_per": "16.35",
+      "applied_shares": 24120388,
+      "published_value_krw": 11800,
+      "recalculated_krw": 11799.91872344881,
+      "using_unrounded_per_interval_krw": [
+        11796.310185612892,
+        11803.527261284728
+      ],
+      "result": "원 반올림 일치"
+    },
+    {
+      "name": "할인·밴드",
+      "pages": [
+        244,
+        220
+      ],
+      "rate_percent_lower_and_upper": [
+        "36.44",
+        "11.02"
+      ],
+      "band_krw": [
+        7500,
+        10500
+      ],
+      "reverse_discount_percent": [
+        36.440677966101696,
+        11.016949152542374
+      ],
+      "band_at_displayed_rate_krw": [
+        7500.08,
+        10499.64
+      ],
+      "result": "표시 할인율 반올림 범위 일치"
+    }
+  ]
+}

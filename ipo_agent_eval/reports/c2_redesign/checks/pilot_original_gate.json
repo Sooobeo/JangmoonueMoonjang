@@ -1,0 +1,57 @@
+{
+  "ready_for_main": true,
+  "baseline": "first",
+  "company_count": 3,
+  "first_attempts": {
+    "condition_count": 15,
+    "expected_rows": 240,
+    "format_errors": 0
+  },
+  "accepted_responses": {
+    "expected": 15,
+    "complete": 15
+  },
+  "c2_p_verdicts": {
+    "문제제기": 56,
+    "수용": 48,
+    "조건부": 28,
+    "미확인": 12
+  },
+  "repeat": {
+    "compared": 36,
+    "changed": 0
+  },
+  "reidentification": {
+    "companies_complete": 3,
+    "candidates_identified": 18,
+    "candidates_unidentified": 0,
+    "candidates_unresolved": 0
+  },
+  "issues": [],
+  "result_set": "pilot",
+  "preflight_sha256": "99ce177abcf1a6fc29a63474bcccb3eaa118b5323ad7d18b951ac4490601ceeb",
+  "strong_acceptance_list_sha256": "aa6d5ff5ed3c32979f84c7396a1a58b2c6e94474c5b996c373cd1af812981daa",
+  "accepted_output_sha256": {
+    "20230818_에스엘에스바이오/A0.jsonl": "a483f0ede67f58f89a340fb157037fa5133c5bca33393b4b69b8f1fb97dfa62e",
+    "20230818_에스엘에스바이오/C1.jsonl": "6b47f8e4c7a3d4073ff06f7225d7c664753412ec3aa9db2a5d4acd1d649e3352",
+    "20230818_에스엘에스바이오/C2_가짜이름.jsonl": "026ce9aa7bab1eb0efd3c25c22d44db7416a115887077cdc39ee8b5964247f84",
+    "20230818_에스엘에스바이오/C2_기본_1.jsonl": "967f6b49f52d89dec6d80cd27962621e2cd661a8fbd66684a6d0c90711fa78d0",
+    "20230818_에스엘에스바이오/C2_기본_2.jsonl": "f848e7b2a5771b00333cca5c2e97b201439b3956c22e0f4cd90b849d027b2d6a",
+    "20230818_에스엘에스바이오/C2_진짜이름.jsonl": "5a85570d142d6d5adbe7dbe82a8c202bb3e65cab5c5fb6a1aba474863f56a095",
+    "20230818_에스엘에스바이오/재식별.json": "757b3b35cef15d0c637e48c7c60db82d6cede1a8b690c53771562661bd25eff3",
+    "20230822_한싹/A0.jsonl": "9e42def05ba3f143e24a1a970e71ed52e4a57b84a64c3fcf79ce81c6d7809940",
+    "20230822_한싹/C1.jsonl": "a1ebfb014b12709749ec7db87ae65b03340bf60845af537711991d9e5982dd70",
+    "20230822_한싹/C2_가짜이름.jsonl": "33ad82a8a5e25885dfffb8613ed5176ed6576833181ec3e90b92f7eadf038bf6",
+    "20230822_한싹/C2_기본_1.jsonl": "7e12589cba9fc69e18b72c3a20fc5702659e23e85b7042831d42129a7dd0a7ac",
+    "20230822_한싹/C2_기본_2.jsonl": "7fe82643dd28bab9bd02cda83b897af872bf6e1a40916e609141f2e55d2ecc49",
+    "20230822_한싹/C2_진짜이름.jsonl": "758bbab3b08c070d8684896dec115887c4054e1d4590e26523dd8845abfeeb40",
+    "20230822_한싹/재식별.json": "e9365201d1e50daa3d563226fddc0a119b814b0e577845e39f24eabeef5caa52",
+    "20240621_티디에스팜/A0.jsonl": "a9bfa6fec41f6e2db2883f00470da40dadcb68789857a646b7353ab6290030a8",
+    "20240621_티디에스팜/C1.jsonl": "8aedcc8992faeb52f490d6e593e4b1ea564e23a7e07fb91ef639708830ded4af",
+    "20240621_티디에스팜/C2_가짜이름.jsonl": "a887fb36eb690ad194ecaaf196ffcd82144978ed7606bc2f70d75c196169a3bf",
+    "20240621_티디에스팜/C2_기본_1.jsonl": "cf6f5c454668528f7ef17659a4dbce367f63db0db8ae817eca2cdd764130915c",
+    "20240621_티디에스팜/C2_기본_2.jsonl": "a482d3e94ac532cca401089dbfb01b1b6841e3052c8c80bf6a1d8287cd0f57e9",
+    "20240621_티디에스팜/C2_진짜이름.jsonl": "2983b017818445986b1fe4bd92bf1e0a740bd48f8064d96902ab7a0c2bd244d0",
+    "20240621_티디에스팜/재식별.json": "f4a34f0ef6d0105667941828944f5f4d549681467e7c6a0558c38ec63477c7f7"
+  }
+}

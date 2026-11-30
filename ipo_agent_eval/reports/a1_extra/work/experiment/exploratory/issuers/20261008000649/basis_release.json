@@ -1,0 +1,434 @@
+{
+  "receipt": "20261008000649",
+  "issuer": "영광와이케이엠씨",
+  "source_pdf": "reports/a1_extra/work/enrollment/originals/20261008000649.pdf",
+  "sha256": "f9d1697685b19f045eceba52ec3a06337ff7e3ef02d148d193eb48866b2a1ecd",
+  "items": [
+    {
+      "id": "20261008000649-01",
+      "family": "J1",
+      "target": "영광와이케이엠씨",
+      "question": "발행사 적용 이익의 기간",
+      "choice": "2025년 7월부터 2026년 6월까지 최근 4개 분기 실적",
+      "category": "TRAILING_FOUR_QUARTERS",
+      "quote": "동사의 적용 재무기간은 2025년 7월 1일부터 2026년 6월 30일까지입니다. 2025년 하반기",
+      "pages": [
+        238,
+        218
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261008000649-02",
+      "family": "J1",
+      "target": "영광와이케이엠씨",
+      "question": "이익의 회계상 귀속 범위",
+      "choice": "발행사 개별재무제표 기준",
+      "category": "STANDALONE",
+      "quote": "개별 연결 연결 연결 연결",
+      "pages": [
+        244,
+        238
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261008000649-03",
+      "family": "J3",
+      "target": "영광와이케이엠씨",
+      "question": "비교기업 기준주가의 관측기간·선택",
+      "choice": "기준일 종가, 1주일 평균 종가, 1개월 평균 종가 중 최저값",
+      "category": null,
+      "quote": "기준주가 MIN[(A),(B),(C)] 12,240 25,600 26,800 50,900",
+      "pages": [
+        237,
+        236
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261008000649-04",
+      "family": "J3",
+      "target": "영광와이케이엠씨",
+      "question": "비교기업 PER의 집계 방식",
+      "choice": "4개사 PER의 반올림 전 수치를 단순 산술평균",
+      "category": null,
+      "quote": "1) 적용 PER는 4개사 배수의 단순 산술평균 22.91배입니다. 표시 배수의 평균이 아니라 반올림 전",
+      "pages": [
+        238
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261008000649-05",
+      "family": "J3",
+      "target": "영광와이케이엠씨",
+      "question": "발행사 적용 주식 수",
+      "choice": "기발행주식, 공모 신주, 의무인수분 및 주식매수선택권을 포함한 14,979,531주",
+      "category": null,
+      "quote": "합계 14,979,531 -",
+      "pages": [
+        240,
+        237
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261008000649-06",
+      "family": "J3",
+      "target": "영광와이케이엠씨",
+      "question": "주당 평가가액 계산",
+      "choice": "할인 전 주당 평가가액 15,254원",
+      "category": null,
+      "quote": "주당 평가가액(원) 15,254 E=C/D",
+      "pages": [
+        239,
+        218
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261008000649-07",
+      "family": "J3",
+      "target": "영광와이케이엠씨",
+      "question": "공모가 할인율과 밴드",
+      "choice": "할인율 27.89%~38.38%, 희망공모가 밴드 9,400원~11,000원",
+      "category": null,
+      "quote": "평가액 대비 할인율 27.89% ~ 38.38% 주1)",
+      "pages": [
+        240,
+        243
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261008000649-08",
+      "family": "J1",
+      "target": "외환·외화환산 순이익",
+      "question": "외환·외화환산 순이익의 적용 이익 조정 근거",
+      "choice": "최근 4개 분기의 외환·외화환산 순이익을 차감",
+      "category": null,
+      "quote": "차감: 외환·외화환산 순이익 89.210 567.798 657.008",
+      "pages": [
+        239,
+        238
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261008000649-09",
+      "family": "J1",
+      "target": "유형자산손상차손환입",
+      "question": "유형자산손상차손환입의 적용 이익 조정 근거",
+      "choice": "2026년 상반기에 반영된 환입액을 차감",
+      "category": null,
+      "quote": "차감: 유형자산손상차손환입 - 719.907 719.907",
+      "pages": [
+        239,
+        238
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261008000649-10",
+      "family": "J2",
+      "target": "한솔아이원스",
+      "question": "한솔아이원스의 사업 비교 적합성",
+      "choice": "최종 PER 산정 비교기업",
+      "category": null,
+      "quote": "구분 한솔아이원스 원익QnC 코미코 하나머티리얼즈",
+      "pages": [
+        238,
+        229
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261008000649-11",
+      "family": "J2",
+      "target": "원익QnC",
+      "question": "원익QnC의 사업 비교 적합성",
+      "choice": "최종 PER 산정 비교기업",
+      "category": null,
+      "quote": "구분 한솔아이원스 원익QnC 코미코 하나머티리얼즈",
+      "pages": [
+        238,
+        229
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261008000649-12",
+      "family": "J2",
+      "target": "코미코",
+      "question": "코미코의 사업 비교 적합성",
+      "choice": "최종 PER 산정 비교기업",
+      "category": null,
+      "quote": "구분 한솔아이원스 원익QnC 코미코 하나머티리얼즈",
+      "pages": [
+        238,
+        229
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261008000649-13",
+      "family": "J2",
+      "target": "하나머티리얼즈",
+      "question": "하나머티리얼즈의 사업 비교 적합성",
+      "choice": "최종 PER 산정 비교기업",
+      "category": null,
+      "quote": "구분 한솔아이원스 원익QnC 코미코 하나머티리얼즈",
+      "pages": [
+        238,
+        229
+      ],
+      "impact": null,
+      "mandatory": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "독립 주당 평가가액 검산",
+      "formula": "적용이익 × 적용 PER ÷ 적용 주식수",
+      "published": "15254",
+      "calculated": "15254.43887395406438292360422",
+      "bounds": [
+        "15250.34512095205116902525186",
+        "15258.53296074489915605501935"
+      ],
+      "status": "표시 정밀도에서 일치"
+    },
+    {
+      "name": "독립 적용주식수 구성 검산",
+      "page": 240,
+      "components": {
+        "기발행보통주식수": 12590531,
+        "공모 신주발행주식 수": 1800000,
+        "상장주선인 의무인 수분": 69000,
+        "주식매수선택권": 520000
+      },
+      "calculated": 14979531,
+      "published": 14979531,
+      "status": "일치"
+    },
+    {
+      "name": "독립 최종 비교기업 PER 검산",
+      "page": 238,
+      "names": [
+        "한솔아이원스",
+        "원익QnC",
+        "코미코",
+        "하나머티리얼즈"
+      ],
+      "groups": [
+        {
+          "values": [
+            "17.37",
+            "14.47",
+            "43.55",
+            "16.24"
+          ],
+          "page": 238
+        }
+      ],
+      "calculated": "22.9075",
+      "published": "22.91",
+      "status": "표시 정밀도에서 일치"
+    },
+    {
+      "name": "독립 할인율 역산 low",
+      "calculated": "38.37681919496525501507801232",
+      "published": "38.38",
+      "status": "표시 정밀도에서 일치"
+    },
+    {
+      "name": "독립 할인율 역산 high",
+      "calculated": "27.88776714304444735807001442",
+      "published": "27.89",
+      "status": "표시 정밀도에서 일치"
+    }
+  ],
+  "source_numbers": {
+    "income": {
+      "value": "9,974",
+      "unit": "백만원",
+      "ref": "239.25"
+    },
+    "multiple": {
+      "value": "22.91",
+      "unit": "배",
+      "ref": "239.26"
+    },
+    "shares": {
+      "value": "14,979,531",
+      "unit": "주",
+      "ref": "240.5"
+    },
+    "price": {
+      "value": "15,254",
+      "unit": "원",
+      "ref": "239.29"
+    },
+    "band_low": {
+      "value": "9,400",
+      "unit": "원",
+      "ref": "240.12"
+    },
+    "band_high": {
+      "value": "11,000",
+      "unit": "원",
+      "ref": "240.12"
+    },
+    "discount_low_band": {
+      "value": "38.38",
+      "unit": "%",
+      "ref": "240.11"
+    },
+    "discount_high_band": {
+      "value": "27.89",
+      "unit": "%",
+      "ref": "240.11"
+    }
+  },
+  "editor_notes": [
+    "29쪽과 195~196쪽에는 반기 연환산이라는 기재가 있으나, 실제 공모가 산정 상세표는 최근 4개 분기 실적을 사용하며 단순 연환산이 아니라고 명시합니다.",
+    "일부 서술은 발행사 이익을 지배주주 순이익으로 표현하지만, 244쪽 재무현황 표는 발행사를 개별 기준으로 표시합니다.",
+    "239.18의 법인세효과 제목 외에 별도의 법인세 조정액은 산정 내역에서 확인되지 않습니다.",
+    "비교기업 개별 PER는 선정 검토 표와 최종 PER 산출표의 표시값 일부가 다르므로 최종 산출표를 따랐습니다."
+  ],
+  "editor_attempt": 1,
+  "B_scope": "물리 PDF 원문과 독립 재계산으로 검증한 실제 적용이익·PER·주식수·주당가격·밴드. 인용 근거와 적용 범위를 basis_review.json에 기록.",
+  "review": {
+    "receipt": "20261008000649",
+    "draft_sha256": "5c83580ad6b49969cc26c380e759c6ea0b4ee85e7153269dacc05524dbb17af0",
+    "pdf_sha256": "f9d1697685b19f045eceba52ec3a06337ff7e3ef02d148d193eb48866b2a1ecd",
+    "verified_final_peers": [
+      "한솔아이원스",
+      "원익QnC",
+      "코미코",
+      "하나머티리얼즈"
+    ],
+    "verified_applied_adjustments": [
+      "외환·외화환산 순이익",
+      "유형자산손상차손환입"
+    ],
+    "corrections": [],
+    "source_observations": [
+      "238쪽 발행인 LTM 적용 명세와 239쪽 조정표 확인. 237쪽 설명에 반기 연환산이 등장하지만 실제 계산표와 218쪽 단순 연환산 부정이 일치한다.",
+      "비교기업 네 곳은 238쪽 최종 배수 표에서 확인했다. 색인 세정·소재는 표의 역할·제품 명칭이라 제외했다.",
+      "239쪽의 두 실제 가감항목 외에 239쪽 법인세효과 소제목 아래 별도로 산식에 사용된 금액을 찾을 수 없었다."
+    ],
+    "independent_checks": [
+      {
+        "name": "독립 주당 평가가액 검산",
+        "formula": "적용이익 × 적용 PER ÷ 적용 주식수",
+        "published": "15254",
+        "calculated": "15254.43887395406438292360422",
+        "bounds": [
+          "15250.34512095205116902525186",
+          "15258.53296074489915605501935"
+        ],
+        "status": "표시 정밀도에서 일치"
+      },
+      {
+        "name": "독립 적용주식수 구성 검산",
+        "page": 240,
+        "components": {
+          "기발행보통주식수": 12590531,
+          "공모 신주발행주식 수": 1800000,
+          "상장주선인 의무인 수분": 69000,
+          "주식매수선택권": 520000
+        },
+        "calculated": 14979531,
+        "published": 14979531,
+        "status": "일치"
+      },
+      {
+        "name": "독립 최종 비교기업 PER 검산",
+        "page": 238,
+        "names": [
+          "한솔아이원스",
+          "원익QnC",
+          "코미코",
+          "하나머티리얼즈"
+        ],
+        "groups": [
+          {
+            "values": [
+              "17.37",
+              "14.47",
+              "43.55",
+              "16.24"
+            ],
+            "page": 238
+          }
+        ],
+        "calculated": "22.9075",
+        "published": "22.91",
+        "status": "표시 정밀도에서 일치"
+      },
+      {
+        "name": "독립 할인율 역산 low",
+        "calculated": "38.37681919496525501507801232",
+        "published": "38.38",
+        "status": "표시 정밀도에서 일치"
+      },
+      {
+        "name": "독립 할인율 역산 high",
+        "calculated": "27.88776714304444735807001442",
+        "published": "27.89",
+        "status": "표시 정밀도에서 일치"
+      }
+    ],
+    "alternatives": [
+      {
+        "item": 8,
+        "page": 239,
+        "terms": [
+          "외환·외화환산 순이익",
+          "657.008"
+        ],
+        "income_delta": "657008000",
+        "eligible_for_selection": false,
+        "kind": "독립 대안이 확인되기 전의 단일 조정 제거 민감도",
+        "item_id": "20261008000649-08",
+        "applied_income": "10631008000",
+        "applied_per": "22.91",
+        "applied_shares": "14979531",
+        "alternative_price": "16259.28029922966213027630838",
+        "absolute_relative_change": "0.06590273365869031927863566147"
+      },
+      {
+        "item": 9,
+        "page": 239,
+        "terms": [
+          "유형자산손상차손환입",
+          "719.907"
+        ],
+        "income_delta": "719907105",
+        "eligible_for_selection": false,
+        "kind": "독립 대안이 확인되기 전의 단일 조정 제거 민감도",
+        "item_id": "20261008000649-09",
+        "applied_income": "10693907105",
+        "applied_per": "22.91",
+        "applied_shares": "14979531",
+        "alternative_price": "16355.47947232460081694146499",
+        "absolute_relative_change": "0.07220922199584376668031106529"
+      }
+    ],
+    "unresolved": []
+  }
+}

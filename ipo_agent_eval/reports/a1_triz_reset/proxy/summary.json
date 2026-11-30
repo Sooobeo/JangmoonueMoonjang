@@ -1,0 +1,398 @@
+{
+  "groups": {
+    "historical": {
+      "firms": {
+        "원일티엔아이": {
+          "rule": {
+            "items": [
+              "20250320001180-07"
+            ],
+            "seconds": 22.096195099962642
+          },
+          "without": {
+            "items": [
+              "20250320001180-01"
+            ],
+            "seconds": 29.100844799977494
+          },
+          "with": {
+            "items": [
+              "20250320001180-08"
+            ],
+            "seconds": 40.703740400029346
+          }
+        },
+        "워트": {
+          "rule": {
+            "items": [
+              "20230912000404-02"
+            ],
+            "seconds": 23.823298300005263
+          },
+          "without": {
+            "items": [
+              "20230912000404-11"
+            ],
+            "seconds": 42.23543279999285
+          },
+          "with": {
+            "items": [
+              "20230912000404-11"
+            ],
+            "seconds": 42.23543279999285
+          }
+        },
+        "달바글로벌": {
+          "rule": {
+            "items": [
+              "20250325000608-08"
+            ],
+            "seconds": 21.33008260000497
+          },
+          "without": {
+            "items": [
+              "20250325000608-09"
+            ],
+            "seconds": 38.56328030003351
+          },
+          "with": {
+            "items": [
+              "20250325000608-09"
+            ],
+            "seconds": 38.56328030003351
+          }
+        },
+        "키스트론": {
+          "rule": {
+            "items": [
+              "20250328002012-02"
+            ],
+            "seconds": 19.400778500013985
+          },
+          "without": {
+            "items": [
+              "20250328002012-10"
+            ],
+            "seconds": 36.96634890002315
+          },
+          "with": {
+            "items": [
+              "20250328002012-10"
+            ],
+            "seconds": 36.96634890002315
+          }
+        }
+      },
+      "complete": 4,
+      "totals": {
+        "rule": 86.65035449998686,
+        "without": 146.865906800027,
+        "with": 158.46880240007886
+      }
+    },
+    "november": {
+      "firms": {
+        "마더스제약": {
+          "rule": {
+            "items": [
+              "20261110000330-09"
+            ],
+            "seconds": 25.343277500011027
+          },
+          "without": {
+            "items": [
+              "20261110000330-08"
+            ],
+            "seconds": 22.918341600045096
+          },
+          "with": {
+            "items": [
+              "20261110000330-05"
+            ],
+            "seconds": 18.66690219999873
+          }
+        },
+        "태석광학": {
+          "rule": {
+            "items": [
+              "20261112000748-08"
+            ],
+            "seconds": 23.773508200014476
+          },
+          "without": {
+            "items": [
+              "20261112000748-11"
+            ],
+            "seconds": 21.85360830000718
+          },
+          "with": {
+            "items": [
+              "20261112000748-12"
+            ],
+            "seconds": 25.036980500008212
+          }
+        },
+        "이나인페이": {
+          "rule": {
+            "items": [
+              "20261117000140-01"
+            ],
+            "seconds": 20.222872899961658
+          },
+          "without": {
+            "items": [
+              "20261117000140-08"
+            ],
+            "seconds": 22.58486449997872
+          },
+          "with": {
+            "items": [
+              "20261117000140-08"
+            ],
+            "seconds": 22.58486449997872
+          }
+        },
+        "엠디에스코리아": {
+          "rule": {
+            "items": [
+              "20261117000221-08"
+            ],
+            "seconds": null
+          },
+          "without": {
+            "items": [
+              "20261117000221-08"
+            ],
+            "seconds": null
+          },
+          "with": {
+            "items": [
+              "20261117000221-08"
+            ],
+            "seconds": null
+          }
+        }
+      },
+      "complete": 3,
+      "totals": {
+        "rule": 69.33965859998716,
+        "without": 67.356814400031,
+        "with": 66.28874719998566
+      }
+    }
+  },
+  "work_items": {
+    "20250320001180-07": {
+      "valid": true,
+      "seconds": 22.096195099962642,
+      "recovered": false
+    },
+    "20250320001180-01": {
+      "valid": true,
+      "seconds": 29.100844799977494,
+      "recovered": true
+    },
+    "20250320001180-08": {
+      "valid": true,
+      "seconds": 40.703740400029346,
+      "recovered": true
+    },
+    "20230912000404-02": {
+      "valid": true,
+      "seconds": 23.823298300005263,
+      "recovered": false
+    },
+    "20230912000404-11": {
+      "valid": true,
+      "seconds": 42.23543279999285,
+      "recovered": true
+    },
+    "20250325000608-08": {
+      "valid": true,
+      "seconds": 21.33008260000497,
+      "recovered": false
+    },
+    "20250325000608-09": {
+      "valid": true,
+      "seconds": 38.56328030003351,
+      "recovered": true
+    },
+    "20250328002012-02": {
+      "valid": true,
+      "seconds": 19.400778500013985,
+      "recovered": false
+    },
+    "20250328002012-10": {
+      "valid": true,
+      "seconds": 36.96634890002315,
+      "recovered": true
+    },
+    "20261110000330-09": {
+      "valid": true,
+      "seconds": 25.343277500011027,
+      "recovered": false
+    },
+    "20261110000330-08": {
+      "valid": true,
+      "seconds": 22.918341600045096,
+      "recovered": false
+    },
+    "20261110000330-05": {
+      "valid": true,
+      "seconds": 18.66690219999873,
+      "recovered": false
+    },
+    "20261112000748-08": {
+      "valid": true,
+      "seconds": 23.773508200014476,
+      "recovered": false
+    },
+    "20261112000748-11": {
+      "valid": true,
+      "seconds": 21.85360830000718,
+      "recovered": false
+    },
+    "20261112000748-12": {
+      "valid": true,
+      "seconds": 25.036980500008212,
+      "recovered": false
+    },
+    "20261117000140-01": {
+      "valid": true,
+      "seconds": 20.222872899961658,
+      "recovered": false
+    },
+    "20261117000140-08": {
+      "valid": true,
+      "seconds": 22.58486449997872,
+      "recovered": false
+    },
+    "20261117000221-08": {
+      "valid": false,
+      "seconds": null,
+      "recovered": false
+    }
+  },
+  "valid": 17,
+  "distinct": 18,
+  "actual_human_time": null,
+  "model_notes": "Independent CLI reviewer per unique original item. Duplicate routing shares a review. Elapsed includes failed attempts and processing, not a comparably paced human. No overlap with ranking service cost.",
+  "all_reviews": {
+    "20261117000221-08": {
+      "completed": true,
+      "timed": false,
+      "supplemental_reviewer": true,
+      "membership": "primary"
+    },
+    "20261117000140-01": {
+      "completed": true,
+      "timed": true,
+      "supplemental_reviewer": false,
+      "membership": "primary"
+    },
+    "20261117000140-08": {
+      "completed": true,
+      "timed": true,
+      "supplemental_reviewer": false,
+      "membership": "primary"
+    },
+    "20261112000748-08": {
+      "completed": true,
+      "timed": true,
+      "supplemental_reviewer": false,
+      "membership": "primary"
+    },
+    "20261112000748-11": {
+      "completed": true,
+      "timed": true,
+      "supplemental_reviewer": false,
+      "membership": "primary"
+    },
+    "20261112000748-12": {
+      "completed": true,
+      "timed": true,
+      "supplemental_reviewer": false,
+      "membership": "primary"
+    },
+    "20261110000330-05": {
+      "completed": true,
+      "timed": true,
+      "supplemental_reviewer": false,
+      "membership": "primary"
+    },
+    "20261110000330-08": {
+      "completed": true,
+      "timed": true,
+      "supplemental_reviewer": false,
+      "membership": "primary"
+    },
+    "20261110000330-09": {
+      "completed": true,
+      "timed": true,
+      "supplemental_reviewer": false,
+      "membership": "primary"
+    },
+    "20261110000330-14": {
+      "completed": true,
+      "timed": true,
+      "supplemental_reviewer": false,
+      "membership": "sensitivity"
+    },
+    "20250328002012-02": {
+      "completed": true,
+      "timed": true,
+      "supplemental_reviewer": false,
+      "membership": "primary"
+    },
+    "20250328002012-10": {
+      "completed": true,
+      "timed": true,
+      "supplemental_reviewer": false,
+      "membership": "primary"
+    },
+    "20250325000608-08": {
+      "completed": true,
+      "timed": true,
+      "supplemental_reviewer": false,
+      "membership": "primary"
+    },
+    "20250325000608-09": {
+      "completed": true,
+      "timed": true,
+      "supplemental_reviewer": false,
+      "membership": "primary"
+    },
+    "20250320001180-01": {
+      "completed": true,
+      "timed": true,
+      "supplemental_reviewer": false,
+      "membership": "primary"
+    },
+    "20250320001180-07": {
+      "completed": true,
+      "timed": true,
+      "supplemental_reviewer": false,
+      "membership": "primary"
+    },
+    "20250320001180-08": {
+      "completed": true,
+      "timed": true,
+      "supplemental_reviewer": false,
+      "membership": "primary"
+    },
+    "20230912000404-02": {
+      "completed": true,
+      "timed": true,
+      "supplemental_reviewer": false,
+      "membership": "primary"
+    },
+    "20230912000404-11": {
+      "completed": true,
+      "timed": true,
+      "supplemental_reviewer": false,
+      "membership": "primary"
+    }
+  },
+  "all_reviews_completed": 19,
+  "all_reviews_timed": 18
+}

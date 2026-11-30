@@ -1,0 +1,71 @@
+{
+  "canonical_a0_sha256": "3d0ce44736b9dcc0d86e83cbe4cfcd6cf5b35d4507eb14571f4d27ac3c146723",
+  "canonical_a0_response_id": "resp_0abef921a2753f49016b0936b9362087d0a82fd87549967c59",
+  "canonical_registry_sha256": "fb64ed5ab362338852637ac835df1cc94fc9994033b5c879162b7f4d340bf7b2",
+  "canonical_grade_path": "blind/20260827001060/sealed.json",
+  "exploratory_c_sha256": "0055c70f66d9b9781fe558a212d559877feaf05da54229e0fe7299f2ff194d50",
+  "c_scope": null,
+  "canonical_c_gate": {
+    "receipt": "20260827001060",
+    "ready": false,
+    "original_j2": 6,
+    "original_with_business": 5,
+    "issuer_excerpts": 2,
+    "supplementary_ticker": "0015N0",
+    "excluded_j2": [
+      {
+        "name": "토니모리",
+        "name_masked": "비교후보-06",
+        "corp_code": "00816544",
+        "status": "최종(본문 최종선정 문장)",
+        "per_in_filing": 11.33,
+        "name_ambiguous": false,
+        "listed_now": true,
+        "item_id": "20260827001060-08",
+        "ticker": "214420",
+        "reason": "No business/product section identified in the latest report",
+        "report": {
+          "name": "토니모리",
+          "ticker": "214420",
+          "cutoff": "2026-08-27",
+          "cutoff_precision_used": "day",
+          "published_precision": "day",
+          "search_snapshots": [
+            {
+              "url": "https://dart.fss.or.kr/dsab001/search.ax?currentPage=1&maxResults=100&startDate=20250223&endDate=20260826&textCrpNm=214420&publicType=A001&sort=date&series=desc",
+              "snapshot": "c_source/reports/2026-08-27/214420/A001.html",
+              "sha256": "0b3739f5d8ef8c0db594e6ee262992d8bbe9f0d7848ca7d05bab5888cd79d834"
+            },
+            {
+              "url": "https://dart.fss.or.kr/dsab001/search.ax?currentPage=1&maxResults=100&startDate=20250223&endDate=20260826&textCrpNm=214420&publicType=A002&sort=date&series=desc",
+              "snapshot": "c_source/reports/2026-08-27/214420/A002.html",
+              "sha256": "6ca459c6ff4ed6b70298f357fed2deefbea8696ad6365e695fb9650acc3911fc"
+            },
+            {
+              "url": "https://dart.fss.or.kr/dsab001/search.ax?currentPage=1&maxResults=100&startDate=20250223&endDate=20260826&textCrpNm=214420&publicType=A003&sort=date&series=desc",
+              "snapshot": "c_source/reports/2026-08-27/214420/A003.html",
+              "sha256": "970e6c0d40a65b09015e1118ab3ebc085358cf97fd9425929c78523495e83ec8"
+            }
+          ],
+          "receipt": "20260814003383",
+          "period": "2026.06",
+          "title": "반기보고서 (2026.06)",
+          "corp_code": "00816544",
+          "published": "20260814",
+          "cover": {
+            "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003383",
+            "snapshot": "c_source/reports/2026-08-27/214420/20260814003383/cover.html",
+            "sha256": "fc7ff4b9b2f27c301300a63ff2743ecb21ab3dccd1d44c08ceb100bbed79dc2c"
+          },
+          "sections": [],
+          "issue": "No business/product section identified in the latest report"
+        }
+      }
+    ],
+    "reasons": [
+      "frozen original question list missing"
+    ],
+    "candidate_count": 6,
+    "sources": 24
+  }
+}

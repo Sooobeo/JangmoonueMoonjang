@@ -1,0 +1,31 @@
+{
+  "ready_for_main": true,
+  "baseline": "first",
+  "company_count": 3,
+  "first_attempts": {
+    "condition_count": 15,
+    "expected_rows": 240,
+    "format_errors": 0
+  },
+  "accepted_responses": {
+    "expected": 15,
+    "complete": 15
+  },
+  "c2_p_verdicts": {
+    "문제제기": 56,
+    "수용": 48,
+    "조건부": 28,
+    "미확인": 12
+  },
+  "repeat": {
+    "compared": 36,
+    "changed": 0
+  },
+  "reidentification": {
+    "companies_complete": 3,
+    "candidates_identified": 18,
+    "candidates_unidentified": 0,
+    "candidates_unresolved": 0
+  },
+  "issues": []
+}

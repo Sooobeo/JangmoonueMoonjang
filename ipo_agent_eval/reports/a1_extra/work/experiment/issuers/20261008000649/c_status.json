@@ -1,0 +1,21 @@
+{
+  "receipt": "20261008000649",
+  "ready": true,
+  "original_j2": 4,
+  "original_with_business": 3,
+  "issuer_excerpts": 5,
+  "supplementary_ticker": "0004V0",
+  "excluded_j2": [
+    {
+      "item_id": "20261008000649-12",
+      "name": "코미코",
+      "reason": "filing did not verify the original peer legal code"
+    }
+  ],
+  "reasons": [],
+  "candidate_count": 4,
+  "sources": 21,
+  "selection_rule": "canonical_historical_order",
+  "canonical_reasons": [],
+  "sha256": "378534d357405873031fca21d7a50a7af0fb1a0ff46b85ca64540233d6826d87"
+}

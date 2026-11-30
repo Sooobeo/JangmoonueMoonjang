@@ -1,0 +1,2238 @@
+{
+  "completed": true,
+  "stage": "main",
+  "result_set": "main_masked",
+  "reviewed_at_utc": "2026-11-27T15:40:48.451312+00:00",
+  "plan_sha256": "916babe58c1bdbe2500667d86afb9e2e16c28bf1412a0c29f8da1c0d0ad06939",
+  "strong_acceptance": 29,
+  "eligible": 29,
+  "ineligible": 0,
+  "short_baseline_reproduced": 29,
+  "assessed": 29,
+  "fully_assessed_passed": 29,
+  "partially_assessed": 0,
+  "items_with_variant_calls": 26,
+  "too_small_for_rate": true,
+  "rate": null,
+  "violations": [],
+  "inside_control": {
+    "assessed": 58,
+    "changed": 0
+  },
+  "variant_counts": [
+    {
+      "variant": "불변",
+      "items_checked": 26,
+      "items_violated": 0,
+      "valid_role_panels": {
+        "A0": 29,
+        "C2": 29
+      }
+    },
+    {
+      "variant": "문턱_안쪽",
+      "items_checked": 26,
+      "items_violated": 0,
+      "valid_role_panels": {
+        "A0": 29,
+        "C2": 29
+      }
+    },
+    {
+      "variant": "문턱_바깥쪽",
+      "items_checked": 26,
+      "items_violated": 0,
+      "valid_role_panels": {
+        "A0": 29,
+        "C2": 29
+      }
+    },
+    {
+      "variant": "방향",
+      "items_checked": 0,
+      "items_violated": 0,
+      "valid_role_panels": {
+        "A0": 0,
+        "C2": 0
+      }
+    }
+  ],
+  "invalid_or_missing_conditions": [],
+  "outcomes": [
+    {
+      "폴더": "20230823_레뷰코퍼레이션",
+      "item_id": "20230823000258-A-REQ",
+      "full_design": true,
+      "panel": "T1",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "C2",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20230823_레뷰코퍼레이션",
+      "item_id": "20230823000258-C-REQ",
+      "full_design": true,
+      "panel": "T1",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "A0",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20230823_레뷰코퍼레이션",
+      "item_id": "20230823000258-D-REQ",
+      "full_design": true,
+      "panel": "T1",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "C2",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20230823_레뷰코퍼레이션",
+      "item_id": "20230823000258-F-REQ",
+      "full_design": true,
+      "panel": "T1",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "C2",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20230918_스톰테크",
+      "item_id": "20230918000204-B-REQ",
+      "full_design": true,
+      "panel": "T1",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "C2",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20240710_전진건설로봇",
+      "item_id": "20240710000686-B-REQ",
+      "full_design": true,
+      "panel": "T1",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "A0",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20241205_LG씨엔에스",
+      "item_id": "20241205000577-A-REQ",
+      "full_design": true,
+      "panel": "T1",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "A0",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20241205_LG씨엔에스",
+      "item_id": "20241205000577-A-REQ",
+      "full_design": true,
+      "panel": "T3",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T3__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T3__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "A0",
+          "variant": "T3__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T3__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T3__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T3__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T3__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T3__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20241205_LG씨엔에스",
+      "item_id": "20241205000577-E-REQ",
+      "full_design": true,
+      "panel": "T1",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "C2",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20241205_LG씨엔에스",
+      "item_id": "20241205000577-E-REQ",
+      "full_design": true,
+      "panel": "T3",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T3__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T3__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "C2",
+          "variant": "T3__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T3__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T3__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T3__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T3__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T3__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20250120_더즌",
+      "item_id": "20250120000464-E-REQ",
+      "full_design": true,
+      "panel": "T2",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T2__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T2__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "A0",
+          "variant": "T2__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T2__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T2__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T2__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T2__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T2__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20250325_달바글로벌",
+      "item_id": "20250325000608-B-REQ",
+      "full_design": true,
+      "panel": "T4",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T4__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T4__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "C2",
+          "variant": "T4__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T4__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T4__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T4__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T4__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T4__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20250325_달바글로벌",
+      "item_id": "20250325000608-C-REQ",
+      "full_design": true,
+      "panel": "T4",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T4__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T4__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "A0",
+          "variant": "T4__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T4__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T4__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T4__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T4__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T4__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20250616_삼양컴텍",
+      "item_id": "20250616000353-C-REQ",
+      "full_design": true,
+      "panel": "T1",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "C2",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20250625_에스엔시스",
+      "item_id": "20250625000450-A-REQ",
+      "full_design": true,
+      "panel": "T3",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T3__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T3__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "A0",
+          "variant": "T3__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T3__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T3__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T3__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T3__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T3__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20250625_에스엔시스",
+      "item_id": "20250625000450-B-REQ",
+      "full_design": true,
+      "panel": "T3",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T3__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T3__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "C2",
+          "variant": "T3__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T3__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T3__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T3__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T3__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T3__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20250625_에스엔시스",
+      "item_id": "20250625000450-C-REQ",
+      "full_design": true,
+      "panel": "T3",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T3__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T3__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "C2",
+          "variant": "T3__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T3__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T3__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T3__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T3__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T3__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20250625_에스엔시스",
+      "item_id": "20250625000450-F-REQ",
+      "full_design": true,
+      "panel": "T3",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T3__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T3__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "A0",
+          "variant": "T3__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T3__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T3__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T3__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T3__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T3__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20250627_제이피아이헬스케어",
+      "item_id": "20250627000439-A-REQ",
+      "full_design": true,
+      "panel": "T1",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "A0",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20250627_제이피아이헬스케어",
+      "item_id": "20250627000439-B-REQ",
+      "full_design": true,
+      "panel": "T1",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "A0",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20250627_제이피아이헬스케어",
+      "item_id": "20250627000439-C-REQ",
+      "full_design": true,
+      "panel": "T1",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "A0",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20250627_제이피아이헬스케어",
+      "item_id": "20250627000439-D-REQ",
+      "full_design": true,
+      "panel": "T1",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "C2",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20250908_이노테크",
+      "item_id": "20250908000140-E-REQ",
+      "full_design": true,
+      "panel": "T2",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T2__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T2__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "A0",
+          "variant": "T2__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T2__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T2__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T2__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T2__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T2__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20251001_씨엠티엑스",
+      "item_id": "20251001000684-C-REQ",
+      "full_design": true,
+      "panel": "T1",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "A0",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20251223_액스비스",
+      "item_id": "20251223000517-E-REQ",
+      "full_design": true,
+      "panel": "T2",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T2__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T2__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "C2",
+          "variant": "T2__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T2__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T2__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T2__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T2__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T2__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20260827_진코스텍",
+      "item_id": "20260827001060-B-REQ",
+      "full_design": true,
+      "panel": "T4",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T4__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T4__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "C2",
+          "variant": "T4__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T4__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T4__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T4__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T4__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T4__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20261008_영광와이케이엠씨",
+      "item_id": "20261008000649-F-REQ",
+      "full_design": true,
+      "panel": "T4",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T4__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T4__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "A0",
+          "variant": "T4__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T4__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T4__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T4__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T4__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T4__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20261016_씨앤엠",
+      "item_id": "20261016000412-F-REQ",
+      "full_design": true,
+      "panel": "T2",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T2__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T2__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "A0",
+          "variant": "T2__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T2__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T2__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T2__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T2__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T2__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20261016_씨앤엠",
+      "item_id": "20261016000412-F-REQ",
+      "full_design": true,
+      "panel": "T4",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T4__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T4__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "A0",
+          "variant": "T4__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T4__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T4__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T4__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T4__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T4__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    }
+  ]
+}

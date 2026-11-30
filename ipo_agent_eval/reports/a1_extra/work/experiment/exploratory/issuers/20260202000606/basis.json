@@ -1,0 +1,297 @@
+{
+  "receipt": "20260202000606",
+  "issuer": "한패스",
+  "source_pdf": "reports/a1_extra/work/enrollment/originals/20260202000606.pdf",
+  "sha256": "60314bc315dea8b9754dabd1636be21c31a221fa48e8a627fb2d82671146ea7f",
+  "items": [
+    {
+      "id": "20260202000606-01",
+      "family": "J1",
+      "target": "한패스",
+      "question": "발행사 적용 이익의 기간",
+      "choice": "2025년 3분기 누적 조정 순이익을 4/3로 연환산",
+      "category": "ANNUALIZED_INTERIM",
+      "quote": "(주3) 2025년 3분기 조정 순이익을 연환산(/3*4)한 값을 적용 당기순이익으로 사용하였습니다.",
+      "pages": [
+        225,
+        224
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260202000606-02",
+      "family": "J1",
+      "target": "한패스",
+      "question": "이익의 회계상 귀속 범위",
+      "choice": "연결재무제표 기준 지배주주귀속 당기순이익",
+      "category": "CONSOLIDATED_PARENT",
+      "quote": "(주1) 연결재무제표 기준 지배주주귀속 당기순이익입니다.",
+      "pages": [
+        224
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260202000606-03",
+      "family": "J3",
+      "target": "한패스",
+      "question": "비교기업 기준주가의 관측기간·선택",
+      "choice": "2026년 1월 26일 기준 20거래일 평균종가, 5거래일 평균종가, 기준일 종가 중 최저",
+      "category": null,
+      "quote": "기준주가의 경우 평가기준일(2026년 01월 26일)의 Min[20거래일 평균종가, 5거래일 평균종가, 기준",
+      "pages": [
+        224,
+        221
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260202000606-04",
+      "family": "J3",
+      "target": "한패스",
+      "question": "비교기업 PER의 집계 방식",
+      "choice": "최종 유사기업 PER의 산술평균",
+      "category": null,
+      "quote": "들의 산술평균 PER 배수를 동사의 2025년 3분기 연환산 조정 주당 당기순이익에 적용하여 산출하",
+      "pages": [
+        223,
+        224
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260202000606-05",
+      "family": "J3",
+      "target": "한패스",
+      "question": "발행사 적용 주식 수",
+      "choice": "기발행주식, 공모 신주 및 주관사 의무인수를 포함한 10,572,000주",
+      "category": null,
+      "quote": "합계 10,572,000 -",
+      "pages": [
+        225,
+        224
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260202000606-06",
+      "family": "J3",
+      "target": "한패스",
+      "question": "주당 평가가액 계산",
+      "choice": "할인 전 주당 평가가액 27,244원",
+      "category": null,
+      "quote": "주당 평가가액 27,244 원 H=FxG",
+      "pages": [
+        224,
+        227
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260202000606-07",
+      "family": "J3",
+      "target": "한패스",
+      "question": "공모가 할인율과 밴드",
+      "choice": "할인율 37.60%~30.26%, 희망공모가 밴드 17,000원~19,000원",
+      "category": null,
+      "quote": "평가액 대비 할인율 37.60% ~ 30.26% 주1)",
+      "pages": [
+        227,
+        230
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260202000606-08",
+      "family": "J1",
+      "target": "상환전환우선주 관련 손실 조정",
+      "question": "상환전환우선주 관련 손실 조정의 적용 이익 조정 근거",
+      "choice": "3분기 순이익에 조정 항목 합계 3,435백만원 가산",
+      "category": null,
+      "quote": "분기순이익 조정 항목 3,435 백만원 B 주2",
+      "pages": [
+        224,
+        225,
+        277
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260202000606-09",
+      "family": "J2",
+      "target": "갤럭시아머니트리",
+      "question": "갤럭시아머니트리의 사업 비교 적합성",
+      "choice": "최종 적용 PER 산정에 포함, PER 34.14배",
+      "category": null,
+      "quote": "구분 산식 비고 갤럭시아머니트리 더즌 핑거",
+      "pages": [
+        224
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260202000606-10",
+      "family": "J2",
+      "target": "더즌",
+      "question": "더즌의 사업 비교 적합성",
+      "choice": "최종 적용 PER 산정에 포함, PER 23.81배",
+      "category": null,
+      "quote": "구분 산식 비고 갤럭시아머니트리 더즌 핑거",
+      "pages": [
+        224
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260202000606-11",
+      "family": "J2",
+      "target": "핑거",
+      "question": "핑거의 사업 비교 적합성",
+      "choice": "최종 적용 PER 산정에 포함, PER 29.33배",
+      "category": null,
+      "quote": "구분 산식 비고 갤럭시아머니트리 더즌 핑거",
+      "pages": [
+        224
+      ],
+      "impact": null,
+      "mandatory": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "주당 평가가액",
+      "calculated": "27246.42262580401059402194476",
+      "published": "27244",
+      "delta": "2.42262580401059402194476",
+      "status": "표시값 차이·반올림 및 원문 검토",
+      "source": {
+        "income": {
+          "value": "9,902",
+          "unit": "백만원",
+          "ref": "224.31"
+        },
+        "multiple": {
+          "value": "29.09",
+          "unit": "배",
+          "ref": "224.34"
+        },
+        "shares": {
+          "value": "10,572,000",
+          "unit": "주",
+          "ref": "224.32"
+        },
+        "price": {
+          "value": "27,244",
+          "unit": "원",
+          "ref": "224.35"
+        }
+      }
+    },
+    {
+      "name": "할인율 역산 low",
+      "calculated": "37.60093965643811481427103215",
+      "published": "37.60",
+      "delta": "0.00093965643811481427103215",
+      "status": "통과",
+      "source": {
+        "band_low": {
+          "value": "17,000",
+          "unit": "원",
+          "ref": "227.6"
+        },
+        "price": {
+          "value": "27,244",
+          "unit": "원",
+          "ref": "224.35"
+        },
+        "discount_low_band": {
+          "value": "37.60",
+          "unit": "%",
+          "ref": "227.5"
+        }
+      }
+    },
+    {
+      "name": "할인율 역산 high",
+      "calculated": "30.25987373366612832183233005",
+      "published": "30.26",
+      "delta": "-0.00012626633387167816766995",
+      "status": "통과",
+      "source": {
+        "band_high": {
+          "value": "19,000",
+          "unit": "원",
+          "ref": "227.6"
+        },
+        "price": {
+          "value": "27,244",
+          "unit": "원",
+          "ref": "224.35"
+        },
+        "discount_high_band": {
+          "value": "30.26",
+          "unit": "%",
+          "ref": "227.5"
+        }
+      }
+    }
+  ],
+  "source_numbers": {
+    "income": {
+      "value": "9,902",
+      "unit": "백만원",
+      "ref": "224.31"
+    },
+    "multiple": {
+      "value": "29.09",
+      "unit": "배",
+      "ref": "224.34"
+    },
+    "shares": {
+      "value": "10,572,000",
+      "unit": "주",
+      "ref": "224.32"
+    },
+    "price": {
+      "value": "27,244",
+      "unit": "원",
+      "ref": "224.35"
+    },
+    "band_low": {
+      "value": "17,000",
+      "unit": "원",
+      "ref": "227.6"
+    },
+    "band_high": {
+      "value": "19,000",
+      "unit": "원",
+      "ref": "227.6"
+    },
+    "discount_low_band": {
+      "value": "37.60",
+      "unit": "%",
+      "ref": "227.5"
+    },
+    "discount_high_band": {
+      "value": "30.26",
+      "unit": "%",
+      "ref": "227.5"
+    }
+  },
+  "editor_notes": [
+    "실제 평가표는 3분기 조정 항목을 3,435백만원으로 합산 표시하고 개별 항목별 금액은 제시하지 않습니다. 2025년 가결산 온기 및 참고용 LTM에 기재된 개별 조정액을 실제 평가의 개별 금액으로 대체하지 않았습니다.",
+    "3분기 순이익 3,993백만원과 조정 항목 3,435백만원의 합은 표의 조정 순이익 7,427백만원과 표시상 1백만원 차이가 있습니다."
+  ],
+  "editor_attempt": 1,
+  "B_scope": "적용 이익·주식수·배수의 원문 행과 주당가·밴드 표시값 검산. 미확인 또는 반올림 차이는 공통필수 선정 전 별도 원문 검토."
+}

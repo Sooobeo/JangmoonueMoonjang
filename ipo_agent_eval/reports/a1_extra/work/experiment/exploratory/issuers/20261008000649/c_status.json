@@ -1,0 +1,25 @@
+{
+  "receipt": "20261008000649",
+  "ready": true,
+  "original_j2": 4,
+  "original_with_business": 3,
+  "issuer_excerpts": 5,
+  "supplementary_ticker": "095190",
+  "excluded_j2": [
+    {
+      "item_id": "20261008000649-11",
+      "name": "원익QnC",
+      "reason": "verified company/business evidence unavailable"
+    }
+  ],
+  "reasons": [],
+  "candidate_count": 4,
+  "sources": 17,
+  "selection_rule": "exploratory_current_members_with_predated_own_filing",
+  "canonical_reasons": [
+    "no same-market candidate with verifiable earlier business material",
+    "could not determine industry of lower ticker-code companies at filing date",
+    "no verified original peer business excerpt"
+  ],
+  "sha256": "c7b3370fb18c399bd352fbcf8b4fbc7cad38afd23b6e4fcd5694befe1ec15dfd"
+}

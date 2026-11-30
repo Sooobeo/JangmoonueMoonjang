@@ -1,0 +1,614 @@
+{
+  "method": "초회 재식별의 실명 일치 후보 및 발행사 단서만 검토한다. 상표, 제품 고유명 및 소속사 명칭만 기능 또는 관계 유형으로 치환하고 수치·회계·제품 용도 및 의도한 이름 자리는 유지한다.",
+  "cases": {
+    "20230823_레뷰코퍼레이션": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20230823_레뷰코퍼레이션/재식별.json",
+      "substitutions": {
+        "레뷰글로벌": "해외 인플루언서 마케팅 플랫폼",
+        "레이블코퍼레이션": "인플루언서 마케팅 관계사",
+        "버블": "팬·아티스트 소통 서비스",
+        "리슨": "팬 커뮤니케이션 서비스",
+        "바이슈코": "해외직구 뷰티 플랫폼",
+        "바이오비쥬": "미용 제품 관계사",
+        "징동닷컴": "중국 전자상거래 플랫폼",
+        "톡비즈": "메신저 연계 사업",
+        "멜론": "음악 스트리밍 서비스",
+        "픽코마": "디지털 만화 플랫폼",
+        "스타일코리안닷컴": "해외 고객 대상 뷰티 쇼핑 플랫폼",
+        "스타일코리안": "해외 고객 대상 뷰티 쇼핑 플랫폼",
+        "에누리": "가격비교 플랫폼",
+        "써머스플랫폼": "전자상거래 관계사",
+        "팟빵": "팟캐스트 플랫폼",
+        "DearU bubble": "팬·아티스트 소통 서비스",
+        "Lysn": "팬 커뮤니케이션 서비스",
+        "REVU Global": "해외 인플루언서 마케팅 플랫폼",
+        "REVU": "인플루언서 마케팅 플랫폼"
+      },
+      "candidate_strings_already_absent": [
+        "디어유 버블",
+        "카카오톡",
+        "계열 톡",
+        "Daum",
+        "다음 포털",
+        "DearU Bubble",
+        "StyleKorean",
+        "STYLEKOREAN"
+      ]
+    },
+    "20230911_비아이매트릭스": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20230911_비아이매트릭스/재식별.json",
+      "substitutions": {
+        "AUD플랫폼": "데이터 분석·로우코드 플랫폼",
+        "G-MATRIX": "데이터 분석 제품",
+        "i-STREAM": "데이터 연계 제품",
+        "emroCloud": "클라우드 구매관리 서비스",
+        "삼성SDS": "대형 IT서비스 기업",
+        "엑스빌더": "화면 개발 도구",
+        "eXERD": "데이터베이스 모델링 도구",
+        "KSignSecureDB": "DB 암호화 솔루션",
+        "KSignPKI": "인증 솔루션",
+        "세인트시큐리티": "악성코드 보안 관계사",
+        "얼마에요": "중소기업용 ERP",
+        "디포커스": "IT 컨설팅 관계사"
+      },
+      "candidate_strings_already_absent": [
+        "AUD 플랫폼"
+      ]
+    },
+    "20230912_워트": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20230912_워트/재식별.json",
+      "substitutions": {
+        "FST": "반도체 부품 상표",
+        "에스피텍": "부품 제조 종속회사",
+        "에프엑스티": "반도체 부품 종속회사",
+        "이엔씨테크놀로지": "반도체 장비 계열사",
+        "트루텍": "반도체 설비 관계사"
+      }
+    },
+    "20230915_에이직랜드": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20230915_에이직랜드/재식별.json",
+      "substitutions": {
+        "TSMC": "대만 파운드리 기업",
+        "SAFE-DSP": "파운드리 설계 서비스 파트너",
+        "리인베스트먼트": "투자 관계사",
+        "VCA": "파운드리 설계 파트너 인증"
+      },
+      "candidate_strings_already_absent": [
+        "SAFE DSP"
+      ]
+    },
+    "20230925_에코아이": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20230925_에코아이/재식별.json",
+      "substitutions": {
+        "Carbon-i": "탄소배출권 데이터 플랫폼",
+        "지앤비에스엔지니어링": "해당 장비업체의 이전 사명",
+        "지앤비에스 에코": "해당 스크러버 장비업체",
+        "삼현비앤이": "교량 전문 종속회사",
+        "에코프로HN": "해당 환경 솔루션 회사"
+      }
+    },
+    "20231222_에이피알": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20231222_에이피알/재식별.json",
+      "substitutions": {
+        "APR": "브랜드 보유사 약칭",
+        "메디큐브": "더마 스킨케어 브랜드",
+        "에이지알": "뷰티 디바이스 브랜드",
+        "AGE-R": "뷰티 디바이스 브랜드",
+        "널디": "스트리트 패션 브랜드",
+        "페리페라": "색조 화장품 브랜드",
+        "구달": "스킨케어 브랜드",
+        "클럽클리오": "화장품 자사 온라인몰",
+        "아띠베뷰티": "뷰티기기 제조 관계사",
+        "홈쎄라": "가정용 초음파 미용기기",
+        "롬앤": "색조 화장품 브랜드",
+        "큐브엔터": "엔터테인먼트 관계사",
+        "슈링크": "집속초음파 미용기기",
+        "볼뉴머": "고주파 미용기기",
+        "스케덤": "스킨케어 브랜드",
+        "설화수": "프리미엄 스킨케어 브랜드",
+        "헤라": "프리미엄 화장품 브랜드",
+        "라네즈": "스킨케어 브랜드",
+        "미쟝센": "헤어케어 브랜드",
+        "MLE": "다층 피부장벽 제형",
+        "미샤": "화장품 브랜드 A",
+        "어퓨": "화장품 브랜드 B",
+        "초공진": "화장품 브랜드 C",
+        "숨37˚": "발효 스킨케어 브랜드",
+        "코카콜라음료": "탄산음료 계열사",
+        "아워비건": "비건 화장품 브랜드"
+      },
+      "candidate_strings_already_absent": [
+        "더블로",
+        "아이웨딩",
+        "VT 화장품"
+      ]
+    },
+    "20240305_노브랜드": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20240305_노브랜드/재식별.json",
+      "substitutions": {
+        "NTIS": "자체 의류 ODM ERP",
+        "Gap": "미국 의류 유통 고객사",
+        "Target": "미국 대형 유통 고객사",
+        "SJSJ": "여성복 브랜드 C",
+        "MINE": "여성복 브랜드 B",
+        "TIME": "여성복 브랜드 A",
+        "Handsome Paris": "유럽 패션 종속회사",
+        "KEPZ": "현지 수출가공구역 생산기지",
+        "한세예스24홀딩스": "지주회사",
+        "칼라앤터치": "섬유·원부자재 관계사",
+        "LG상사": "기존 종합상사",
+        "닥스": "패션 브랜드 A",
+        "헤지스": "패션 브랜드 B",
+        "코람코자산신탁": "부동산 자산신탁 관계사",
+        "씨씨콜렉트": "여성복 브랜드 A",
+        "주크": "여성복 브랜드 B",
+        "모조에스핀": "여성복 브랜드 C",
+        "듀엘": "여성복 브랜드 D",
+        "베스띠벨리": "여성복 브랜드 A",
+        "SIEG": "남성복 브랜드"
+      },
+      "candidate_strings_already_absent": [
+        "PT DAEHWA"
+      ]
+    },
+    "20240621_산일전기": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20240621_산일전기/재식별.json",
+      "substitutions": {
+        "HD현대플라스포": "전력변환장치 업체",
+        "이지전선": "전선 계열사",
+        "모보": "전선 계열사"
+      }
+    },
+    "20240710_전진건설로봇": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20240710_전진건설로봇/재식별.json",
+      "substitutions": {
+        "EVERDIGM": "건설장비 브랜드"
+      }
+    },
+    "20241010_사이냅소프트": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20241010_사이냅소프트/재식별.json",
+      "substitutions": {
+        "사이냅 오피스": "웹 오피스 제품",
+        "사이냅 문서뷰어": "문서뷰어 제품",
+        "사이냅 OCR": "OCR 제품",
+        "한컴오피스": "오피스 소프트웨어 제품",
+        "HWP": "문서 편집 파일 규격",
+        "한컴라이프케어": "안전장비 사업 관계사",
+        "폴라리스 오피스": "오피스 소프트웨어 제품",
+        "얼마에요": "중소기업용 ERP",
+        "디포커스": "IT 컨설팅 관계사"
+      },
+      "candidate_strings_already_absent": [
+        "폴라리스오피스",
+        "루닛 인사이트",
+        "루닛 스코프"
+      ]
+    },
+    "20230915_유진테크놀로지": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20230915_유진테크놀로지/재식별.json",
+      "substitutions": {
+        "한영정공": "초정밀 부품 제조업체의 이전 사명",
+        "PX-SHAFT": "이차전지 제조용 샤프트",
+        "People & Technology": "배터리 장비 회사의 영문 상호",
+        "탈로스": "배터리 제조 종속회사",
+        "삼성SDI": "대형 이차전지 고객사"
+      }
+    },
+    "20230918_스톰테크": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20230918_스톰테크/재식별.json",
+      "substitutions": {
+        "데코진": "건축·가구용 데코시트 브랜드",
+        "세프라텍": "분리막 제조 종속회사",
+        "비렉스테크": "렌탈 제품 제조 종속회사",
+        "LG이노텍": "전자부품 종속회사"
+      }
+    },
+    "20230927_에스와이스틸텍": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20230927_에스와이스틸텍/재식별.json",
+      "substitutions": {
+        "TG DECK": "데크플레이트 제품 A",
+        "HEAT DECK": "데크플레이트 제품 B",
+        "S-FORM": "알루미늄 거푸집 계열사명",
+        "NT DECK": "데크플레이트 제품 A",
+        "CAP DECK": "데크플레이트 제품 B",
+        "NRC 공법": "비철거형 합성거푸집 공법",
+        "JEIL VINA": "베트남 현지 제조법인"
+      }
+    },
+    "20241118_모티브링크": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20241118_모티브링크/재식별.json",
+      "substitutions": {
+        "동일비전": "관계기업"
+      }
+    },
+    "20241129_피아이이": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20241129_피아이이/재식별.json",
+      "substitutions": {
+        "에프원테크": "제조장비 관계사",
+        "시스콘로보틱스": "산업용 로봇 관계사",
+        "MOAI": "딥러닝 검사 소프트웨어",
+        "T-MEGA": "산업용 검사기",
+        "X-ray Automatic Vision System": "엑스선 자동검사 시스템",
+        "iPIS": "반도체 패키지 검사 제품",
+        "iMAS": "외관검사 제품",
+        "iSSD": "외관검사 제품"
+      }
+    },
+    "20241205_LG씨엔에스": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20241205_LG씨엔에스/재식별.json",
+      "substitutions": {
+        "계열 이노베이션": "계열 에너지·소재 회사",
+        "계열 텔레콤": "계열 통신 회사",
+        "이브이시스": "전기차 충전 관계사",
+        "mobilgene": "차량용 소프트웨어 플랫폼"
+      },
+      "candidate_strings_already_absent": [
+        "SK이노베이션",
+        "SK텔레콤",
+        "한화에어로스페이스",
+        "Mobilgene"
+      ]
+    },
+    "20241213_위너스일렉": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20241213_위너스일렉/재식별.json",
+      "substitutions": {
+        "제일전기공업": "전기기기 제조사의 이전 사명",
+        "HDC현대산업개발": "대형 건설 계열 고객사",
+        "이튼": "전력관리기기 고객사"
+      }
+    },
+    "20250107_엘케이켐": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20250107_엘케이켐/재식별.json",
+      "substitutions": {
+        "테이팩스": "산업용 테이프 제조 종속회사",
+        "스마트리핏": "자산관리 서비스 브랜드"
+      },
+      "candidate_strings_already_absent": [
+        "솔브레인라사",
+        "계열 라사"
+      ]
+    },
+    "20250120_더즌": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20250120_더즌/재식별.json",
+      "substitutions": {
+        "더아파트ERP": "아파트 관리용 ERP",
+        "DearU bubble": "팬·아티스트 소통 서비스",
+        "Lysn": "팬 커뮤니케이션 서비스",
+        "더존 강촌캠퍼스": "기업 업무시설",
+        "스마트A": "기업용 회계 소프트웨어",
+        "iCUBE": "기업용 ERP",
+        "아마란스10": "기업용 업무 플랫폼",
+        "경리나라": "중소기업용 경리 솔루션",
+        "위멤버스": "기업용 업무 서비스"
+      },
+      "candidate_strings_already_absent": [
+        "DearU Bubble",
+        "계열 강촌캠퍼스"
+      ]
+    },
+    "20250207_에이유브랜즈": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20250207_에이유브랜즈/재식별.json",
+      "substitutions": {
+        "에이유커머스": "분할 전 기업",
+        "블루페페": "여성복 브랜드 A",
+        "씨씨콜렉트": "여성복 브랜드 B",
+        "주크": "여성복 브랜드 C",
+        "모조에스핀": "여성복 브랜드 D",
+        "SJSJ": "여성복 브랜드 C",
+        "MINE": "여성복 브랜드 B",
+        "TIME": "여성복 브랜드 A",
+        "Handsome Paris": "유럽 패션 종속회사",
+        "파리게이츠": "골프웨어 브랜드",
+        "마스터바니에디션": "골프웨어 브랜드",
+        "핑 골프웨어": "골프웨어 브랜드"
+      },
+      "candidate_strings_already_absent": [
+        "락피쉬웨더웨어",
+        "자키 언더웨어",
+        "팬텀 골프웨어"
+      ]
+    },
+    "20250314_디엔솔루션즈": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20250314_디엔솔루션즈/재식별.json",
+      "substitutions": {
+        "Samsung Securities": "증권사 영문 상호",
+        "Asset Securities": "증권사 영문 상호",
+        "비전기업인수목적": "특수목적 인수 회사"
+      },
+      "candidate_strings_already_absent": [
+        "삼성중공업"
+      ]
+    },
+    "20250320_원일티엔아이": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20250320_원일티엔아이/재식별.json",
+      "substitutions": {
+        "장보고-Ⅲ": "잠수함 사업명",
+        "진천그린에너지": "발전 사업 관계사",
+        "일진에너지": "분할 전 발전·정비 회사",
+        "KTX-이음": "고속철도 차량 모델"
+      },
+      "candidate_strings_already_absent": [
+        "제이엔케이히터"
+      ]
+    },
+    "20250324_바이오비쥬": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20250324_바이오비쥬/재식별.json",
+      "substitutions": {
+        "칸도럽": "미용시술 제품 브랜드 A",
+        "코레나": "미용시술 제품 브랜드 B",
+        "아세나르트": "미용시술 제품 브랜드 C",
+        "큐브엔터": "엔터테인먼트 관계사",
+        "큐젤": "필러 제품",
+        "비에녹스": "보툴리눔 톡신 제품",
+        "하이배리": "유착방지재",
+        "메디톡신": "보툴리눔 톡신 제품 A",
+        "뉴로녹스": "보툴리눔 톡신 제품 B",
+        "이노톡스": "보툴리눔 톡신 제품 C",
+        "뉴라미스": "필러 제품",
+        "보툴렉스": "보툴리눔 톡신 제품",
+        "더채움": "필러 제품",
+        "아크로스": "필러 제조 자회사",
+        "아워비건": "비건 화장품 브랜드",
+        "SMART-RC²": "식물세포 배양 기술",
+        "바이슈코": "해외직구 뷰티 플랫폼",
+        "리쥬란": "피부 재생 의료기기",
+        "리쥬비넥스": "조직 수복 의약품",
+        "콘쥬란": "관절 치료 의료기기"
+      },
+      "candidate_strings_already_absent": [
+        "청담글로벌",
+        "VT 화장품",
+        "바이오플러스듀",
+        "하이알듀"
+      ]
+    },
+    "20250325_달바글로벌": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20250325_달바글로벌/재식별.json",
+      "substitutions": {
+        "큐브엔터": "엔터테인먼트 관계사",
+        "더후": "프리미엄 화장품 브랜드",
+        "오휘": "프리미엄 스킨케어 브랜드",
+        "더페이스샵": "화장품 유통 브랜드",
+        "코카콜라음료": "음료 계열사",
+        "메디큐브": "더마 스킨케어 브랜드",
+        "에이프릴스킨": "저자극 스킨케어 브랜드",
+        "에이지알": "뷰티 디바이스 브랜드",
+        "부스터프로": "뷰티기기 제품",
+        "더샘": "화장품 브랜드",
+        "산심": "화장품 브랜드"
+      },
+      "candidate_strings_already_absent": [
+        "비거너리",
+        "VT 화장품",
+        "한국화장품제조"
+      ]
+    },
+    "20250616_삼양컴텍": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20250616_삼양컴텍/재식별.json",
+      "substitutions": {
+        "한화오션": "조선 관계사",
+        "제일정밀공업": "정밀기계 업체 이전 사명"
+      }
+    },
+    "20250625_에스엔시스": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20250625_에스엔시스/재식별.json",
+      "substitutions": {
+        "HD현대크랭크샤프트": "선박 엔진 부품 종속회사",
+        "오리엔탈마린텍": "선박 기자재 종속회사",
+        "HD현대플라스포": "전력변환장치 관계사"
+      }
+    },
+    "20250627_제이피아이헬스케어": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20250627_제이피아이헬스케어/재식별.json",
+      "substitutions": {
+        "ADAM-rWBC": "세포계수기",
+        "emField Pro": "자기자극 치료기 제품",
+        "아큐닉": "체성분분석기 브랜드",
+        "한소네": "점자정보단말기 브랜드",
+        "Green X": "치과용 CT 제품",
+        "PaX-i": "치과 영상장비 제품",
+        "레이언스": "영상 디텍터 관계사",
+        "VIVIX": "엑스선 디텍터 브랜드"
+      },
+      "candidate_strings_already_absent": [
+        "Strixion",
+        "FREND",
+        "셀바스헬스케어",
+        "BrainStim",
+        "ALTMS",
+        "바텍엠시스"
+      ]
+    },
+    "20250908_세나테크놀로지": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20250908_세나테크놀로지/재식별.json",
+      "substitutions": {
+        "SENA": "통신기기 브랜드",
+        "백금티앤에이": "차량용 기기 지배기업",
+        "현대제이콤": "통신장비 자회사",
+        "모피언스": "통신장비 자회사"
+      }
+    },
+    "20250630_한라캐스트": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20250630_한라캐스트/재식별.json",
+      "substitutions": {
+        "현대알루미늄": "알루미늄 가공 종속회사",
+        "알루머티리얼즈": "알루미늄 소재 종속회사"
+      }
+    },
+    "20250908_이노테크": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20250908_이노테크/재식별.json",
+      "substitutions": {
+        "선익시스템": "디스플레이 장비 종속회사",
+        "임이빈": "해당 기업 대표자",
+        "예스히팅테크닉스": "열처리 설비 종속회사",
+        "와이디아이": "설비 관련 종속회사",
+        "삼성디스플레이": "대형 디스플레이 제조 고객사"
+      }
+    },
+    "20251001_씨엠티엑스": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20251001_씨엠티엑스/재식별.json",
+      "substitutions": {
+        "에스앤비인베스트먼트": "투자 종속회사",
+        "ALT 사업": "해당 반도체 검사 사업",
+        "에이지피": "반도체 패키징 회사",
+        "KNJ": "반도체 소재 제품 브랜드",
+        "WCQ": "반도체 부품 브랜드"
+      }
+    },
+    "20251223_액스비스": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20251223_액스비스/재식별.json",
+      "substitutions": {
+        "마점래": "해당 기업 대표자",
+        "엠.오.티": "전신 개인사업자 상호"
+      },
+      "candidate_strings_already_absent": [
+        "엠.오.티 개인사업자"
+      ]
+    },
+    "20260202_한패스": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20260202_한패스/재식별.json",
+      "substitutions": {
+        "빌게이트": "전자결제 솔루션",
+        "갤럭시아콘": "모바일 상품권 서비스",
+        "갤럭시아메타버스": "디지털 콘텐츠 종속회사",
+        "오케스트라": "금융 솔루션 제품 A",
+        "F-Chain": "금융 솔루션 제품 B",
+        "파로스": "금융 솔루션 제품 C",
+        "프라임케어": "보안·관리 서비스",
+        "프놈펜상업은행": "캄보디아 상업은행 자회사"
+      },
+      "candidate_strings_already_absent": [
+        "JB금융지주"
+      ]
+    },
+    "20260626_기도산업": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20260626_기도산업/재식별.json",
+      "substitutions": {
+        "KIDO": "해외법인 공통 상호",
+        "한세예스24홀딩스": "지주회사",
+        "칼라앤터치": "섬유·원부자재 관계사",
+        "Outdoor Research": "아웃도어 의류 브랜드",
+        "유니코글로벌": "의류 제조 관계사"
+      }
+    },
+    "20260827_진코스텍": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20260827_진코스텍/재식별.json",
+      "substitutions": {
+        "메가코스": "화장품 제조 관계사",
+        "토니인베스트먼트": "투자 관계사",
+        "셀더마": "마스크팩 브랜드",
+        "잉글우드랩": "해외 화장품 제조 관계사",
+        "OGM": "화장품 맞춤 제조 방식",
+        "청담글로벌": "뷰티 유통 관계사",
+        "칸도럽": "미용시술 제품 브랜드 A",
+        "코레나": "미용시술 제품 브랜드 B",
+        "아세나르트": "미용시술 제품 브랜드 C",
+        "메디큐브": "더마 스킨케어 브랜드",
+        "에이프릴스킨": "저자극 스킨케어 브랜드",
+        "포맨트": "뷰티 브랜드",
+        "에이지알": "뷰티 디바이스 브랜드",
+        "PBUS Tech": "미국 현지 판매법인"
+      },
+      "candidate_strings_already_absent": [
+        "백젤 아이라이너",
+        "화이트 트러플 미스트",
+        "비거너리",
+        "코스맥스비티아이",
+        "비피다 앰플"
+      ]
+    },
+    "20260904_크리에이츠": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20260904_크리에이츠/재식별.json",
+      "substitutions": {
+        "EYE XO": "골프 론치모니터 제품 A",
+        "EYE MINI": "골프 론치모니터 제품 B",
+        "이븐롤": "골프 퍼터 브랜드",
+        "Samsung Securities": "증권사 영문 상호",
+        "SENA": "통신기기 브랜드",
+        "PINE": "전력 수요관리 플랫폼",
+        "GDR 아카데미": "골프 연습장 브랜드"
+      },
+      "candidate_strings_already_absent": [
+        "비전 시리즈"
+      ]
+    },
+    "20260907_엠에스바이오": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20260907_엠에스바이오/재식별.json",
+      "substitutions": {
+        "마이덤": "인체 피부조직 제품",
+        "마이본": "인체 골조직 제품",
+        "마이젠": "인체조직·콜라겐 제품",
+        "메가덤": "피부 이식재",
+        "리투오": "피부 조직 제품",
+        "메가디비엠": "골조직 수복 제품",
+        "메가카티": "연골 관련 의료제품",
+        "메디톡신": "보툴리눔 톡신 제품 A",
+        "뉴로녹스": "보툴리눔 톡신 제품 B",
+        "이노톡스": "보툴리눔 톡신 제품 C",
+        "뉴라미스": "필러 제품",
+        "솔가": "건강기능식품 브랜드"
+      },
+      "candidate_strings_already_absent": [
+        "MS 암니온",
+        "현대백화점그룹"
+      ]
+    },
+    "20261016_씨앤엠": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20261016_씨앤엠/재식별.json",
+      "substitutions": {
+        "광진정밀": "정밀부품 관계사",
+        "신성에스티": "이차전지 부품 관계사",
+        "신성오토모티브": "자동차 부품 관계사",
+        "신흥글로벌": "제조업 관계사",
+        "이브이솔루션": "전동화 부품 자회사",
+        "칩셀카본": "슈퍼커패시터 제품",
+        "칩셀 LTO": "리튬티타네이트 전지 제품",
+        "삼성전기": "전자부품 제조 공급사"
+      },
+      "candidate_strings_already_absent": [
+        "칩셀LTO"
+      ]
+    },
+    "20261001_동원파츠": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20261001_동원파츠/재식별.json",
+      "substitutions": {
+        "계열 파워": "계열 고체산화물 연료전지 회사",
+        "계열 세라믹스": "계열 세라믹 부품 회사"
+      },
+      "candidate_strings_already_absent": [
+        "TEL향",
+        "TEL 향",
+        "Tokyo Electron",
+        "코미코",
+        "미코파워",
+        "미코세라믹스"
+      ]
+    },
+    "20261002_케이엠에프": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20261002_케이엠에프/재식별.json",
+      "substitutions": {
+        "K-NUTRA": "건강기능식품 관계사",
+        "SMART-RC²": "식물세포 배양 기술",
+        "지보단": "향료·화장품 원료 고객사",
+        "솔가": "건강기능식품 브랜드"
+      },
+      "candidate_strings_already_absent": [
+        "CX 특수효소",
+        "SMART-RC2",
+        "현대백화점그룹"
+      ]
+    },
+    "20261008_영광와이케이엠씨": {
+      "clue_source": "ipo_agent_eval/reports/c2_redesign/results/main/20261008_영광와이케이엠씨/재식별.json",
+      "substitutions": {
+        "에스앤비인베스트먼트": "투자 종속회사",
+        "미코세라믹스": "세라믹 부품 종속회사"
+      },
+      "candidate_strings_already_absent": [
+        "TEL향",
+        "TEL 향",
+        "Tokyo Electron"
+      ]
+    }
+  }
+}

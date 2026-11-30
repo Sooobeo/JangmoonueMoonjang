@@ -1,0 +1,139 @@
+{
+  "canonical_a0_sha256": "7e20afd814f59c6d8fdf9e379fe1e74339354dfab2a6157a860cdaca7976c7c5",
+  "canonical_a0_response_id": "resp_02beb31c06c52c95016b09369253b087d0b4868eb31fa4d44c",
+  "canonical_registry_sha256": "e58440de3f7917971e78e05d0ba72aa7c3acc363d0bfddc8d765522f1336d43b",
+  "canonical_grade_path": "blind/20250627000439/sealed.json",
+  "exploratory_c_sha256": "12037287733eccb13e48502c45fe7415ad8f36e574c5128a5a974f638b9e35b2",
+  "c_scope": null,
+  "canonical_c_gate": {
+    "receipt": "20250627000439",
+    "ready": false,
+    "original_j2": 6,
+    "original_with_business": 0,
+    "issuer_excerpts": 5,
+    "supplementary_ticker": null,
+    "excluded_j2": [
+      {
+        "name": "나노엔텍",
+        "name_masked": "비교후보-01",
+        "corp_code": "00230425",
+        "status": "최종(본문 최종선정 문장)",
+        "per_in_filing": 33.8,
+        "name_ambiguous": false,
+        "listed_now": true,
+        "item_id": null,
+        "ticker": "039860",
+        "reason": "filing did not verify the original peer legal code",
+        "report": {
+          "name": "나노엔텍",
+          "ticker": "039860",
+          "cutoff": "2025-06-27",
+          "cutoff_precision_used": "day",
+          "published_precision": "day",
+          "issue": "RemoteProtocolError: Server disconnected without sending a response."
+        }
+      },
+      {
+        "name": "리메드",
+        "name_masked": "비교후보-02",
+        "corp_code": "01275665",
+        "status": "최종(본문 최종선정 문장)",
+        "per_in_filing": 14.44,
+        "name_ambiguous": false,
+        "listed_now": true,
+        "item_id": null,
+        "ticker": "302550",
+        "reason": "filing did not verify the original peer legal code",
+        "report": {
+          "name": "리메드",
+          "ticker": "302550",
+          "cutoff": "2025-06-27",
+          "cutoff_precision_used": "day",
+          "published_precision": "day",
+          "issue": "RemoteProtocolError: Server disconnected without sending a response."
+        }
+      },
+      {
+        "name": "메디아나",
+        "name_masked": "비교후보-03",
+        "corp_code": "00273439",
+        "status": "최종(본문 최종선정 문장)",
+        "per_in_filing": 22.81,
+        "name_ambiguous": false,
+        "listed_now": true,
+        "item_id": null,
+        "ticker": "041920",
+        "reason": "filing did not verify the original peer legal code",
+        "report": {
+          "name": "메디아나",
+          "ticker": "041920",
+          "cutoff": "2025-06-27",
+          "cutoff_precision_used": "day",
+          "published_precision": "day",
+          "issue": "RemoteProtocolError: Server disconnected without sending a response."
+        }
+      },
+      {
+        "name": "뷰웍스",
+        "name_masked": "비교후보-04",
+        "corp_code": "00609324",
+        "status": "최종(본문 최종선정 문장)",
+        "per_in_filing": 13.58,
+        "name_ambiguous": false,
+        "listed_now": true,
+        "item_id": null,
+        "ticker": "100120",
+        "reason": "filing did not verify the original peer legal code",
+        "report": {
+          "name": "뷰웍스",
+          "ticker": "100120",
+          "cutoff": "2025-06-27",
+          "cutoff_precision_used": "day",
+          "published_precision": "day",
+          "issue": "RemoteProtocolError: Server disconnected without sending a response."
+        }
+      },
+      {
+        "name": "휴비츠",
+        "name_masked": "비교후보-05",
+        "corp_code": "00398668",
+        "status": "최종(본문 최종선정 문장)",
+        "per_in_filing": 12.62,
+        "name_ambiguous": false,
+        "listed_now": true,
+        "item_id": null,
+        "ticker": "065510",
+        "reason": "filing did not verify the original peer legal code",
+        "report": {
+          "name": "휴비츠",
+          "ticker": "065510",
+          "cutoff": "2025-06-27",
+          "cutoff_precision_used": "day",
+          "published_precision": "day",
+          "issue": "RemoteProtocolError: Server disconnected without sending a response."
+        }
+      },
+      {
+        "name": "피앤에스미캐닉스",
+        "item_id": null,
+        "ticker": "460940",
+        "reason": "RemoteProtocolError: Server disconnected without sending a response.",
+        "report": {
+          "name": "피앤에스미캐닉스",
+          "ticker": "460940",
+          "cutoff": "2025-06-27",
+          "cutoff_precision_used": "day",
+          "published_precision": "day",
+          "issue": "RemoteProtocolError: Server disconnected without sending a response."
+        }
+      }
+    ],
+    "reasons": [
+      "no same-market candidate with verifiable earlier business material",
+      "could not determine industry of lower ticker-code companies at filing date",
+      "no verified original peer business excerpt"
+    ],
+    "candidate_count": 0,
+    "sources": 5
+  }
+}

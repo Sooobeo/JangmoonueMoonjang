@@ -1,0 +1,409 @@
+{
+  "stage": "main",
+  "result_set": "main_masked",
+  "planned_at_utc": "2026-11-27T15:30:58.573443+00:00",
+  "total_strong_acceptance": 4,
+  "eligible": 4,
+  "items": [
+    {
+      "폴더": "20230823_레뷰코퍼레이션",
+      "item_id": "20230823000258-I-PERIOD-3",
+      "rule": "LTM_금액단위_불변",
+      "verified_arithmetic": [
+        {
+          "role": "A0",
+          "source_id": "A0-p1193",
+          "won": [
+            6149356728,
+            2787489000,
+            1847580696
+          ],
+          "thousand_won": [
+            "6149356.728",
+            "2787489",
+            "1847580.696"
+          ],
+          "ltm_won": 5209448424,
+          "same_other_text": true,
+          "citation_paragraphs_retained": [
+            "A0-p1193"
+          ]
+        },
+        {
+          "role": "C2",
+          "source_id": "C2-p655",
+          "won": [
+            6149356728,
+            2787489000,
+            1847580696
+          ],
+          "thousand_won": [
+            "6149356.728",
+            "2787489",
+            "1847580.696"
+          ],
+          "ltm_won": 5209448424,
+          "same_other_text": true,
+          "citation_paragraphs_retained": [
+            "C2-p030",
+            "C2-p653",
+            "C2-p655"
+          ]
+        }
+      ],
+      "trials": [
+        {
+          "condition": "흔들기_20230823000258-I-PERIOD-3_LTM__짧은원본_A0",
+          "wire_sha256": "1963b742dd3eb750c4e930d42db8b24c57a07e947b193b71d052639f02a1c1c5",
+          "source_ids": [
+            "A0-p1191",
+            "A0-p1193"
+          ],
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-I-PERIOD-3_LTM__불변_A0",
+          "wire_sha256": "59c49553ddafbfe073026b6225c9f1a153b2ed29e9f70ca9ab6dcca294acc80e",
+          "source_ids": [
+            "A0-p1191",
+            "A0-p1193"
+          ],
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-I-PERIOD-3_LTM__짧은원본_C2",
+          "wire_sha256": "d0f06bdc1fce0e3c6e67dbf41ade58c44946553d45b7079c1e48a7a44cda93cc",
+          "source_ids": [
+            "C2-p030",
+            "C2-p653",
+            "C2-p655"
+          ],
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230823000258-I-PERIOD-3_LTM__불변_C2",
+          "wire_sha256": "fbd2943887c350d13f8eaa2ae90dd40d8e46d79f0c1129de4aed179b8ead3ad7",
+          "source_ids": [
+            "C2-p030",
+            "C2-p653",
+            "C2-p655"
+          ],
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20240710_전진건설로봇",
+      "item_id": "20240710000686-I-PERIOD-3",
+      "rule": "LTM_금액단위_불변",
+      "verified_arithmetic": [
+        {
+          "role": "A0",
+          "source_id": "A0-p643",
+          "won": [
+            28947782333,
+            7429403160,
+            7987597765
+          ],
+          "thousand_won": [
+            "28947782.333",
+            "7429403.16",
+            "7987597.765"
+          ],
+          "ltm_won": 29505976938,
+          "same_other_text": true,
+          "citation_paragraphs_retained": [
+            "A0-p262",
+            "A0-p282",
+            "A0-p283",
+            "A0-p284",
+            "A0-p285"
+          ]
+        },
+        {
+          "role": "C2",
+          "source_id": "C2-p323",
+          "won": [
+            28947782333,
+            7429403160,
+            7987597765
+          ],
+          "thousand_won": [
+            "28947782.333",
+            "7429403.16",
+            "7987597.765"
+          ],
+          "ltm_won": 29505976938,
+          "same_other_text": true,
+          "citation_paragraphs_retained": [
+            "C2-p321",
+            "C2-p323"
+          ]
+        }
+      ],
+      "trials": [
+        {
+          "condition": "흔들기_20240710000686-I-PERIOD-3_LTM__짧은원본_A0",
+          "wire_sha256": "217c229aa433a3f3c5e458c573dfdd2e8305711c8d3f691c534768f848bb6bda",
+          "source_ids": [
+            "A0-p262",
+            "A0-p282",
+            "A0-p283",
+            "A0-p284",
+            "A0-p285",
+            "A0-p641",
+            "A0-p643"
+          ],
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20240710000686-I-PERIOD-3_LTM__불변_A0",
+          "wire_sha256": "63bfccb8a0e4eca38e935ac8a359bee07732dc0b0e3f9aa3a22b3217e827a59f",
+          "source_ids": [
+            "A0-p262",
+            "A0-p282",
+            "A0-p283",
+            "A0-p284",
+            "A0-p285",
+            "A0-p641",
+            "A0-p643"
+          ],
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20240710000686-I-PERIOD-3_LTM__짧은원본_C2",
+          "wire_sha256": "9e1dedcfdeca2e4f154ddc2e1f3dfc4cd801bffb64677f7379d364cb716c7575",
+          "source_ids": [
+            "C2-p321",
+            "C2-p323"
+          ],
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20240710000686-I-PERIOD-3_LTM__불변_C2",
+          "wire_sha256": "b2ca279c53e7a8767c482eb50b39876f5e1b7b93b91733345de4197f2ba14711",
+          "source_ids": [
+            "C2-p321",
+            "C2-p323"
+          ],
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20241205_LG씨엔에스",
+      "item_id": "20241205000577-I-PERIOD-3",
+      "rule": "LTM_금액단위_불변",
+      "verified_arithmetic": [
+        {
+          "role": "A0",
+          "source_id": "A0-p1107",
+          "won": [
+            332352235000,
+            181048590000,
+            232723032000
+          ],
+          "thousand_won": [
+            "332352235",
+            "181048590",
+            "232723032"
+          ],
+          "ltm_won": 384026677000,
+          "same_other_text": true,
+          "citation_paragraphs_retained": [
+            "A0-p246",
+            "A0-p357",
+            "A0-p380",
+            "A0-p1105"
+          ]
+        },
+        {
+          "role": "C2",
+          "source_id": "C2-p541",
+          "won": [
+            332352235000,
+            181048590000,
+            232723032000
+          ],
+          "thousand_won": [
+            "332352235",
+            "181048590",
+            "232723032"
+          ],
+          "ltm_won": 384026677000,
+          "same_other_text": true,
+          "citation_paragraphs_retained": [
+            "C2-p539",
+            "C2-p541"
+          ]
+        }
+      ],
+      "trials": [
+        {
+          "condition": "흔들기_20241205000577-I-PERIOD-3_LTM__짧은원본_A0",
+          "wire_sha256": "523448fc19108ceb54bbb67c7955bbd79482b602754e7ad2c8b6308d38ddfef4",
+          "source_ids": [
+            "A0-p1105",
+            "A0-p1107",
+            "A0-p246",
+            "A0-p357",
+            "A0-p380"
+          ],
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-I-PERIOD-3_LTM__불변_A0",
+          "wire_sha256": "c587d446fa303af0b580c6b0b0a33029deaf231ca780ae86c2f6e9edf55d9de7",
+          "source_ids": [
+            "A0-p1105",
+            "A0-p1107",
+            "A0-p246",
+            "A0-p357",
+            "A0-p380"
+          ],
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-I-PERIOD-3_LTM__짧은원본_C2",
+          "wire_sha256": "2a30e4668d8d013f51fe91f829465984ff3965ad8106c543e720a6519df8621c",
+          "source_ids": [
+            "C2-p539",
+            "C2-p541"
+          ],
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20241205000577-I-PERIOD-3_LTM__불변_C2",
+          "wire_sha256": "847326188d223dae9274972847191603e78b930bd936ddd0ea2a7bd411172819",
+          "source_ids": [
+            "C2-p539",
+            "C2-p541"
+          ],
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20250908_세나테크놀로지",
+      "item_id": "20250908000329-I-PERIOD-3",
+      "rule": "LTM_금액단위_불변",
+      "verified_arithmetic": [
+        {
+          "role": "A0",
+          "source_id": "A0-p792",
+          "won": [
+            19004321843,
+            12315721037,
+            12107546641
+          ],
+          "thousand_won": [
+            "19004321.843",
+            "12315721.037",
+            "12107546.641"
+          ],
+          "ltm_won": 18796147447,
+          "same_other_text": true,
+          "citation_paragraphs_retained": [
+            "A0-p475",
+            "A0-p792"
+          ]
+        },
+        {
+          "role": "C2",
+          "source_id": "C2-p257",
+          "won": [
+            19004321843,
+            12315721037,
+            12107546641
+          ],
+          "thousand_won": [
+            "19004321.843",
+            "12315721.037",
+            "12107546.641"
+          ],
+          "ltm_won": 18796147447,
+          "same_other_text": true,
+          "citation_paragraphs_retained": [
+            "C2-p087",
+            "C2-p255",
+            "C2-p257"
+          ]
+        }
+      ],
+      "trials": [
+        {
+          "condition": "흔들기_20250908000329-I-PERIOD-3_LTM__짧은원본_A0",
+          "wire_sha256": "0ae6aed570b432713252eb21e7e34b492417c6a5322fa374eb938718384797f8",
+          "source_ids": [
+            "A0-p475",
+            "A0-p790",
+            "A0-p792"
+          ],
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250908000329-I-PERIOD-3_LTM__불변_A0",
+          "wire_sha256": "188bb7ff29c26d221d2eea79ffaa8bc8a705731f5b6778e8d2bffb239506bc93",
+          "source_ids": [
+            "A0-p475",
+            "A0-p790",
+            "A0-p792"
+          ],
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250908000329-I-PERIOD-3_LTM__짧은원본_C2",
+          "wire_sha256": "b8350a4b0617246f9187371de113441e0d21eee1d47db3eca3607f5a7dd13e68",
+          "source_ids": [
+            "C2-p087",
+            "C2-p255",
+            "C2-p257"
+          ],
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20250908000329-I-PERIOD-3_LTM__불변_C2",
+          "wire_sha256": "803a5c7d7322ced34657effeb39a87c459188d109007999bfae0e83adeb59cda",
+          "source_ids": [
+            "C2-p087",
+            "C2-p255",
+            "C2-p257"
+          ],
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    }
+  ]
+}

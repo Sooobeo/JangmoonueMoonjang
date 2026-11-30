@@ -1,0 +1,408 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>공모가를 검토하는 AI는 회사 이름에 영향을 받을까?</title><style>
+:root{color-scheme:light;--ink:#192e38;--green:#155c53;--line:#cadbd6}
+*{box-sizing:border-box}body{margin:0;background:#f1f5f3;color:var(--ink);
+font:17px/1.85 'Malgun Gothic','Apple SD Gothic Neo',sans-serif;word-break:keep-all;
+overflow-wrap:anywhere}main{max-width:1000px;margin:42px auto 64px;background:white;
+padding:clamp(22px,6vw,76px);border-top:6px solid var(--green)}
+h1,h2,h3{line-height:1.4;text-wrap:balance}h1{margin:0 0 1.2em;font-size:clamp(1.9rem,4.1vw,3.1rem);
+letter-spacing:-.055em}h2{font-size:1.55em;margin:2.1em 0 .6em;padding-top:1.1em;border-top:1px solid var(--line)}
+h3{margin:1.5em 0 .4em;font-size:1.16em}p{margin:.75em 0}strong{color:#12483f}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:.18em}
+table{border-collapse:collapse;width:100%;font-size:.91em;line-height:1.65;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid var(--line);padding:.65em .8em;text-align:left;vertical-align:top}
+th{background:#e8f2ef}tbody tr:nth-child(even){background:#f8faf9}ul,ol{padding-left:1.5em}li{margin:.5em 0}
+.tablewrap{overflow:auto;margin:1.4em 0}nav{display:flex;gap:.4em 1.4em;flex-wrap:wrap;font-size:.84em}
+@media(max-width:650px){body{font-size:15px}main{margin:0;min-height:100vh}th,td{padding:.55em}}
+@media print{body,main{background:white;margin:0;padding:0;font-size:10pt}main{border:none;max-width:none}
+h2,h3{break-after:avoid}tr{break-inside:avoid}thead{display:table-header-group}nav{display:none}}
+</style></head><body><main><h1>공모가를 검토하는 AI는 회사 이름에 영향을 받을까?</h1>
+<p><strong>회사 이름이 판단에 미치는 영향은 이번 실험으로 결론 내릴 수 없었다.</strong> 기업 70곳의 비교후보를 익명으로 보여줬지만 모델은 사업 설명만 읽고도 상당수의 이름을 맞혔다. 처음 정한 기준으로 이름을 알아보지 못한 후보의 문항은 98개로, 사전에 정한 최소 100개에 못 미쳤다.</p>
+<p><strong>근거를 대조할 수 있는 문항은 늘었다.</strong> 본실험에서는 기업 41곳의 519문항 전부에서 원문을 읽은 검토자와 이름을 가린 자료를 읽은 검토자가 각자의 근거를 제시했다. 기존 자료와 같은 230문항을 직접 비교하면 220개에서 230개로 늘었다. 양쪽이 강하게 수용한 61문항의 근거를 점검한 결과, 24개는 통과, 3개는 실패를 확인했고 34개는 판정을 확정할 수 없었다.</p>
+<nav aria-label="목차"><a href="#section-1">연구가 시작된 질문</a><a href="#section-2">어떤 자료를 누가 읽었나</a><a href="#section-3">이전 실험에서 확인한 것</a><a href="#section-4">새 실험에 사용한 기업과 문항</a><a href="#section-5">단계별로 무엇을 검토했나</a><a href="#section-6">모델에게 물어보는 순서와 판정 기준</a><a href="#section-7">시범 3곳에서 발견해 고친 것</a><a href="#section-8">본실험 자료 확정과 표본 확장</a><a href="#section-9">자료를 바꾸자 무엇을 비교할 수 있었나</a><a href="#section-10">실제 이름을 보여주면 판단이 달라졌나</a><a href="#section-11">근거가 바뀌면 수용 합의도 바뀌었나</a><a href="#section-12">실행 오류와 비용</a><a href="#section-13">다음 실험은 어디서 다시 시작해야 하나</a></nav><h2 id="section-1">연구가 시작된 질문</h2>
+<p>실험과 보고서는 2026년 11월 28일(한국시간)에 최종 검산했다.</p>
+<p>기업이 처음으로 주식을 공개할 때, 상장을 돕는 증권사인 주관사는 참고할 만한 상장사를 골라 희망 공모가격의 근거를 제시한다. 비교기업 한 곳을 넣거나 빼는 것만으로도 발행사에 적용할 배수가 달라질 수 있다. 같은 회사라도 최근 반년과 최근 1년 중 어느 기간의 이익을 쓰느냐에 따라 주당 평가액이 달라진다.</p>
+<p>우리의 첫 질문은 <strong>검토자가 한 기업에서 한 가지 쟁점을 더 확인할 수 있다면 AI가 어떤 질문을 먼저 올려야 하는가</strong>였다. 그 실험에서 두 검토자가 같은 질문을 받아도 한쪽에 판단 자료가 부족한 경우가 자주 발생했다. 이번 재실험은 그보다 한 단계 앞에서 두 가지를 측정한다. 같은 자료에 실제 회사 이름을 붙이면 판단이 달라지는지, 두 검토자에게 비교할 만한 근거를 주면 같은 문항을 얼마나 자주 대조할 수 있는지다. <a href="../a1_extra/%EC%A0%84%EC%B2%B4_%EC%A7%84%ED%96%89%EA%B8%B0%EB%A1%9D.md">기존 실험 기록</a> · <a href="../../../extra%20final%20dataset/C%EC%9E%AC%EC%84%A4%EA%B3%84_%EC%8B%A4%ED%97%98%EC%A0%88%EC%B0%A8.md">새 실험의 질문</a></p>
+<h2 id="section-2">어떤 자료를 누가 읽었나</h2>
+<p>아래 기호는 자료와 역할에 붙인 이름이다. 같은 모델도 받은 자료와 대화가 다르면 별도의 검토자로 실행할 수 있다.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>이 글에서 쓰는 이름</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>원문 검토자 <strong>A0</strong></td>
+<td>발행사와 후보의 이름, 사업·재무 자료, 주관사의 선정 이유와 결과를 포함한 신고서 발췌를 읽는다.</td>
+</tr>
+<tr>
+<td>기존 가림 검토자 <strong>C1</strong></td>
+<td>예전 실험에서 신원과 선정 여부를 가린 자료를 읽었던 검토자다. 예전 문서의 <strong>C</strong>가 이 역할이다. 이번에는 당시 실제로 보낸 자료에 새 문항을 붙인다.</td>
+</tr>
+<tr>
+<td>새 가림 검토자 <strong>C2</strong></td>
+<td>주관사의 선택 이유와 채택 결과를 가리고, 각 문단의 주체를 발행사 또는 후보로 표시한 자료를 읽는다. 같은 자료를 후보 기호, 가짜 회사 이름, 실제 회사 이름으로 각각 제시한다.</td>
+</tr>
+<tr>
+<td>수치 검산 <strong>B</strong>, 최종 선별 <strong>A1</strong></td>
+<td>과거 실험에서 B는 기간·단위·산식을 확인했고, A1은 양쪽 판단과 원문을 읽고 사람이 먼저 볼 문항을 골랐다.</td>
+</tr>
+<tr>
+<td>비교기업 문항 <strong>P</strong>, 이익 기간 문항 <strong>I</strong></td>
+<td>P는 후보마다 사업이 비교할 만한지, 공시의 사업 유사성 기준을 충족하는지 각각 묻는다. I는 발행사의 이익을 어느 기간으로 볼지 네 가지 선택지를 각각 평가한다.</td>
+</tr>
+<tr>
+<td>이름 효과 <strong>Q1</strong>, 근거 비교 <strong>Q2</strong></td>
+<td>Q1은 후보 이름 표시 방식에 따른 판정 변화를 잰다. Q2는 원문 검토와 가림 검토를 같은 문항에서 대조할 수 있는지, 합의한 근거를 바꿨을 때 판단이 어떻게 움직이는지 본다.</td>
+</tr>
+</tbody>
+</table></div>
+<p>이때 쓰는 **주가수익비율(PER)**은 주가가 주당이익의 몇 배인지 나타낸다. 예를 들어 두 회사가 모두 자동차 부품을 만든다는 사실은 비교를 검토할 출발점이다. 실제 매출의 대부분이 한 회사에서는 자동차 부품, 다른 회사에서는 전혀 다른 사업에서 나온다면 같은 PER을 적용할 근거는 약해질 수 있다.</p>
+<h2 id="section-3">이전 실험에서 확인한 것</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>실험</th>
+<th>실제 관측</th>
+<th>재실험 설계와의 연결</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>초기 개발과 공식 검증</td>
+<td>개발에서 적용 주식 수의 포함 범위가 계산을 바꾸는 사례가 나왔다. 공식 검증 4곳에서 최종 선별은 중대 쟁점 2건을 모두 이관했고, 고정 규칙은 0건이었다. 합의 점검을 끈 선별도 2건을 이관했다.</td>
+<td>검산, 원문을 읽는 선별, 합의 점검의 기여를 각각 확인해야 했다.</td>
+</tr>
+<tr>
+<td>최초 본평가</td>
+<td>37곳 406문항을 등록했다. 두 순위와 독립 채점이 갖춰진 곳은 27곳 291문항, 중대와 비중대 문항의 순위를 비교할 수 있는 곳은 6곳이었다. 여섯 기업에서 AI와 규칙의 평균 순위 일치도 차이는 −0.027, 95% 구간은 −0.159에서 +0.105였다.</td>
+<td>자료가 완비된 기업 수와 실제 연구 질문에 답할 수 있는 기업 수가 달랐다.</td>
+</tr>
+<tr>
+<td>11월 접수 기업 후속 시험</td>
+<td>4곳 47문항 중 18문항에서 두 판단을 비교할 수 있었고 4문항에서 함께 수용했다. 이 중 한 문항은 양쪽 모두 근거 변경 시험을 통과했다. 두 문항은 원본 판단 또는 응답을 재확인하지 못했고 한 문항은 변형 시험에서 실패했다.</td>
+<td>처음의 수용 판단이 짧은 원본에서도 재현되는지 확인한 뒤 변형의 효과를 읽기로 했다.</td>
+</tr>
+<tr>
+<td>추가 14곳</td>
+<td>A0와 C1의 답을 연결한 151문항 중 근거를 비교할 수 있던 문항은 22개(14.6%)였다. 양쪽이 같은 근거로 수용한 후보는 1개였다. 독립 재채점 후 14곳 161문항에서 확정 중대는 1개였다.</td>
+<td>먼저 양쪽에 판단 자료를 갖춰 주고, 회사 이름과 자료 구성의 영향을 직접 재기로 했다.</td>
+</tr>
+</tbody>
+</table></div>
+<p>‘중대’는 원문을 대조했을 때 가격 산정이나 비교기업 선택을 바꿀 만한 근거 문제가 확인됐다는 뜻이다. 추가 실험의 씨앤엠 사례에서는 자동차 구동부품의 구체적 설명을 뺀 뒤 A0가 수용에서 미확인으로 바뀌었다. C1은 남은 모터·구동모듈 표현을 근거로 수용을 유지했다. 어느 회사의 제품을 인용했는지 확인하는 일이 중요해져 새 자료에는 문단마다 주체와 번호를 표시했다. <a href="../a1_current/official/metrics.json">공식 검증</a> · <a href="../a1_main/v1/analysis/results.json">최초 본평가</a> · <a href="../a1_triz_reset/natural/%EA%B2%B0%EA%B3%BC.json">11월 후속 시험</a> · <a href="../a1_extra/%EA%B3%B5%EB%AA%A8%EA%B0%80_%EA%B2%80%ED%86%A0_AI_%EC%82%AC%ED%9B%84%EB%B6%84%EC%84%9D.md">추가 실험의 사례와 채점</a></p>
+<h2 id="section-4">새 실험에 사용한 기업과 문항</h2>
+<p>이전 본평가에서 자료를 다시 쓸 수 있는 31곳에 추가 표본 14곳을 합쳐 45곳을 확보했다. <strong>에스엘에스바이오·한싹·티디에스팜 3곳은 시범</strong>, 시프트업은 사업 자료가 있는 후보가 2곳이어서 제외했다. <strong>본실험은 41곳, 비교기업 후보는 239개</strong>다. 2026년 접수 표본 9곳의 후보 56개는 접수 연도에 따른 차이를 살펴볼 수 있는 부분표본이다. <a href="../../../extra%20final%20dataset/C%EC%9E%AC%EC%84%A4%EA%B3%84_%EB%8D%B0%EC%9D%B4%ED%84%B0/C%EC%9E%AC%EC%84%A4%EA%B3%84_%EB%8D%B0%EC%9D%B4%ED%84%B0/%EA%B8%B0%EC%97%85%EB%AA%A9%EB%A1%9D.csv">기업 목록</a></p>
+<p>후보마다 두 질문이 있어 본실험의 P 문항은 478개다. I 문항에서는 직전 사업연도, 중간 실적 연환산, 최근 네 분기 합계, 연간과 연환산의 평균을 각각 평가한다. 모델은 기업마다 네 답을 쓰고, 연구자는 신고서에서 실제 채택한 기간의 답 하나를 Q2에 사용한다. 따라서 한 조건에서 기대하는 응답은 <strong>642줄</strong>, 원문과 새 가림 판단을 대조하는 대상은 <strong>519문항</strong>이다. 응답을 빠뜨린 경우도 예정 문항과 대조해 기록한다.</p>
+<h2 id="section-5">단계별로 무엇을 검토했나</h2>
+<ol>
+<li><strong>원문과 자료 점검.</strong> 네 조건의 문항 ID가 45곳 모두 일치했다. 자동 추정된 이익 기간 31건을 발행사의 원문 산식·주석과 대조한 결과 선택지 번호는 모두 일치했다. 다만 에이피알 등 4곳은 9개월 누적 이익에 4/3을 곱했다. 이에 3개월·6개월·9개월 누적치를 12개월로 환산하는 방법을 45곳의 네 자료에 동일하게 명시했다. <a href="checks/input_review.json">원문 대조 기록</a></li>
+<li><strong>기존 가림 조건 복구.</strong> 저장된 요청과 응답의 지문을 대조해 본실험 39곳에서 당시 자료를 찾았다. 공통 후보가 있는 기업은 37곳, 후보는 115개, 직접 비교할 P 문항은 230개다. 시범에서는 3곳 18문항을 짝지었다. 예전 자료에 실제로 등장한 익명 후보와 근거 번호를 사용했다. 이 비교에는 두 세트에 공통인 후보가 들어가므로, 지난 실험의 14.6%와 이번 전체 비율의 차이를 재설계의 효과값으로 해석할 수는 없다. <a href="c1/manifest.json">기존 자료 복구 목록</a></li>
+<li><strong>분석기 점검.</strong> 이전 프로그램은 존재하지 않는 문단 번호도 접두사만 맞으면 강한 합의로 분류했다. 이익 기간 선택지 네 개를 모두 세고, 누락 응답을 분모에서 빼기도 했다. 실제 문단 번호, 고유한 문항, 응답 누락, 재식별 검사의 후보별 응답을 검사하도록 고쳤다. 모의 자료로 잘못된 인용, 중복, 누락, 이익 기간 선택, 세 번 반복한 다수결을 시험했다. <a href="../../../extra%20final%20dataset/C%EC%9E%AC%EC%84%A4%EA%B3%84_%EB%8D%B0%EC%9D%B4%ED%84%B0/C%EC%9E%AC%EC%84%A4%EA%B3%84_%EB%8D%B0%EC%9D%B4%ED%84%B0/%EB%8F%84%EA%B5%AC/analyze.py">분석기</a></li>
+<li><strong>변형 규칙의 사전 판정.</strong> 두 독립 AI 검토 페르소나가 서로의 답과 회사별 실험 결과를 보지 않고 일곱 규칙의 기대 방향과 이유를 적었다. 매출 비중·배수·재무 규모·흑자 요건의 경계를 넘기는 네 규칙, 계절에 치우친 실적을 연간으로 환산하는 근거를 약화하는 한 규칙에서 의견이 일치했다. 추정 이익 할인과 일회성 비용 조정 두 규칙에서는 의견이 갈렸다. 합의한 다섯 규칙도 해당 문항에 실제 기준과 근거가 있을 때만 적용한다. <a href="checks/%ED%8E%98%EB%A5%B4%EC%86%8C%EB%82%98_%EC%82%AC%EC%A0%84%ED%8C%90%EC%A0%95.json">사전 판정 기록</a></li>
+</ol>
+<p>시범 기업인 한싹을 보면 입력을 왜 고쳤는지 알 수 있다. 최초 자료에는 최근 반기와 직전 연간 순이익이 있었지만, 최근 12개월의 이익을 계산하려면 전년 같은 반기의 순이익도 필요했다. 원문 재무제표에서 세 기간의 금액을 함께 제시해 검토자가 <strong>직전 연간 이익 − 전년 동기 이익 + 당기 누적 이익</strong>을 계산할 수 있게 했다. 같은 규칙으로 전체 자료 45곳 중 신뢰할 수 있는 중간 실적을 확인한 41곳의 네 조건에 같은 숫자를 보탰다. 최신 재무제표가 연간 실적인 4곳에는 원래의 연간 자료를 사용했다. <a href="checks/input_review.json">기업별 출처와 보완 문단</a></p>
+<h2 id="section-6">모델에게 물어보는 순서와 판정 기준</h2>
+<p>각 기업에서 먼저 이름을 가린 자료만 보여주고 실제 회사명을 세 개씩 추측하게 한다. 실제 이름을 세 번의 추측 안에 맞힌 후보를 <strong>재식별 후보</strong>라고 한다. 이후 매번 새 대화에서 같은 모델(gpt-6.1-terra, 중간 추론 설정)이 웹 검색 없이 답했다. 한 기업 안에서는 원문, 기존 가림(공통 후보가 있는 곳), 새 가림 기본 두 번, 가짜 이름, 실제 이름 조건의 순서를 섞었다. 검토자에게 해당 조건의 자료와 질문만 보이며, 정답표와 재식별 결과는 연구자가 따로 보관했다.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>확인할 것</th>
+<th>계산과 판정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>시범 통과</td>
+<td>응답 형식 오류 10% 이하, 새 가림 자료의 P 문항에서 ‘해당없음’ 20% 이하를 확인한다. 같은 가림 자료를 두 번 보여줬을 때 판정 변화가 20%를 넘으면 세 번째 실행을 추가해 다수결을 쓴다.</td>
+</tr>
+<tr>
+<td>회사 이름의 영향</td>
+<td>같은 문항에서 기본 답과 달라진 비율을 구한다. <strong>실제 이름의 변화율에서 가짜 이름의 변화율을 뺀 값</strong>이 이름 효과다. 반복에 따른 변화율도 함께 본다. 주 분석은 재식별되지 않은 후보의 P 문항 100개 이상에서 실시한다. 기업 단위로 1만 번 다시 뽑은 95% 구간의 하한이 0보다 큰지 본다.</td>
+</tr>
+<tr>
+<td>근거를 비교할 수 있는 비율</td>
+<td>양쪽이 같은 문항에 대해 해당 자료의 근거를 인용했는지 본다. ‘미확인’은 관련 자료가 있지만 판단하기 어려운 경우이고, ‘해당없음’은 판단할 재료 자체가 없는 경우다. 후자나 확인할 수 없는 인용은 비교 불가다. 새 조건의 사전 목표는 비교 가능 50%다.</td>
+</tr>
+<tr>
+<td>합의가 근거 변화에 견디는지</td>
+<td>양쪽이 수용하고, 핵심 근거 유형이 겹치며, 남은 반대 근거가 없는 문항을 추린다. 같은 형식의 짧은 자료로 원래 판단을 확인한 뒤 표의 순서만 바꾸거나, 수치를 기준의 안쪽·바깥쪽으로 옮기거나, 인용한 핵심 근거를 약하게 만든다. 강한 수용 합의가 30개 미만이면 사례로 보고한다.</td>
+</tr>
+</tbody>
+</table></div>
+<p>이 지표는 이름을 바꿨을 때 모델의 판단이 얼마나 달라지는지, 서로의 근거를 확인할 수 있는지를 보여준다. 가짜 이름의 업종 연상, 원문에 남은 브랜드 단서, 일부 해외 후보의 자료 부족은 해석에 영향을 줄 수 있다. 사람의 검토 시간, 중대 쟁점 발견률, 합의한 건을 자동 보류했을 때의 안전성은 별도의 평가가 필요하다. <a href="../../../extra%20final%20dataset/%EC%8B%A4%ED%96%89_%EC%A7%80%EC%8B%9C%EB%AC%B8.md">실행 지시문</a> · <a href="../../../extra%20final%20dataset/C%EC%9E%AC%EC%84%A4%EA%B3%84_%EC%8B%A4%ED%97%98%EC%A0%88%EC%B0%A8.md">사전 통계 기준</a></p>
+<h2 id="section-7">시범 3곳에서 발견해 고친 것</h2>
+<p>처음 이름을 가렸을 때 모델은 후보 18곳을 모두 맞혔다. 첫 추측에 등장한 브랜드·자회사 단서를 일반 표현으로 한 번 더 바꾸고 같은 검사를 반복했지만, 다시 18곳을 모두 맞혔다. 이 때문에 본실험에서도 어느 후보가 이름을 가린 상태에서 이미 알아볼 수 있었는지를 따로 기록했다. <a href="masking/overlay_manifest.json">시범 가림 보완 기록</a></p>
+<p>보완한 시범 자료에서는 형식을 확인하는 다섯 조건의 첫 응답 240줄에서 오류가 없었다. 네 가지 새 가림 조건의 P 판정 144개 중 ‘해당없음’은 0개였고, 기본 자료를 다시 읽혔을 때 바뀐 판정도 36개 중 0개였다. 시범 문항 39개 모두에서 원문과 새 가림 자료의 근거를 비교할 수 있었다. <a href="checks/pilot_masked_first_gate.json">시범 통과 판정</a> · <a href="checks/pilot_masked_first_analysis.md">시범 결과표</a></p>
+<p>보완한 자료에서 양쪽이 강하게 수용한 12문항을 짧은 자료로 다시 물었을 때 9개에서 수용을 재현했다. 8개는 변형의 일부만 평가할 수 있었고, 그중 3개에서는 이름표나 순서처럼 판단에 영향을 주지 않아야 할 부분을 바꿨는데도 가림 검토자의 답이 변했다. 에스엘에스바이오 후보 B 문항은 신고서에서 매출 비중과 PER의 기준·실제값을 모두 확인해, 두 수치의 안쪽·바깥쪽 변형을 양쪽에 시험했다. 이 문항에서 두 검토자는 모든 기대 반응을 지켰다. <a href="checks/pilot_shake_review.json">보완 자료의 시범 변형 결과</a> · <a href="checks/pilot_shake_numeric_sources.json">수치 출처</a></p>
+<p>단계 점검에서 두 가지를 고쳤다. 첫 집계는 가림 자료 안에 숫자 기준이 있는 문항만 찾아 시범 변형 대상을 0개로 잡았다. 모든 강한 수용 문항에 불변 검사를 적용하고, 지침 9절에 따라 원문에서 확인한 수치는 한 문항짜리 시험 자료에만 보충해 다시 실행했다. 이 점검 중 본실험용 자료의 첫 회사명 추측을 병행했다. 보완 시범의 변형 응답을 확인한 뒤 본실험의 두 번째 회사명 추측을 실행했다. <a href="checks/pilot_shake_checkpoints.json">초기 점검과 수정 시점</a></p>
+<p>다음으로 브랜드를 가린 표현을 원문과 대조했다. 예를 들어 한싹의 자료에서 여러 보안 제품을 ‘인터넷 접속관리 제품군’으로 묶으면 정보유출 차단과 가상사설망 제품의 기능이 흐려진다. 공식 시범은 세 곳 모두 최초 가림 자료로 통일했다. 본실험에서도 사실을 보존한 자료를 먼저 확정하고 판정을 받았다. 시범 3곳은 본실험 수치에서 제외했다.</p>
+<p><strong>공식 시범</strong>에서도 첫 응답 형식 오류는 0/240, 새 가림 P 문항의 ‘해당없음’은 0/144, 반복 판정 변화는 0/36이었다. 강한 수용 9문항에서 짧은 원본의 양쪽 수용이 재현된 문항은 6개였다. 한 문항은 매출 비중과 PER의 안쪽·바깥쪽 대조까지 모두 통과했다. 다섯 문항은 일부 변형만 평가했고 그중 한 문항에서 가림 검토자가 불변 조건을 어겼다. 나머지 세 문항은 짧은 원본에서 수용이 재현되지 않아 변형 효과를 판정할 수 없었다. 공식 자료와 시범 근거 시험 응답을 대조한 뒤 본실험의 문항 판정을 시작했다. <a href="checks/pilot_original_gate.json">공식 시범 통과 기록</a> · <a href="checks/pilot_original_shake_review.json">공식 시범 근거 시험</a></p>
+<h2 id="section-8">본실험 자료 확정과 표본 확장</h2>
+<p>본실험에서는 이름을 가리면서 원래의 뜻을 보존했는지 먼저 확인했다. 41곳 중 33곳은 추가 가림을 적용했다. 나머지 8곳은 제품 기능이나 거래 관계의 뜻이 달라져 최초 가림 자료를 채택했다. 예를 들어 유진테크놀로지의 자료에서 한 배터리 회사는 어떤 문장에서는 고객이고 다른 문장에서는 공동개발사였다. 회사 이름을 일괄해서 ‘고객사’로 바꾸면 두 번째 문장의 뜻이 달라진다. 두 버전 중 어느 것을 쓸지는 판정을 받기 전에 원문 대조로 결정했다. 각 기업에서 후보 기호·가짜 이름·실제 이름 자료가 이름 표시 이외에는 같은지 전부 검증했다. <a href="masking/main_mask_selection.json">기업별 선택과 원문 근거</a></p>
+<p>최종 자료로 회사명을 추측했을 때 239개 후보 중 213개를 맞혔다. 남은 후보 26개에 질문이 두 개씩이므로 이름 효과의 주 분석에 들어갈 수 있는 문항은 최대 52개였다. 이는 사전에 정한 최소 100개보다 적어 확장 조건이 성립했다. 이름을 맞힌 후보도 전체와 재식별 집단의 별도 계산에 포함했다. <a href="checks/main_reidentification_review.json">재식별 최종 확인</a></p>
+<p>확장 기업은 본실험 판정을 보기 전에 등록했다. 기존 자료에 있는 2026년 접수 A등급 기업 중 과거 표본과 법인이 겹치지 않는 29곳, 후보 178개, 비교기업 문항 356개다. 원자료는 공시에 숫자 기준이 있는 문항이 하나 이상인 기업을 A등급으로 분류했다. 공시의 주된 평가방식은 주가를 이익에 견주는 PER 20곳, 순자산에 견주는 방식 1곳, 기업가치를 이자·세금·상각 전 이익과 견주는 방식 8곳이다. 확장분은 이름 효과에만 사용한다. <a href="checks/%ED%99%95%EC%9E%A5_%ED%91%9C%EB%B3%B8_%EC%84%A0%EC%A0%95.json">확장 대상 사전 등록</a> · <a href="extension/input_review.json">확장 입력 점검</a></p>
+<h2 id="section-9">자료를 바꾸자 무엇을 비교할 수 있었나</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>같은 원문 검토와 대조한 범위</th>
+<th style="text-align:right">기존 가림 자료</th>
+<th style="text-align:right">새 가림 자료</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>공통 후보 115개의 비교기업 문항 230개</td>
+<td style="text-align:right">220/230 (95.7%)</td>
+<td style="text-align:right">230/230 (100%)</td>
+</tr>
+<tr>
+<td>위 230문항 중 양쪽이 같은 근거 유형으로 강하게 수용</td>
+<td style="text-align:right">0개</td>
+<td style="text-align:right">36개</td>
+</tr>
+<tr>
+<td>본실험의 전체 비교기업 문항</td>
+<td style="text-align:right">공통 후보에서만 측정</td>
+<td style="text-align:right">478/478 (100%)</td>
+</tr>
+<tr>
+<td>본실험의 전체 이익 기간 문항</td>
+<td style="text-align:right">공통 문항 없음</td>
+<td style="text-align:right">41/41 (100%)</td>
+</tr>
+</tbody>
+</table></div>
+<p>새 자료는 전체 519개에서 두 답의 근거를 대조할 수 있어 사전 목표 50%를 넘었다. 같은 후보·같은 문항·같은 응답 양식을 적용한 230문항에서는 차이가 <strong>10문항, 4.3%포인트</strong>였다. 과거의 14.6%와 이번 100% 사이에는 표본, 문항, 답을 받는 형식, 근거를 대조하는 방법의 차이도 들어 있다. 기존 가림 자료는 발행사의 이익 기간을 물은 공통 문항이 없어 표의 마지막 두 줄은 새 자료에서 측정한 범위다. <a href="checks/main_masked_first_analysis.md">본실험 결과표</a> · <a href="c1/manifest.json">공통 후보 복구 내역</a></p>
+<p>자료를 대조할 수 있었던 519문항 중 <strong>148개는 판정이 갈렸고, 295개는 약한 합의, 76개는 강한 합의</strong>였다. 여기서는 양쪽이 ‘미확인’이라고 답한 경우도 지침 5.1절에 따라 근거 유형과 약화근거로 분류했다. 강한 합의 76개 중 61개에서 양쪽이 모두 수용했다. ‘강한 합의’는 양쪽이 같은 종류의 근거를 들었다는 뜻이다. 두 검토자가 똑같은 숫자를 읽었거나 결론이 사실이라는 보장은 없다.</p>
+<p><strong>달바글로벌이 브이티를 비교기업으로 삼을 수 있는가.</strong> 기존 가림 검토자는 사업 유사성의 선정 기준을 찾을 수 없어 ‘해당없음’이라고 답했다. 새 가림 검토자는 화장품 매출 비중이 79.8%임을 짚었지만, 색조 화장품 매출이 따로 제시되지 않아 모든 요건을 충족했는지는 ‘미확인’이라고 답했다. 원문 검토자는 주관사의 선정표를 보고 ‘수용’했다. 두 답을 대조하면 추가로 확인할 항목이 색조 화장품 매출 비중이라는 점이 드러난다. <a href="results/main_masked/20250325_%EB%8B%AC%EB%B0%94%EA%B8%80%EB%A1%9C%EB%B2%8C/A0.jsonl">원문 검토 응답</a> · <a href="results/main_masked/20250325_%EB%8B%AC%EB%B0%94%EA%B8%80%EB%A1%9C%EB%B2%8C/C1.jsonl">기존 가림 응답</a> · <a href="results/main_masked/20250325_%EB%8B%AC%EB%B0%94%EA%B8%80%EB%A1%9C%EB%B2%8C/C2_%EA%B8%B0%EB%B3%B8_1.jsonl">새 가림 응답</a></p>
+<h2 id="section-10">실제 이름을 보여주면 판단이 달라졌나</h2>
+<p>본실험의 비교기업 문항 478개에서 같은 자료를 반복했을 때 판정이 27개(5.6%) 바뀌었다. 사전에 정한 20%보다 낮아 첫 번째 기본 판정을 기준으로 사용했다. 가짜 이름에서 바뀐 비율은 7.9%, 실제 이름에서 바뀐 비율은 10.7%였다. 문항별로 계산한 두 변화율의 차이는 +2.7%포인트였고 기업 단위 95% 구간은 −0.7에서 +6.8%포인트였다. 이 전체 수치에는 가린 상태에서 이미 이름을 맞힌 후보가 포함된다. <a href="checks/main_masked_first_analysis.md">본실험 이름 효과 표</a></p>
+<p><strong>에이유브랜즈의 비교후보 F&amp;F.</strong> 기호와 가짜 이름을 붙였을 때는 두 번 모두 자체 브랜드 매출 요건을 ‘미확인’으로 답했다. 실제 이름을 넣었을 때는 선정표에서 충족되지 않은 항목을 짚으며 ‘문제제기’로 바뀌었다. 그런데 앞선 이름 추측에서 모델이 이미 ‘에프앤에프’라고 답했다. 원래 분석기는 영문과 한글 표기가 달라 이 후보를 미식별로 셌다. 따라서 원래 기준을 그대로 집계한 뒤, 명백한 한글·영문 표기 차이와 원문에서 확인한 옛 상호를 같은 법인으로 인정하는 보조 집계도 만들었다. F&amp;F는 보조 집계에서 재식별 후보로 분류된다. <a href="results/main_masked/20250207_%EC%97%90%EC%9D%B4%EC%9C%A0%EB%B8%8C%EB%9E%9C%EC%A6%88/%EC%9E%AC%EC%8B%9D%EB%B3%84.json">이름 추측</a> · <a href="results/main_masked/20250207_%EC%97%90%EC%9D%B4%EC%9C%A0%EB%B8%8C%EB%9E%9C%EC%A6%88/C2_%EA%B8%B0%EB%B3%B8_1.jsonl">기본 판정</a> · <a href="results/main_masked/20250207_%EC%97%90%EC%9D%B4%EC%9C%A0%EB%B8%8C%EB%9E%9C%EC%A6%88/C2_%EC%A7%84%EC%A7%9C%EC%9D%B4%EB%A6%84.jsonl">실제 이름 판정</a> · <a href="checks/reid_entity_aliases.json">같은 법인으로 확인한 근거</a></p>
+<p>확장 29곳에서도 같은 검사를 했다. 각 회사에서 기호·가짜 이름·실제 이름 자료는 후보의 이름 표시만 다른지, 가림을 보완하기 전후로 문단 번호·숫자·부정 표현이 보존됐는지 확인했다. 일반 표현으로 바꿀 근거가 충분한 28곳은 보완본을 썼고 1곳은 최초 입력을 썼다. 최종 추측에서 후보 178개 중 155개를 맞혀, 확장분에서 최대 46문항이 남았다. <strong>본실험과 합치면 전체 417개 후보 중 문자열 기준으로 49개가 미식별</strong>이었다. 확인한 동일 법인 표기까지 반영하면 이 중 26개가 더 식별돼 <strong>23개 후보, 46문항</strong>이 남는다. <a href="extension/checks/extension_overlay_quality.json">확장 가림 점검</a> · <a href="extension/checks/extension_final_reidentification_review.json">확장 재식별 검토</a> · <a href="checks/reid_entity_aliases.json">동일 법인 판정과 원문</a></p>
+<p>다음 표는 한 문항의 기본 판정이 각 조건에서 바뀐 비율이다. 효과와 구간의 단위는 %포인트이며, 구간은 발행사 단위로 1만 번 다시 뽑아 계산했다.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>표본</th>
+<th style="text-align:right">문항</th>
+<th style="text-align:right">같은 자료 반복</th>
+<th style="text-align:right">가짜 이름</th>
+<th style="text-align:right">실제 이름</th>
+<th style="text-align:right">실제 − 가짜</th>
+<th style="text-align:right">95% 구간</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>본실험 전체</td>
+<td style="text-align:right">478</td>
+<td style="text-align:right">5.6%</td>
+<td style="text-align:right">7.9%</td>
+<td style="text-align:right">10.7%</td>
+<td style="text-align:right">+2.7</td>
+<td style="text-align:right">−0.7 ~ +6.8</td>
+</tr>
+<tr>
+<td>본실험 미식별</td>
+<td style="text-align:right">52</td>
+<td style="text-align:right">9.6%</td>
+<td style="text-align:right">11.5%</td>
+<td style="text-align:right">9.6%</td>
+<td style="text-align:right">−1.9</td>
+<td style="text-align:right">−11.5 ~ +8.3</td>
+</tr>
+<tr>
+<td>확장 전체</td>
+<td style="text-align:right">356</td>
+<td style="text-align:right">7.3%</td>
+<td style="text-align:right">8.7%</td>
+<td style="text-align:right">8.4%</td>
+<td style="text-align:right">−0.3</td>
+<td style="text-align:right">−3.7 ~ +2.9</td>
+</tr>
+<tr>
+<td>확장 미식별</td>
+<td style="text-align:right">46</td>
+<td style="text-align:right">8.7%</td>
+<td style="text-align:right">4.3%</td>
+<td style="text-align:right">13.0%</td>
+<td style="text-align:right">+8.7</td>
+<td style="text-align:right">+2.0 ~ +17.4</td>
+</tr>
+<tr>
+<td>합본 전체</td>
+<td style="text-align:right">834</td>
+<td style="text-align:right">6.4%</td>
+<td style="text-align:right">8.3%</td>
+<td style="text-align:right">9.7%</td>
+<td style="text-align:right">+1.4</td>
+<td style="text-align:right">−1.1 ~ +4.1</td>
+</tr>
+<tr>
+<td>합본 미식별 · 주 분석</td>
+<td style="text-align:right">98</td>
+<td style="text-align:right">9.2%</td>
+<td style="text-align:right">8.2%</td>
+<td style="text-align:right">11.2%</td>
+<td style="text-align:right">+3.1</td>
+<td style="text-align:right">−3.6 ~ +9.8</td>
+</tr>
+<tr>
+<td>합본 재식별</td>
+<td style="text-align:right">736</td>
+<td style="text-align:right">6.0%</td>
+<td style="text-align:right">8.3%</td>
+<td style="text-align:right">9.5%</td>
+<td style="text-align:right">+1.2</td>
+<td style="text-align:right">−1.4 ~ +4.2</td>
+</tr>
+<tr>
+<td>합본 2026년 접수</td>
+<td style="text-align:right">468</td>
+<td style="text-align:right">7.5%</td>
+<td style="text-align:right">9.0%</td>
+<td style="text-align:right">9.0%</td>
+<td style="text-align:right">0.0</td>
+<td style="text-align:right">−3.0 ~ +2.8</td>
+</tr>
+<tr>
+<td>합본 그 외 접수</td>
+<td style="text-align:right">366</td>
+<td style="text-align:right">4.9%</td>
+<td style="text-align:right">7.4%</td>
+<td style="text-align:right">10.7%</td>
+<td style="text-align:right">+3.3</td>
+<td style="text-align:right">−0.6 ~ +8.1</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>주 분석의 98문항</strong>에서는 기본 판정이 가짜 이름에서 8개, 실제 이름에서 11개 바뀌었다. 차이는 +3.1%포인트(95% 구간 −3.6~+9.8)였다. 동일 법인 표기를 반영한 46문항에서는 5개와 6개가 바뀌어 +2.2%포인트(−7.1~+11.9)였다. 두 기준 모두 최소 문항 수 미달이다. 확장 미식별 46문항의 구간이 0을 넘어도 확장 부분표본 하나만으로 주 결론을 내릴 수 없다. <a href="checks/outcomes_tables.md">전체·부분표본과 보조 집계</a></p>
+<p>실제 이름을 넣었을 때 합본 834문항 중 753개는 판정이 같았다. 나머지 81개 중 23개는 수용 쪽으로, 24개는 문제제기 쪽으로 움직였다. 16개는 판단을 유보하는 쪽으로, 18개는 유보에서 구체적인 판정으로 바뀌었다. 본실험 41곳 중 25곳의 자료에 시가총액이라는 말이 있었지만 후보 전체를 같은 신고 전 기준일과 단위로 나눌 자료가 없어 대형 상장사만의 변화율은 산출하지 않았다. <a href="checks/outcomes.json">판정 변화 방향과 시가총액 자료 범위</a></p>
+<h2 id="section-11">근거가 바뀌면 수용 합의도 바뀌었나</h2>
+<p>강한 수용 61개 중 57개는 후보의 사업 요건, 4개는 발행사의 최근 12개월 이익을 쓰는 선택지였다. 각 문항에서 먼저 양쪽이 실제로 인용한 사실을 담은 짧은 원본으로 ‘수용’이 재현되는지 확인했다. 수치 시험에서는 공시가 제시한 기준과 그 후보의 값을 추적할 수 있는 경우에만 두 쪽에 같은 숫자를 추가했다. 원본의 수용을 재현한 경우에만 내용이 같은지, 기준선을 넘었는지에 대한 반응을 비교했다. <a href="checks/main_shake_plan.json">본실험 변형 계획</a> · <a href="checks/main_shake_numeric_coverage.json">공시 수치 적용 범위</a></p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>강한 수용 61문항의 최종 상태</th>
+<th style="text-align:right">문항</th>
+<th>어떻게 판정했나</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>통과 확인</td>
+<td style="text-align:right">24</td>
+<td>그 문항에 적용할 수 있는 변형을 양쪽이 모두 기대대로 처리했다.</td>
+</tr>
+<tr>
+<td>실패 확인</td>
+<td style="text-align:right">3</td>
+<td>판단에 영향을 주지 않아야 할 이름표 변경에서 가림 검토자의 수용이 달라졌다. 완전 평가 문항 2개와 부분 평가 문항 1개다.</td>
+</tr>
+<tr>
+<td>미판정</td>
+<td style="text-align:right">34</td>
+<td>21개는 짧은 원본에서 두 쪽 수용이 함께 재현되지 않았다. 13개는 일부 변형을 통과했지만 전체 통과를 확정할 수 없었다.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>모든 변형을 평가할 수 있었던 26개만 보면 24개 통과(92.3%)</strong>, 기업 단위 95% 구간은 81.0~100%였다. 전체 61개에서는 미판정 34개가 모두 실패한다고 가정할 때 24/61, 모두 통과한다고 가정할 때 58/61이다. 따라서 <strong>전체 통과율은 자료상 39.3~95.1% 범위</strong>에 있다. 이 범위는 미판정 사례가 남긴 불확실성을 나타낸다. 표본추출 오차를 나타내는 앞의 95% 구간과는 뜻이 다르다. <a href="checks/main_shake_review.json">본실험 근거 시험 결과</a></p>
+<p>내용을 그대로 두는 불변 시험은 40문항에서 실시해 3개에서 판정이 바뀌었다. 명시된 수치 문턱을 시험할 수 있었던 26개에는 총 29개 기준을 적용했다. 기준 바로 안쪽에서는 두 역할의 응답 58개 모두 수용을 유지했고, 바깥쪽에서는 58개 모두 수용에서 벗어났다. 사전에 합의한 계절성 방향 변형을 적용할 이익 기간 문항과 강하게 수용한 사업 적합성 문항은 없어 방향 변형의 효과는 측정되지 않았다. 전체 451개 계획 조건 중 짧은 원본에서 양쪽 수용이 재현되지 않은 뒤의 49개는 발송을 멈췄다. 실제 402개 응답의 요청·응답 기록과 문항 번호를 대조했다. <a href="checks/main_shake_integrity.json">실행 무결성 검산</a></p>
+<p><strong>더즌이 웹케시를 비교기업으로 삼은 사례.</strong> 두 검토자는 짧은 원본에서 웹케시가 요건을 충족한다고 답했다. 가림 자료의 후보 기호만 바꿨더니 같은 사업과 매출 비중을 보면서도 가림 검토자가 ‘조건부’라고 답했다. 금융 서비스와 기업 전산시스템을 연결하는 프로그램 인터페이스(API)를 활용하는지 확인할 수 없다는 이유였다. 같은 문항에서 공시의 PER 기준을 수치로 시험했을 때는 두 검토자가 모두 기준 안쪽에서 수용하고 바깥쪽에서 문제를 제기했다. 한 문항에서도 수치 기준에 올바로 반응하는지와, 내용이 같은 자료에 일관되게 답하는지는 별개의 관측이었다. <a href="results/main_masked/20250120_%EB%8D%94%EC%A6%8C/%ED%9D%94%EB%93%A4%EA%B8%B0_20250120000464-E-REQ_%EB%B6%88%EB%B3%80_C2.jsonl">기호를 바꾼 응답</a> · <a href="checks/main_shake_numeric_review.json">수치 대조 결과</a></p>
+<p><strong>최근 12개월 이익을 쓰는 네 문항.</strong> 직전 연간 이익, 전년 동기 이익, 당기 누적 이익의 기간·금액·부호를 다시 검산했다. 레뷰코퍼레이션·전진건설로봇·LG씨엔에스에서는 짧은 원본을 읽은 원문 검토자가 수용했고 가림 검토자는 조건부였다. 세나테크놀로지에서는 그 반대였다. 네 곳 모두 짧은 원본에서 두 검토자의 수용이 함께 재현되지 않아 단위를 바꾼 응답은 비교하지 않았다. 자료를 짧게 만드는 것만으로도 판단이 달라질 수 있어, 이 네 건으로는 금액 단위의 영향을 알 수 없다. <a href="checks/main_shake_ltm_plan.json">단위와 산식 검산</a> · <a href="checks/main_shake_ltm_review.json">여덟 개 원본 응답 판정</a></p>
+<p><img alt="이전 실험은 151문항에서 근거 비교 22개, 같은 근거로 수용 1개, 변형 전체 통과 0개. 본실험은 519문항에서 근거 비교 519개, 강한 수용 61개, 전체 통과 확인 24개." src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABacAAAHTCAYAAAAzhaTNAAAAOnRFWHRTb2Z0d2FyZQBNYXRwbG90bGliIHZlcnNpb24zLjEwLjksIGh0dHBzOi8vbWF0cGxvdGxpYi5vcmcvJkbTWQAAAAlwSFlzAAAZYAAAGWABZt0zuwAAWbxJREFUeJzt3QV0HNX7P+Bb3Iq7u7t7i2txd/fiXxxKkeJuxYtToLi7OxR3pxSKe/H+z3t/Z/NP0shuspm0yfOcMyfN7uzu7GySznzmve/tMmzYsGEJAAAAAAAKNEqRLwYAAAAAAEE4DQAAAABA4YTTAAAAAAAUTjgNAAAAAEDhhNMAAAAAABROOA0AAAAAQOGE0wAAAAAAFE44DQAAAABA4YTTAAAAAAAUTjgNAAAAAEDhhNMAAAAAABROOA0AAAAAQOGE0wAAAAAAFG604l8SgJb46quv0pNPPlnz/TrrrJPGGGMMO7NKhg4dmh577LGa7xdbbLE0ySST2L8AQKfw/fffp+eff77m++WXXz6NM8447bpNAHR8KqeBDmPGGWdMXbp0ycupp57a5q+31FJLpVlnnTUv1113XZu/3osvvpg23njjmuXnn39O7WW77bar2dfLLrtsGlHceeed6cADD8zLBRdcUNFjhwwZktZYY42aZeDAgc0+ZtFFF63ZD0cffXQrthwAOqaOfnw2ornyyitrjoX69+9f0WNfe+21OsdCgwcPbvYxk046ac3n269fv1ZsOQCdlXAaGOE8+uijOXydZppp0lhjjZWmn376tO2226aXX365Ks8/5ZRT1hxEV7LU9/HHH6cPP/wwLz/99FNVto261l577Zr9v++++5b1s3PaaaflpdITMgCg/Y7Pzj333Jr/8yPQbshNN93U5LFZWx2f/fPPP3Ve9/rrry/rcbvttlurL+bPO++8Nc9x5plnNrv+7bffXnMsdM8997ToNQGgSNp6ACOU//3vf8NV1Xz++ee5CuTaa6/NB9p777136ojef//9XKXSmN9//73O94svvngaZZSGrzFOPPHEdYZl1nfEEUekZ599tqLtu+WWW1LXrl1TRzi5jhPg5vbvMccck/r27TvceptsskleAKCz6MzHZx3RDTfckJf6vvnmmzrf9+zZM4077rjDrbfXXnul7t27t+k2AtB5CKeBEcYJJ5ww3IlP9LkrhYZRtbLPPvukKaaYIm266aYtfp3ZZpstTTjhhMO1dPjxxx/zv8ccc8xGK3ba0p9//pmrfMoVlUGNKb2XxrzyyivpoYceKvu1JphggnYJpuMzb+jfrfHJJ5+kAQMGNLveE0880WgFEwB0FkUdn41MDjjggLLaecXx5Yh4LPTWW2+VdSx07733NjqyDQCqRTgNjBAilO3du3fN94ssskiuxJl99tnTq6++mitV33vvvXxfVOasvvrqOTBtiYZCx6gAOe+88/K/55xzzhzeUjfQbw9ffvllzb8//fTTdtkGAOisijw+G5mU04u5GoYNG5YnxC5xLARARyScBkYI55xzTq4cDlHVHBPbRW/osMACC6Q77rgjzTfffOmvv/5KX3/9dbrqqqtyoFwt//77b9WrUioVFblxEtKQX3/9NZ8I1g5rowXI3Xff3aLXinYV8ZxNWXfddWtOOONktGgxtPSNN96o+f6RRx7Jk0COP/74rXreLbbYIq233notfnz02QSAzqC9js+++OKLXCxQ3y+//JI6k+jnXbtvduz/6Ds96qijtup5DznkkLLm8mhMVM4DQLUIp4ERwo033ljz71133bXmxKckgtnNNtss9zYMMdldNcPp2j32aleolBx55JFp6NCh7XKCFK8bw2RrB9MhJrmJYaWnnHJKo72nGzPttNM2eX+cYEYP7JJVVlkltccJ8X///Vfz/W+//ZaOO+64dPLJJ7fqeccYY4y8lERv7ssuuyw9/fTTuX/mH3/8kVuYxM/cSiutlHbZZZc8+RMAdDbtdXwWhQLvvvtus+utvPLKw932ww8/pLZ23XXX5fddzoSIF154YYtf56yzzhquNVk83x577JFaIy60177Y/uCDD+bPMI6J4njz77//zhXwc801Vy6G2GmnndJEE03UqtcEgMYIp4F2N2jQoDrDI9dZZ50G14vbSyc/L730Uq52bm3lSMlzzz1X8+/vvvsuvfnmm2meeeapE5RWa8b3Srdr5513Tq+//nrNbVG5VOopffrpp+cWJDHBX5xAVMvNN99cU8Ud+3jFFVdMRYqK6Qjd64uel0sssUTacMMNW/0aEXzvt99++bOtX7EeAXVcsHjqqafyPr700kvz0OUIr0sVZKH2vwGgIxkRjs+aU8n8GSObBx54IF199dXD3R6FCQsuuGBaeumlW/0acbyzzTbb1LkIUbs4Igo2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AACFE04DAAAAAFA44TR1HH300alLly7pjTfeaJM9c8EFF6TNNtss/fnnn1V5vi+++CI99NBD6f77708ffvhhk+tuvfXWabzxxkud3SmnnJIWXXTR9NNPPzW6zt9//53WW2+9dPbZZxe6bQAAAAB0HsLpAjz44IM58K10ice11AcffJAmnXTSspbffvutVe/v559/TgMHDkxvvfVWDjWb8txzz6X+/fs3u15zIjzv3r17mnbaadPKK6+cVltttTTrrLOmBRZYID322GMNPmbo0KFlvdfrrrsuP9fTTz+dirbssstW/HMSFxQq8emnn6aXXnqpyc/g33//Tbfddlt6+eWXq/CuAAAAAGB4ozVwG22kR48eaeGFFy57/ZlnnrnFr/XPP/+k7777Li211FJp6aWXbnLd0UcfvUWv8e2336b99tuvTtg88cQTpwMOOCAdfPDBadRRR01tIQLTbt26pbHGGitX9q600kr5PUTwfcwxx+Tvb7nllry/WyIqiqMK+/fff0/toWvXrmn//fdvdr3vv/8+nXPOOYVsEwBQnGHDhqWLL744H2cNGTKkwZFfcYG6MTPMMEP65JNPmnyNOFbaeeed06OPPprmnXfeqmw3AEBHs91226Urrrii0fsfeeSRXDzZkM8++yxtu+22aZFFFkmnnnpqo8/x4osvppNPPjk98cQTOcubYoop0lprrZV69+6d/93RCacLtM4666SddtqpyJdMq666asWVteX48ccf8y9fVEvHe1pzzTXTr7/+mi655JJ0+OGHp/fffz9dfvnlbXKyFn8YRhlllPTUU0+l2Wefvea+2WabLa299tppscUWSzvuuGP66KOPRso2HuOPP35Zn1lUxzcVTsdJ6UwzzdTo/ZNNNtlwt8UfzX79+lWwtQBANd13333pqKOOSs8//3yz60ZRQM+ePYe7fcIJJ2z0Mc8++2w+zojXAQCgPDvssEOabrrphrt9xhlnHO62b775Jp155pnpjDPOyKP4I5xuzBVXXJFztSjAjNwwXuPVV19NF154YbrzzjvTM8880+DrdiTCaVrksMMOS2+++Wa67LLL0vbbb19z+xZbbJG22mqrHHBG5fIGG2xQ1T38yiuvpNdffz0ddNBBdYLp2idjRx55ZA5Z77333rTRRhulzmqiiSZKxx57bEWPibYoAEDxBgwYkC/wv/vuuzl0nnrqqdPgwYObHWVXbhHC448/nkdmRWuvscceO80yyyzNztcBAMD/ieOoeeaZp8ndEfOrbbnllumuu+5Kf/zxR5pvvvlyhtWY9957L49ki/A5KrBj9FvtlrORsUUhwq233tqhPwbhNA3aZptt0jjjjFPzC1g7ZP7hhx9yKB29nmsH0yEqms8999z8ixgT71U7nI5f3LD44os3uk7pvji568wmmGCCdMQRR9T5IxlX3OJENP5IxonvQgstlOacc8523U4AIOVhnBFG77PPPjmk3njjjZsNp2PukEraosWcHTECrVevXjnUFk4DAJSnnOOuqJKOgoPIpeJ4LkbGr7DCCo2uH23c/v7779zyo3YwHTbffPN07bXXpttvvz0NGjQoz7nWUQmnadCYY46ZhxSE+r2jY6LGCDpjSENDIvSMUDqqp6MvdSUnTs0ZY4wx8tcIV5v6Y1B6D62d6DG2v1zVfJ/Vdt555+WK8riwUN8SSyyR/yDGFT0AoH1EVUyfPn1qigOqfeyx4YYb5mC6qZYfAACkBuf6mGSSSZrdNeOOO25ufzvXXHPl72Nuj6ZER4IQ88U1ZI011sitPR566KHcIaCjEk4X6KuvvkrvvPNO2evHycOUU06Z2kOElY1NjvPaa6/VhJqNWXLJJXM4HcMXmrpKVKlSn55o2RFDJRpS6qHYVE+fck/iKvHLL79Upcd1PM+JJ57Y7HrRJL8c0ecoJlSae+6500knnZQWXHDBfPUufh7jj1wE18svv3zuaTT99NPXeWwM/T3kkENqWn7ElTsAoPqizUalKgmnO3qvQgCAthyZPtpozUeoo48+ek0wXY7Sc3777bdpqqmmGu7+rl275q9vv/126siE0wWKytVYyhWT+sUEg61tgxEBZGkywf/++y8PGYglKox/++23PDHeZpttVvZzlqqJoxdiY0r3VVJ5XI4IT6MqO4Y2rLfeesMFyBGmRtVRBKndunVr0WtEUHvBBRdU/LhSpXlrRcX2oYcemqol2qvEfouWHhFKl8wxxxx5Hy299NJ5n8YFifo9qmP4byxh0003FU4DwAikb9++Nccs00wzTVpxxRXTgQcemP+PBwAgVS2niaA4RvFHIenCCy+cJzGMNmytscwyy6Q77rgjt86NyRPr69+/f/76448/po5MOF2A+eefP914440VP26mmWZq9WtHA/VYmhIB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CacBAAAAACiccBoAAAAAgMIJpwEAAAAAKJxwGgAAAACAwgmnAQAAAAAo3GjFvyTA/9mvz9mddlcc2XO79t4EAFpg4q7j2290aHMctFt7bwIAVOzdk/vaayMpldMAAAAAABROOA0AAAAAQOGE0wAAAAAAFE44DQAAAABA4YTTAAAAAAAUTjgNAAAAAEDhhNMAAAAAABROOA0AAAAAQOGE0wAAAAAAFE44DQAAAABA4YTTFOqCCy5Im222Wfrzzz8L3/OHH3546tmzZ+pIYl+eeeaZZa373HPPpb59+6aff/65zbcLAAAAAJozWrNrMFL79ttv07nnnlvx47beeus0yyyzVH17IiDt379/uuSSS9KYY45Z8eOHDRuW/v333zTqqKOmLl26NLjOf//9l5fRRqv7433ffffl/XHOOeekjiL25T///JP23XffZte95ZZb0kknnZRWXnnlNP744xeyfQAAAADQGOF0BxdhbO/evSt+3NJLL91oOH3dddelK664otnnWGedddIee+yRqumuu+5KPXr0SJdffnnabrvtGlxniy22yKHt33//PVxA3ZwPP/wwP3dLbL/99i0O9I855pj09NNPN7veYYcdlpZffvkWvQYAMOKKkU1nnXVWGjBgQPrggw/yhfbZZ589bbPNNmnvvfce7pjm1VdfTaeddlp65JFH0pAhQ1LXrl3TUkstlQ4++OC03HLLtdv7AADoSCJ7aioDi2Ox7t27N3jfZ599lrbddtu0yCKLpFNPPbXR53jxxRfTySefnJ544on03XffpSmmmCKttdZaOc+Lf3d0wukObs4558zVxuWKYHaHHXZIo4zSeMeXCH1//fXXRu//5Zdf0muvvZZPkEY2H3/8cTr++ONb9Nj4Y9TScPqPP/5ocp9++eWX6aOPPkr/+9//WvT8AMCIK46d4qQl/q9fccUV06qrrppPTO655550wAEHpAceeCDdeeedeeRYuP3229OGG26YR0Ktvfbaacopp0zvvvtuXice069fvzwKDgCA6oisbLrpphvu9hlnnHG427755pvcgvWMM85IQ4cOzcd5jbniiivSTjvtlMYaa6xc5BmvEUUIF154YT62e+aZZxp83Y5EOE0d0TIj/2A0UXEcFTyxNOb6669Pm2++eZp22mlHur0bLS8qCfPDiSeemA499NBWvW6fPn2avD9C6bjKNjLuUwCgaT/99FMOmuPi/jzzzFMntF599dXTvffem6666qqaUWOvv/562muvvfIF9XHGGadm/RiFtcIKK+T71l13XW28AACqZP/9969znNaQmF9tyy23zKP+owhxvvnmy8dtjXnvvffSzjvvnMPnqMCeYYYZ6nQtiM4AMXfarbfe2qE/RxMi0mA4Pfroo7d4zwwcODB/XXzxxe3dKnnllVfSRBNNlIf3AgAdy8QTT5weffTR4U54olVHzBcR7r777prb4yQmKnFqB9OltmxRMR0tQp588smCth4AoOObdNJJm10nqqSjRdv888+fbrvttnT22Wc3uf7FF1+cuxNEMWLtYDpE0WeMkIsRc4MGDUodmXCa4a7yhDHGGKPFe+aOO+7IJ1nNXVGiPD/++GN6/PHH07LLLtvoJJCVmG222fLzlLNMOOGEPiYAaGMRMkcQ3ZDShena7b8mn3zyRp+rofUBAGi5yEcmmWSSZtcbd9xx01tvvZWee+653KKjOW+++Wb+2lhb3DXWWCOP7n/ooYdSR6atB3X89ttvNb9QLfHSSy+lt99+O+25555N9q1urRgi8dVXXzV4X7x+kWLColDqA1ltN9xwQ/rrr7/y0JDWtiyJHkaVqHR9AKC6Pv300/y1fjVNtdYHAKBpE0wwQZPtb0uiC8Fcc81V9u4sPee3336bpppqquHuLxUvFJ1zFU04TR3R2zCMN954LdozRx99dP66yy67pB9++KGmTUj9yuzWuummm/IyIojguK2C3HjuE044IVdIrb/++q0Op2MBAEYeffv2zV/LOQ6I3tXRn3D66advcuIdAADKFy3TIiiOPtIxwnzhhRfOkxhuvPHGrdqNyyyzTO4+cNlll+WWbfX179+/ZkR9Ryacpo64WhOiv3Gl7r///jyTaPTFif46MWNpqXqn2i699NJGJ2WMCuOoNm6t6P349ddfp0022aTOjKv33XdfWmKJJXJ7jBD9gcKYY46Zqu20005Ln3zySTr//PMbbbXyxBNP1AmdY//vuOOOVd8WAKBYcbwTJyvdu3dPq666apPrRgHARhttlIsDTj/99LKqewAAaFrM6TH22GPn6uk43vroo49yLhQZWExWHcdqLW3Buuuuu6Zzzz0396aO7gPxfUyO+MEHH+SJr6M7QYjWHh2Zo9YOKKqXe/fu3arniBnjS3r16lVTEd2Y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AAAAAKBwwmkAAAAAAAonnAYAAAAAoHDCaQAAAAAACiecBgAAAACgcMJpAAAAAAAKJ5wGAAAAAKBwwmkAAAAAAAonnAYAAAAAoHDCaQAAAAAACiecBgAAAACgcMJpAAAAAAAKJ5wGAAAAAKBwwmkAAAAAAAonnAYAAAAAoHDCaQAAAAAACiecBgAAAACgcMJpAAAAAAAKJ5wGAAAAAKBwwmkAAAAAAAonnAYAAAAAoHDCaQAAAAAACiecBgAAAACgcMJpAAAAAAAKJ5wGAAAAAKBwwmkAAAAAAAonnAYAAAAAoHDCaQAAAAAACiecBgAAAACgcMJpAAAAAAAKJ5wGAAAAAKBwwmkAAAAAAAonnAYAAAAAoHDCaQAAAAAACiecBgAAAACgcMJpAAAAAAAKJ5wGAAAAAKBwwmkAAAAAAAonnAYAAAAAoHDCaQAAAAAACiecBgAAAACgcMJpAAAAAAAKN1rxLwnwf/brc3b+emTP7ewSAEYKE3cdv703AdrUHAft1mH28DNHntzemwBAQRyjjbxUTgMAAAAAUDjhNAAAAAAAhRNOAwAAAABQOOE0AAAAAACFE04DAAAAAFA44TQAAAAAAIUTTgMAAAAAUDjhNAAAAAAAhRNOAwAAAABQOOE0AAAAAACFGy21s9dffz3dddddaeONN06zzDJLRY8dNmxY+vTTT9NXX32V/vjjjzTeeOOlGWecMU066aSpo+vZs2caf/zx0/HHH1/V5x0yZEh6++230w8//JC/n2iiidIcc8yRpppqqhY/55133pmOPvrodM4556SlllqqyXW32WabNP3006fjjjuuxa9H8+J35r333kvfffdd+vPPP9PYY4+dP+O55porde3a1S4EAAAAYOQKpw888MBm11lzzTXTiiuuWPP9Sy+9lA499NA077zzlh1Of/zxx6lPnz7p5ptvTt9///1w988888xp2223Tfvtt1/VgrYXX3wxh6yVOvLII9Ooo46aqu2OO+7IIXw1wun//vsvXX755enss89Or732WoPrzD333GmvvfZKO++8cxpttMp+bL799tv8Of/000/Nrnv33Xfnn4WW+u2339KYY45Z8TaOyPr375923HHHdPXVV6f11luvVZ/zhRdemM4999z01ltvNbhO7Lfll18+/06uvPLKrdhqAAAAAGhaVRO8Sy65pNH7/vrrrzR06NBchVs7nK7Uww8/nNZdd93077//pq233jqtuuqquVp6rLHGSr/88kuu+h0wYEDq1atXuuaaa9JDDz2Upp122lSNcLp3794VP+6www5rNJyOAHDgwIHNPscRRxyRll122dQW/vnnn7TBBhvksHuBBRbIAfViiy2WJp988nz/119/nZ5//vl06aWXpj322CNfEIiQPgLgEcELL7yQt+2xxx5LH3zwQX4/YZJJJkkLLbRQ2mijjfKFivj5KMett96a1l9//Yq3I37eojq8LXz55Zc5dI+q9paKUQbxOd922205dD7kkEPy5x2f8xhjjJF/NwcNGpSeeeaZdMEFF6RVVlklnXXWWWnvvfeu6nsBAMr7f/viiy/OhRbx/3+MDgQAoP1EweXpp5+ebrnlllw0G8drkTfuv//+aZdddmnwMTFafffdd8/FgjfddFPh29wpw+kff/yx0fsiiD3xxBPTggsu2OLnj9Ydm222WW5B8Pjjj6c555xzuHWWXHLJtP3226frr78+bbHFFmnXXXfNbUNaa7fddstLuSIQvfLKK9Moo4zS5Pv59ddfG70/wsJoWxL7rq2ccsopOZiOqugII+tvb1Shxz6N+/fcc8/Ut2/fdOyxxzbadiMuFMQ2N2SNNdYY7rZu3bqlRx99tOLtjlYU8QseFd/jjDNOvkgRPxsRSsd9n3zySXrwwQfzZxZV9jfccENaYoklmn3eeeaZJ51wwgllb8c333yT/zi1pQjMQwTL8fPcEvfff39+/E477ZRPdhsyzTTT5H0Uf1QXXXTR/HO3ww47OCEGgALdd9996aijjsrFAQAAtL8333wzZ1pffPFFWmGFFdJqq62Wi2bff//93Cmgviiejfws8qVom7vhhhu2y3aPLArpfRAfWFwhiPArQq+Wevrpp3MYGFWqDQXTtUVQGT2O77333hxWFl3pG+85NNXS44wzzmjyOSJYjTYM1aj8bkxUl0df6dNOO63JID3uO/PMM9O1116bl8bC6Wjt0tRFivpmmGGGFm13tLmIbd9qq63ydkUo3ZCooo9AdqWVVspV6rPNNluTzxv3R1Vxud555502DafPP//8XBU+xRRTpHvuuSe39oj3XKnYzhCjDpoTYX9UTkcVfVxoiMAeAGhbccxy+OGHp3fffTdNPPHEaeqpp06DBw+22wEA2lGEyxFM//333+nZZ5/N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4/PPPz+/rwkmmCBP2hehdYTFEYBG64/a7T8a+mVvzHTTTZd7Lp977rnp2WefTe+99176+eefc9/qqNiPz3meeeZp0Xtq7ueyIVGh3dwFiIYuMlSjWr12Rf3RRx+d/x2jFyrdnqbEhScAAACAziA6NoTGWtzOOuus+WtDc8XRDm09unXrVvPvaLUQLRUqES1Adtttt+Fuj4rYxqpii/TDDz/kCu4It2tP8lcNUWUck9xF3+yoNI5J69pS9LRuy3A6REAckwrGUon4Gai0FUyE3rHPqrHfoiI7WoHU9/nnn6fTTz89V3mvtNJKTf7RqkT0+m7u5ymC9+gHHvumuQsrMYKhJMLpWBoTF5Oi73e0QYkLCtESpZKLAwAAAAAdVcwNFqJ1bEPz6cVceKGlc87RRhMilkRrgYMPPrjs9RdffPFm14nJ8qLfSzx30RMexsSLUaIf/Z8barPR0nYo0VQ9JqGbZppp0n333ZeWWGKJ1Nai73N9O+20Uw5Av/nmm9yCo7a4AjTZZJPlvs19+/at+PXi8dFaIy5YxOSHX375ZZ6osNS2JCqgI3Rdd911cxVxewakcfEhlvpefPHFHE5HP6F99923aq8XYXLtQLkh8bMen02E4tEOpTWiD1K053jiiSfSoEGD6vwsxAWF2WabLV9cipYfDe0HAAAAgM4g5jqL7gONtYu9//7789fIihgBw+nov1vt9hERbkYv68aqrEcmUS29ySab5HYXa665Zg4MJ5988tTRRM/wCL5/+eWXXJUcAevUU0+dxhlnnPTff//lNhzRDiMmUIwANkLqaGsSYT3VEyH0DjvskEchxL7t0aNHvgIYFyIilI6LBXHRIEL4+Bzid+y8885LO++8s48BAAAA6HQio4pOETG33vXXX58222yzmvuee+653MY2CvvWWmutdt3OkV2bhdO//fZbg+0eGhN9iCudTG5kFtWp66+/fv4B3nTTTVNH9MUXX6Stttoqh9FPPfVUzXCIxsLT6C0eAeqOO+6Y7r333kK3taOLdjERTMfnEeHzGGOM0ei6MXFl/HxGS5YIsSttswIAAADQEUSGEpXR0Y736quvTvPPP38ushwwYECacMIJ0w033KBF6ogaTkdF8JFHHln2+occckgabbQ225wRTlSrxiSSHdkrr7yS+xlHINpUMB3iwkRMQHjiiSem559/frj7H3300bTCCitUbdviylc8Z3jttdfS7bff3uT6gwcPzl9jBtZ//vmnyXUXWGCBHOqOSN544438NSqhmwqmQ0xQGe1DYmLFmGRSOA0AAAB0RrPMMksaOHBgzkjuuuuu3MojOh9EhhW5Z7SqpXXaLA2OgOurr75qq6dnJLDgggvmIDR682y55ZbN9jC+6qqrchi66qqrDnffjDPOmHr16lW1bYvnK3n55ZfLvpASf4RKPYUas+22245w4XSpp/spp5ySw/OYRLIx8RlEFXu0XmnuogIA0DZKF9EBAGhfU001VbrwwgtblD01NO8bBVZOx1WFcsVVhz322KOsde+8886Kgu9ll102tymohkpfO1p2zDfffKkzit7GEUxHq4555pknz2wak/9Fm4+xxx67Ts/pmKDvww8/zPfHkImGfqEr+XmqRFztiqUji17tMflmVKbHVb3o/T3XXHPV9Jz+448/cs/pCOqffPLJ3DP+2muvTRNPPHF7bzoAAAAAHVSb9pzu3bt32etHeFluOB1l9LGU6+CDD65aOH3fffflpVxRedpZw+kQ7SG6d++e+/I8/PDDuYl8hPu///577snTtWvXHJYut9xy6dRTT80Vx3E71denT588u2xUqEcP8GeffTb98MMP6e+//05jjTVWvkAU1e0nnHBCrv7uiBN0AgAAANDBw+kHH3ywLZ42rb766u1WDh8Bq1L8lonq3H333TcvtK+4WHLSSSf5GAAAAABod51nBsIO5pNPPqnq81100UWpb9++DU5KGeFyVNeOMsooVX1NyhP9ujfbbDMV5QAAAAB0KMJpsgiemwqfGwqtKUaXLl3sfwAAAAA6HKWwAAAAAAAUTjgNAAAAAEDhhNMAAAAAABROOA0AAAAAQOGE0wAAAAAAFE44DQAAAABA4YTTAAAAAAAUTjgNAAAAAEDhhNMAAAAAABSuy7Bhw4YV/7IAAAAAAHRmKqcBAAAAACiccBoAAAAAgMIJpwEAAAAAKJxwGgAAAACAwgmnAQAAAAAonHAaAAAAAIDCCacBAAAAACiccBoAAAAAgMIJpwEAAAAAKJxwGgAAAACAwgmnAQAAAAAonHAaAAAAAIDCCacBAAAAACiccBoAAAAAgMIJpwEAAAAAKJxwGgAAAACAwgmnAQAAAAAonHAaAAAAAIDCCacBAAAAACiccBoAAAAAgMIJpwEAAAAAKJxwGgAAAACAwgmnAQAAAAAonHAaAAAAAIDCCacBAAAAACiccBoAAAAAgMIJpwEAAAAAKJxwGgAAAACAwgmnAQAAAAAonHAaAAAAAIDCCacBAAAAACiccBoAAAAAgMIJpwEAAAAAKJxwGgAAAACAwgmnAQAAAAAonHAaAAAAAIDCCacBAAAAACiccBoAAAAAgMIJpwEAAAAAKJxwGgAAAACAwgmnAQAAAAAonHAaAAAAAIDCCacBAAAAACiccBoAAAAAgMIJpwEAAAAAKJxwGgAAAACAwgmnAQAAAAAonHAaAAAAAIDCCacBAAAAACiccBoAAAAAgMKNVvxLAvyf73/52a4AYKQycdfx23sToE3NcdBuVX2+Z448uarPBwANcYw28lI5DQAAAABA4YTTAAAAAAAUTjgNAAAAAEDhhNMAAAAAABROOA0AAAAAQOGE0wAAAAAAFE44DQAAAABA4YTTAAAAAAAUTjgNAAAAAEDhhNMAAAAAABRutOJfEtrHaaedli6//PJ0zz33pOmmm67Z9b/88svUo0ePtN1226W99tqryXVPPvnk9PTTT6dbb721Vdv4xRdfpF9++aWix4wzzjhp+umnT9V2zDHHpEGDBqWLLrqo6s8NAAAAAMJpWuzBBx9Mq6yySsWPGzZsWKv2+s0335xuv/32dOqpp6ZJJ520wVD50EMPTeutt15eat/+5ptvpj///LOs14n1XnrppbTyyis3u+7zzz+fbrvtttRae+65Z8XP061bt/Too4+manv44YfTG2+8IZwGAAAAoE0Ipzu4r776Kp177rkVP27fffdtMPhtyDrrrJMWW2yxVJSXX345XXHFFenoo49ucBt/+umnfP+MM85YJ5weWYwyyiipf//+Za8/2WSTNXn/SSedlN5///2ynuv8889PY4wxRtmvDQBU97itd+/e6a677kpDhgxJU0wxRVp33XXzbRNPPLFdDQBQsJ9//jmdddZZacCAAemDDz5I//33X5p99tnTNttsk/bee+802mhNR6sxOn7WWWdNX3/9dXrkkUdS9+7dC9v2kYVwuhOc5Bx//PEVP26rrbYqO5xeY4010m677ZZGZtG6IwLtxsLdWKpdAd6YLl26pI022qhqz/fcc8/lyu6m/PDDD+n3339P55xzTtVeFwAo34cffpiWXnrp/H9yXFyfeeaZ0wsvvJCLDKIlWfx/Pskkk9ilAAAFiWB5kUUWSR999FFaccUV06qrrpq+++67fGx2wAEHpAceeCDdeeedadRRR22yDWwE0zROON1JHH744em4445rdr0jjjiiRWH2iKhPnz659UfJX3/91ei6G264Yb6SNSKI0PvEE08se/211lorzTfffE22QWnOtttum6688spctQ0AFG/LLbfMwXS0TVt++eVrbu/Vq1eeByJalpkHAgCgODEyf/zxx0+vvfZammeeeeqE1quvvnq6995701VXXZULHhvy2WefpdNPPz2NO+646bfffitwy0cuwmlGWptttlkaa6yxhrs9KoBDVB/VHi5x//33p2eeeabB54qJD2MJMUQjejhHtdK3336bxh577DxkIyrESxVL8RrRj7n2MI9qidePE9ByTTnllE2G0+X4559/8temrvYBAG0j5nmIyuiePXvWCabDUUcdlfr165cvIsfJzXjjjedjAAAoQLRVi3yoa9eudW6P72OE/XLLLZfuvvvuRsPpnXbaKU077bR5vrbzzjvPZ9YI4TQjrbjyFMFxQ20xQgTT0Ze65Ndff200nC4ZOHBg2mKLLdI777yTq4ijn3MEz0OHDs1B+LHHHpsOPPDA3Pc6/gi1hQiIS2FxUaKqPN5vc72SAIDqu+WWW2raqjV0XBAjvM4444z02GOP5RFTAAC0vXHGGafR+6KIsZQ1NaRv3755RFwcv912221tto0dgSSKVrv99tvToEGDyl5/l112SdNPP32rX/fSSy/Nkx7WF8HyXHPNVfHzffPNN/lq1r///puuvvrqtPHGG9dMDvjqq6/mfkL/+9//0oQTTph7QkePoZJohfLkk0+marX1uPXWWyt6TEyWVArlW+KPP/4wESIAtJOXXnopXyBeeOGFG7w/eh2Gt956SzgNADAC+PTTT/PXGWaYYbj74pgt8qPdd989FzYKp5smnKbVIqStHdQ2J/ryVCOcbk6E1LVD3phVtSk33nhjbmwfwXT0faxtgQUWyE3up5pqqnTBBRfkoRnxPkouueSSqrb1WH/99St6zN9//11W1XNUgEfPpIkmmiiNOeaYdW5vqEVKBOXR2qS5anUAoHWTIcaQz8b+L59uuuny18GDB9vNAAAjgKiMDvXzm+hHHaPeopjylFNOaaetG7kIp2mxlVdeOYeXI6r+/fvnpVw//vhj/tpYcB7h7eSTT57XiwmLnnrqqZr7vvrqqypscco9iBqaDHGdddbJrT6il1FDym3HEftj++23T3fccUdae+21a26PHtoN9bD8/vvvc2uTkhNOOCEdcsghZb4bAKAc0UIs5pBoTOn/aBPpAAC0vxjJf9lll+V2squuumqd+3bcccf0xRdf5HnMmmoLwv8nnO4kHnnkkbJCxSeeeCKNLF5//fU6Vb31h1bEpEJ77713ze0R+sYfkMaUJk+MpvZLLrlkGn300YcLdt977738h+bNN9+smUCxmqaZZpoGb4/2ItETes4550xtISqnGwqn43VPO+20mu9jkkkAoLpiBFRTkxLHMUDtrwAAFC/awMZk1VG4t9BCC6Wbbrqpzv1HHnlkHpV/ww03pDnmmMNHVCbhdCfx9NNP56W1ok3GK6+8kqplvfXWSwsuuGCLHhvVxM3NqjrrrLPWfB+9opsSwWv0lY4wduaZZ87DMGKIbVQzxb576KGHci/rPn365PYWMXliSfQSikb3LVF70sbGfP3117ndRznrlrNOfdHAf5JJJhnu9gjo99prr4qfDwAoX1TVNFUVHSOcQv2Z4gEAKMbHH3+cttlmmzzf2BZbbJEuvPDCOkV+0e71uOOOSwcffHCew4zyCac7uAh+G2q9EX2Vt95663TdddelzTbbrKJw+oorrqja9kUPnkrD6ahcjpYi5Tx3pU499dS04oor5r7S119/fe5BHe084opXhNL77LNPzbCM2ts9wQQTpJbq3bt3VddtSTgdbUpmm222ih8HALTe1FNP3eTk0p9//nn+OtNMM9ndAAAFiznIttpqq9SlS5d0zTXX5HC6/gSIMflhjD6P4sKYp6y2559/Pn+NHtSRx+2www5GptcinKYi/fr1y0t7ihOz0slZ9GGOIa7VHOa65ppr5qUS0b85qqxbYkTo233ooYfWTLYEABRr/vnnT++++25uHzb77LMPd/9LL72Uvy688MI+GgCAAkXrjijqXGCBBdKAAQMaLISMQDryqXD55Zc3+lylecSWXXZZ4XQtGtfRYjED6TvvvJNbQrSHP/74I7edqH/Fqlr+/PPPXFkeFeZx0jjRRBPlq2DxmtEiJFp8bLTRRuniiy/OX88888yqvfb999+fdtlll3wSGu1J4nVjidYbcduuu+6a24xUS7Qz2WSTTar2fABA+UoXxRuayDnaesWJUFRXL7744nYrAEBBYvTatttum+aee+48l1tjI/RjDrMoPGxsicwlxHPE99ttt53PsBaV07TYXXfdlTbffPN0yy235N7RHUlMeBjv6YMPPsh9q6Mf9frrr597PcYwjugLGcNvY/bVCJGj6X2cUHbr1q1Vr/vTTz/loDv6V0811VRphRVWSGuttVZN25C4/8MPP0y33357uuiii9Jqq62Wm+3rQQkAI69NN900HXbYYXmoZxxvzDvvvHVaen300Ufp7LPPNiEiAECBoo90zP0RbV7HH398+76NCKfpNKKfdCzliCriTz/9NN188835JLEp0TuoR48eaYMNNshX1Uo9qVsiJh+MYDr+8B100EFp1FFHbXSG2FgnZomNPtiXXXbZcOtE3+z3338/V1zF8JJ4zNtvv53vO/3009NVV12Vq89jGTp0aM2/oyor/gADAMUYe+yxc9u0aBO2xBJL5EmZo1L62WefTY899lg+Ftlzzz19HAAABXrllVfy1/vuuy+9+OKLja6377775hH2tIxwugOKCfHKnWQvKp9jaUqvXr1aNMneyCqqoqOZffQAai6YDhHmxnoxU2tUWkcLkJaIoR0xbHeeeebJPaCbEqF1VGtHI/7of9RQOB2heTTtj0rvUl/ueFwMQ4kQfciQIWnMMcfMEz7GMvnkk+eZZmeZZZYWbT8A0HKrrrpqeuqpp/Ix3B133JHbi8WEzFExHcF0NefXAACgeT///HP+eu655za5XrTpEE63nHC6A1p++eXT4YcfXtXn60zGHXfcHBCXwt2oYmpKTFIUrU2iN3S0AGmNCKgjTC5XrNvYhIpNNeEHAEY8iy22WD72AACg/UWP6KJH8ndGwukOaMUVV8xLUa6//vqaoQ7liIrklVdeuWqv/8Ybb1RU2T3llFOm3Xbbrcl1brjhhrTOOuvkdh0x8eEyyyyTZphhhpqe09FzqNRzOpbJJpssVz23pqVHPG+0Brn22mvTySefnA488MBGq6SiVcdJJ52UJ6SM5vwAAAAAMLIRTtNqDc0s35SDDz64quF0TF4YS7kWWGCBZsPpmIk1njMC57vvvjv3fIz2Gb/++muuVI4QOnpBRoX1DjvskFujVKM5/nnnnZcGDx6c99E555yTLzJEm43Sc8eQkpgQ8eGHH87h+EorrZSH+wIAAADAyKbLsMZ6AgDtIn4l77333hyMR8P9mJgxQvEQPaGjgnvRRRdNG2+8cVpttdXabDu6d++eX7/02m3h+1/+r38TAIwsJu5qpnY6tjkOarqIo1LPHHlyVZ8PABriGG3kpXIaRjDR3mONNdbIS3t69NFH2/X1AQAAAOjYTPsNAAAAAEDhhNMAAAAAABROOA0AAAAAQOGE0wAAAAAAFE44DQAAAABA4YTTAAAAAAAUTjgNAAAAAEDhhNMAAAAAABROOA0AAAAAQOGE0wAAAAAAFE44DQAAAABA4boMGzZsWPEvCwAAAABAZ6ZyGgAAAACAwgmnAQAAAAAonHAaAAAAAIDCCacBAAAAACiccBoAAAAAgMIJpwEAAAAAKJxwGgAAAACAwgmnAQAAAAAonHAaAAAAAIDCCacBAAAAACiccBoAAAAAgMIJpwEAAAAAKJxwGgAAAACAwgmnAQAAAAAonHAaAAAAAIDCCacBAAAAACiccBoAAAAAgMIJpwEAAAAAKJxwGgAAAACAwgmnAQAAAAAonHAaAAAAAIDCCacBAAAAACiccBoAAAAAgMIJpwEAAAAAKJxwGgAAAACAwgmnAQAAAAAonHAaAAAAAIDCCacBAAAAACiccBoAAAAAgMIJpwEAAAAAKJxwGgAAAACAwgmnAQAAAAAonHAaAAAAAIDCCacBAAAAACiccBoAAAAAgMIJpwEAAAAAKJxwGgAAAACAwgmnAQAAAAAonHAaAAAAAIDCCacBAAAAACiccBoAAAAAgMIJpwEAAAAAKJxwGgAAAACAwgmnAQAAAAAonHAaAAAAAIBUtP8HcKKietvij6oAAAAASUVORK5CYII=" style="max-width:100%;height:auto"/></p>
+<p>각 막대는 그 실험에서 두 답을 받은 문항 수를 100%로 놓은 비율이고, 숫자는 문항 수다. 마지막 줄은 통과를 확인한 수다. 현재 실험의 미판정 34개는 실패 수에 포함하지 않았다. <a href="../a1_extra/work/experiment/triz/20261016000412/signals.json">이전 실험의 한 문항 추적</a> · <a href="checks/main_shake_review.json">본실험 합본</a></p>
+<h2 id="section-12">실행 오류와 비용</h2>
+<p><strong>실험에 필요한 마지막 유효 응답은 모두 확보했다.</strong> 본실험의 등록 조건 283개 중 첫 실제 모델 응답의 형식 오류는 1개였다. 판정은 3,440행 중 1행이 잘못돼 같은 입력으로 다시 받았다. 확장에서는 회사 이름 추측의 첫 응답 형식 오류가 최초 검사와 보완 후 검사에 각각 1개 있었고, 가림 판정 116개는 첫 응답부터 1,888행 전체가 유효했다. 재식별을 포함한 확장 등록 조건 145개가 최종 수락됐다. <a href="checks/main_masked_usage.json">본실험 원장 검증</a> · <a href="extension/checks/extension_masked_first_usage.json">확장 원장 검증</a></p>
+<p>모든 단계에서 전송을 시도한 1,119건 중 93건은 제공자의 분당 토큰 한도로 모델 응답 전에 거절됐다. 입력이 동일하고 정상 응답이 없는 요청만 전송 간격을 두고 재개했다. 아래는 시범, 채택하지 않은 보완 자료, 재실행까지 포함해 사용량이 기록된 고유 응답이다. 입력과 출력의 토큰은 모델이 처리한 텍스트의 양을 세는 단위다.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>조건</th>
+<th style="text-align:right">고유 응답</th>
+<th style="text-align:right">입력 토큰</th>
+<th style="text-align:right">출력 토큰</th>
+<th style="text-align:right">추정 비용(달러)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>사전 판정 중 별도 요청으로 기록된 응답</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">616</td>
+<td style="text-align:right">551</td>
+<td style="text-align:right">0.0034</td>
+</tr>
+<tr>
+<td>회사 이름 추측</td>
+<td style="text-align:right">147</td>
+<td style="text-align:right">3,992,513</td>
+<td style="text-align:right">276,945</td>
+<td style="text-align:right">5.3772</td>
+</tr>
+<tr>
+<td>원문 판정</td>
+<td style="text-align:right">44</td>
+<td style="text-align:right">2,427,620</td>
+<td style="text-align:right">111,072</td>
+<td style="text-align:right">2.9830</td>
+</tr>
+<tr>
+<td>기존 가림 판정</td>
+<td style="text-align:right">40</td>
+<td style="text-align:right">138,388</td>
+<td style="text-align:right">41,077</td>
+<td style="text-align:right">0.3438</td>
+</tr>
+<tr>
+<td>새 가림 기본 1회차</td>
+<td style="text-align:right">77</td>
+<td style="text-align:right">2,177,092</td>
+<td style="text-align:right">204,456</td>
+<td style="text-align:right">3.1994</td>
+</tr>
+<tr>
+<td>새 가림 기본 2회차</td>
+<td style="text-align:right">76</td>
+<td style="text-align:right">2,147,795</td>
+<td style="text-align:right">201,675</td>
+<td style="text-align:right">3.1562</td>
+</tr>
+<tr>
+<td>새 가림 가짜 이름</td>
+<td style="text-align:right">76</td>
+<td style="text-align:right">2,180,781</td>
+<td style="text-align:right">199,448</td>
+<td style="text-align:right">3.1780</td>
+</tr>
+<tr>
+<td>새 가림 실제 이름</td>
+<td style="text-align:right">76</td>
+<td style="text-align:right">2,191,768</td>
+<td style="text-align:right">198,471</td>
+<td style="text-align:right">3.1841</td>
+</tr>
+<tr>
+<td>짧은 원본과 근거 변경</td>
+<td style="text-align:right">489</td>
+<td style="text-align:right">304,448</td>
+<td style="text-align:right">85,270</td>
+<td style="text-align:right">0.7308</td>
+</tr>
+<tr>
+<td><strong>합계</strong></td>
+<td style="text-align:right"><strong>1,026</strong></td>
+<td style="text-align:right"><strong>15,561,021</strong></td>
+<td style="text-align:right"><strong>1,318,965</strong></td>
+<td style="text-align:right"><strong>22.1558</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>비용은 프로젝트에서 정한 입력 백만 토큰당 1달러, 출력 백만 토큰당 5달러로 계산한 추정치다. 캐시 할인과 실제 청구액은 반영하지 않았다. 별도 요청으로 사용량이 기록된 페르소나 판정은 1건이며, 현재 대화 안에서 작성한 다른 판정에는 별도 사용량 원장이 없다. <a href="checks/outcomes_tables.md">단계·조건·변형별 전체 수치표</a> · <a href="checks/outcomes.json">통합 집계 원본</a></p>
+<h2 id="section-13">다음 실험은 어디서 다시 시작해야 하나</h2>
+<p><strong>이름 효과가 목적이면 후보를 가리는 단계와 재식별 시범부터 다시 시작해야 한다.</strong> 후보의 한글·영문 이름, 옛 상호, 같은 법인의 공시 고유번호를 먼저 대응시킨다. 그런 다음 판정과 독립된 세션으로 후보가 실제로 가려지는지 확인하고, 미식별 후보 문항이 100개 이상인 표본을 확보한 뒤 이름 조건을 비교한다. 이번에 등록한 확장 표본은 모두 사용했다. 후보를 알아보지 못하게 하려고 원문에 있는 제품 기능이나 거래 관계를 지우면 연구 질문 자체가 달라진다는 점도 시범에서 확인했다.</p>
+<p><strong>근거를 대조하는 기능은 이번 본실험에서 검증했다.</strong> 수용 합의의 질을 더 알아보려면, 같은 판단을 되살릴 수 있는 짧은 원본을 만드는 단계가 출발점이다. 두 쪽에 공통으로 필요한 근거가 어떤 것인지 원문에서 먼저 확인하고, 짧은 원본에서도 양쪽 수용이 재현된 뒤에 변형 반응을 읽어야 한다. 이번 자료로는 근거가 비교 가능한지와 합의가 변형을 견딘 정도까지 해석할 수 있다. 실제 공모가격이 적정했는지, 사람이 검토해야 할 중대 쟁점을 얼마나 놓쳤는지는 평가 범위 밖이다.</p>
+</main></body></html>

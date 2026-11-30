@@ -1,0 +1,20 @@
+{
+  "answer": {
+    "decision": "미확인",
+    "support": "unknown",
+    "reason": "후보 자료에는 의약품 제품 매출이 기재되어 있지만, 별도의 의약품 상품 매출은 제시되지 않았다.",
+    "remaining": "의약품 상품 매출 항목이나 이를 구분할 수 있는 추가 자료가 필요하다. 현재 자료만으로 상품 매출이 없었다고 단정할 수도 없다.",
+    "evidence_ids": [
+      "F1",
+      "F2"
+    ]
+  },
+  "id": "resp_071815828793d2fb016b08e5e9a41887d0b1f66674c42b3d05",
+  "seconds": 3.866355400008615,
+  "attempt": 8,
+  "wire_sha256": "4432b131a1c7ab0794aea2d78e9b33e0faabbe3e960c5c24a7b3ff61684faa25",
+  "response_sha256": "6af277c3d207bfbe8c4fb315f21a8c5212cf30dd5ba3f40b8c0506beb1a27f3c",
+  "key": "trial/20261110000330-12/A0/directional",
+  "expected": true,
+  "input_digest": "681b68bf335eb87783d3d8fe40362d5e0d53831b346be527667f1da922ebba6f"
+}

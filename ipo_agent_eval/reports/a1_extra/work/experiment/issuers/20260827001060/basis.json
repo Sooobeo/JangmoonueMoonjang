@@ -1,0 +1,329 @@
+{
+  "receipt": "20260827001060",
+  "issuer": "진코스텍",
+  "source_pdf": "reports/a1_extra/work/enrollment/originals/20260827001060.pdf",
+  "sha256": "e1451dedf37068899cdf26d3e7acb5ca3ae7e5f23317305aa15510ff7439b483",
+  "items": [
+    {
+      "id": "20260827001060-01",
+      "family": "J1",
+      "target": "진코스텍",
+      "question": "발행사 적용 이익의 기간",
+      "choice": "적용 순이익은 2026년 반기 기준 최근 4개 분기 당기순이익의 합계이며, 상세 산출내역은",
+      "category": "TRAILING_FOUR_QUARTERS",
+      "quote": "적용 순이익은 2026년 반기 기준 최근 4개 분기 당기순이익의 합계이며, 상세 산출내역은",
+      "pages": [
+        250,
+        235
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260827001060-02",
+      "family": "J1",
+      "target": "진코스텍",
+      "question": "이익의 회계상 귀속 범위",
+      "choice": "적용 당기순이익 (A) 5,326,878 천원 주1)",
+      "category": "UNKNOWN",
+      "quote": "적용 당기순이익 (A) 5,326,878 천원 주1)",
+      "pages": [
+        250,
+        235
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260827001060-03",
+      "family": "J3",
+      "target": "진코스텍",
+      "question": "비교기업 기준주가의 관측기간·선택",
+      "choice": "1개월 평균종가, 1주일 평균종가, 평가기준일 종가 중 최저",
+      "category": null,
+      "quote": "- 기준 주가 = Min[1개월 평균종가, 1주일 평균종가, 평가기준일 종가]",
+      "pages": [
+        247
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260827001060-04",
+      "family": "J3",
+      "target": "진코스텍",
+      "question": "비교기업 PER의 집계 방식",
+      "choice": "비교기업 PER의 산술평균",
+      "category": null,
+      "quote": "PER 평가방법을 적용한 상대가치는 2026년 반기 LTM 실적을 기준으로 산출한 비교기업들의 산술",
+      "pages": [
+        248,
+        250
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260827001060-05",
+      "family": "J3",
+      "target": "진코스텍",
+      "question": "발행사 적용 주식 수",
+      "choice": "기발행주식, 공모 신주 및 상장주선인 의무인수분 합계",
+      "category": null,
+      "quote": "적용주식수 (B) 3,786,533 주 주2)",
+      "pages": [
+        250,
+        248,
+        251
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260827001060-06",
+      "family": "J3",
+      "target": "진코스텍",
+      "question": "주당 평가가액 계산",
+      "choice": "할인 전 주당 평가가액 24,780원",
+      "category": null,
+      "quote": "주당 평가가액 (E) = (C) X (D) 24,780 원",
+      "pages": [
+        250
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260827001060-07",
+      "family": "J3",
+      "target": "진코스텍",
+      "question": "공모가 할인율과 밴드",
+      "choice": "할인율 21.31%~5.16%, 희망공모가 밴드 19,500~23,500원",
+      "category": null,
+      "quote": "평가액 대비 할인율 21.31% ~ 5.16% 주1)",
+      "pages": [
+        251,
+        255
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260827001060-08",
+      "family": "J2",
+      "target": "토니모리",
+      "question": "토니모리의 사업 비교 적합성",
+      "choice": "최종 PER 산정 비교기업",
+      "category": null,
+      "quote": "구분 토니모리 달바글로벌 코스맥스 에이피알 코스메카코리아 제닉",
+      "pages": [
+        250,
+        246
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260827001060-09",
+      "family": "J2",
+      "target": "달바글로벌",
+      "question": "달바글로벌의 사업 비교 적합성",
+      "choice": "최종 PER 산정 비교기업",
+      "category": null,
+      "quote": "구분 토니모리 달바글로벌 코스맥스 에이피알 코스메카코리아 제닉",
+      "pages": [
+        250,
+        246
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260827001060-10",
+      "family": "J2",
+      "target": "코스맥스",
+      "question": "코스맥스의 사업 비교 적합성",
+      "choice": "최종 PER 산정 비교기업",
+      "category": null,
+      "quote": "구분 토니모리 달바글로벌 코스맥스 에이피알 코스메카코리아 제닉",
+      "pages": [
+        250,
+        246
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260827001060-11",
+      "family": "J2",
+      "target": "에이피알",
+      "question": "에이피알의 사업 비교 적합성",
+      "choice": "최종 PER 산정 비교기업",
+      "category": null,
+      "quote": "구분 토니모리 달바글로벌 코스맥스 에이피알 코스메카코리아 제닉",
+      "pages": [
+        250,
+        246
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260827001060-12",
+      "family": "J2",
+      "target": "코스메카코리아",
+      "question": "코스메카코리아의 사업 비교 적합성",
+      "choice": "최종 PER 산정 비교기업",
+      "category": null,
+      "quote": "구분 토니모리 달바글로벌 코스맥스 에이피알 코스메카코리아 제닉",
+      "pages": [
+        250,
+        246
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260827001060-13",
+      "family": "J2",
+      "target": "제닉",
+      "question": "제닉의 사업 비교 적합성",
+      "choice": "최종 PER 산정 비교기업",
+      "category": null,
+      "quote": "구분 토니모리 달바글로벌 코스맥스 에이피알 코스메카코리아 제닉",
+      "pages": [
+        250,
+        246
+      ],
+      "impact": null,
+      "mandatory": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "주당 평가가액",
+      "calculated": "24773.67068503034306052528791",
+      "published": "24780",
+      "delta": "-6.32931496965693947471209",
+      "status": "표시값 차이·반올림 및 원문 검토",
+      "source": {
+        "income": {
+          "value": "5,326,878",
+          "unit": "천원",
+          "ref": "250.12"
+        },
+        "multiple": {
+          "value": "17.61",
+          "unit": "배",
+          "ref": "250.15"
+        },
+        "shares": {
+          "value": "3,786,533",
+          "unit": "주",
+          "ref": "250.13"
+        },
+        "price": {
+          "value": "24,780",
+          "unit": "원",
+          "ref": "250.16"
+        }
+      }
+    },
+    {
+      "name": "할인율 역산 low",
+      "calculated": "21.30750605326876513317191283",
+      "published": "21.31",
+      "delta": "-0.00249394673123486682808717",
+      "status": "통과",
+      "source": {
+        "band_low": {
+          "value": "19,500",
+          "unit": "원",
+          "ref": "251.30"
+        },
+        "price": {
+          "value": "24,780",
+          "unit": "원",
+          "ref": "250.16"
+        },
+        "discount_low_band": {
+          "value": "21.31",
+          "unit": "%",
+          "ref": "251.29"
+        }
+      }
+    },
+    {
+      "name": "할인율 역산 high",
+      "calculated": "5.165456012913640032284100080",
+      "published": "5.16",
+      "delta": "0.005456012913640032284100080",
+      "status": "표시값 차이·반올림 및 원문 검토",
+      "source": {
+        "band_high": {
+          "value": "23,500",
+          "unit": "원",
+          "ref": "251.30"
+        },
+        "price": {
+          "value": "24,780",
+          "unit": "원",
+          "ref": "250.16"
+        },
+        "discount_high_band": {
+          "value": "5.16",
+          "unit": "%",
+          "ref": "251.29"
+        }
+      }
+    }
+  ],
+  "source_numbers": {
+    "income": {
+      "value": "5,326,878",
+      "unit": "천원",
+      "ref": "250.12"
+    },
+    "multiple": {
+      "value": "17.61",
+      "unit": "배",
+      "ref": "250.15"
+    },
+    "shares": {
+      "value": "3,786,533",
+      "unit": "주",
+      "ref": "250.13"
+    },
+    "price": {
+      "value": "24,780",
+      "unit": "원",
+      "ref": "250.16"
+    },
+    "band_low": {
+      "value": "19,500",
+      "unit": "원",
+      "ref": "251.30"
+    },
+    "band_high": {
+      "value": "23,500",
+      "unit": "원",
+      "ref": "251.30"
+    },
+    "discount_low_band": {
+      "value": "21.31",
+      "unit": "%",
+      "ref": "251.29"
+    },
+    "discount_high_band": {
+      "value": "5.16",
+      "unit": "%",
+      "ref": "251.29"
+    }
+  },
+  "editor_notes": [
+    "발행사 적용이익은 당기순이익으로 기재되어 있으나, 제공된 원문에서 별도 기준인지 연결 지배주주 귀속 기준인지 명확하지 않다.",
+    "LTM 이익은 2025년 온기 이익에서 2025년 반기 이익을 차감하고 2026년 반기 이익을 더해 산출했다. 별도의 개별 손익 조정은 제시되지 않았다."
+  ],
+  "editor_attempt": 1,
+  "B_scope": "적용 이익·주식수·배수의 원문 행과 주당가·밴드 표시값 검산. 미확인 또는 반올림 차이는 공통필수 선정 전 별도 원문 검토."
+}

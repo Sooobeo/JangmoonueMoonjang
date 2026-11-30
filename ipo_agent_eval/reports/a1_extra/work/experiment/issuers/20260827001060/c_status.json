@@ -1,0 +1,21 @@
+{
+  "receipt": "20260827001060",
+  "ready": true,
+  "original_j2": 6,
+  "original_with_business": 5,
+  "issuer_excerpts": 2,
+  "supplementary_ticker": "0015N0",
+  "excluded_j2": [
+    {
+      "item_id": "20260827001060-08",
+      "name": "토니모리",
+      "reason": "No business/product section identified in the latest report"
+    }
+  ],
+  "reasons": [],
+  "candidate_count": 6,
+  "sources": 24,
+  "selection_rule": "canonical_historical_order",
+  "canonical_reasons": [],
+  "sha256": "d74f17f6c88e3cd65015d86a85da640a17f788a06ed2c7f8b8cbc7dc696c65e6"
+}

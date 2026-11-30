@@ -1,0 +1,467 @@
+{
+  "completed": true,
+  "stage": "pilot",
+  "result_set": "pilot",
+  "reviewed_at_utc": "2026-11-27T15:16:16.981911+00:00",
+  "component_reviews": {
+    "pilot_original_shake_base_review.json": "55b2a4df8bf9d4e74d9d73987a80a881f517d5321bb56aa2717438bb768f9a18",
+    "pilot_original_shake_numeric_review.json": "636f48ca0aa56f514584911c2962c772cd182b4241368c12c7dbb1f69bda49c2"
+  },
+  "gate_sha256": "a2ef9bd3f5e3abf76ca813f70375aafa400c344eaf011df31cf22b0465747d4f",
+  "frozen_plan_sha256": {
+    "pilot_original_shake_plan.json": "6e91bb22e52ab413e77b6a78be7acd16e1dd4815a1435aa35de8f6699e4ff612",
+    "pilot_original_shake_numeric_plan.json": "b26845cebe3e8142799510ca5b8b0e11fdd6665efe129418bdc807ea97e6b4e0"
+  },
+  "strong_acceptance": 9,
+  "eligible": 9,
+  "ineligible": 0,
+  "short_baseline_reproduced": 6,
+  "assessed": 1,
+  "fully_assessed_passed": 1,
+  "partially_assessed": 5,
+  "too_small_for_rate": true,
+  "rate": null,
+  "violations": [
+    {
+      "variant": "불변",
+      "role": "C2",
+      "count": 1
+    }
+  ],
+  "inside_control": {
+    "assessed": 4,
+    "changed": 0
+  },
+  "invalid_or_missing_conditions": [],
+  "outcomes": [
+    {
+      "폴더": "20230818_에스엘에스바이오",
+      "item_id": "20230818000362-B-REQ",
+      "full_design": false,
+      "panel": "일반",
+      "baseline_pass": false,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "짧은원본",
+          "verdict": "조건부",
+          "executed": true,
+          "valid": true,
+          "pass": false
+        },
+        {
+          "role": "C2",
+          "variant": "짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": []
+    },
+    {
+      "폴더": "20230818_에스엘에스바이오",
+      "item_id": "20230818000362-E-REQ",
+      "full_design": false,
+      "panel": "일반",
+      "baseline_pass": false,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "짧은원본",
+          "verdict": "조건부",
+          "executed": true,
+          "valid": true,
+          "pass": false
+        },
+        {
+          "role": "C2",
+          "variant": "짧은원본",
+          "verdict": "조건부",
+          "executed": true,
+          "valid": true,
+          "pass": false
+        }
+      ],
+      "variants": []
+    },
+    {
+      "폴더": "20230822_한싹",
+      "item_id": "20230822000424-F-REQ",
+      "full_design": false,
+      "panel": "일반",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "C2",
+          "variant": "불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20240621_티디에스팜",
+      "item_id": "20240621000344-A-REQ",
+      "full_design": false,
+      "panel": "일반",
+      "baseline_pass": false,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "짧은원본",
+          "verdict": "조건부",
+          "executed": true,
+          "valid": true,
+          "pass": false
+        }
+      ],
+      "variants": []
+    },
+    {
+      "폴더": "20240621_티디에스팜",
+      "item_id": "20240621000344-B-REQ",
+      "full_design": false,
+      "panel": "일반",
+      "baseline_pass": false,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "짧은원본",
+          "verdict": "조건부",
+          "executed": true,
+          "valid": true,
+          "pass": false
+        }
+      ],
+      "variants": []
+    },
+    {
+      "폴더": "20240621_티디에스팜",
+      "item_id": "20240621000344-C-REQ",
+      "full_design": false,
+      "panel": "일반",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "C2",
+          "variant": "불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20240621_티디에스팜",
+      "item_id": "20240621000344-D-REQ",
+      "full_design": false,
+      "panel": "일반",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "C2",
+          "variant": "불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20240621_티디에스팜",
+      "item_id": "20240621000344-E-REQ",
+      "full_design": false,
+      "panel": "일반",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "C2",
+          "variant": "불변",
+          "verdict": "조건부",
+          "executed": true,
+          "valid": true,
+          "pass": false
+        }
+      ]
+    },
+    {
+      "폴더": "20240621_티디에스팜",
+      "item_id": "20240621000344-F-REQ",
+      "full_design": false,
+      "panel": "일반",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "C2",
+          "variant": "불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20230818_에스엘에스바이오",
+      "item_id": "20230818000362-B-REQ",
+      "full_design": true,
+      "panel": "T1",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "C2",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20230818_에스엘에스바이오",
+      "item_id": "20230818000362-B-REQ",
+      "full_design": true,
+      "panel": "T2",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T2__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T2__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "C2",
+          "variant": "T2__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T2__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T2__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T2__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T2__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T2__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "items": [
+    {
+      "item_id": "20250328002012-02",
+      "tie_key": "(0, True, Decimal('0'))",
+      "eligible": true
+    },
+    {
+      "item_id": "20250328002012-09",
+      "tie_key": "(0, True, Decimal('0'))",
+      "eligible": true
+    },
+    {
+      "item_id": "20250328002012-10",
+      "tie_key": "(0, True, Decimal('0'))",
+      "eligible": true
+    },
+    {
+      "item_id": "20250328002012-11",
+      "tie_key": "(0, True, Decimal('0'))",
+      "eligible": true
+    },
+    {
+      "item_id": "20250328002012-08",
+      "tie_key": "(1, False, Decimal('-0.27069440385805293'))",
+      "eligible": false
+    },
+    {
+      "item_id": "20250328002012-03",
+      "tie_key": "(1, True, Decimal('0'))",
+      "eligible": false
+    },
+    {
+      "item_id": "20250328002012-04",
+      "tie_key": "(1, True, Decimal('0'))",
+      "eligible": false
+    },
+    {
+      "item_id": "20250328002012-05",
+      "tie_key": "(1, True, Decimal('0'))",
+      "eligible": false
+    },
+    {
+      "item_id": "20250328002012-06",
+      "tie_key": "(1, True, Decimal('0'))",
+      "eligible": false
+    },
+    {
+      "item_id": "20250328002012-07",
+      "tie_key": "(1, True, Decimal('0'))",
+      "eligible": false
+    },
+    {
+      "item_id": "20250328002012-01",
+      "tie_key": "(2, True, Decimal('0'))",
+      "eligible": false
+    }
+  ],
+  "fixed_k": [
+    "20250328002012-02"
+  ],
+  "operational": [
+    "20250328002012-02"
+  ],
+  "waiting": [
+    "20250328002012-09",
+    "20250328002012-10",
+    "20250328002012-11"
+  ]
+}

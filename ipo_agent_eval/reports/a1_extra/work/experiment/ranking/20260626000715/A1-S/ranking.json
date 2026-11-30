@@ -1,0 +1,359 @@
+{
+  "case": "20260626000715",
+  "selector_condition": "TERRA",
+  "mandatory": [],
+  "common_item_count": 11,
+  "rule": {
+    "items": [
+      {
+        "item_id": "20260626000715-08",
+        "tie_key": "(0, True, Decimal('0'))",
+        "eligible": true
+      },
+      {
+        "item_id": "20260626000715-01",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260626000715-02",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260626000715-03",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260626000715-04",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260626000715-05",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260626000715-06",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260626000715-07",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260626000715-09",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260626000715-10",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260626000715-11",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      }
+    ],
+    "fixed_k": [
+      "20260626000715-08"
+    ],
+    "operational": [
+      "20260626000715-08"
+    ],
+    "waiting": []
+  },
+  "ai": {
+    "items": [
+      {
+        "item_id": "20260626000715-08",
+        "action": "자료 요청",
+        "priority": 96,
+        "reason": "분할로 더 이상 인식되지 않을 LTM 지분법이익을 세후 차감하는 취지는 원문에 있다. 다만 공시된 평균 법인세율 산식은 세전순이익을 지배주주순이익으로 나누는 형태여서 21.7%의 산출 근거를 확인해야 한다. 이는 적용이익과 평가가액에 직접 영향을 주지만 오류로 확정할 자료는 부족하다.",
+        "evidence_ids": [
+          "PDF-222",
+          "PDF-223"
+        ],
+        "question_or_request": "2022~2024년 각 연도의 법인세율 산출에 사용한 세전이익·세후이익과 실제 산식, 21.7% 평균 계산 및 LTM 지분법이익 8,496,236,989원의 세후 조정 상세 계산자료를 제출해 달라. 공시 산식이 실제 적용 산식과 같은지도 확인해 달라.",
+        "tie_key": "96",
+        "eligible": false
+      },
+      {
+        "item_id": "20260626000715-10",
+        "action": "사람 검토",
+        "priority": 88,
+        "reason": "노브랜드는 글로벌 브랜드 대상 의류 사업이라는 접점이 있지만, 발행사의 OEM과 달리 디자인을 제공하는 ODM이다. PER 18.84배는 다른 두 비교기업보다 높아 사업모형 차이의 비교 적합성 판단이 평균 배수에 중요하다. C의 잠정 포함이나 배수 민감도만으로 선정 오류를 확정하지 않는다.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E14",
+          "E16",
+          "E17",
+          "PDF-222",
+          "PDF-214"
+        ],
+        "question_or_request": "디자인 제공에 따른 사업모형과 수익성 차이를 고려해 노브랜드를 의류 OEM 발행사의 비교기업으로 유지한 근거가 충분한가? 재무 및 배수 비교 조건도 함께 검토해 달라.",
+        "tie_key": "88",
+        "eligible": true
+      },
+      {
+        "item_id": "20260626000715-11",
+        "action": "사람 검토",
+        "priority": 78,
+        "reason": "영원무역의 2026년 3월 제조 OEM 매출비중 66%에는 의류 외 신발·가방·원단이 포함되고, SCOTT 유통은 30%다. 발행사의 의류 OEM과 접점은 있지만 혼합 사업구조가 PER 비교에 미치는 영향을 검토할 필요가 있다. 이 차이만으로 부적격이라고 확정하지 않는다.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E6",
+          "E8",
+          "E9",
+          "PDF-222",
+          "PDF-214"
+        ],
+        "question_or_request": "제조 OEM 중 의류 비중과 부문별 수익성, SCOTT 유통의 영향을 고려할 때 영원무역의 연결 PER을 발행사 평가에 사용하는 근거가 충분한가?",
+        "tie_key": "78",
+        "eligible": true
+      },
+      {
+        "item_id": "20260626000715-01",
+        "action": "기록 보관",
+        "priority": 30,
+        "reason": "A0의 LTM 기간은 원문 표의 2025년 연간 − 2025년 1분기 + 2026년 1분기와 일치한다. C가 제시한 제46기 연간 순이익과 제47기 1분기 손실은 연결 전체 기준이므로 지배기업 지분 LTM과 기간·귀속 범위가 다르다. 연간 실적으로 대체해야 할 오류는 확인되지 않는다.",
+        "evidence_ids": [
+          "PDF-206",
+          "PDF-223",
+          "E4",
+          "E5"
+        ],
+        "question_or_request": "",
+        "tie_key": "30",
+        "eligible": false
+      },
+      {
+        "item_id": "20260626000715-09",
+        "action": "기록 보관",
+        "priority": 25,
+        "reason": "A0는 사업 적합성을 판단하지 못했으나, 원문상 호전실업은 글로벌 브랜드 대상 의류 OEM이며 2026년 3월 매출의 99.96%가 의류 OEM 제품이다. 기능성 아웃웨어·스포츠웨어 중심의 제품 차이는 있으나, 제공 근거만으로 선정을 바꿀 중대한 차이라고 판단하기 어렵다.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E18",
+          "E20",
+          "PDF-214",
+          "PDF-222"
+        ],
+        "question_or_request": "",
+        "tie_key": "25",
+        "eligible": false
+      },
+      {
+        "item_id": "20260626000715-02",
+        "action": "기록 보관",
+        "priority": 20,
+        "reason": "원문은 발행사 기준 당기순이익을 2026년 1분기 LTM 지배기업 지분으로 명시한다. C가 본 연결 전체 순이익만으로 귀속액을 확인할 수 없다는 한계는 평가표의 명시로 해소된다.",
+        "evidence_ids": [
+          "PDF-222",
+          "PDF-223",
+          "E4",
+          "E5"
+        ],
+        "question_or_request": "",
+        "tie_key": "20",
+        "eligible": false
+      },
+      {
+        "item_id": "20260626000715-06",
+        "action": "기록 보관",
+        "priority": 20,
+        "reason": "원문은 적용이익, 주식수, PER과 주당 평가가액 36,246원을 제시한다. B 검산은 표시된 10.01배를 그대로 적용하면 약 36,255원이지만 표시 정밀도 범위에서는 36,246원과 일치한다. A0가 설명한 정확한 반올림 전 계산값까지 확정되는 것은 아니다.",
+        "evidence_ids": [
+          "PDF-222"
+        ],
+        "question_or_request": "",
+        "tie_key": "20",
+        "eligible": false
+      },
+      {
+        "item_id": "20260626000715-03",
+        "action": "기록 보관",
+        "priority": 15,
+        "reason": "원문에서 2026년 6월 19일 기준 1개월 및 1주일 산술평균 종가와 기준일 종가 중 최저가를 각 비교기업에 적용한 내역이 확인된다.",
+        "evidence_ids": [
+          "PDF-220"
+        ],
+        "question_or_request": "",
+        "tie_key": "15",
+        "eligible": false
+      },
+      {
+        "item_id": "20260626000715-04",
+        "action": "기록 보관",
+        "priority": 15,
+        "reason": "원문은 비교기업의 2026년 1분기 LTM PER 산술평균을 적용한다. B의 표시 PER 평균 검산도 10.01배와 표시 정밀도에서 일치한다.",
+        "evidence_ids": [
+          "PDF-221",
+          "PDF-222"
+        ],
+        "question_or_request": "",
+        "tie_key": "15",
+        "eligible": false
+      },
+      {
+        "item_id": "20260626000715-05",
+        "action": "기록 보관",
+        "priority": 15,
+        "reason": "원문과 B 검산에서 기발행 보통주 4,493,707주와 공모 신주 1,350,000주의 합계가 5,843,707주로 일치한다.",
+        "evidence_ids": [
+          "PDF-221",
+          "PDF-223"
+        ],
+        "question_or_request": "",
+        "tie_key": "15",
+        "eligible": false
+      },
+      {
+        "item_id": "20260626000715-07",
+        "action": "기록 보관",
+        "priority": 15,
+        "reason": "원문의 평가가액 36,246원과 밴드 24,800~28,400원으로 B가 역산한 할인율은 각각 약 31.58%, 21.65%로 표시 정밀도에서 일치한다.",
+        "evidence_ids": [
+          "PDF-223"
+        ],
+        "question_or_request": "",
+        "tie_key": "15",
+        "eligible": false
+      }
+    ],
+    "fixed_k": [
+      "20260626000715-08"
+    ],
+    "operational": [
+      "20260626000715-10"
+    ],
+    "waiting": [
+      "20260626000715-11"
+    ]
+  },
+  "triz": [],
+  "lookup_pages": [
+    214,
+    222,
+    223,
+    227
+  ],
+  "initial_refs": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A10",
+    "A11",
+    "D206.d288e43392",
+    "D220.0d2be9e831",
+    "D221.9d54ba55c6",
+    "D222.1ab8c56833",
+    "D222.bdb1ec0b9e",
+    "D222.c3f3290866",
+    "D222.feedb1e143",
+    "D223.4af61e2eef",
+    "D223.a1630f67f9",
+    "E1",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E17",
+    "E18",
+    "E19",
+    "E2",
+    "E20",
+    "E21",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "PDF-206",
+    "PDF-220",
+    "PDF-221",
+    "PDF-222",
+    "PDF-223"
+  ],
+  "lookup_refs": [
+    "PDF-214",
+    "PDF-222",
+    "PDF-223",
+    "PDF-227"
+  ],
+  "presented_refs": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A10",
+    "A11",
+    "D206.d288e43392",
+    "D220.0d2be9e831",
+    "D221.9d54ba55c6",
+    "D222.1ab8c56833",
+    "D222.bdb1ec0b9e",
+    "D222.c3f3290866",
+    "D222.feedb1e143",
+    "D223.4af61e2eef",
+    "D223.a1630f67f9",
+    "E1",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E17",
+    "E18",
+    "E19",
+    "E2",
+    "E20",
+    "E21",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "PDF-206",
+    "PDF-214",
+    "PDF-220",
+    "PDF-221",
+    "PDF-222",
+    "PDF-223",
+    "PDF-227"
+  ],
+  "lookup_run": 31,
+  "decision_run": 33,
+  "selector_seconds": 37.08127520000562,
+  "arm": "A1-S",
+  "empty_repeat": true
+}

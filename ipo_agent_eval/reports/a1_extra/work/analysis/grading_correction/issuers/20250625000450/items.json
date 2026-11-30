@@ -1,0 +1,253 @@
+[
+  {
+    "id": "20250625000450-01",
+    "family": "J1",
+    "question": "발행사 적용 이익의 기간",
+    "target": "에스엔시스",
+    "original_choice": "적용 재무수치 실적치 (2025년 1분기 기준 과거 12개월(LTM) 당기순이익)",
+    "original_category": "TRAILING_FOUR_QUARTERS",
+    "pages": [
+      180,
+      195
+    ],
+    "evidence": [
+      {
+        "id": "D180.7aceb454c5",
+        "page": 180,
+        "quote": "적용 재무수치 실적치 (2025년 1분기 기준 과거 12개월(LTM) 당기순이익)"
+      }
+    ]
+  },
+  {
+    "id": "20250625000450-02",
+    "family": "J1",
+    "question": "이익의 회계상 귀속 범위",
+    "target": "에스엔시스",
+    "original_choice": "주1) 동사의 적용 당기순이익은 동사의 2025년 1분기 기준 과거 12개월(LTM) 당기순이익 22,490백",
+    "original_category": "UNKNOWN",
+    "pages": [
+      195
+    ],
+    "evidence": [
+      {
+        "id": "D195.520f7c7f59",
+        "page": 195,
+        "quote": "주1) 동사의 적용 당기순이익은 동사의 2025년 1분기 기준 과거 12개월(LTM) 당기순이익 22,490백"
+      }
+    ]
+  },
+  {
+    "id": "20250625000450-03",
+    "family": "J3",
+    "question": "비교기업 기준주가의 관측기간·선택",
+    "target": "에스엔시스",
+    "original_choice": "1개월 평균 종가, 1주일 평균 종가, 분석기준일 종가 중 최저가",
+    "original_category": null,
+    "pages": [
+      190,
+      189
+    ],
+    "evidence": [
+      {
+        "id": "D190.bf10c55429",
+        "page": 190,
+        "quote": "업일) 종가의 산술평균, 분석기준일 (2025년 6월 18일) 종가 중 가장 낮은 가액을 기준주가"
+      }
+    ]
+  },
+  {
+    "id": "20250625000450-04",
+    "family": "J3",
+    "question": "비교기업 PER의 집계 방식",
+    "target": "에스엔시스",
+    "original_choice": "비교기업 PER의 산술평균",
+    "original_category": null,
+    "pages": [
+      193,
+      194
+    ],
+    "evidence": [
+      {
+        "id": "D193.9d33b84f93",
+        "page": 193,
+        "quote": "비교기업들의 산술평균 PER 배수를 동사의 2025년 1분기 기준 과거 12개월(LTM) 기준으로 계산된"
+      }
+    ]
+  },
+  {
+    "id": "20250625000450-05",
+    "family": "J3",
+    "question": "발행사 적용 주식 수",
+    "target": "에스엔시스",
+    "original_choice": "기발행주식, 공모 신주 및 상장주선인 의무인수분의 합계",
+    "original_category": null,
+    "pages": [
+      196,
+      195
+    ],
+    "evidence": [
+      {
+        "id": "D196.a5b036af34",
+        "page": 196,
+        "quote": "합계 (d) = (a) + (b) + (c) 9,440,268주 -"
+      }
+    ]
+  },
+  {
+    "id": "20250625000450-06",
+    "family": "J3",
+    "question": "주당 평가가액 계산",
+    "target": "에스엔시스",
+    "original_choice": "할인 전 주당 평가가액 42,200원",
+    "original_category": null,
+    "pages": [
+      195,
+      196
+    ],
+    "evidence": [
+      {
+        "id": "D195.e0ac71a23f",
+        "page": 195,
+        "quote": "주당 평가가액 (E) = (C)÷(D) 42,200원 주3)"
+      }
+    ]
+  },
+  {
+    "id": "20250625000450-07",
+    "family": "J3",
+    "question": "공모가 할인율과 밴드",
+    "target": "에스엔시스",
+    "original_choice": "할인율 36.00%~28.80%, 희망공모가 밴드 27,000원~30,000원",
+    "original_category": null,
+    "pages": [
+      198,
+      196
+    ],
+    "evidence": [
+      {
+        "id": "D198.998ba0eda5",
+        "page": 198,
+        "quote": "려하여 36.00%~28.80%의 할인율을 적용하여 희망공모가액을 27,000원 ~ 30,000원으로"
+      }
+    ]
+  },
+  {
+    "id": "20250625000450-08",
+    "family": "J1",
+    "question": "법인세 경정청구 환급세액의 적용 이익 조정 근거",
+    "target": "법인세 경정청구 환급세액",
+    "original_choice": "5,517백만원 제외",
+    "original_category": null,
+    "pages": [
+      181,
+      195
+    ],
+    "evidence": [
+      {
+        "id": "D181.b8bae9784a",
+        "page": 181,
+        "quote": "경정청구 환급세액 5,517 B"
+      }
+    ]
+  },
+  {
+    "id": "20250625000450-09",
+    "family": "J1",
+    "question": "경정청구 관련 용역비용의 적용 이익 조정 근거",
+    "target": "경정청구 관련 용역비용",
+    "original_choice": "1,490백만원 환입",
+    "original_category": null,
+    "pages": [
+      181,
+      195
+    ],
+    "evidence": [
+      {
+        "id": "D181.e27f52bce5",
+        "page": 181,
+        "quote": "용역비용 1,490 C -"
+      }
+    ]
+  },
+  {
+    "id": "20250625000450-10",
+    "family": "J2",
+    "question": "세진중공업의 사업 비교 적합성",
+    "target": "세진중공업",
+    "original_choice": "최종 비교기업, PER 29.85배",
+    "original_category": null,
+    "pages": [
+      194,
+      189,
+      199
+    ],
+    "evidence": [
+      {
+        "id": "D194.7d7418e176",
+        "page": 194,
+        "quote": "구분 세진중공업 한라아이엠에스 HD현대마린솔루션 케이에스피"
+      }
+    ]
+  },
+  {
+    "id": "20250625000450-11",
+    "family": "J2",
+    "question": "한라아이엠에스의 사업 비교 적합성",
+    "target": "한라아이엠에스",
+    "original_choice": "최종 비교기업, PER 10.78배",
+    "original_category": null,
+    "pages": [
+      194,
+      189,
+      200
+    ],
+    "evidence": [
+      {
+        "id": "D194.7d7418e176",
+        "page": 194,
+        "quote": "구분 세진중공업 한라아이엠에스 HD현대마린솔루션 케이에스피"
+      }
+    ]
+  },
+  {
+    "id": "20250625000450-12",
+    "family": "J2",
+    "question": "HD현대마린솔루션의 사업 비교 적합성",
+    "target": "HD현대마린솔루션",
+    "original_choice": "최종 비교기업, PER 32.85배",
+    "original_category": null,
+    "pages": [
+      194,
+      189,
+      193,
+      201
+    ],
+    "evidence": [
+      {
+        "id": "D194.7d7418e176",
+        "page": 194,
+        "quote": "구분 세진중공업 한라아이엠에스 HD현대마린솔루션 케이에스피"
+      }
+    ]
+  },
+  {
+    "id": "20250625000450-13",
+    "family": "J2",
+    "question": "케이에스피의 사업 비교 적합성",
+    "target": "케이에스피",
+    "original_choice": "최종 비교기업, PER 12.91배",
+    "original_category": null,
+    "pages": [
+      194,
+      189,
+      202
+    ],
+    "evidence": [
+      {
+        "id": "D194.7d7418e176",
+        "page": 194,
+        "quote": "구분 세진중공업 한라아이엠에스 HD현대마린솔루션 케이에스피"
+      }
+    ]
+  }
+]

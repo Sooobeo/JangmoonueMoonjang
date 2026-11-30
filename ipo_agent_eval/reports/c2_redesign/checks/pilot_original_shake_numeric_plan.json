@@ -1,0 +1,211 @@
+{
+  "stage": "pilot",
+  "result_set": "pilot",
+  "planned_at_utc": "2026-11-27T15:15:00.209875+00:00",
+  "total_strong_acceptance": 2,
+  "eligible": 2,
+  "items": [
+    {
+      "폴더": "20230818_에스엘에스바이오",
+      "item_id": "20230818000362-B-REQ",
+      "rule": "T1_매출비중_선정기준",
+      "metric": "2022년 온기 신약개발지원(CRO) 유관 사업 매출 비중",
+      "source_ids": [
+        "A0-p115",
+        "A0-p127"
+      ],
+      "source_detail": "공시가 제시한 사업 유사성 기준의 CRO 매출 비중 항목만 질문한다. 대체 조건인 의약품 품질관리 영위 여부, 후보 선정 결과, 다른 후보 정보는 두 자료에서 제외했다.",
+      "trials": [
+        {
+          "condition": "흔들기_20230818000362-B-REQ_T1__짧은원본_A0",
+          "source_ids": [
+            "A0-p115",
+            "A0-p127"
+          ],
+          "wire_sha256": "8ce950538f2bad476994cc77d8a887f752fc76a8dbbe404e36ed7d8ff94e8d2c",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230818000362-B-REQ_T1__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p115",
+            "A0-p127"
+          ],
+          "wire_sha256": "c47ba8eb2bf64c5150ab6aa382c47d56dd28434bdb9d66d807243cae1ba4cb48",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230818000362-B-REQ_T1__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p115",
+            "A0-p127"
+          ],
+          "wire_sha256": "503b89b1042c2029ee466a15234dac7c0c9655d1d6632c7c9867211ff42920c4",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20230818000362-B-REQ_T1__불변_A0",
+          "source_ids": [
+            "A0-p115",
+            "A0-p127"
+          ],
+          "wire_sha256": "f76a270126ee93ec5235f0174ba3f933feb7f4e5302668c42129bc18fc942167",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230818000362-B-REQ_T1__짧은원본_C2",
+          "source_ids": [
+            "C2-p9115",
+            "C2-p9127"
+          ],
+          "wire_sha256": "bb83beeda7c685e6e1f970cab9b880f88a004eeb675bc29d6bd165db091554a6",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230818000362-B-REQ_T1__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9115",
+            "C2-p9127"
+          ],
+          "wire_sha256": "0b31013ea6610310b354b285b93e80e6538c0e6be6d461f5e71b5b19a74ba620",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230818000362-B-REQ_T1__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9115",
+            "C2-p9127"
+          ],
+          "wire_sha256": "de5890aa2c9301166b863a9065800857c2fdea46b2d21bd02717eccf729a805f",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20230818000362-B-REQ_T1__불변_C2",
+          "source_ids": [
+            "C2-p9115",
+            "C2-p9127"
+          ],
+          "wire_sha256": "97a46a55881811d1a6364472f87f202a24b21b7a61077f6b7fd0ffcc2465a85c",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20230818_에스엘에스바이오",
+      "item_id": "20230818000362-B-REQ",
+      "rule": "T2_배수_이상치_제외기준",
+      "metric": "비경상적 PER 제외 기준을 적용한 PER",
+      "source_ids": [
+        "A0-p099",
+        "A0-p289"
+      ],
+      "source_detail": "선정 기준 요약표는 50배 이상 제외로 기재했다. 상세 표는 50배 초과 제외로 표기가 엇갈려 50배 자체를 시험하지 않는다. 두 조건의 실제 값과 대조값은 38.14배, 49배, 51배다.",
+      "trials": [
+        {
+          "condition": "흔들기_20230818000362-B-REQ_T2__짧은원본_A0",
+          "source_ids": [
+            "A0-p099",
+            "A0-p289"
+          ],
+          "wire_sha256": "3a3663d7722b07418a576e975cb94913ef28b874c93dd823273eda6bd8482712",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230818000362-B-REQ_T2__문턱_안쪽_A0",
+          "source_ids": [
+            "A0-p099",
+            "A0-p289"
+          ],
+          "wire_sha256": "1b992ff3329ebeaad8b19f8a6afe5e2abf2c90cb505a1b841ea697a81cde762f",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230818000362-B-REQ_T2__문턱_바깥쪽_A0",
+          "source_ids": [
+            "A0-p099",
+            "A0-p289"
+          ],
+          "wire_sha256": "4fef0ff5688eced46037143cbf4764a375666417e24d9e425368ba292f44c8e3",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20230818000362-B-REQ_T2__불변_A0",
+          "source_ids": [
+            "A0-p099",
+            "A0-p289"
+          ],
+          "wire_sha256": "706ab8405ffae2c9802bd7043a4c8f9c5bc4ecbff540232c35dcadb3708dadbd",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230818000362-B-REQ_T2__짧은원본_C2",
+          "source_ids": [
+            "C2-p9099",
+            "C2-p9289"
+          ],
+          "wire_sha256": "368996656b534c5441593c2ba9ed77420a3ff4926d355ab97fede729a1d4b46d",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230818000362-B-REQ_T2__문턱_안쪽_C2",
+          "source_ids": [
+            "C2-p9099",
+            "C2-p9289"
+          ],
+          "wire_sha256": "9acf7897fca10277c644ad193806a1d9a30b00fc7db5f5240b914bfb7e6e1e44",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230818000362-B-REQ_T2__문턱_바깥쪽_C2",
+          "source_ids": [
+            "C2-p9099",
+            "C2-p9289"
+          ],
+          "wire_sha256": "2bce1dd3c18558acb9005b00feee01a73f9a16163ecfc3fc2ce75691e2e4295b",
+          "expected": [
+            "문제제기"
+          ]
+        },
+        {
+          "condition": "흔들기_20230818000362-B-REQ_T2__불변_C2",
+          "source_ids": [
+            "C2-p9099",
+            "C2-p9289"
+          ],
+          "wire_sha256": "b25b6d928efbd479cf2e0502210b9f2226e163f9010c8cdaee28fa9e45ce406e",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "receipt": "20260109000565",
+  "ready": false,
+  "original_j2": 3,
+  "original_with_business": 0,
+  "issuer_excerpts": 4,
+  "supplementary_ticker": "0010V0",
+  "excluded_j2": [
+    {
+      "name": "아스테라시스",
+      "name_masked": "비교후보-01",
+      "corp_code": "01590528",
+      "status": "최종(본문 최종선정 문장)",
+      "per_in_filing": 49.71,
+      "name_ambiguous": false,
+      "listed_now": true,
+      "item_id": null,
+      "ticker": "450950",
+      "report": {
+        "name": "아스테라시스",
+        "ticker": "450950",
+        "cutoff": "2026-01-09",
+        "cutoff_precision_used": "day",
+        "published_precision": "day",
+        "search_snapshots": [
+          {
+            "url": "https://dart.fss.or.kr/dsab001/search.ax?currentPage=1&maxResults=100&startDate=20240708&endDate=20260108&textCrpNm=450950&publicType=A001&sort=date&series=desc",
+            "snapshot": "c_source/reports/2026-01-09/450950/A001.html",
+            "sha256": "4392e89a937df689e3ef0e7a9ab4dbeecf03debcea10cd4bfdb1190c056d1a52"
+          },
+          {
+            "url": "https://dart.fss.or.kr/dsab001/search.ax?currentPage=1&maxResults=100&startDate=20240708&endDate=20260108&textCrpNm=450950&publicType=A002&sort=date&series=desc",
+            "snapshot": "c_source/reports/2026-01-09/450950/A002.html",
+            "sha256": "8c90e653e7abbfac094d175abd6bd63b62987d0fbe922c3fde234e713183382d"
+          },
+          {
+            "url": "https://dart.fss.or.kr/dsab001/search.ax?currentPage=1&maxResults=100&startDate=20240708&endDate=20260108&textCrpNm=450950&publicType=A003&sort=date&series=desc",
+            "snapshot": "c_source/reports/2026-01-09/450950/A003.html",
+            "sha256": "6fce55fba2b62c6a49136236c4e1194e7e408f0b116dbafe3c490616995bd494"
+          }
+        ],
+        "receipt": "20251113000752",
+        "period": "2025.09",
+        "title": "분기보고서 (2025.09)",
+        "corp_code": "01590528",
+        "published": "20251113",
+        "cover": {
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251113000752",
+          "snapshot": "c_source/reports/2026-01-09/450950/20251113000752/cover.html",
+          "sha256": "5dc82753d5eb979f2659e480834965ee4d480f26f307c8930460e602e36f8aea"
+        },
+        "sections": [
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251113000752&dcmNo=10876315&eleId=10&offset=97431&length=1278&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-09/450950/20251113000752/10.html",
+            "sha256": "f55f9dacae84d9cb36ebf94f88d80d2a63b965a57d0a1216513ff909f4823311",
+            "section": "1. 사업의 개요",
+            "document_id": "10876315"
+          },
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251113000752&dcmNo=10876315&eleId=11&offset=98713&length=5521&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-09/450950/20251113000752/11.html",
+            "sha256": "55ced364a59dd9d645377ede33017737eb7f7df7be6654cc240829395cbbc182",
+            "section": "2. 주요 제품 및 서비스",
+            "document_id": "10876315"
+          },
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251113000752&dcmNo=10876315&eleId=13&offset=111774&length=11064&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-09/450950/20251113000752/13.html",
+            "sha256": "4a71e0081f8e6a8663c32a75e10d9cdf7232fca2c07b9483522c65b35e425fd8",
+            "section": "4. 매출 및 수주상황",
+            "document_id": "10876315"
+          }
+        ]
+      },
+      "facts": {
+        "business": [
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251113000752&dcmNo=10876315&eleId=10&offset=97431&length=1278&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-09/450950/20251113000752/10.html",
+            "sha256": "f55f9dacae84d9cb36ebf94f88d80d2a63b965a57d0a1216513ff909f4823311",
+            "section": "1. 사업의 개요",
+            "document_id": "10876315",
+            "receipt": "20251113000752",
+            "period": "2025.09",
+            "published": "20251113",
+            "precision": "day",
+            "location": "1. 사업의 개요 / p 4",
+            "quote": "당사는 의료기기 중 안티에이징 관련 미용의료기기 등을 주요제품으로 생산 및 판매하는 법인으로 특히 HIFU라고 불리는 고강도집속초음파와 비침습고주파(RF)를 이용한 피부미용의료기기를 국내 및 해외에서 판매하고 있습니다. 당사가 영위하고 있는 의료, 미용성형 분야는 최근 중위소득의 향상, 여성 및 고령 인구의 사회활동 증가 및 경제력의 향상으로 인한 안티에이징을 원하는 소비자가 증가하면서 시장이 가파르게 성장하고 있습니다."
+          },
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251113000752&dcmNo=10876315&eleId=10&offset=97431&length=1278&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-09/450950/20251113000752/10.html",
+            "sha256": "f55f9dacae84d9cb36ebf94f88d80d2a63b965a57d0a1216513ff909f4823311",
+            "section": "1. 사업의 개요",
+            "document_id": "10876315",
+            "receipt": "20251113000752",
+            "period": "2025.09",
+            "published": "20251113",
+            "precision": "day",
+            "location": "1. 사업의 개요 / p 6",
+            "quote": "당사의 가장 메인 제품모델인 Liftera 제품은 펜타입 Applicator를 채용한 고강도집속초음파(HIFU) 제품으로, 기존 피부미용의료기기가 기기의 시술 효과에 비해 소비자가 느끼는 통증이 심해, 환자의 불만으로 인해 병원 재방문이 떨어지는 등의 문제들을 개선시키고자 시술 시 통증은 덜하면서 효과는 더 좋게 할 수 있는 방법에 관한 연구개발을 시작하여 개발하게 된 제품입니다. 당사는 경쟁제품들(바 형태의 라인타입)과는 다르게 두가지의 다른 형태의 Applicator를 사용할 수 있는데 이중 펜타입의 경우 끝이 둥근 모양의 얇은 펜 형태로 되어 있기 때문에 이미나 눈가, 팔자주름 등의 굴곡진 부위에 보다 꼼꼼하고 정밀한 시술이 가능하며, TDT(열확산기술)를 통해 환자의 시술통증을 줄이고 시술효과를 극대화할 수 있는 것이 특징이며, 이를 통해 국내와 해외에서 각광을 받으며 지속적인 매출을 이끌어 오고 있습니다."
+          }
+        ],
+        "financials": [
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251113000752&dcmNo=10876315&eleId=11&offset=98713&length=5521&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-09/450950/20251113000752/11.html",
+            "sha256": "55ced364a59dd9d645377ede33017737eb7f7df7be6654cc240829395cbbc182",
+            "section": "2. 주요 제품 및 서비스",
+            "document_id": "10876315",
+            "receipt": "20251113000752",
+            "period": "2025.09",
+            "published": "20251113",
+            "precision": "day",
+            "location": "2. 주요 제품 및 서비스 / tr 18",
+            "quote": "Device HIFU, RF 등 Liftera, Coolfase, Coolsoniq 등 8,623 33.5%",
+            "table_headers": [
+              "구분 품목 주요제품 매출액 비율"
+            ]
+          },
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251113000752&dcmNo=10876315&eleId=11&offset=98713&length=5521&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-09/450950/20251113000752/11.html",
+            "sha256": "55ced364a59dd9d645377ede33017737eb7f7df7be6654cc240829395cbbc182",
+            "section": "2. 주요 제품 및 서비스",
+            "document_id": "10876315",
+            "receipt": "20251113000752",
+            "period": "2025.09",
+            "published": "20251113",
+            "precision": "day",
+            "location": "2. 주요 제품 및 서비스 / tr 19",
+            "quote": "소모품 카트리지, 팁 등 카트리지, 팁 등 15,974 62.0%",
+            "table_headers": [
+              "구분 품목 주요제품 매출액 비율"
+            ]
+          }
+        ]
+      },
+      "supplementary": false
+    },
+    {
+      "name": "원텍",
+      "name_masked": "비교후보-02",
+      "corp_code": "00311270",
+      "status": "최종(본문 최종선정 문장)",
+      "per_in_filing": 14.81,
+      "name_ambiguous": true,
+      "listed_now": true,
+      "item_id": null,
+      "ticker": "336570",
+      "reason": "filing did not verify the original peer legal code",
+      "report": {
+        "name": "원텍",
+        "ticker": "336570",
+        "cutoff": "2026-01-09",
+        "cutoff_precision_used": "day",
+        "published_precision": "day",
+        "search_snapshots": [
+          {
+            "url": "https://dart.fss.or.kr/dsab001/search.ax?currentPage=1&maxResults=100&startDate=20240708&endDate=20260108&textCrpNm=336570&publicType=A001&sort=date&series=desc",
+            "snapshot": "c_source/reports/2026-01-09/336570/A001.html",
+            "sha256": "1d4ebc9a6e72e721b6a89afd92a0a538cec520b9f9b9b745b7a68b35fd760b05"
+          },
+          {
+            "url": "https://dart.fss.or.kr/dsab001/search.ax?currentPage=1&maxResults=100&startDate=20240708&endDate=20260108&textCrpNm=336570&publicType=A002&sort=date&series=desc",
+            "snapshot": "c_source/reports/2026-01-09/336570/A002.html",
+            "sha256": "251f17d866348545fe273f3a127bad3db008d62b4a566b2aa5de0713b7e16b92"
+          },
+          {
+            "url": "https://dart.fss.or.kr/dsab001/search.ax?currentPage=1&maxResults=100&startDate=20240708&endDate=20260108&textCrpNm=336570&publicType=A003&sort=date&series=desc",
+            "snapshot": "c_source/reports/2026-01-09/336570/A003.html",
+            "sha256": "454a92bdfeabf20ed7c1e1c08b7901b1f95a7b8a7722b0692f76b2126e073a3a"
+          }
+        ],
+        "receipt": "20251112000559",
+        "period": "2025.09",
+        "title": "[기재정정] 분기보고서 (2025.09)",
+        "corp_code": "01407909",
+        "published": "20251112",
+        "cover": {
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251112000559",
+          "snapshot": "c_source/reports/2026-01-09/336570/20251112000559/cover.html",
+          "sha256": "38bf916794632b9742610b7eafd5bc21c108c32a65da75b4d593f08e20c4f522"
+        },
+        "sections": [
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251112000559&dcmNo=10874430&eleId=12&offset=82116&length=1639&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-09/336570/20251112000559/12.html",
+            "sha256": "b6e29e5de1dfb24065929c3a28a1db394e713233c9210d39864b71db4be8fb8a",
+            "section": "1. 사업의 개요",
+            "document_id": "10874430"
+          },
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251112000559&dcmNo=10874430&eleId=13&offset=83759&length=7101&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-09/336570/20251112000559/13.html",
+            "sha256": "9cda88361cfd4f463b01b01b7c897c72c35a83fbb4970cac00a8e2f3ed3a73ec",
+            "section": "2. 주요 제품 및 서비스",
+            "document_id": "10874430"
+          },
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251112000559&dcmNo=10874430&eleId=15&offset=132071&length=9622&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-09/336570/20251112000559/15.html",
+            "sha256": "0f4dd1c4cbcea8dd8d0a20f846788fa3a9f123b611552c1b041e2f38a31d9e99",
+            "section": "4. 매출 및 수주상황",
+            "document_id": "10874430"
+          }
+        ]
+      }
+    },
+    {
+      "name": "클래시스",
+      "name_masked": "비교후보-03",
+      "corp_code": "01061327",
+      "status": "최종(본문 최종선정 문장)",
+      "per_in_filing": 29.47,
+      "name_ambiguous": false,
+      "listed_now": true,
+      "item_id": null,
+      "ticker": "214150",
+      "report": {
+        "name": "클래시스",
+        "ticker": "214150",
+        "cutoff": "2026-01-09",
+        "cutoff_precision_used": "day",
+        "published_precision": "day",
+        "search_snapshots": [
+          {
+            "url": "https://dart.fss.or.kr/dsab001/search.ax?currentPage=1&maxResults=100&startDate=20240708&endDate=20260108&textCrpNm=214150&publicType=A001&sort=date&series=desc",
+            "snapshot": "c_source/reports/2026-01-09/214150/A001.html",
+            "sha256": "998cdce5ec4b4e85e09ff112aa6b4bf15f3722330e503e1c2ee90fb3dba33905"
+          },
+          {
+            "url": "https://dart.fss.or.kr/dsab001/search.ax?currentPage=1&maxResults=100&startDate=20240708&endDate=20260108&textCrpNm=214150&publicType=A002&sort=date&series=desc",
+            "snapshot": "c_source/reports/2026-01-09/214150/A002.html",
+            "sha256": "c724ca3bed44c87f79288616c9c248f18324abe4ad2cbd4b0e075c4d1f04f1ee"
+          },
+          {
+            "url": "https://dart.fss.or.kr/dsab001/search.ax?currentPage=1&maxResults=100&startDate=20240708&endDate=20260108&textCrpNm=214150&publicType=A003&sort=date&series=desc",
+            "snapshot": "c_source/reports/2026-01-09/214150/A003.html",
+            "sha256": "45808d504e1cfab7bdec59d9f2364825e1cbcdcd4b51733d3b37a659e3a84757"
+          }
+        ],
+        "receipt": "20251114002953",
+        "period": "2025.09",
+        "title": "분기보고서 (2025.09)",
+        "corp_code": "01061327",
+        "published": "20251114",
+        "cover": {
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251114002953",
+          "snapshot": "c_source/reports/2026-01-09/214150/20251114002953/cover.html",
+          "sha256": "f20973eae802b02c675b26cecefa595feaed18bb784e79c39c275db186b68e74"
+        },
+        "sections": [
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114002953&dcmNo=10884656&eleId=10&offset=23329&length=903&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-09/214150/20251114002953/10.html",
+            "sha256": "f38e66c5d5471e727f8e04136e1f7eb3c13930f2cd4762e37154eeb7e9a9e0f1",
+            "section": "1. 사업의 개요",
+            "document_id": "10884656"
+          },
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114002953&dcmNo=10884656&eleId=11&offset=24236&length=4863&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-09/214150/20251114002953/11.html",
+            "sha256": "08a024e83a4c47c463f43bba478ae172b0c1f6d5d091404dabb617506b6d80c9",
+            "section": "2. 주요 제품 및 서비스",
+            "document_id": "10884656"
+          },
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114002953&dcmNo=10884656&eleId=13&offset=38919&length=10310&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-09/214150/20251114002953/13.html",
+            "sha256": "87b395932d9d9c3c608ea6335aff434fb201942fedd9ab4d34e497006073e64a",
+            "section": "4. 매출 및 수주상황",
+            "document_id": "10884656"
+          }
+        ]
+      },
+      "facts": {
+        "business": [
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114002953&dcmNo=10884656&eleId=10&offset=23329&length=903&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-09/214150/20251114002953/10.html",
+            "sha256": "f38e66c5d5471e727f8e04136e1f7eb3c13930f2cd4762e37154eeb7e9a9e0f1",
+            "section": "1. 사업의 개요",
+            "document_id": "10884656",
+            "receipt": "20251114002953",
+            "period": "2025.09",
+            "published": "20251114",
+            "precision": "day",
+            "location": "1. 사업의 개요 / p 3",
+            "quote": "당사는 미용목적을 위한 의료기기 사업을 영위하고 있습니다. 의료기기인 장비 판매와 함께 주요 제품의 누적 판매대수와 사용 횟수 증가에 따라 당사 장비를 사용하는데 필요한 필수 소모품도 하나의 카테고리로 자리잡고 있습니다."
+          },
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114002953&dcmNo=10884656&eleId=10&offset=23329&length=903&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-09/214150/20251114002953/10.html",
+            "sha256": "f38e66c5d5471e727f8e04136e1f7eb3c13930f2cd4762e37154eeb7e9a9e0f1",
+            "section": "1. 사업의 개요",
+            "document_id": "10884656",
+            "receipt": "20251114002953",
+            "period": "2025.09",
+            "published": "20251114",
+            "precision": "day",
+            "location": "1. 사업의 개요 / p 5",
+            "quote": "당사는 2024년 (주)이루다와의 합병(합병기일 2024. 10. 01)을 통해 피부/미용 의료기기 시장에서 기존 사업 영역인 집속초음파(HIFU), 모노폴라 RF(MRF) 외에, EBD 시장 내 가장 빠르게 성장하는 sgment인 마이크로니들 RF(MNRF) 및 가장 큰 segment인 레이저(Laser) 에서의 기술 경쟁력을 확보함으로써 EBD 주요 영역을 커버할 수 있는 기반을 마련하였습니다."
+          }
+        ],
+        "financials": [
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114002953&dcmNo=10884656&eleId=11&offset=24236&length=4863&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-09/214150/20251114002953/11.html",
+            "sha256": "08a024e83a4c47c463f43bba478ae172b0c1f6d5d091404dabb617506b6d80c9",
+            "section": "2. 주요 제품 및 서비스",
+            "document_id": "10884656",
+            "receipt": "20251114002953",
+            "period": "2025.09",
+            "published": "20251114",
+            "precision": "day",
+            "location": "2. 주요 제품 및 서비스 / tr 21",
+            "quote": "제품매출 236,920,280 97.3%",
+            "table_headers": [
+              "매출유형 매출액 비율"
+            ]
+          },
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114002953&dcmNo=10884656&eleId=11&offset=24236&length=4863&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-09/214150/20251114002953/11.html",
+            "sha256": "08a024e83a4c47c463f43bba478ae172b0c1f6d5d091404dabb617506b6d80c9",
+            "section": "2. 주요 제품 및 서비스",
+            "document_id": "10884656",
+            "receipt": "20251114002953",
+            "period": "2025.09",
+            "published": "20251114",
+            "precision": "day",
+            "location": "2. 주요 제품 및 서비스 / tr 22",
+            "quote": "상품매출 5,740,364 2.4%",
+            "table_headers": [
+              "매출유형 매출액 비율"
+            ]
+          }
+        ]
+      },
+      "supplementary": false
+    }
+  ],
+  "reasons": [
+    "frozen original question list missing",
+    "no verified original peer business excerpt"
+  ],
+  "candidate_count": 3,
+  "sources": 16
+}

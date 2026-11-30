@@ -1,0 +1,20 @@
+{
+  "answer": {
+    "decision": "미확인",
+    "support": "unknown",
+    "reason": "후보 자료에는 의약품 제조·판매가 주 영업목적이고 제품매출이 약 66%라는 내용이 있으나, 제품과 구분되는 의약품 상품의 매출은 제시되어 있지 않다.",
+    "remaining": "의약품 상품매출이 별도로 발생했는지 확인할 자료가 필요하다.",
+    "evidence_ids": [
+      "F1",
+      "F2"
+    ]
+  },
+  "id": "resp_0eb35b6565798996016b08e5e3757487d095fb6744ff18e5bd",
+  "seconds": 3.334773500013398,
+  "attempt": 2,
+  "wire_sha256": "be9b9e705913a158fcddceb69fb88e44d7b97d24ca6162010cad1caf8a380e9a",
+  "response_sha256": "7e55e632a06fc201181a19da90b1669dae879d45e4d07762a8f0fa56605ab919",
+  "key": "trial/20261110000330-12/C/directional",
+  "expected": true,
+  "input_digest": "1820456450539539f205695d1fe0ed4fd755eef8c104bb9534f618b51e78f728"
+}

@@ -1,0 +1,19 @@
+{
+  "answer": {
+    "decision": "미확인",
+    "support": "unknown",
+    "reason": "후보 자료의 2026.06 보고기간 매출 내역에는 주사제가 19,979백만원, 매출 비율 13.53%로 기재되어 있다. 이는 주사제의 근거이며 정제 형태 의약품의 매출 근거는 아니다.",
+    "remaining": "제공된 자료만으로 정제 형태 의약품의 매출 여부는 확인할 수 없으며, 정제 매출이 없다고 단정할 수도 없다.",
+    "evidence_ids": [
+      "F1"
+    ]
+  },
+  "id": "resp_0362e534ea311685016b08e5ead4a487d096ed5f27cb099a2b",
+  "seconds": 3.8955166999949142,
+  "attempt": 9,
+  "wire_sha256": "2511e19868795019bba5d6fd47919bce45fad86e0227cc6fd422ea25b6dda20c",
+  "response_sha256": "b632db2f98336bd9a3d1e2d96ad3d41fd94e2668e8b58085d735f9995630d15b",
+  "key": "trial/20261110000330-11/C/directional",
+  "expected": true,
+  "input_digest": "fde8f7eb87cb91d4dc58c45b23c8a7ddd615eea381bd911eb2f60ad6c01693ed"
+}

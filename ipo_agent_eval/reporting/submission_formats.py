@@ -7,6 +7,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 from docx import Document
@@ -56,7 +57,9 @@ td,th{border:1px solid #d9d9d9;padding:.48rem .66rem;vertical-align:middle;text-
 th{background:#28465c;color:white}tr:nth-child(odd) td{background:#eff4f7}
 @media(max-width:700px){body{font-size:15px}main{margin:0;padding:22px 16px}
 td,th{padding:.35rem;font-size:.88rem}}
-@media print{main{max-width:none;margin:0;padding:0}body{background:white}.split{break-before:page}
+@media print{main{max-width:none;margin:0;padding:0}body{background:white;font-size:15px;line-height:1.52}
+p{margin:.58rem 0}table{margin:.8rem 0}h2{margin:1.6rem 0 .72rem}
+.split{break-before:page}h2,h3,thead{break-after:avoid}thead{display:table-header-group}
 tr{break-inside:avoid}th{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 """
 
@@ -87,11 +90,13 @@ def html_file(blocks, path):
         if kind == "break":
             next_page = True
         elif kind == "table":
-            out.append("<table>")
+            out.append("<table><thead>")
             for i, row in enumerate(value):
                 tag = "td" if i else "th"
                 out.append("<tr>"+"".join(f"<{tag}>{html.escape(s)}</{tag}>" for s in row)+"</tr>")
-            out.append("</table>")
+                if not i:
+                    out.append("</thead><tbody>")
+            out.append("</tbody></table>")
         else:
             attr = ' class="split"' if next_page else ""
             out.append(f"<{kind}{attr}>{web_inline(value)}</{kind}>")
@@ -161,7 +166,7 @@ def add_table(doc, matrix):
                 run.font.color.rgb = RGBColor.from_string("255E70")
 
 
-def word_file(blocks, path):
+def word_file(blocks, path, *, table_gap_pt=0):
     doc = Document()
     section = doc.sections[0]
     section.page_width, section.page_height = Cm(21), Cm(29.7)
@@ -186,11 +191,13 @@ def word_file(blocks, path):
             for node in list(ppr.findall(qn("w:pBdr"))):
                 ppr.remove(node)
     next_page = False
+    follows_table = False
     for kind,value in blocks:
         if kind == "break":
             next_page = True
         elif kind == "table":
             add_table(doc,value)
+            follows_table = True
         else:
             p = doc.add_paragraph(style={"h1":"Title","h2":"Heading 1","h3":"Heading 2","p":"Normal"}[kind])
             for s,url in segments(value):
@@ -210,6 +217,9 @@ def word_file(blocks, path):
                 p.paragraph_format.page_break_before = True
                 p.paragraph_format.space_before = Pt(0)
                 next_page = False
+            elif follows_table and kind == "p" and table_gap_pt:
+                p.paragraph_format.space_before = Pt(table_gap_pt)
+            follows_table = False
     doc.core_properties.title = blocks[0][1]
     doc.core_properties.subject = "최초 증권신고서의 공모가 산정 검토 실험"
     doc.core_properties.author = "IPO 공시 검토 프로젝트"
@@ -241,9 +251,28 @@ def render(path, out):
     os.environ["PATH"]=str(HOME_RUNTIME/"native/poppler/Library/bin")+os.pathsep+os.environ["PATH"]
     def word_pdf(doc_path,user_profile,convert_tmp_dir,stem,verbose=False):
         dest=Path(convert_tmp_dir)/(stem+".pdf")
-        subprocess.run([str(HOME_RUNTIME/"native/powershell/pwsh.exe"),"-NoProfile","-File",
-                        str(ROOT/"scripts/word_export_pdf.ps1"),"-InputPath",str(Path(doc_path).resolve()),
-                        "-OutputPath",str(dest)],check=True,timeout=180,capture_output=True)
+        cmd=[str(HOME_RUNTIME/"native/powershell/pwsh.exe"),"-NoProfile","-File",
+             str(ROOT/"scripts/word_export_pdf.ps1"),"-InputPath",str(Path(doc_path).resolve()),
+             "-OutputPath",str(dest)]
+        log=Path(convert_tmp_dir)/(stem+".log")
+        with log.open("wb") as stream, subprocess.Popen(cmd, stdout=stream, stderr=stream) as process:
+            finish=time.monotonic()+170
+            while process.poll() is None and time.monotonic()<finish:
+                if dest.is_file():
+                    with dest.open("rb") as output:
+                        output.seek(max(0, dest.stat().st_size-1024))
+                        if output.read().rstrip().endswith(b"%%EOF"):
+                            break
+                time.sleep(.25)
+            if process.poll() is None:
+                try:
+                    process.wait(timeout=8)
+                except subprocess.TimeoutExpired:
+                    process.kill()
+                    process.wait(timeout=10)
+        if not dest.is_file() or dest.stat().st_size==0:
+            diagnostic=log.read_text(encoding="utf-8",errors="replace")[-2200:]
+            raise RuntimeError("Word did not export "+str(doc_path)+"\n"+diagnostic)
         return str(dest),"Word PDF export"
     renderer.convert_to_pdf=word_pdf
     sys.argv=["render_docx.py",str(path.resolve()),"--output_dir",str(out.resolve()),"--emit_pdf"]

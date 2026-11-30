@@ -1,0 +1,403 @@
+{
+  "case": "20260827001060",
+  "selector_condition": "TERRA",
+  "mandatory": [],
+  "common_item_count": 13,
+  "rule": {
+    "items": [
+      {
+        "item_id": "20260827001060-01",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-02",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-03",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-04",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-05",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-06",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-07",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-08",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-09",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-10",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-11",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-12",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-13",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      }
+    ],
+    "fixed_k": [
+      "20260827001060-01"
+    ],
+    "operational": [],
+    "waiting": []
+  },
+  "ai": {
+    "items": [
+      {
+        "item_id": "20260827001060-11",
+        "action": "사람 검토",
+        "priority": 95,
+        "reason": "A0는 비교 적합성을 미확인했고 C는 조건부 제외를 제안했다. 에이피알의 자체 화장품 브랜드와 홈뷰티 디바이스는 발행사의 고객사 대상 ODM/OEM 공급과 사업방식이 다르다. PER 31.73배를 단독 제외하는 가정은 평균 배수를 약 16% 낮추지만, 사업 차이나 가정상 영향만으로 제외 또는 오류를 확정할 수 없다.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E13",
+          "E14",
+          "PDF-246",
+          "PDF-250"
+        ],
+        "question_or_request": "브랜드·디바이스 사업과 발행사의 ODM/OEM 사업 차이를 고려하고도 에이피알을 비교기업에 포함한 선정 기준과 근거는 무엇인가요?",
+        "tie_key": "95",
+        "eligible": true
+      },
+      {
+        "item_id": "20260827001060-09",
+        "action": "사람 검토",
+        "priority": 92,
+        "reason": "A0는 비교 적합성을 미확인했고 C는 조건부 제외를 제안했다. 발행사는 고객사 대상 하이드로겔 ODM/OEM이 주요 사업인 반면 달바글로벌 원문은 자체 브랜드 화장품과 홈뷰티기기 등을 제시한다. 사업방식 차이는 실제 확인되지만 이것만으로 제외가 확정되지는 않는다. PER 24.84배를 단독 제외하는 가정은 평균 배수를 약 8% 낮추나, 그 가정 자체가 오류의 증거는 아니다.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E7",
+          "E8",
+          "PDF-246",
+          "PDF-250"
+        ],
+        "question_or_request": "자체 브랜드 중심 사업과 발행사의 ODM/OEM 사업 차이를 고려하고도 달바글로벌을 비교기업에 포함한 선정 기준과 근거는 무엇인가요?",
+        "tie_key": "92",
+        "eligible": true
+      },
+      {
+        "item_id": "20260827001060-02",
+        "action": "자료 요청",
+        "priority": 88,
+        "reason": "A0와 C 모두 귀속 범위를 확인하지 못했다. 비교기업은 지배주주 순이익을 사용하지만, 발행사의 5,326,878천원이 같은 귀속 범위인지는 제시된 산출표에서 확인되지 않는다. 분모의 범위 차이는 평가액에 영향을 줄 수 있으나 오류로 확정할 수 없다.",
+        "evidence_ids": [
+          "PDF-246",
+          "PDF-250"
+        ],
+        "question_or_request": "발행사의 2025년 온기·반기 및 2026년 반기 별도·연결 재무제표와 지배주주·비지배주주 귀속 순이익 명세, 적용이익 조정내역을 제공해 주십시오.",
+        "tie_key": "88",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-08",
+        "action": "자료 요청",
+        "priority": 60,
+        "reason": "최종 비교기업 선정은 확인되지만 토니모리의 사업 구성과 발행사와의 비교 근거는 제공된 원문에서 확인되지 않는다. A0와 C의 미확인은 유지되며, 자료 부족만으로 부적합하다고 단정할 수 없다.",
+        "evidence_ids": [
+          "PDF-246",
+          "PDF-250",
+          "E1",
+          "E2"
+        ],
+        "question_or_request": "토니모리의 같은 기간 사업·제품별 매출 구성과 발행사와의 비교표, 최종 유사회사 선정 기준 및 적용 근거를 제공해 주십시오.",
+        "tie_key": "60",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-12",
+        "action": "기록 보관",
+        "priority": 37,
+        "reason": "A0는 개별 비교를 미확인했고 C는 수용했다. 원문상 양사 모두 화장품 브랜드 고객 대상 ODM/OEM을 영위하고 코스메카코리아에는 아이패치 품목이 있어 사업 유사성이 확인된다. 다만 하이드로겔 패치의 매출 비중과 수익성은 확인되지 않아 완전한 동질성을 뜻하지는 않는다.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "PDF-246"
+        ],
+        "question_or_request": "",
+        "tie_key": "37",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-10",
+        "action": "기록 보관",
+        "priority": 35,
+        "reason": "A0는 개별 비교를 미확인했고 C는 수용했다. 원문상 양사 모두 고객사에 화장품을 개발·공급하며 코스맥스는 매출의 90% 이상이 ODM이어서 사업방식의 유사성이 확인된다. 다만 발행사 주력인 하이드로겔 비중과 실제 수익성의 동질성까지 확인된 것은 아니다.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E9",
+          "E10",
+          "PDF-246"
+        ],
+        "question_or_request": "",
+        "tie_key": "35",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-13",
+        "action": "기록 보관",
+        "priority": 32,
+        "reason": "A0는 개별 비교를 미확인했고 C는 수용했다. 제닉은 하이드로겔 마스크팩이 주요 매출원이고 2026년 반기 OEM/ODM 매출비중이 88.38%여서 발행사와 제품·사업방식의 유사성이 확인된다. 브랜드 사업이 존재하고 OEM/ODM 내 하이드로겔 비중은 확인되지 않는다.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E21",
+          "E23",
+          "E24",
+          "PDF-246"
+        ],
+        "question_or_request": "",
+        "tie_key": "32",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-07",
+        "action": "기록 보관",
+        "priority": 18,
+        "reason": "원문은 밴드 19,500~23,500원과 할인율 21.31%~5.16%를 명시한다. B 역산에서 상단 공모가의 할인율은 약 5.16546%로 일반 반올림 시 5.17%여서 표시 차이가 있으나, 공모가액 자체를 바꾸는 중대한 차이는 아니다. 확정 공모가는 미정이다.",
+        "evidence_ids": [
+          "PDF-251"
+        ],
+        "question_or_request": "",
+        "tie_key": "18",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-06",
+        "action": "기록 보관",
+        "priority": 14,
+        "reason": "원문에 할인 전 24,780원이 기재되어 있다. B의 표시된 이익·PER·주식수 검산값은 약 24,773.67원이나 표시 정밀도를 고려하면 일치 범위다. C는 역할상 비교하지 않았다.",
+        "evidence_ids": [
+          "PDF-250"
+        ],
+        "question_or_request": "",
+        "tie_key": "14",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-04",
+        "action": "기록 보관",
+        "priority": 13,
+        "reason": "원문은 비교기업의 2026년 반기 LTM PER 산술평균을 명시한다. B 검산도 표시 정밀도에서 17.61배와 일치한다. C는 역할상 비교하지 않았다.",
+        "evidence_ids": [
+          "PDF-248",
+          "PDF-250"
+        ],
+        "question_or_request": "",
+        "tie_key": "13",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-01",
+        "action": "기록 보관",
+        "priority": 12,
+        "reason": "A0의 기간 판단이 원문으로 확인되어 C의 미확인은 해소된다. 2025년 온기에서 2025년 반기를 빼고 2026년 반기를 더해 최근 4개 분기 이익을 산출했다.",
+        "evidence_ids": [
+          "PDF-250",
+          "PDF-235"
+        ],
+        "question_or_request": "",
+        "tie_key": "12",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-05",
+        "action": "기록 보관",
+        "priority": 12,
+        "reason": "원문 구성은 기발행 2,891,933주, 공모 신주 852,000주, 의무인수분 42,600주이며 B 합계 검산도 3,786,533주로 일치한다. C는 역할상 비교하지 않았다.",
+        "evidence_ids": [
+          "PDF-248",
+          "PDF-250",
+          "PDF-251"
+        ],
+        "question_or_request": "",
+        "tie_key": "12",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-03",
+        "action": "기록 보관",
+        "priority": 10,
+        "reason": "원문은 2026년 8월 21일을 기준으로 소급한 1개월·1주일 종가의 산술평균과 기준일 종가 중 최저가를 명시한다. A0의 판단이 확인되며 C는 역할상 비교하지 않았다.",
+        "evidence_ids": [
+          "PDF-247"
+        ],
+        "question_or_request": "",
+        "tie_key": "10",
+        "eligible": false
+      }
+    ],
+    "fixed_k": [
+      "20260827001060-11"
+    ],
+    "operational": [
+      "20260827001060-11"
+    ],
+    "waiting": [
+      "20260827001060-09"
+    ]
+  },
+  "triz": [],
+  "lookup_pages": [
+    235,
+    246,
+    250,
+    251
+  ],
+  "initial_refs": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A10",
+    "A11",
+    "A12",
+    "A13",
+    "D247.6814ab133b",
+    "D248.a2c5d38b38",
+    "D250.1f0e4fbd2f",
+    "D250.253c09e617",
+    "D250.8c734fde36",
+    "D250.cd4045cf5b",
+    "D250.d3cb3510cd",
+    "D251.4642caa03f",
+    "E1",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E17",
+    "E18",
+    "E19",
+    "E2",
+    "E20",
+    "E21",
+    "E22",
+    "E23",
+    "E24",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "PDF-247",
+    "PDF-248",
+    "PDF-250",
+    "PDF-251"
+  ],
+  "lookup_refs": [
+    "PDF-235",
+    "PDF-246",
+    "PDF-250",
+    "PDF-251"
+  ],
+  "presented_refs": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A10",
+    "A11",
+    "A12",
+    "A13",
+    "D247.6814ab133b",
+    "D248.a2c5d38b38",
+    "D250.1f0e4fbd2f",
+    "D250.253c09e617",
+    "D250.8c734fde36",
+    "D250.cd4045cf5b",
+    "D250.d3cb3510cd",
+    "D251.4642caa03f",
+    "E1",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E17",
+    "E18",
+    "E19",
+    "E2",
+    "E20",
+    "E21",
+    "E22",
+    "E23",
+    "E24",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "PDF-235",
+    "PDF-246",
+    "PDF-247",
+    "PDF-248",
+    "PDF-250",
+    "PDF-251"
+  ],
+  "lookup_run": 29,
+  "decision_run": 30,
+  "selector_seconds": 39.97861879999982,
+  "arm": "A1-S",
+  "empty_repeat": true
+}

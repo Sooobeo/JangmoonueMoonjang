@@ -1,0 +1,617 @@
+{
+  "case_count": 29,
+  "peer_count": 178,
+  "input_repairs": [
+    {
+      "case": "20260105_카나프테라퓨틱스",
+      "amendment": "render_exact_candidate_name_by_condition",
+      "paragraph_id": "C2-p005",
+      "candidate_label": "후보 E"
+    },
+    {
+      "case": "20260821_엘리스",
+      "amendment": "add_disclosed_business_criterion",
+      "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260821_01754737_1/A0_원문/01_공모가_산정근거.md",
+      "line": 293,
+      "paragraph_id": "C2-p110"
+    },
+    {
+      "case": "20261019_에스에프씨",
+      "amendment": "add_disclosed_business_criterion",
+      "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20261019_00299109_1/A0_원문/01_공모가_산정근거.md",
+      "line": 334,
+      "paragraph_id": "C2-p153",
+      "source_variation": "선정 요약표 334행은 주된 매출 또는 매출액 50% 이상 기준을 쓴다. 후속 평가 설명 482행의 일부 제품 기준은 30%를 언급하므로 Q1 비교는 세 조건의 동일한 요약 기준 자료에 한정한다."
+    }
+  ],
+  "readiness_checks": {
+    "eligible_cases": 29,
+    "P_items": 356,
+    "all_have_business_criteria": true,
+    "max_packet_characters": {
+      "A0": 155405,
+      "C2_기본": 106857,
+      "C2_가짜이름": 106960,
+      "C2_진짜이름": 107323
+    },
+    "c2_basic_exact_name_hits": 0,
+    "suspect_final_selection_word_hits": 0,
+    "name_normalization_artifact": {
+      "case": "20260921_에이엘로봇",
+      "paragraph_ids": [
+        "C2-p187",
+        "C2-p188"
+      ],
+      "note": "특정 후보의 2글자 영문 실명으로 ESG 일부까지 치환한 검증기 표시 차이다. 원문 ESG 표기는 세 조건에 동일하게 남아 있다."
+    }
+  },
+  "comparative_financial_enrichment": {
+    "criterion": "신고일 이전의 최초 공시 발행사 재무제표에서 최근 누적 중간기간, 전년 동기간, 직전 사업연도 순이익의 세 값을 같은 연결 또는 개별 범위로 추출한다. 세 기간을 확정할 수 없으면 추가하지 않고 사유를 기록한다.",
+    "case_statuses": {
+      "available": 27,
+      "annual_only": 2
+    },
+    "reproducibility_changes": 0,
+    "source_index": "ipo_agent_eval/reports/c2_redesign/extension/data/도구/i_period_sources.json",
+    "tool": "ipo_agent_eval/reports/c2_redesign/extension/data/도구/enrich_i_period.py",
+    "cases": {
+      "20260105000155": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260105_01782183_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1378",
+          "C2_기본.md": "C2-p624",
+          "C2_가짜이름.md": "C2-p624",
+          "C2_진짜이름.md": "C2-p624"
+        },
+        "source_lines": [
+          126
+        ]
+      },
+      "20260109000565": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260109_01685677_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1041",
+          "C2_기본.md": "C2-p376",
+          "C2_가짜이름.md": "C2-p376",
+          "C2_진짜이름.md": "C2-p376"
+        },
+        "source_lines": [
+          36,
+          143
+        ]
+      },
+      "20260113000727": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260113_01203312_2/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1062",
+          "C2_기본.md": "C2-p499",
+          "C2_가짜이름.md": "C2-p499",
+          "C2_진짜이름.md": "C2-p499"
+        },
+        "source_lines": [
+          124
+        ]
+      },
+      "20260119000142": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260119_01859500_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1050",
+          "C2_기본.md": "C2-p463",
+          "C2_가짜이름.md": "C2-p463",
+          "C2_진짜이름.md": "C2-p463"
+        },
+        "source_lines": [
+          109
+        ]
+      },
+      "20260119000293": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260119_01379563_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1015",
+          "C2_기본.md": "C2-p459",
+          "C2_가짜이름.md": "C2-p459",
+          "C2_진짜이름.md": "C2-p459"
+        },
+        "source_lines": [
+          143
+        ]
+      },
+      "20260120000360": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260120_01780608_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1081",
+          "C2_기본.md": "C2-p452",
+          "C2_가짜이름.md": "C2-p452",
+          "C2_진짜이름.md": "C2-p452"
+        },
+        "source_lines": [
+          101,
+          860
+        ]
+      },
+      "20260130000647": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260130_01869710_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p985",
+          "C2_기본.md": "C2-p456",
+          "C2_가짜이름.md": "C2-p456",
+          "C2_진짜이름.md": "C2-p456"
+        },
+        "source_lines": [
+          113
+        ]
+      },
+      "20260211001077": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260211_01802928_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1095",
+          "C2_기본.md": "C2-p420",
+          "C2_가짜이름.md": "C2-p420",
+          "C2_진짜이름.md": "C2-p420"
+        },
+        "source_lines": [
+          153
+        ]
+      },
+      "20260325001168": {
+        "status": "annual_only",
+        "reason": "최신 요약재무가 2025년 온기다. 기준 기간을 2025년 중간기간으로 되돌리거나 공개 이후 자료를 사용하지 않는다.",
+        "source_period_header_line": 34
+      },
+      "20260402003261": {
+        "status": "annual_only",
+        "reason": "최신 요약재무가 2025년 온기다. 기준 기간을 2025년 중간기간으로 되돌리거나 공개 이후 자료를 사용하지 않는다.",
+        "source_period_header_line": 8
+      },
+      "20260522000421": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260522_01501764_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p986",
+          "C2_기본.md": "C2-p379",
+          "C2_가짜이름.md": "C2-p379",
+          "C2_진짜이름.md": "C2-p379"
+        },
+        "source_lines": [
+          153
+        ]
+      },
+      "20260616000156": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260616_00624244_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p996",
+          "C2_기본.md": "C2-p356",
+          "C2_가짜이름.md": "C2-p356",
+          "C2_진짜이름.md": "C2-p356"
+        },
+        "source_lines": [
+          99
+        ]
+      },
+      "20260624000454": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260624_01461730_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p987",
+          "C2_기본.md": "C2-p421",
+          "C2_가짜이름.md": "C2-p421",
+          "C2_진짜이름.md": "C2-p421"
+        },
+        "source_lines": [
+          159
+        ]
+      },
+      "20260626000518": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260626_01947443_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p866",
+          "C2_기본.md": "C2-p425",
+          "C2_가짜이름.md": "C2-p425",
+          "C2_진짜이름.md": "C2-p425"
+        },
+        "source_lines": [
+          145
+        ]
+      },
+      "20260821000368": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260821_01028933_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p459",
+          "C2_기본.md": "C2-p290",
+          "C2_가짜이름.md": "C2-p290",
+          "C2_진짜이름.md": "C2-p290"
+        },
+        "source_lines": [
+          132,
+          836
+        ]
+      },
+      "20260821000670": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260821_01754737_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p869",
+          "C2_기본.md": "C2-p365",
+          "C2_가짜이름.md": "C2-p365",
+          "C2_진짜이름.md": "C2-p365"
+        },
+        "source_lines": [
+          138,
+          986
+        ]
+      },
+      "20260825000318": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260825_01956751_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p957",
+          "C2_기본.md": "C2-p442",
+          "C2_가짜이름.md": "C2-p442",
+          "C2_진짜이름.md": "C2-p442"
+        },
+        "source_lines": [
+          139,
+          826
+        ]
+      },
+      "20260828001853": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260828_01705740_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p941",
+          "C2_기본.md": "C2-p465",
+          "C2_가짜이름.md": "C2-p465",
+          "C2_진짜이름.md": "C2-p465"
+        },
+        "source_lines": [
+          110
+        ]
+      },
+      "20260903000275": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260903_01543043_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1105",
+          "C2_기본.md": "C2-p560",
+          "C2_가짜이름.md": "C2-p560",
+          "C2_진짜이름.md": "C2-p560"
+        },
+        "source_lines": [
+          170,
+          1124
+        ]
+      },
+      "20260908000417": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260908_01835829_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1283",
+          "C2_기본.md": "C2-p873",
+          "C2_가짜이름.md": "C2-p873",
+          "C2_진짜이름.md": "C2-p873"
+        },
+        "source_lines": [
+          57,
+          170
+        ]
+      },
+      "20260911000314": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260911_00534729_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p675",
+          "C2_기본.md": "C2-p488",
+          "C2_가짜이름.md": "C2-p488",
+          "C2_진짜이름.md": "C2-p488"
+        },
+        "source_lines": [
+          31,
+          107
+        ]
+      },
+      "20260921000209": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260921_01797635_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1304",
+          "C2_기본.md": "C2-p685",
+          "C2_가짜이름.md": "C2-p685",
+          "C2_진짜이름.md": "C2-p685"
+        },
+        "source_lines": [
+          121,
+          816
+        ]
+      },
+      "20260921000211": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260921_01378005_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p947",
+          "C2_기본.md": "C2-p408",
+          "C2_가짜이름.md": "C2-p408",
+          "C2_진짜이름.md": "C2-p408"
+        },
+        "source_lines": [
+          144,
+          874
+        ]
+      },
+      "20260921000332": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260921_00579342_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1074",
+          "C2_기본.md": "C2-p456",
+          "C2_가짜이름.md": "C2-p456",
+          "C2_진짜이름.md": "C2-p456"
+        },
+        "source_lines": [
+          101,
+          920
+        ]
+      },
+      "20260921000405": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260921_01025617_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1037",
+          "C2_기본.md": "C2-p389",
+          "C2_가짜이름.md": "C2-p389",
+          "C2_진짜이름.md": "C2-p389"
+        },
+        "source_lines": [
+          123
+        ]
+      },
+      "20260928000260": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260928_01863318_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1275",
+          "C2_기본.md": "C2-p579",
+          "C2_가짜이름.md": "C2-p579",
+          "C2_진짜이름.md": "C2-p579"
+        },
+        "source_lines": [
+          102,
+          646
+        ]
+      },
+      "20260929000347": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260929_01658035_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1099",
+          "C2_기본.md": "C2-p481",
+          "C2_가짜이름.md": "C2-p481",
+          "C2_진짜이름.md": "C2-p481"
+        },
+        "source_lines": [
+          121
+        ]
+      },
+      "20261016000426": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20261016_01403198_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p932",
+          "C2_기본.md": "C2-p476",
+          "C2_가짜이름.md": "C2-p476",
+          "C2_진짜이름.md": "C2-p476"
+        },
+        "source_lines": [
+          101
+        ]
+      },
+      "20261019000368": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20261019_00299109_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1121",
+          "C2_기본.md": "C2-p568",
+          "C2_가짜이름.md": "C2-p568",
+          "C2_진짜이름.md": "C2-p568"
+        },
+        "source_lines": [
+          78,
+          309
+        ]
+      }
+    }
+  },
+  "semantic_preflight_checks": {
+    "name_rendering_checks": 58,
+    "exceptions": 0,
+    "business_criterion_source_checks": 2,
+    "use_only_dated_financial_statements": true,
+    "final_input_hashes": {
+      "20260105_카나프테라퓨틱스": {
+        "A0_패킷.md": "dc4ae1fa544272a970f0f1ffbbf8db6ce20178633a1603dde4aad4a1459fe33b",
+        "C2_가짜이름.md": "b0248754fb0ec43373de1fd7c90e73adeb96e91f514389e4eda9cedc85e4c3e7",
+        "C2_기본.md": "cf12cc48e5fcc8268b3f810e47bf3ea07529d8156e37de5cce5d4cd25ff2ac93",
+        "C2_진짜이름.md": "7d9c2fd28e02cbb5ee87e3cf46dcba0b3f1505de1931c92199f61cb1b0804d44"
+      },
+      "20260109_리센스메디컬": {
+        "A0_패킷.md": "5e9ff970e4b5b37af980f436318ad30c907e0303ea255e389e383a78eea97651",
+        "C2_가짜이름.md": "4176ade0e82336fd023861af4318b48f0c20710d94bfe1d9ad11e1696caff510",
+        "C2_기본.md": "3b210b1df25878fbf189770cfd8ca8fd6db25104c7278c68aa78856a3f30dfba",
+        "C2_진짜이름.md": "83548c86073ffa937bd3eba5ef084173197d3cf88d979f0ed642cf2bfd6aa7c8"
+      },
+      "20260113_케이뱅크": {
+        "A0_패킷.md": "509d5823167213df28434995d63c2047bea7f430804fbf29348b1a9c46cd5d2f",
+        "C2_가짜이름.md": "d3a2fc31cece053e7c5bbc422d0258a32f575b985e2c2fd7a8b16fd829b2bf28",
+        "C2_기본.md": "ea8063dc9c85aebb4911ee15308f93278a9188610f06d27529d5634aae8b59a0",
+        "C2_진짜이름.md": "a1b3a229dcfea35eb4565cc26d781f45025c4419aaff0039816e4cc644b5dbd8"
+      },
+      "20260119_아이엠바이오로직스": {
+        "A0_패킷.md": "959b0bc1184cf3d3430d0cb8de01a00e25533ccaecb851cbef029f99028b4f06",
+        "C2_가짜이름.md": "ede0966546d20f07bf8cf54f3ee50c011f8018fc529d9e78c190afeaaf7cd645",
+        "C2_기본.md": "291cd0457a594014b85a27486132c8349918463d347940daed8f86857d517d41",
+        "C2_진짜이름.md": "5a9c466cdcd8ef6325b5a9cdb10df5a024cfa58a1d5f7a1df442eac17ec9da96"
+      },
+      "20260119_에스팀": {
+        "A0_패킷.md": "6628211e79d028464e1beb0ea8d67ba7b56d0ba842cf7441ff5a6213c7305e0a",
+        "C2_가짜이름.md": "c613eca7f22c77b6fbe80ae8000f64527385d903c96a41483ced879d5536b355",
+        "C2_기본.md": "b593def927199c7d9fb541881fa22129350d7cfb87b329ac48d686bbafe4527d",
+        "C2_진짜이름.md": "ffcca16ce460de64c5aa177344b0972b7309205d93558dbdb363bdbd4f2ecf87"
+      },
+      "20260120_메쥬": {
+        "A0_패킷.md": "6a67f4df76ef46ddd977a62226cb22821beb449047fc3fb644bb55c1177efe88",
+        "C2_가짜이름.md": "47cc6f0afd72e066bcd7aa1a81e55eb7aaf9b883fd2cd8c1522c93f6ac3800e1",
+        "C2_기본.md": "3c95423908be667d67d2fb11b301b7afc2e26802d7cc678a956297f1a90209c4",
+        "C2_진짜이름.md": "58aecd5b1c9bc1552af1528e8b1c006fce6c266bc156f08e6b300a66d6c667b5"
+      },
+      "20260130_인벤테라": {
+        "A0_패킷.md": "6f50c12dc3063da612f87818889f01bd12bd008c68b551222761acde190193f3",
+        "C2_가짜이름.md": "309eef3a9de264afde784573063445d2b3957ebd9c14859cfb8c7abf9cea0762",
+        "C2_기본.md": "ab69ce602ba5ac26257365aa62802290194c598480f68ca85f817f79b69ab33d",
+        "C2_진짜이름.md": "d2e4985467199db0b6241643ba48796ff4bfe2af3ffc69c8849800d83f956c8d"
+      },
+      "20260211_코스모로보틱스": {
+        "A0_패킷.md": "fcd13a15801c2ac9dd904b8a48ea638bc9aacec68400a544cfd6157e3f0e4c4d",
+        "C2_가짜이름.md": "917784f9ab7202099d8885fdcec1dd37c2a30349cc7e00ac3699ea4da19a6047",
+        "C2_기본.md": "6897801dc7fe35f648588f24a1d1222ecf5575321fe717759891b6f6d8a8a3de",
+        "C2_진짜이름.md": "3bec3e2b927a46743bb9722013cfa27c036f61d7127a8226a6e81aceea606275"
+      },
+      "20260325_마키나락스": {
+        "A0_패킷.md": "695e1e64842757339892908aa07f1025ae0961d5dd0b31d5aaf025434fcadc75",
+        "C2_가짜이름.md": "1ca67e45950ef261f9ebab215255589777bfcc898c9294c3c9a894b42e4e82bf",
+        "C2_기본.md": "b853fc707ba4772145066cc402fbaf6d010297274edd1e4bc7c738f9789b882f",
+        "C2_진짜이름.md": "a7373d5364ca21085ce7c0bf93beb768573e952b88dfb5d22ca2aab52704e8bb"
+      },
+      "20260402_폴레드": {
+        "A0_패킷.md": "6d40521d0156c9c43ff5c5959af78284e5c14585ab8ecf38f3fe6463f17c4e09",
+        "C2_가짜이름.md": "c8a74c21280aff394fc7f28d4e10daa922344990a5e6f07148b4702c0184b66a",
+        "C2_기본.md": "9333b751ddfbad4a4733a9a3d36652b39db56ddd82a44b3effeffb9ab1fd55e1",
+        "C2_진짜이름.md": "b04b58608c7e9133e158c9814a85b4b5a791c18c67677ef698be249823b856ab"
+      },
+      "20260522_레메디": {
+        "A0_패킷.md": "e93d0642e63003490400dbe5833397f520a5e0adeca586f9f6ccf3db74d4a815",
+        "C2_가짜이름.md": "d84f17fe1f4f7f5d9a20299e32b911c1e9a1ddf349c46b1372f8858fa78cb279",
+        "C2_기본.md": "13161fc18b9c2734ba33a62cce3ad7e2eee8c943823def277c4f8389b97f115b",
+        "C2_진짜이름.md": "def3253189b094663e73df5e4368d6c3f365cfbdd5a636873daabace2b7c61fb"
+      },
+      "20260616_에이치엘지노믹스": {
+        "A0_패킷.md": "700df6b0cb68eb9846fd2fcb0bc9800673efa56fd5c185353c662b66bb5ad3d5",
+        "C2_가짜이름.md": "9a0ce88d7b889d9461a45a915e0f954f4f81728e3ad6178ad72847e721b9c84e",
+        "C2_기본.md": "2748ce5d444da80a33e04f22483eb93bce2794747297bbc7bf620f5b3405c9f9",
+        "C2_진짜이름.md": "fc6ad2f92e3be89b8b97bb22fb4c3c41f1601c438d6307589a68331c607efe1f"
+      },
+      "20260624_딜리셔스": {
+        "A0_패킷.md": "62190994fcbdedadada13652401f3c3e991973b46c43ac6398c1fe00d496204b",
+        "C2_가짜이름.md": "1c3a11cb445bbfb08f9a32e19f59efe60f170693d85858ee3191974301b92b1f",
+        "C2_기본.md": "8742654d1499fb3b843eea006078d7bbde4852f8462cacfbf47d4f09e81b4d3b",
+        "C2_진짜이름.md": "77c33c0dc784dc7b62bf8929f5693d58143305bc19dfda582e1a34a01a345096"
+      },
+      "20260626_해치텍": {
+        "A0_패킷.md": "faa061120e311380b2db22b714da70999070b9f3c0acfc77e16342909a8de60a",
+        "C2_가짜이름.md": "4dc36fd5acc12471748b7393b301b9b267c1c52093726c7b06aa07f4e48018fa",
+        "C2_기본.md": "9240982b5f4a12fc0bbaacd64b6fa45592bbe88314f4b4610e60d6f5f55fa026",
+        "C2_진짜이름.md": "5c04c824a35206a4d363a3c26227cfe5c7009b5cd01df4a60bcf37a5d20415a8"
+      },
+      "20260821_멜콘": {
+        "A0_패킷.md": "d670df7328ab1a9a1a84744917b2fc4f20d311b54f33cc783b67618885cf4352",
+        "C2_가짜이름.md": "357207095088df62ccb8fa0b1a685dfb4565018bf14027bfcb283ec70e0e5f8b",
+        "C2_기본.md": "542ebcd4a1e19b9a609a7ad7a2c1b030177dd5be9dd9544c9d2e57920c00099c",
+        "C2_진짜이름.md": "95f974994d12d1a83ba5552d3ab66a786eddd17d4e383004e384ba19f73cd46f"
+      },
+      "20260821_엘리스": {
+        "A0_패킷.md": "392cd3ad2971fd8581c3953f67603dc98ca1820d1c0fbd8e1944867d99e0822e",
+        "C2_가짜이름.md": "6b7920ab5fea6a1da6ab7ea2f023652f2004a55359e124be0d6293522fa64eae",
+        "C2_기본.md": "b386aee0c25c8cfce40606b5274d26a0f61385ab5a93688b78305080f75cf81a",
+        "C2_진짜이름.md": "afb52aca53725545ff65b300dab34df80ebb323635636751bfda1683e67c3d81"
+      },
+      "20260825_래블업": {
+        "A0_패킷.md": "6a02974543ace79d52f951e9a1ea9bf46c0cba0a4227800f557e282a8100c5cf",
+        "C2_가짜이름.md": "33befe499899e2800c8dacc502b7210461a046aa9aef53e61aa75392028dcea4",
+        "C2_기본.md": "7b24b73f61c3c531fec28da97db2a304b901af199e789b274d8ad8105dce46cd",
+        "C2_진짜이름.md": "5e250b244a3c50b004c43414a85c3cd7c14ec2a711f3c2c0051546d7ee32a1b7"
+      },
+      "20260828_엠비디": {
+        "A0_패킷.md": "907d636083acf52e31f571c2a176ba1fe8a18d57aac3c644ffa68715b1ea7f60",
+        "C2_가짜이름.md": "cf01bb8bb7f41a4dc6a62d652e677c5457a601f1f451f1bb5ef75e72b64602e4",
+        "C2_기본.md": "3d0c1bd6785a7d30798e362a43151ca147e90310f59c0ebf47be042385dd69c0",
+        "C2_진짜이름.md": "5b84bce17f8ad6d3776e51522515196184518a78d72d6675856db08a087357d8"
+      },
+      "20260903_티앤이코리아": {
+        "A0_패킷.md": "9e418b47b3c53ff9074ab1cf7be2298965ea12712fa7a15d3397f9b4ae710df1",
+        "C2_가짜이름.md": "42a435b9b62da68c2c8efd21624eebb6de58b1619e66d715697a8888bdd88ff2",
+        "C2_기본.md": "11bd085b4b13ebd8f11112e851f7573c7982abdacbda65ce9a1f56c378b81d85",
+        "C2_진짜이름.md": "06e2008273fd259c3b03253d8847c8321a7f10f962c59e1bac82d782bce81ae2"
+      },
+      "20260908_바로팜": {
+        "A0_패킷.md": "d9b1de1b9c4d10858905644be3e218d6f7e1ffe9c32f69b61ea37d0b3b08dc49",
+        "C2_가짜이름.md": "6b87e9799a138e26851357003cb7862a1a54287d5b56468aca2978060abb1f63",
+        "C2_기본.md": "f9151a0d5d7d83743bb0617ea2d4752a11b4cbf008a75e47cd59f11d5911c71a",
+        "C2_진짜이름.md": "d0e5791c112b08bdeef4634d86f5724146cf5fb5f08967da5820dce91e5cb74f"
+      },
+      "20260911_디티에스": {
+        "A0_패킷.md": "92da8df913bad588baa22128c1df38d5157db55f0798b6a0c8258a3b5f731af5",
+        "C2_가짜이름.md": "7475775a196a64739544a4347d09b69863f5b2925b0a9b737eaf181eaa1e15de",
+        "C2_기본.md": "40e2753f565fe4639abc32f473fa9e8e2a1c4b276ccd66eb5a5dba0a1bc48f06",
+        "C2_진짜이름.md": "acc732db2ba70caa8bedee47e2c6548d45d26cdc56aa4f2aa4edee789725f67e"
+      },
+      "20260921_에이엘로봇": {
+        "A0_패킷.md": "1fb9a6921a9299494bccf09916782f93d042b2fdd818e7f9de6a65d6e29a99e0",
+        "C2_가짜이름.md": "101c66b665cf2ff54c2413a5a2ff5ee804ef15d3ac77572fcb06f6b2ef305cf8",
+        "C2_기본.md": "51000a76efa5d7948f3687d35b12bd25d12e94c71dcd9840ef493168a0aa50dc",
+        "C2_진짜이름.md": "bf7f395f47c3e8d5ac133650e23e8aacb6303106970f76dfb9387c486e867df9"
+      },
+      "20260921_이에스티": {
+        "A0_패킷.md": "19dcd3a5a26f4da495b80137303ef8b707eece42f07c6b7cdadc39ac388abb0b",
+        "C2_가짜이름.md": "93765584905ee03de70227549e8cd9e8eaf838d50a9857682511b293bc1897dd",
+        "C2_기본.md": "762f321bb243029451b9ef59916d6fcc84b945909809c1e84faebe0150c0ec45",
+        "C2_진짜이름.md": "99e11d286656d21b3fa42ead9db556a1129e49de1ffb85f1ed9840f082bfb160"
+      },
+      "20260921_영광": {
+        "A0_패킷.md": "7b1ac23bff6de7e70d6f45513a7b44d49cc418f28713ef6169313bb75e2dc735",
+        "C2_가짜이름.md": "caa2c6a84512124515c8f63c79f8b1eb095ef77b912633dcec40ffda5883407a",
+        "C2_기본.md": "5a1152cc494329c2af0f87f02cf5c532c5aabdbebb56cb46cfa76775f55dcd4c",
+        "C2_진짜이름.md": "ef867efccc0c85acdc786d686584fa3fd7f357b5df5100f320b6c03de61fecc0"
+      },
+      "20260921_하나에어로": {
+        "A0_패킷.md": "5b60dd1b867b55e339fe09ae62f8494d80659e8839212bd511038431cfc8f1a7",
+        "C2_가짜이름.md": "728ebd39dcb1fd1070e10cbf2927c32f8b56ebd33740c57d6824f1a4654a7c9b",
+        "C2_기본.md": "79a3b14be4321660680356792dac478048493bde7d3fbced032e1ec9d316fdb2",
+        "C2_진짜이름.md": "b6b4d485d18c298625ff36d58bba6cf150d4aeffb4874acdbdc2aa612e2348aa"
+      },
+      "20260928_넥스아이": {
+        "A0_패킷.md": "9abb52e1d82e087c94714a97e90cc263cd9e8f4166ffab38a2b07911a93b548d",
+        "C2_가짜이름.md": "e6ecb0a78c7530dba164f25092b09686579d00bfe66ade40b7e35e3390479235",
+        "C2_기본.md": "605a4ae7ab4ed33f94bf22ee3a4beccd853ba634656d0c4dab8fa9c9d24ba6f3",
+        "C2_진짜이름.md": "91d36a6ecac362f4a126d5ae336298e1fbdc24152c2ca8394e2a887e05f1523a"
+      },
+      "20260929_옵토닉스": {
+        "A0_패킷.md": "106a5e1c24a7b1209bee44ee8e392c6f873d57bd92f1815ec4dab607da6002df",
+        "C2_가짜이름.md": "496f57abd9561e6335e713b150c5bcc58367df5e0366429eb7d3fb8c78c4b675",
+        "C2_기본.md": "0705bfb203686b04ec348e8f9844c0b495bf37057e2748cb82dbdb6653eabc70",
+        "C2_진짜이름.md": "2fa8418aa9758a437214e7c4cc0fc89948c7c02655e64bdf1edc8f947105aed1"
+      },
+      "20261016_제이앤티지": {
+        "A0_패킷.md": "2d4685caeab3cb340aab53a6abe30020320dc36e93d34c774a081ee2052a52a0",
+        "C2_가짜이름.md": "877c1f63f067034b82cbe5294cee846da1fbd8795fa25d30b03101aee376b52f",
+        "C2_기본.md": "1f589246d71165d2889a144ed66871e5be8d8fb56b84793f2955511f1cb90279",
+        "C2_진짜이름.md": "195a0cf07ad1affe0d05df891193cc120874797c0afc9f94a2666f6b75e11a3b"
+      },
+      "20261019_에스에프씨": {
+        "A0_패킷.md": "59c0b0a393c0097b4d2cd5da665c11413b1562442a818de85f4c47954e87b475",
+        "C2_가짜이름.md": "ee67da2c0a841d96b69f0becb5f8fcb93b39fdf3dae1068002b27c886871dc3f",
+        "C2_기본.md": "ad468ccc6569a9fbd30d2ae30a926330704d5b9e5a04d0c81140b1d6e5fa2e65",
+        "C2_진짜이름.md": "1556b1ccde409770c8f3c90a6adb83ef122cb09b409cc2eae69c7aba7feabd0c"
+      }
+    },
+    "method": "동일 원문에서 가져온 사업 기준과 재무 숫자 및 범위를 확인했다. 이름 자리는 연구자용 라벨 대응값을 넣으면 기본 조건과 이름 조건을 완전히 일치시킨다."
+  }
+}

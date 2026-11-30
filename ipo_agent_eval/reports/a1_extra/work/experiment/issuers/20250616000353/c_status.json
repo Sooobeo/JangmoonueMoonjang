@@ -1,0 +1,20 @@
+{
+  "receipt": "20250616000353",
+  "ready": false,
+  "original_j2": 3,
+  "original_with_business": 3,
+  "issuer_excerpts": 2,
+  "supplementary_ticker": null,
+  "excluded_j2": [],
+  "reasons": [
+    "동일 업종으로 확인된 다른 시장 후보는 원래 최종 비교기업으로 배정돼 보충 후보가 될 수 없음",
+    "남은 당시 종목 일부는 업종을 확정할 수 있어야 보충 후보로 선정 가능하나 그 근거 미확인"
+  ],
+  "candidate_count": 3,
+  "sources": 13,
+  "selection_rule": "canonical_historical_order",
+  "canonical_reasons": [],
+  "terminal": true,
+  "terminal_source": "c_source/terminal_20250616000353.json",
+  "terminal_sha256": "5d6ad2ee0b2ebf85eccd19aed8d1cc4a652d59861da1ff9907f8f0c26dec41c6"
+}

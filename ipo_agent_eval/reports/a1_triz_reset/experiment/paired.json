@@ -1,0 +1,905 @@
+{
+  "rows": [
+    {
+      "case": "20250320001180",
+      "issuer": "원일티엔아이",
+      "target": "20250320001180-01",
+      "class": "원래 이익 기간 문항",
+      "signal": "양쪽 통과",
+      "ranked_without": true,
+      "ranked_with": true,
+      "reference_sealed": true,
+      "target_grade": "수용 가능",
+      "total_items": 10,
+      "mandatory": [],
+      "material": [],
+      "pending": [
+        "20250320001180-03",
+        "20250320001180-08",
+        "20250320001180-09",
+        "20250320001180-10"
+      ],
+      "rule": {
+        "concordance": null,
+        "rank_order": [
+          "20250320001180-07",
+          "20250320001180-08",
+          "20250320001180-02",
+          "20250320001180-03",
+          "20250320001180-04",
+          "20250320001180-05",
+          "20250320001180-06",
+          "20250320001180-09",
+          "20250320001180-10",
+          "20250320001180-01"
+        ],
+        "operating": [
+          "20250320001180-07"
+        ],
+        "fixed_k": [
+          "20250320001180-07"
+        ],
+        "waiting": [
+          "20250320001180-08"
+        ],
+        "operating_outcome": {
+          "count": 1,
+          "material_found": [],
+          "material_missed": [],
+          "pending_outside": [
+            "20250320001180-03",
+            "20250320001180-08",
+            "20250320001180-09",
+            "20250320001180-10"
+          ],
+          "recall": null,
+          "miss_count_bounds": [
+            0,
+            4
+          ]
+        },
+        "fixed_outcome": {
+          "count": 1,
+          "material_found": [],
+          "material_missed": [],
+          "pending_outside": [
+            "20250320001180-03",
+            "20250320001180-08",
+            "20250320001180-09",
+            "20250320001180-10"
+          ],
+          "recall": null,
+          "miss_count_bounds": [
+            0,
+            4
+          ]
+        }
+      },
+      "without": {
+        "concordance": null,
+        "rank_order": [
+          "20250320001180-08",
+          "20250320001180-01",
+          "20250320001180-09",
+          "20250320001180-10",
+          "20250320001180-03",
+          "20250320001180-07",
+          "20250320001180-04",
+          "20250320001180-02",
+          "20250320001180-05",
+          "20250320001180-06"
+        ],
+        "operating": [
+          "20250320001180-01"
+        ],
+        "fixed_k": [
+          "20250320001180-08"
+        ],
+        "waiting": [
+          "20250320001180-07"
+        ],
+        "operating_outcome": {
+          "count": 1,
+          "material_found": [],
+          "material_missed": [],
+          "pending_outside": [
+            "20250320001180-03",
+            "20250320001180-08",
+            "20250320001180-09",
+            "20250320001180-10"
+          ],
+          "recall": null,
+          "miss_count_bounds": [
+            0,
+            4
+          ]
+        },
+        "fixed_outcome": {
+          "count": 1,
+          "material_found": [],
+          "material_missed": [],
+          "pending_outside": [
+            "20250320001180-03",
+            "20250320001180-09",
+            "20250320001180-10"
+          ],
+          "recall": null,
+          "miss_count_bounds": [
+            0,
+            3
+          ]
+        }
+      },
+      "with_signal": {
+        "concordance": null,
+        "rank_order": [
+          "20250320001180-08",
+          "20250320001180-01",
+          "20250320001180-09",
+          "20250320001180-10",
+          "20250320001180-07",
+          "20250320001180-03",
+          "20250320001180-04",
+          "20250320001180-02",
+          "20250320001180-06",
+          "20250320001180-05"
+        ],
+        "operating": [
+          "20250320001180-08"
+        ],
+        "fixed_k": [
+          "20250320001180-08"
+        ],
+        "waiting": [
+          "20250320001180-01",
+          "20250320001180-09",
+          "20250320001180-10",
+          "20250320001180-07"
+        ],
+        "operating_outcome": {
+          "count": 1,
+          "material_found": [],
+          "material_missed": [],
+          "pending_outside": [
+            "20250320001180-03",
+            "20250320001180-09",
+            "20250320001180-10"
+          ],
+          "recall": null,
+          "miss_count_bounds": [
+            0,
+            3
+          ]
+        },
+        "fixed_outcome": {
+          "count": 1,
+          "material_found": [],
+          "material_missed": [],
+          "pending_outside": [
+            "20250320001180-03",
+            "20250320001180-09",
+            "20250320001180-10"
+          ],
+          "recall": null,
+          "miss_count_bounds": [
+            0,
+            3
+          ]
+        }
+      },
+      "pending_rank_delta_bounds": [
+        -0.1111111111111111,
+        0.0
+      ],
+      "possible_pending_assignments": 15,
+      "rank_delta": null,
+      "operating_difference": {
+        "additional_material_missed": [],
+        "additional_material_found": [],
+        "additional_pending_missed": [],
+        "additional_pending_found": [
+          "20250320001180-08"
+        ]
+      },
+      "fixed_k_difference": {
+        "additional_material_missed": [],
+        "additional_material_found": [],
+        "additional_pending_missed": [],
+        "additional_pending_found": []
+      }
+    },
+    {
+      "case": "20230912000404",
+      "issuer": "워트",
+      "target": "20230912000404-09",
+      "class": "원래 사업 비교 문항의 일부",
+      "signal": "변형 시험 실패",
+      "ranked_without": true,
+      "ranked_with": true,
+      "reference_sealed": true,
+      "target_grade": "수용 가능",
+      "total_items": 11,
+      "mandatory": [],
+      "material": [
+        "20230912000404-08",
+        "20230912000404-11"
+      ],
+      "pending": [],
+      "rule": {
+        "concordance": {
+          "score": 0.8888888888888888,
+          "pairs": 18,
+          "weighted_correct": 16.0
+        },
+        "rank_order": [
+          "20230912000404-02",
+          "20230912000404-03",
+          "20230912000404-08",
+          "20230912000404-11",
+          "20230912000404-01",
+          "20230912000404-04",
+          "20230912000404-05",
+          "20230912000404-06",
+          "20230912000404-07",
+          "20230912000404-10",
+          "20230912000404-09"
+        ],
+        "operating": [
+          "20230912000404-02"
+        ],
+        "fixed_k": [
+          "20230912000404-02"
+        ],
+        "waiting": [
+          "20230912000404-03",
+          "20230912000404-08",
+          "20230912000404-11"
+        ],
+        "operating_outcome": {
+          "count": 1,
+          "material_found": [],
+          "material_missed": [
+            "20230912000404-08",
+            "20230912000404-11"
+          ],
+          "pending_outside": [],
+          "recall": 0.0,
+          "miss_count_bounds": [
+            2,
+            2
+          ]
+        },
+        "fixed_outcome": {
+          "count": 1,
+          "material_found": [],
+          "material_missed": [
+            "20230912000404-08",
+            "20230912000404-11"
+          ],
+          "pending_outside": [],
+          "recall": 0.0,
+          "miss_count_bounds": [
+            2,
+            2
+          ]
+        }
+      },
+      "without": {
+        "concordance": {
+          "score": 1.0,
+          "pairs": 18,
+          "weighted_correct": 18
+        },
+        "rank_order": [
+          "20230912000404-11",
+          "20230912000404-08",
+          "20230912000404-03",
+          "20230912000404-10",
+          "20230912000404-02",
+          "20230912000404-09",
+          "20230912000404-06",
+          "20230912000404-01",
+          "20230912000404-07",
+          "20230912000404-04",
+          "20230912000404-05"
+        ],
+        "operating": [
+          "20230912000404-11"
+        ],
+        "fixed_k": [
+          "20230912000404-11"
+        ],
+        "waiting": [
+          "20230912000404-08",
+          "20230912000404-03",
+          "20230912000404-10"
+        ],
+        "operating_outcome": {
+          "count": 1,
+          "material_found": [
+            "20230912000404-11"
+          ],
+          "material_missed": [
+            "20230912000404-08"
+          ],
+          "pending_outside": [],
+          "recall": 0.5,
+          "miss_count_bounds": [
+            1,
+            1
+          ]
+        },
+        "fixed_outcome": {
+          "count": 1,
+          "material_found": [
+            "20230912000404-11"
+          ],
+          "material_missed": [
+            "20230912000404-08"
+          ],
+          "pending_outside": [],
+          "recall": 0.5,
+          "miss_count_bounds": [
+            1,
+            1
+          ]
+        }
+      },
+      "with_signal": {
+        "concordance": {
+          "score": 1.0,
+          "pairs": 18,
+          "weighted_correct": 18
+        },
+        "rank_order": [
+          "20230912000404-11",
+          "20230912000404-08",
+          "20230912000404-09",
+          "20230912000404-10",
+          "20230912000404-02",
+          "20230912000404-03",
+          "20230912000404-06",
+          "20230912000404-01",
+          "20230912000404-05",
+          "20230912000404-07",
+          "20230912000404-04"
+        ],
+        "operating": [
+          "20230912000404-11"
+        ],
+        "fixed_k": [
+          "20230912000404-11"
+        ],
+        "waiting": [
+          "20230912000404-08",
+          "20230912000404-09",
+          "20230912000404-10"
+        ],
+        "operating_outcome": {
+          "count": 1,
+          "material_found": [
+            "20230912000404-11"
+          ],
+          "material_missed": [
+            "20230912000404-08"
+          ],
+          "pending_outside": [],
+          "recall": 0.5,
+          "miss_count_bounds": [
+            1,
+            1
+          ]
+        },
+        "fixed_outcome": {
+          "count": 1,
+          "material_found": [
+            "20230912000404-11"
+          ],
+          "material_missed": [
+            "20230912000404-08"
+          ],
+          "pending_outside": [],
+          "recall": 0.5,
+          "miss_count_bounds": [
+            1,
+            1
+          ]
+        }
+      },
+      "pending_rank_delta_bounds": [
+        0.0,
+        0.0
+      ],
+      "possible_pending_assignments": 1,
+      "rank_delta": 0.0,
+      "operating_difference": {
+        "additional_material_missed": [],
+        "additional_material_found": [],
+        "additional_pending_missed": [],
+        "additional_pending_found": []
+      },
+      "fixed_k_difference": {
+        "additional_material_missed": [],
+        "additional_material_found": [],
+        "additional_pending_missed": [],
+        "additional_pending_found": []
+      }
+    },
+    {
+      "case": "20250325000608",
+      "issuer": "달바글로벌",
+      "target": "20250325000608-01",
+      "class": "별도 축소 명제",
+      "signal": "양쪽 통과",
+      "ranked_without": true,
+      "ranked_with": true,
+      "reference_sealed": true,
+      "target_grade": "수용 가능",
+      "total_items": 12,
+      "mandatory": [],
+      "material": [],
+      "pending": [
+        "20250325000608-09",
+        "20250325000608-10",
+        "20250325000608-11",
+        "20250325000608-12"
+      ],
+      "rule": {
+        "concordance": null,
+        "rank_order": [
+          "20250325000608-08",
+          "20250325000608-04",
+          "20250325000608-09",
+          "20250325000608-02",
+          "20250325000608-03",
+          "20250325000608-05",
+          "20250325000608-06",
+          "20250325000608-07",
+          "20250325000608-10",
+          "20250325000608-11",
+          "20250325000608-12",
+          "20250325000608-01"
+        ],
+        "operating": [
+          "20250325000608-08"
+        ],
+        "fixed_k": [
+          "20250325000608-08"
+        ],
+        "waiting": [
+          "20250325000608-04",
+          "20250325000608-09"
+        ],
+        "operating_outcome": {
+          "count": 1,
+          "material_found": [],
+          "material_missed": [],
+          "pending_outside": [
+            "20250325000608-09",
+            "20250325000608-10",
+            "20250325000608-11",
+            "20250325000608-12"
+          ],
+          "recall": null,
+          "miss_count_bounds": [
+            0,
+            4
+          ]
+        },
+        "fixed_outcome": {
+          "count": 1,
+          "material_found": [],
+          "material_missed": [],
+          "pending_outside": [
+            "20250325000608-09",
+            "20250325000608-10",
+            "20250325000608-11",
+            "20250325000608-12"
+          ],
+          "recall": null,
+          "miss_count_bounds": [
+            0,
+            4
+          ]
+        }
+      },
+      "without": {
+        "concordance": null,
+        "rank_order": [
+          "20250325000608-08",
+          "20250325000608-09",
+          "20250325000608-12",
+          "20250325000608-04",
+          "20250325000608-10",
+          "20250325000608-05",
+          "20250325000608-11",
+          "20250325000608-07",
+          "20250325000608-02",
+          "20250325000608-06",
+          "20250325000608-01",
+          "20250325000608-03"
+        ],
+        "operating": [
+          "20250325000608-09"
+        ],
+        "fixed_k": [
+          "20250325000608-08"
+        ],
+        "waiting": [],
+        "operating_outcome": {
+          "count": 1,
+          "material_found": [],
+          "material_missed": [],
+          "pending_outside": [
+            "20250325000608-10",
+            "20250325000608-11",
+            "20250325000608-12"
+          ],
+          "recall": null,
+          "miss_count_bounds": [
+            0,
+            3
+          ]
+        },
+        "fixed_outcome": {
+          "count": 1,
+          "material_found": [],
+          "material_missed": [],
+          "pending_outside": [
+            "20250325000608-09",
+            "20250325000608-10",
+            "20250325000608-11",
+            "20250325000608-12"
+          ],
+          "recall": null,
+          "miss_count_bounds": [
+            0,
+            4
+          ]
+        }
+      },
+      "with_signal": {
+        "concordance": null,
+        "rank_order": [
+          "20250325000608-08",
+          "20250325000608-09",
+          "20250325000608-04",
+          "20250325000608-12",
+          "20250325000608-05",
+          "20250325000608-10",
+          "20250325000608-11",
+          "20250325000608-02",
+          "20250325000608-07",
+          "20250325000608-03",
+          "20250325000608-06",
+          "20250325000608-01"
+        ],
+        "operating": [
+          "20250325000608-09"
+        ],
+        "fixed_k": [
+          "20250325000608-08"
+        ],
+        "waiting": [
+          "20250325000608-05"
+        ],
+        "operating_outcome": {
+          "count": 1,
+          "material_found": [],
+          "material_missed": [],
+          "pending_outside": [
+            "20250325000608-10",
+            "20250325000608-11",
+            "20250325000608-12"
+          ],
+          "recall": null,
+          "miss_count_bounds": [
+            0,
+            3
+          ]
+        },
+        "fixed_outcome": {
+          "count": 1,
+          "material_found": [],
+          "material_missed": [],
+          "pending_outside": [
+            "20250325000608-09",
+            "20250325000608-10",
+            "20250325000608-11",
+            "20250325000608-12"
+          ],
+          "recall": null,
+          "miss_count_bounds": [
+            0,
+            4
+          ]
+        }
+      },
+      "pending_rank_delta_bounds": [
+        -0.1,
+        0.0
+      ],
+      "possible_pending_assignments": 15,
+      "rank_delta": null,
+      "operating_difference": {
+        "additional_material_missed": [],
+        "additional_material_found": [],
+        "additional_pending_missed": [],
+        "additional_pending_found": []
+      },
+      "fixed_k_difference": {
+        "additional_material_missed": [],
+        "additional_material_found": [],
+        "additional_pending_missed": [],
+        "additional_pending_found": []
+      }
+    },
+    {
+      "case": "20250328002012",
+      "issuer": "키스트론",
+      "target": "20250328002012-01",
+      "class": "별도 축소 명제",
+      "signal": "양쪽 통과",
+      "ranked_without": true,
+      "ranked_with": true,
+      "reference_sealed": true,
+      "target_grade": "수용 가능",
+      "total_items": 11,
+      "mandatory": [],
+      "material": [
+        "20250328002012-10"
+      ],
+      "pending": [
+        "20250328002012-09"
+      ],
+      "rule": {
+        "concordance": {
+          "score": 0.8888888888888888,
+          "pairs": 9,
+          "weighted_correct": 8.0
+        },
+        "rank_order": [
+          "20250328002012-02",
+          "20250328002012-09",
+          "20250328002012-10",
+          "20250328002012-11",
+          "20250328002012-08",
+          "20250328002012-03",
+          "20250328002012-04",
+          "20250328002012-05",
+          "20250328002012-06",
+          "20250328002012-07",
+          "20250328002012-01"
+        ],
+        "operating": [
+          "20250328002012-02"
+        ],
+        "fixed_k": [
+          "20250328002012-02"
+        ],
+        "waiting": [
+          "20250328002012-09",
+          "20250328002012-10",
+          "20250328002012-11"
+        ],
+        "operating_outcome": {
+          "count": 1,
+          "material_found": [],
+          "material_missed": [
+            "20250328002012-10"
+          ],
+          "pending_outside": [
+            "20250328002012-09"
+          ],
+          "recall": 0.0,
+          "miss_count_bounds": [
+            1,
+            2
+          ]
+        },
+        "fixed_outcome": {
+          "count": 1,
+          "material_found": [],
+          "material_missed": [
+            "20250328002012-10"
+          ],
+          "pending_outside": [
+            "20250328002012-09"
+          ],
+          "recall": 0.0,
+          "miss_count_bounds": [
+            1,
+            2
+          ]
+        }
+      },
+      "without": {
+        "concordance": {
+          "score": 1.0,
+          "pairs": 9,
+          "weighted_correct": 9
+        },
+        "rank_order": [
+          "20250328002012-10",
+          "20250328002012-09",
+          "20250328002012-08",
+          "20250328002012-02",
+          "20250328002012-11",
+          "20250328002012-07",
+          "20250328002012-06",
+          "20250328002012-01",
+          "20250328002012-03",
+          "20250328002012-05",
+          "20250328002012-04"
+        ],
+        "operating": [
+          "20250328002012-10"
+        ],
+        "fixed_k": [
+          "20250328002012-10"
+        ],
+        "waiting": [
+          "20250328002012-09",
+          "20250328002012-08",
+          "20250328002012-02"
+        ],
+        "operating_outcome": {
+          "count": 1,
+          "material_found": [
+            "20250328002012-10"
+          ],
+          "material_missed": [],
+          "pending_outside": [
+            "20250328002012-09"
+          ],
+          "recall": 1.0,
+          "miss_count_bounds": [
+            0,
+            1
+          ]
+        },
+        "fixed_outcome": {
+          "count": 1,
+          "material_found": [
+            "20250328002012-10"
+          ],
+          "material_missed": [],
+          "pending_outside": [
+            "20250328002012-09"
+          ],
+          "recall": 1.0,
+          "miss_count_bounds": [
+            0,
+            1
+          ]
+        }
+      },
+      "with_signal": {
+        "concordance": {
+          "score": 1.0,
+          "pairs": 9,
+          "weighted_correct": 9
+        },
+        "rank_order": [
+          "20250328002012-10",
+          "20250328002012-02",
+          "20250328002012-09",
+          "20250328002012-11",
+          "20250328002012-07",
+          "20250328002012-06",
+          "20250328002012-08",
+          "20250328002012-05",
+          "20250328002012-03",
+          "20250328002012-04",
+          "20250328002012-01"
+        ],
+        "operating": [
+          "20250328002012-10"
+        ],
+        "fixed_k": [
+          "20250328002012-10"
+        ],
+        "waiting": [
+          "20250328002012-02",
+          "20250328002012-09"
+        ],
+        "operating_outcome": {
+          "count": 1,
+          "material_found": [
+            "20250328002012-10"
+          ],
+          "material_missed": [],
+          "pending_outside": [
+            "20250328002012-09"
+          ],
+          "recall": 1.0,
+          "miss_count_bounds": [
+            0,
+            1
+          ]
+        },
+        "fixed_outcome": {
+          "count": 1,
+          "material_found": [
+            "20250328002012-10"
+          ],
+          "material_missed": [],
+          "pending_outside": [
+            "20250328002012-09"
+          ],
+          "recall": 1.0,
+          "miss_count_bounds": [
+            0,
+            1
+          ]
+        }
+      },
+      "pending_rank_delta_bounds": [
+        -0.05555555555555555,
+        0.0
+      ],
+      "possible_pending_assignments": 2,
+      "rank_delta": 0.0,
+      "operating_difference": {
+        "additional_material_missed": [],
+        "additional_material_found": [],
+        "additional_pending_missed": [],
+        "additional_pending_found": []
+      },
+      "fixed_k_difference": {
+        "additional_material_missed": [],
+        "additional_material_found": [],
+        "additional_pending_missed": [],
+        "additional_pending_found": []
+      }
+    }
+  ],
+  "pairs_with_grades": 4,
+  "valid_rank_n": 2,
+  "mean_delta": 0.0,
+  "descriptive_95_t_ci": null,
+  "two_sided_p": null,
+  "inferential_superiority": null,
+  "rank_threshold": 15,
+  "pooled_note": "Mixed full and narrow proposition signals, retrospective targeted observations only.",
+  "fixed_k": {
+    "without": {
+      "found": 2,
+      "selected": 4
+    },
+    "with_signal": {
+      "found": 2,
+      "selected": 4
+    },
+    "rule": {
+      "found": 0,
+      "selected": 4
+    },
+    "material_total": 3,
+    "additional_material_missed": [],
+    "additional_material_found": [],
+    "additional_pending_missed": [],
+    "additional_pending_found": []
+  },
+  "operating": {
+    "without": {
+      "found": 2,
+      "selected": 4
+    },
+    "with_signal": {
+      "found": 2,
+      "selected": 4
+    },
+    "rule": {
+      "found": 0,
+      "selected": 4
+    },
+    "material_total": 3,
+    "additional_material_missed": [],
+    "additional_material_found": [],
+    "additional_pending_missed": [],
+    "additional_pending_found": [
+      "20250320001180-08"
+    ]
+  }
+}

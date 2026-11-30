@@ -1,0 +1,123 @@
+{
+  "corrected_three": [
+    {
+      "item_id": "20261110000330-11",
+      "role_checks": {
+        "A0": {
+          "directional": true,
+          "original": true,
+          "format": true
+        },
+        "C": {
+          "original": true,
+          "format": true,
+          "directional": true
+        }
+      },
+      "result": "양쪽 통과",
+      "claim_scope": "제품군이라는 부분 근거",
+      "tested_proposition": "후보의 정제형 완제의약품 제품 매출",
+      "a0_original_page": 244,
+      "original_evidence_ids": [
+        "A11",
+        "E25"
+      ]
+    },
+    {
+      "item_id": "20261110000330-12",
+      "role_checks": {
+        "A0": {
+          "directional": true,
+          "format": true,
+          "original": true
+        },
+        "C": {
+          "directional": true,
+          "original": false,
+          "format": true
+        }
+      },
+      "result": "원본 또는 응답 미확인",
+      "claim_scope": "제품과 상품의 매출 구성 중 일부",
+      "tested_proposition": "후보의 의약품 상품 매출 존재",
+      "a0_original_page": 245,
+      "original_evidence_ids": [
+        "A12",
+        "E15"
+      ]
+    },
+    {
+      "item_id": "20261110000330-13",
+      "role_checks": {
+        "A0": {
+          "original": true,
+          "directional": true,
+          "format": true
+        },
+        "C": {
+          "format": true,
+          "original": true,
+          "directional": true
+        }
+      },
+      "result": "양쪽 통과",
+      "claim_scope": "제조·판매 비교 중 제조 여부",
+      "tested_proposition": "후보의 완제의약품 자체 생산",
+      "a0_original_page": 246,
+      "original_evidence_ids": [
+        "E7",
+        "E8"
+      ]
+    }
+  ],
+  "strict_two": [
+    {
+      "item_id": "20261110000330-11",
+      "role_checks": {
+        "A0": {
+          "directional": true,
+          "original": true,
+          "format": true
+        },
+        "C": {
+          "original": true,
+          "format": true,
+          "directional": true
+        }
+      },
+      "result": "양쪽 통과",
+      "claim_scope": "제품군이라는 부분 근거",
+      "tested_proposition": "후보의 정제형 완제의약품 제품 매출",
+      "a0_original_page": 244,
+      "original_evidence_ids": [
+        "A11",
+        "E25"
+      ]
+    },
+    {
+      "item_id": "20261110000330-12",
+      "role_checks": {
+        "A0": {
+          "directional": true,
+          "format": true,
+          "original": true
+        },
+        "C": {
+          "directional": true,
+          "original": false,
+          "format": true
+        }
+      },
+      "result": "원본 또는 응답 미확인",
+      "claim_scope": "제품과 상품의 매출 구성 중 일부",
+      "tested_proposition": "후보의 의약품 상품 매출 존재",
+      "a0_original_page": 245,
+      "original_evidence_ids": [
+        "A12",
+        "E15"
+      ]
+    }
+  ],
+  "without_three": [],
+  "without_two": []
+}

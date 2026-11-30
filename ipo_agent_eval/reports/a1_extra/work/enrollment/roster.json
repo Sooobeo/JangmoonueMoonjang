@@ -1,0 +1,1355 @@
+{
+  "status": "frozen",
+  "plan": {
+    "version": "a1-extra-enrollment-v1",
+    "source_window": [
+      "2025-01-01",
+      "2026-10-31"
+    ],
+    "calibration_window": [
+      "2026-01-01",
+      "2026-08-31"
+    ],
+    "calibration_backfill": "If 2026 calibration yields fewer than 8 eligible issuers, add the latest verified eligible 2025 cases in reverse receipt order up to 8.",
+    "confirmation_window": [
+      "2026-09-01",
+      "2026-10-31"
+    ],
+    "selection": "Chronological (filing date, receipt), earliest initial filing per issuer. Locally available A grade, index PER family, source-confirmed historical-results PER, and prior evaluated issuers excluded. Prior peer exposures only recorded.",
+    "calibration_target": "8–12 eligible issuers; freeze eligible count without outcome-based replacement.",
+    "confirmation_target": "Census of eligible September–October 2026 local source window. Treat as a descriptive confirmation cohort until numerical gates are met.",
+    "outcome_inputs_allowed": false
+  },
+  "index_sha256": "17ef8af4d96cb51f6daaa0c423531a64f75af944ffaeecb89a23e3ff9e283558",
+  "cohort_counts": {
+    "calibration": 8,
+    "confirmation": 6
+  },
+  "records": [
+    {
+      "case_id": "20250314_01217245_1",
+      "issuer": "디엔솔루션즈",
+      "corp_code": "01217245",
+      "receipt": "20250314001121",
+      "date": "2025-03-14",
+      "date_kst": "2025-03-14",
+      "cohort": "calibration",
+      "official_source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250314001121",
+      "candidate_features": {
+        "main_method": "PER",
+        "probe_grade": "A",
+        "n_peers_final": "1",
+        "n_peers_with_fin": "4",
+        "n_final_unmatched": "2",
+        "attempt": "1",
+        "n_attempts": "1"
+      },
+      "issuer_seen_as_prior_peer": false,
+      "prior_peer_overlap_in_final_candidates": [
+        {
+          "corp_code": "00105855",
+          "name": "엘에스일렉트릭"
+        }
+      ],
+      "status": "eligible",
+      "official_title": "디엔솔루션즈/증권신고서(지분증권)/2025.03.14",
+      "document_no": "10408533",
+      "pdf_url": "https://dart.fss.or.kr/pdf/download/pdf.do?rcp_no=20250314001121&dcm_no=10408533",
+      "family_earliest_receipt": "20250314001121",
+      "official_corp_code": "01217245",
+      "pdf_bytes": 4731888,
+      "pdf_sha256": "6e01bd806e452d5c1fb9af517cb351f74d56e652d94e0532a35475d36dbd1b91",
+      "pdf_path": "reports/a1_extra/work/enrollment/originals/20250314001121.pdf",
+      "pdf_pages": 595,
+      "cover_page": 3,
+      "ipo_page": 32,
+      "eligibility": {
+        "decision": "historical_per",
+        "page": 206,
+        "basis": "발행인 2024년 온기 조정순이익. 205쪽 평가모형과 206쪽 공모 산식 연결",
+        "terms": [
+          "2024년 온기 조정순이익",
+          "비교회사 PER"
+        ],
+        "checks": {
+          "official_original_and_hash": true,
+          "alternative_pdf_decoder_checks_issuer_and_listing": true,
+          "two_pdf_decoders_reproduce_valuation_anchors": true
+        }
+      }
+    },
+    {
+      "case_id": "20250616_00141583_1",
+      "issuer": "삼양컴텍",
+      "corp_code": "00141583",
+      "receipt": "20250616000353",
+      "date": "2025-06-16",
+      "date_kst": "2025-06-16",
+      "cohort": "calibration",
+      "official_source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250616000353",
+      "candidate_features": {
+        "main_method": "PER",
+        "probe_grade": "A",
+        "n_peers_final": "2",
+        "n_peers_with_fin": "5",
+        "n_final_unmatched": "1",
+        "attempt": "1",
+        "n_attempts": "1"
+      },
+      "issuer_seen_as_prior_peer": false,
+      "prior_peer_overlap_in_final_candidates": [],
+      "status": "eligible",
+      "official_title": "삼양컴텍/증권신고서(지분증권)/2025.06.16",
+      "document_no": "10687143",
+      "pdf_url": "https://dart.fss.or.kr/pdf/download/pdf.do?rcp_no=20250616000353&dcm_no=10687143",
+      "family_earliest_receipt": "20250616000353",
+      "official_corp_code": "00141583",
+      "pdf_bytes": 3231800,
+      "pdf_sha256": "34b24fb1b0a898e196722db3d7fa019c97442ebb93bc1185a25933db6a5f22f2",
+      "pdf_path": "reports/a1_extra/work/enrollment/originals/20250616000353.pdf",
+      "pdf_pages": 412,
+      "cover_page": 3,
+      "ipo_page": 26,
+      "eligibility": {
+        "decision": "historical_per",
+        "page": 206,
+        "basis": "발행인 2024년 온기 당기순이익과 2025년 1분기 실적 연환산 당기순이익의 평균",
+        "terms": [
+          "2024년 온기 당기순이익과 2025년 1분기 연환산 당기순이익의 평균",
+          "유사기업 PER"
+        ],
+        "checks": {
+          "official_original_and_hash": true,
+          "alternative_pdf_decoder_checks_issuer_and_listing": true,
+          "two_pdf_decoders_reproduce_valuation_anchors": true
+        }
+      }
+    },
+    {
+      "case_id": "20250625_01294110_1",
+      "issuer": "에스엔시스",
+      "corp_code": "01294110",
+      "receipt": "20250625000450",
+      "date": "2025-06-25",
+      "date_kst": "2025-06-25",
+      "cohort": "calibration",
+      "official_source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250625000450",
+      "candidate_features": {
+        "main_method": "PER",
+        "probe_grade": "A",
+        "n_peers_final": "3",
+        "n_peers_with_fin": "6",
+        "n_final_unmatched": "1",
+        "attempt": "1",
+        "n_attempts": "1"
+      },
+      "issuer_seen_as_prior_peer": false,
+      "prior_peer_overlap_in_final_candidates": [],
+      "status": "eligible",
+      "official_title": "에스엔시스/증권신고서(지분증권)/2025.06.25",
+      "document_no": "10698401",
+      "pdf_url": "https://dart.fss.or.kr/pdf/download/pdf.do?rcp_no=20250625000450&dcm_no=10698401",
+      "family_earliest_receipt": "20250625000450",
+      "official_corp_code": "01294110",
+      "pdf_bytes": 6908737,
+      "pdf_sha256": "dec234b0239aff89fe315e4b13c1737cd2f7c45ba9ca4d67f5e49412afc21cdd",
+      "pdf_path": "reports/a1_extra/work/enrollment/originals/20250625000450.pdf",
+      "pdf_pages": 465,
+      "cover_page": 3,
+      "ipo_page": 29,
+      "eligibility": {
+        "decision": "historical_per",
+        "page": 180,
+        "basis": "발행인 2025년 1분기 기준 과거 12개월(LTM) 당기순이익",
+        "terms": [
+          "2025년 1분기 기준 과거 12개월(LTM) 당기순이익",
+          "유사기업의 PER"
+        ],
+        "checks": {
+          "official_original_and_hash": true,
+          "alternative_pdf_decoder_checks_issuer_and_listing": true,
+          "two_pdf_decoders_reproduce_valuation_anchors": true
+        }
+      }
+    },
+    {
+      "case_id": "20250627_00185301_1",
+      "issuer": "제이피아이헬스케어",
+      "corp_code": "00185301",
+      "receipt": "20250627000439",
+      "date": "2025-06-27",
+      "date_kst": "2025-06-27",
+      "cohort": "calibration",
+      "official_source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250627000439",
+      "candidate_features": {
+        "main_method": "PER",
+        "probe_grade": "A",
+        "n_peers_final": "5",
+        "n_peers_with_fin": "8",
+        "n_final_unmatched": "1",
+        "attempt": "1",
+        "n_attempts": "1"
+      },
+      "issuer_seen_as_prior_peer": false,
+      "prior_peer_overlap_in_final_candidates": [],
+      "status": "eligible",
+      "official_title": "제이피아이헬스케어/증권신고서(지분증권)/2025.06.27",
+      "document_no": "10702756",
+      "pdf_url": "https://dart.fss.or.kr/pdf/download/pdf.do?rcp_no=20250627000439&dcm_no=10702756",
+      "family_earliest_receipt": "20250627000439",
+      "official_corp_code": "00185301",
+      "pdf_bytes": 3227881,
+      "pdf_sha256": "cddd699e6424a164868fbd33d97c36cdc244389a0556ec7c6e0695ce9a6acb9f",
+      "pdf_path": "reports/a1_extra/work/enrollment/originals/20250627000439.pdf",
+      "pdf_pages": 449,
+      "cover_page": 3,
+      "ipo_page": 23,
+      "eligibility": {
+        "decision": "historical_per",
+        "page": 187,
+        "basis": "발행인 2025년 1분기 기준 최근 12개월(LTM) 순이익",
+        "terms": [
+          "2025년 1분기 기준 최근 12개월(LTM) 순이익",
+          "유사기업 PER"
+        ],
+        "checks": {
+          "official_original_and_hash": true,
+          "alternative_pdf_decoder_checks_issuer_and_listing": true,
+          "two_pdf_decoders_reproduce_valuation_anchors": true
+        }
+      }
+    },
+    {
+      "case_id": "20250630_00683061_1",
+      "issuer": "한라캐스트",
+      "corp_code": "00683061",
+      "receipt": "20250630000790",
+      "date": "2025-06-30",
+      "date_kst": "2025-06-30",
+      "cohort": "calibration",
+      "official_source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250630000790",
+      "candidate_features": {
+        "main_method": "PER",
+        "probe_grade": "A",
+        "n_peers_final": "5",
+        "n_peers_with_fin": "8",
+        "n_final_unmatched": "0",
+        "attempt": "1",
+        "n_attempts": "1"
+      },
+      "issuer_seen_as_prior_peer": false,
+      "prior_peer_overlap_in_final_candidates": [],
+      "status": "eligible",
+      "official_title": "한라캐스트/증권신고서(지분증권)/2025.06.30",
+      "document_no": "10706412",
+      "pdf_url": "https://dart.fss.or.kr/pdf/download/pdf.do?rcp_no=20250630000790&dcm_no=10706412",
+      "family_earliest_receipt": "20250630000790",
+      "official_corp_code": "00683061",
+      "pdf_bytes": 2101433,
+      "pdf_sha256": "9847e7688ac0b445be66b3bdf11fc53d00ce4ab96b657f1194209483c07a22dc",
+      "pdf_path": "reports/a1_extra/work/enrollment/originals/20250630000790.pdf",
+      "pdf_pages": 390,
+      "cover_page": 3,
+      "ipo_page": 22,
+      "eligibility": {
+        "decision": "historical_per",
+        "page": 156,
+        "basis": "발행인 2025년 1분기 기준 LTM 지배주주 당기순이익",
+        "terms": [
+          "2025년 1분기 LTM 당기순이익",
+          "비교대상회사 PER"
+        ],
+        "checks": {
+          "official_original_and_hash": true,
+          "alternative_pdf_decoder_checks_issuer_and_listing": true,
+          "two_pdf_decoders_reproduce_valuation_anchors": true
+        }
+      }
+    },
+    {
+      "case_id": "20260202_01445024_1",
+      "issuer": "한패스",
+      "corp_code": "01445024",
+      "receipt": "20260202000606",
+      "date": "2026-02-02",
+      "date_kst": "2026-02-02",
+      "cohort": "calibration",
+      "official_source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260202000606",
+      "candidate_features": {
+        "main_method": "PER",
+        "probe_grade": "A",
+        "n_peers_final": "3",
+        "n_peers_with_fin": "6",
+        "n_final_unmatched": "0",
+        "attempt": "1",
+        "n_attempts": "1"
+      },
+      "issuer_seen_as_prior_peer": false,
+      "prior_peer_overlap_in_final_candidates": [],
+      "status": "eligible",
+      "official_title": "한패스/증권신고서(지분증권)/2026.02.02",
+      "document_no": "10991694",
+      "pdf_url": "https://dart.fss.or.kr/pdf/download/pdf.do?rcp_no=20260202000606&dcm_no=10991694",
+      "family_earliest_receipt": "20260202000606",
+      "official_corp_code": "01445024",
+      "pdf_bytes": 4151502,
+      "pdf_sha256": "60314bc315dea8b9754dabd1636be21c31a221fa48e8a627fb2d82671146ea7f",
+      "pdf_path": "reports/a1_extra/work/enrollment/originals/20260202000606.pdf",
+      "pdf_pages": 465,
+      "cover_page": 3,
+      "ipo_page": 26,
+      "eligibility": {
+        "decision": "historical_per",
+        "page": 201,
+        "basis": "발행인 2025년 3분기 실적의 연환산 조정 당기순이익",
+        "terms": [
+          "2025년 3분기 연환산 조정 당기순이익",
+          "유사기업 PER"
+        ],
+        "checks": {
+          "official_original_and_hash": true,
+          "alternative_pdf_decoder_checks_issuer_and_listing": true,
+          "two_pdf_decoders_reproduce_valuation_anchors": true
+        }
+      }
+    },
+    {
+      "case_id": "20260626_00229085_1",
+      "issuer": "기도산업",
+      "corp_code": "00229085",
+      "receipt": "20260626000715",
+      "date": "2026-06-26",
+      "date_kst": "2026-06-26",
+      "cohort": "calibration",
+      "official_source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260626000715",
+      "candidate_features": {
+        "main_method": "PER",
+        "probe_grade": "A",
+        "n_peers_final": "3",
+        "n_peers_with_fin": "6",
+        "n_final_unmatched": "0",
+        "attempt": "1",
+        "n_attempts": "1"
+      },
+      "issuer_seen_as_prior_peer": false,
+      "prior_peer_overlap_in_final_candidates": [
+        {
+          "corp_code": "00776820",
+          "name": "영원무역"
+        },
+        {
+          "corp_code": "00226316",
+          "name": "호전실업"
+        }
+      ],
+      "status": "eligible",
+      "official_title": "기도산업/증권신고서(지분증권)/2026.06.26",
+      "document_no": "11450675",
+      "pdf_url": "https://dart.fss.or.kr/pdf/download/pdf.do?rcp_no=20260626000715&dcm_no=11450675",
+      "family_earliest_receipt": "20260626000715",
+      "official_corp_code": "00229085",
+      "pdf_bytes": 3603938,
+      "pdf_sha256": "64a8255b97a001ea87379e77e8d8dea7d99c1049b7e99decdac318117ea3cbf6",
+      "pdf_path": "reports/a1_extra/work/enrollment/originals/20260626000715.pdf",
+      "pdf_pages": 402,
+      "cover_page": 3,
+      "ipo_page": 34,
+      "eligibility": {
+        "decision": "historical_per",
+        "page": 206,
+        "basis": "발행인 2026년 1분기 기준 LTM 지배기업지분 조정 당기순이익",
+        "terms": [
+          "2026년 1분기 기준 LTM 지배기업지분 조정 당기순이익",
+          "유사기업 PER"
+        ],
+        "checks": {
+          "official_original_and_hash": true,
+          "alternative_pdf_decoder_checks_issuer_and_listing": true,
+          "two_pdf_decoders_reproduce_valuation_anchors": true
+        }
+      }
+    },
+    {
+      "case_id": "20260827_01158632_1",
+      "issuer": "진코스텍",
+      "corp_code": "01158632",
+      "receipt": "20260827001060",
+      "date": "2026-08-27",
+      "date_kst": "2026-08-27",
+      "cohort": "calibration",
+      "official_source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260827001060",
+      "candidate_features": {
+        "main_method": "PER",
+        "probe_grade": "A",
+        "n_peers_final": "6",
+        "n_peers_with_fin": "9",
+        "n_final_unmatched": "0",
+        "attempt": "1",
+        "n_attempts": "1"
+      },
+      "issuer_seen_as_prior_peer": false,
+      "prior_peer_overlap_in_final_candidates": [
+        {
+          "corp_code": "01190568",
+          "name": "에이피알"
+        },
+        {
+          "corp_code": "00816544",
+          "name": "토니모리"
+        }
+      ],
+      "status": "eligible",
+      "official_title": "진코스텍/증권신고서(지분증권)/2026.08.27",
+      "document_no": "11555408",
+      "pdf_url": "https://dart.fss.or.kr/pdf/download/pdf.do?rcp_no=20260827001060&dcm_no=11555408",
+      "family_earliest_receipt": "20260827001060",
+      "official_corp_code": "01158632",
+      "pdf_bytes": 4141876,
+      "pdf_sha256": "e1451dedf37068899cdf26d3e7acb5ca3ae7e5f23317305aa15510ff7439b483",
+      "pdf_path": "reports/a1_extra/work/enrollment/originals/20260827001060.pdf",
+      "pdf_pages": 429,
+      "cover_page": 3,
+      "ipo_page": 20,
+      "eligibility": {
+        "decision": "historical_per",
+        "page": 235,
+        "basis": "발행인 2026년 반기 기준 과거 12개월(LTM) 당기순이익",
+        "terms": [
+          "2026년도 반기 기준 과거 12개월(LTM) 당기순이익",
+          "비교회사 평균 PER"
+        ],
+        "checks": {
+          "official_original_and_hash": true,
+          "alternative_pdf_decoder_checks_issuer_and_listing": true,
+          "two_pdf_decoders_reproduce_valuation_anchors": true
+        }
+      }
+    },
+    {
+      "case_id": "20260904_01540903_1",
+      "issuer": "크리에이츠",
+      "corp_code": "01540903",
+      "receipt": "20260904000286",
+      "date": "2026-09-04",
+      "date_kst": "2026-09-04",
+      "cohort": "confirmation",
+      "official_source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260904000286",
+      "candidate_features": {
+        "main_method": "PER",
+        "probe_grade": "A",
+        "n_peers_final": "1",
+        "n_peers_with_fin": "4",
+        "n_final_unmatched": "2",
+        "attempt": "1",
+        "n_attempts": "1"
+      },
+      "issuer_seen_as_prior_peer": false,
+      "prior_peer_overlap_in_final_candidates": [],
+      "status": "eligible",
+      "official_title": "크리에이츠/증권신고서(지분증권)/2026.09.04",
+      "document_no": "11567393",
+      "pdf_url": "https://dart.fss.or.kr/pdf/download/pdf.do?rcp_no=20260904000286&dcm_no=11567393",
+      "family_earliest_receipt": "20260904000286",
+      "official_corp_code": "01540903",
+      "pdf_bytes": 10196707,
+      "pdf_sha256": "774d914c16474757570a4911423968301e1603342fe3f942d4bb84b98b7df9a3",
+      "pdf_path": "reports/a1_extra/work/enrollment/originals/20260904000286.pdf",
+      "pdf_pages": 614,
+      "cover_page": 3,
+      "ipo_page": 26,
+      "eligibility": {
+        "decision": "historical_per",
+        "page": 244,
+        "basis": "발행인 2026년 상반기 기준 과거 12개월(LTM) 당기순이익",
+        "terms": [
+          "2026년 상반기 기준 과거 12개월(LTM) 당기순이익",
+          "비교회사 PER"
+        ],
+        "checks": {
+          "official_original_and_hash": true,
+          "alternative_pdf_decoder_checks_issuer_and_listing": true,
+          "two_pdf_decoders_reproduce_valuation_anchors": true
+        }
+      }
+    },
+    {
+      "case_id": "20260907_01749559_1",
+      "issuer": "엠에스바이오",
+      "corp_code": "01749559",
+      "receipt": "20260907000305",
+      "date": "2026-09-07",
+      "date_kst": "2026-09-07",
+      "cohort": "confirmation",
+      "official_source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260907000305",
+      "candidate_features": {
+        "main_method": "PER",
+        "probe_grade": "A",
+        "n_peers_final": "2",
+        "n_peers_with_fin": "5",
+        "n_final_unmatched": "0",
+        "attempt": "1",
+        "n_attempts": "1"
+      },
+      "issuer_seen_as_prior_peer": false,
+      "prior_peer_overlap_in_final_candidates": [],
+      "status": "eligible",
+      "official_title": "엠에스바이오/증권신고서(지분증권)/2026.09.07",
+      "document_no": "11569587",
+      "pdf_url": "https://dart.fss.or.kr/pdf/download/pdf.do?rcp_no=20260907000305&dcm_no=11569587",
+      "family_earliest_receipt": "20260907000305",
+      "official_corp_code": "01749559",
+      "pdf_bytes": 2767844,
+      "pdf_sha256": "e07b1a5970e3e9d64ac62ec6c1b1e9d9b8445a53f603b39ee378c0fda25bcec8",
+      "pdf_path": "reports/a1_extra/work/enrollment/originals/20260907000305.pdf",
+      "pdf_pages": 446,
+      "cover_page": 3,
+      "ipo_page": 22,
+      "eligibility": {
+        "decision": "historical_per",
+        "page": 219,
+        "basis": "발행인 2026년 2분기 기준 직전 4분기(LTM) 조정 당기순이익",
+        "terms": [
+          "2026년 2분기말 기준 직전 4분기(LTM) 조정 당기순이익",
+          "비교기업 평균 PER"
+        ],
+        "checks": {
+          "official_original_and_hash": true,
+          "alternative_pdf_decoder_checks_issuer_and_listing": true,
+          "two_pdf_decoders_reproduce_valuation_anchors": true
+        }
+      }
+    },
+    {
+      "case_id": "20261001_00784184_1",
+      "issuer": "동원파츠",
+      "corp_code": "00784184",
+      "receipt": "20261001000579",
+      "date": "2026-10-01",
+      "date_kst": "2026-10-01",
+      "cohort": "confirmation",
+      "official_source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261001000579",
+      "candidate_features": {
+        "main_method": "PER",
+        "probe_grade": "A",
+        "n_peers_final": "3",
+        "n_peers_with_fin": "6",
+        "n_final_unmatched": "0",
+        "attempt": "1",
+        "n_attempts": "1"
+      },
+      "issuer_seen_as_prior_peer": false,
+      "prior_peer_overlap_in_final_candidates": [
+        {
+          "corp_code": "00245472",
+          "name": "티씨케이"
+        },
+        {
+          "corp_code": "00660750",
+          "name": "하나머티리얼즈"
+        }
+      ],
+      "status": "eligible",
+      "official_title": "동원파츠/증권신고서(지분증권)/2026.10.01",
+      "document_no": "11600357",
+      "pdf_url": "https://dart.fss.or.kr/pdf/download/pdf.do?rcp_no=20261001000579&dcm_no=11600357",
+      "family_earliest_receipt": "20261001000579",
+      "official_corp_code": "00784184",
+      "pdf_bytes": 4638034,
+      "pdf_sha256": "1a16e7cf0e89578d292a765335c6c07d6822b191d0be7d609d34fc8db339f707",
+      "pdf_path": "reports/a1_extra/work/enrollment/originals/20261001000579.pdf",
+      "pdf_pages": 585,
+      "cover_page": 3,
+      "ipo_page": 32,
+      "eligibility": {
+        "decision": "historical_per",
+        "page": 275,
+        "basis": "발행인 2026년 상반기 기준 과거 12개월(LTM) 당기순이익",
+        "terms": [
+          "2026년 상반기 기준 과거 12개월(LTM) 당기순이익",
+          "비교회사 PER"
+        ],
+        "checks": {
+          "official_original_and_hash": true,
+          "alternative_pdf_decoder_checks_issuer_and_listing": true,
+          "two_pdf_decoders_reproduce_valuation_anchors": true
+        }
+      }
+    },
+    {
+      "case_id": "20261002_01880139_1",
+      "issuer": "케이엠에프",
+      "corp_code": "01880139",
+      "receipt": "20261002000390",
+      "date": "2026-10-02",
+      "date_kst": "2026-10-02",
+      "cohort": "confirmation",
+      "official_source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261002000390",
+      "candidate_features": {
+        "main_method": "PER",
+        "probe_grade": "A",
+        "n_peers_final": "3",
+        "n_peers_with_fin": "6",
+        "n_final_unmatched": "0",
+        "attempt": "1",
+        "n_attempts": "1"
+      },
+      "issuer_seen_as_prior_peer": false,
+      "prior_peer_overlap_in_final_candidates": [
+        {
+          "corp_code": "01160974",
+          "name": "바이오에프디엔씨"
+        }
+      ],
+      "status": "eligible",
+      "official_title": "케이엠에프/증권신고서(지분증권)/2026.10.02",
+      "document_no": "11601926",
+      "pdf_url": "https://dart.fss.or.kr/pdf/download/pdf.do?rcp_no=20261002000390&dcm_no=11601926",
+      "family_earliest_receipt": "20261002000390",
+      "official_corp_code": "01880139",
+      "pdf_bytes": 3291062,
+      "pdf_sha256": "a1153499f5660ba485639ad39c225cceeb8f555995ba1cfbb11bc27d4bd39be6",
+      "pdf_path": "reports/a1_extra/work/enrollment/originals/20261002000390.pdf",
+      "pdf_pages": 392,
+      "cover_page": 3,
+      "ipo_page": 21,
+      "eligibility": {
+        "decision": "historical_per",
+        "page": 191,
+        "basis": "발행인 2026년 반기 기준 과거 12개월(LTM) 당기순이익. 206쪽 산식으로 확인",
+        "terms": [
+          "2026년도 반기 기준 과거 12개월(LTM) 당기순이익",
+          "비교대상회사 PER"
+        ],
+        "checks": {
+          "official_original_and_hash": true,
+          "alternative_pdf_decoder_checks_issuer_and_listing": true,
+          "two_pdf_decoders_reproduce_valuation_anchors": true
+        }
+      }
+    },
+    {
+      "case_id": "20261008_00960234_1",
+      "issuer": "영광와이케이엠씨",
+      "corp_code": "00960234",
+      "receipt": "20261008000649",
+      "date": "2026-10-08",
+      "date_kst": "2026-10-08",
+      "cohort": "confirmation",
+      "official_source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261008000649",
+      "candidate_features": {
+        "main_method": "PER",
+        "probe_grade": "A",
+        "n_peers_final": "6",
+        "n_peers_with_fin": "7",
+        "n_final_unmatched": "0",
+        "attempt": "1",
+        "n_attempts": "1"
+      },
+      "issuer_seen_as_prior_peer": false,
+      "prior_peer_overlap_in_final_candidates": [
+        {
+          "corp_code": "00660750",
+          "name": "하나머티리얼즈"
+        }
+      ],
+      "status": "eligible",
+      "official_title": "영광와이케이엠씨/증권신고서(지분증권)/2026.10.08",
+      "document_no": "11608719",
+      "pdf_url": "https://dart.fss.or.kr/pdf/download/pdf.do?rcp_no=20261008000649&dcm_no=11608719",
+      "family_earliest_receipt": "20261008000649",
+      "official_corp_code": "00960234",
+      "pdf_bytes": 3043167,
+      "pdf_sha256": "f9d1697685b19f045eceba52ec3a06337ff7e3ef02d148d193eb48866b2a1ecd",
+      "pdf_path": "reports/a1_extra/work/enrollment/originals/20261008000649.pdf",
+      "pdf_pages": 398,
+      "cover_page": 3,
+      "ipo_page": 25,
+      "eligibility": {
+        "decision": "historical_per",
+        "page": 221,
+        "basis": "발행인 2026년 반기 기준 최근 4개 분기 순이익을 외화환산 손익 및 유형자산손상차손환입으로 조정",
+        "terms": [
+          "2026년 반기 기준 최근 4개 분기 순이익",
+          "기준으로 PER를 적용"
+        ],
+        "checks": {
+          "official_original_and_hash": true,
+          "alternative_pdf_decoder_checks_issuer_and_listing": true,
+          "two_pdf_decoders_reproduce_valuation_anchors": true
+        }
+      }
+    },
+    {
+      "case_id": "20261016_00618173_1",
+      "issuer": "씨앤엠",
+      "corp_code": "00618173",
+      "receipt": "20261016000412",
+      "date": "2026-10-16",
+      "date_kst": "2026-10-16",
+      "cohort": "confirmation",
+      "official_source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261016000412",
+      "candidate_features": {
+        "main_method": "PER",
+        "probe_grade": "A",
+        "n_peers_final": "4",
+        "n_peers_with_fin": "7",
+        "n_final_unmatched": "0",
+        "attempt": "1",
+        "n_attempts": "1"
+      },
+      "issuer_seen_as_prior_peer": false,
+      "prior_peer_overlap_in_final_candidates": [],
+      "status": "eligible",
+      "official_title": "씨앤엠/증권신고서(지분증권)/2026.10.16",
+      "document_no": "11617317",
+      "pdf_url": "https://dart.fss.or.kr/pdf/download/pdf.do?rcp_no=20261016000412&dcm_no=11617317",
+      "family_earliest_receipt": "20261016000412",
+      "official_corp_code": "00618173",
+      "pdf_bytes": 3361336,
+      "pdf_sha256": "802f8a3fdfcf55d232e4a6578d33ff54a14ca996d5153716a83fd2408b0b18c5",
+      "pdf_path": "reports/a1_extra/work/enrollment/originals/20261016000412.pdf",
+      "pdf_pages": 492,
+      "cover_page": 3,
+      "ipo_page": 22,
+      "eligibility": {
+        "decision": "historical_per",
+        "page": 228,
+        "basis": "발행인 2026년 반기말 실적의 연환산 조정 당기순이익",
+        "terms": [
+          "2026년 반기말 연환산 조정 당기순이익",
+          "유사기업 PER"
+        ],
+        "checks": {
+          "official_original_and_hash": true,
+          "alternative_pdf_decoder_checks_issuer_and_listing": true,
+          "two_pdf_decoders_reproduce_valuation_anchors": true
+        }
+      }
+    }
+  ],
+  "all_dispositions": [
+    {
+      "case_id": "20250102_01208751_1",
+      "receipt": "20250102000182",
+      "issuer": "아이에스티이",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20250107_01747977_1",
+      "receipt": "20250107000412",
+      "issuer": "엘케이켐",
+      "cohort": "calibration",
+      "status": "previous_issuer_overlap"
+    },
+    {
+      "case_id": "20250117_01590980_1",
+      "receipt": "20250117000219",
+      "issuer": "심플랫폼",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20250117_01626391_1",
+      "receipt": "20250117000242",
+      "issuer": "오가노이드사이언스",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20250117_01458161_1",
+      "receipt": "20250117000571",
+      "issuer": "티엑스알로보틱스",
+      "cohort": "calibration",
+      "status": "outside_index_PER_family"
+    },
+    {
+      "case_id": "20250120_01563667_1",
+      "receipt": "20250120000464",
+      "issuer": "더즌",
+      "cohort": "calibration",
+      "status": "previous_issuer_overlap"
+    },
+    {
+      "case_id": "20250121_01022142_1",
+      "receipt": "20250121000371",
+      "issuer": "엠디바이스",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20250124_00112998_2",
+      "receipt": "20250124000643",
+      "issuer": "서울보증보험",
+      "cohort": "calibration",
+      "status": "outside_index_PER_family"
+    },
+    {
+      "case_id": "20250204_01210677_2",
+      "receipt": "20250204000251",
+      "issuer": "씨케이솔루션",
+      "cohort": "calibration",
+      "status": "eligible_backfill_not_required"
+    },
+    {
+      "case_id": "20250207_01803927_1",
+      "receipt": "20250207000496",
+      "issuer": "에이유브랜즈",
+      "cohort": "calibration",
+      "status": "previous_issuer_overlap"
+    },
+    {
+      "case_id": "20250207_01335143_1",
+      "receipt": "20250207000960",
+      "issuer": "로킷헬스케어",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20250213_00406222_1",
+      "receipt": "20250213001825",
+      "issuer": "쎄크",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20250214_00765897_1",
+      "receipt": "20250214002621",
+      "issuer": "한국피아이엠",
+      "cohort": "calibration",
+      "status": "outside_index_PER_family"
+    },
+    {
+      "case_id": "20250220_01594791_1",
+      "receipt": "20250220002320",
+      "issuer": "나우로보틱스",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20250314_01217245_1",
+      "receipt": "20250314001121",
+      "issuer": "디엔솔루션즈",
+      "cohort": "calibration",
+      "status": "eligible"
+    },
+    {
+      "case_id": "20250314_01203659_1",
+      "receipt": "20250314001637",
+      "issuer": "이뮨온시아",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20250320_00488244_1",
+      "receipt": "20250320001180",
+      "issuer": "원일티엔아이",
+      "cohort": "calibration",
+      "status": "previous_issuer_overlap"
+    },
+    {
+      "case_id": "20250324_01657197_1",
+      "receipt": "20250324000841",
+      "issuer": "바이오비쥬",
+      "cohort": "calibration",
+      "status": "previous_issuer_overlap"
+    },
+    {
+      "case_id": "20250324_01374443_1",
+      "receipt": "20250324000869",
+      "issuer": "인투셀",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20250324_00207676_1",
+      "receipt": "20250324000887",
+      "issuer": "롯데글로벌로지스",
+      "cohort": "calibration",
+      "status": "outside_index_PER_family"
+    },
+    {
+      "case_id": "20250325_01649204_1",
+      "receipt": "20250325000608",
+      "issuer": "달바글로벌",
+      "cohort": "calibration",
+      "status": "previous_issuer_overlap"
+    },
+    {
+      "case_id": "20250411_01623464_1",
+      "receipt": "20250411003491",
+      "issuer": "파인원",
+      "cohort": "calibration",
+      "status": "outside_index_PER_family"
+    },
+    {
+      "case_id": "20250519_01688568_1",
+      "receipt": "20250519000289",
+      "issuer": "프로티나",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20250528_01708163_1",
+      "receipt": "20250528000616",
+      "issuer": "엔알비",
+      "cohort": "calibration",
+      "status": "outside_index_PER_family"
+    },
+    {
+      "case_id": "20250529_01782004_1",
+      "receipt": "20250529000613",
+      "issuer": "뉴로핏",
+      "cohort": "calibration",
+      "status": "outside_index_grade_A"
+    },
+    {
+      "case_id": "20250612_00914341_1",
+      "receipt": "20250612000315",
+      "issuer": "아이티켐",
+      "cohort": "calibration",
+      "status": "outside_index_PER_family"
+    },
+    {
+      "case_id": "20250616_00141583_1",
+      "receipt": "20250616000353",
+      "issuer": "삼양컴텍",
+      "cohort": "calibration",
+      "status": "eligible"
+    },
+    {
+      "case_id": "20250617_01577952_1",
+      "receipt": "20250617000384",
+      "issuer": "지투지바이오",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20250624_00182696_1",
+      "receipt": "20250624000370",
+      "issuer": "대한조선",
+      "cohort": "calibration",
+      "status": "outside_index_PER_family"
+    },
+    {
+      "case_id": "20250624_01565054_1",
+      "receipt": "20250624000409",
+      "issuer": "그래피",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20250625_01294110_1",
+      "receipt": "20250625000450",
+      "issuer": "에스엔시스",
+      "cohort": "calibration",
+      "status": "eligible"
+    },
+    {
+      "case_id": "20250627_00185301_1",
+      "receipt": "20250627000439",
+      "issuer": "제이피아이헬스케어",
+      "cohort": "calibration",
+      "status": "eligible"
+    },
+    {
+      "case_id": "20250627_01803635_1",
+      "receipt": "20250627000630",
+      "issuer": "에스투더블유",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20250630_00683061_1",
+      "receipt": "20250630000790",
+      "issuer": "한라캐스트",
+      "cohort": "calibration",
+      "status": "eligible"
+    },
+    {
+      "case_id": "20250821_00179489_1",
+      "receipt": "20250821000397",
+      "issuer": "명인제약",
+      "cohort": "calibration",
+      "status": "outside_index_PER_family"
+    },
+    {
+      "case_id": "20250821_01810477_1",
+      "receipt": "20250821000639",
+      "issuer": "노타",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20250822_01786958_1",
+      "receipt": "20250822000238",
+      "issuer": "큐리오시스",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20250908_01745173_1",
+      "receipt": "20250908000140",
+      "issuer": "이노테크",
+      "cohort": "calibration",
+      "status": "previous_issuer_overlap"
+    },
+    {
+      "case_id": "20250908_01010615_1",
+      "receipt": "20250908000329",
+      "issuer": "세나테크놀로지",
+      "cohort": "calibration",
+      "status": "previous_issuer_overlap"
+    },
+    {
+      "case_id": "20250917_00677486_1",
+      "receipt": "20250917000312",
+      "issuer": "그린광학",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20250922_01194607_1",
+      "receipt": "20250922000191",
+      "issuer": "비츠로넥스텍",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20250922_01138364_1",
+      "receipt": "20250922000293",
+      "issuer": "더핑크퐁컴퍼니",
+      "cohort": "calibration",
+      "status": "outside_index_PER_family"
+    },
+    {
+      "case_id": "20251001_01529982_1",
+      "receipt": "20251001000684",
+      "issuer": "씨엠티엑스",
+      "cohort": "calibration",
+      "status": "previous_issuer_overlap"
+    },
+    {
+      "case_id": "20251020_01829819_1",
+      "receipt": "20251020000109",
+      "issuer": "아크릴",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20251201_01516933_1",
+      "receipt": "20251201000570",
+      "issuer": "덕양에너젠",
+      "cohort": "calibration",
+      "status": "outside_index_PER_family"
+    },
+    {
+      "case_id": "20251223_01554508_1",
+      "receipt": "20251223000517",
+      "issuer": "액스비스",
+      "cohort": "calibration",
+      "status": "previous_issuer_overlap"
+    },
+    {
+      "case_id": "20260105_01782183_1",
+      "receipt": "20260105000155",
+      "issuer": "카나프테라퓨틱스",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20260109_01685677_1",
+      "receipt": "20260109000565",
+      "issuer": "리센스메디컬",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20260113_01203312_2",
+      "receipt": "20260113000727",
+      "issuer": "케이뱅크",
+      "cohort": "calibration",
+      "status": "outside_index_PER_family"
+    },
+    {
+      "case_id": "20260119_01859500_1",
+      "receipt": "20260119000142",
+      "issuer": "아이엠바이오로직스",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20260119_01379563_1",
+      "receipt": "20260119000293",
+      "issuer": "에스팀",
+      "cohort": "calibration",
+      "status": "outside_index_PER_family"
+    },
+    {
+      "case_id": "20260120_01780608_1",
+      "receipt": "20260120000360",
+      "issuer": "메쥬",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20260130_01869710_1",
+      "receipt": "20260130000647",
+      "issuer": "인벤테라",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20260202_01445024_1",
+      "receipt": "20260202000606",
+      "issuer": "한패스",
+      "cohort": "calibration",
+      "status": "eligible"
+    },
+    {
+      "case_id": "20260211_01802928_1",
+      "receipt": "20260211001077",
+      "issuer": "코스모로보틱스",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20260304_01279698_1",
+      "receipt": "20260304001474",
+      "issuer": "채비",
+      "cohort": "calibration",
+      "status": "outside_index_PER_family"
+    },
+    {
+      "case_id": "20260325_01709065_1",
+      "receipt": "20260325001168",
+      "issuer": "마키나락스",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20260402_01565364_1",
+      "receipt": "20260402003261",
+      "issuer": "폴레드",
+      "cohort": "calibration",
+      "status": "previous_issuer_overlap"
+    },
+    {
+      "case_id": "20260522_01501764_1",
+      "receipt": "20260522000421",
+      "issuer": "레메디",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20260612_00920731_1",
+      "receipt": "20260612000596",
+      "issuer": "케이앤에스아이앤씨",
+      "cohort": "calibration",
+      "status": "outside_index_grade_A"
+    },
+    {
+      "case_id": "20260616_00624244_1",
+      "receipt": "20260616000156",
+      "issuer": "에이치엘지노믹스",
+      "cohort": "calibration",
+      "status": "outside_index_PER_family"
+    },
+    {
+      "case_id": "20260624_01461730_1",
+      "receipt": "20260624000454",
+      "issuer": "딜리셔스",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20260625_01588897_1",
+      "receipt": "20260625000626",
+      "issuer": "니어스랩",
+      "cohort": "calibration",
+      "status": "outside_index_grade_A"
+    },
+    {
+      "case_id": "20260626_01947443_1",
+      "receipt": "20260626000518",
+      "issuer": "해치텍",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20260626_00229085_1",
+      "receipt": "20260626000715",
+      "issuer": "기도산업",
+      "cohort": "calibration",
+      "status": "eligible"
+    },
+    {
+      "case_id": "20260821_01028933_1",
+      "receipt": "20260821000368",
+      "issuer": "멜콘",
+      "cohort": "calibration",
+      "status": "previous_issuer_overlap"
+    },
+    {
+      "case_id": "20260821_01754737_1",
+      "receipt": "20260821000670",
+      "issuer": "엘리스",
+      "cohort": "calibration",
+      "status": "outside_index_PER_family"
+    },
+    {
+      "case_id": "20260825_01956751_1",
+      "receipt": "20260825000318",
+      "issuer": "래블업",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20260827_01158632_1",
+      "receipt": "20260827001060",
+      "issuer": "진코스텍",
+      "cohort": "calibration",
+      "status": "eligible"
+    },
+    {
+      "case_id": "20260828_01705740_1",
+      "receipt": "20260828001853",
+      "issuer": "엠비디",
+      "cohort": "calibration",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20260903_01543043_1",
+      "receipt": "20260903000275",
+      "issuer": "티앤이코리아",
+      "cohort": "confirmation",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20260904_01540903_1",
+      "receipt": "20260904000286",
+      "issuer": "크리에이츠",
+      "cohort": "confirmation",
+      "status": "eligible"
+    },
+    {
+      "case_id": "20260907_01749559_1",
+      "receipt": "20260907000305",
+      "issuer": "엠에스바이오",
+      "cohort": "confirmation",
+      "status": "eligible"
+    },
+    {
+      "case_id": "20260908_01835829_1",
+      "receipt": "20260908000417",
+      "issuer": "바로팜",
+      "cohort": "confirmation",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20260909_01705573_1",
+      "receipt": "20260909000378",
+      "issuer": "유캐스트",
+      "cohort": "confirmation",
+      "status": "outside_index_grade_A"
+    },
+    {
+      "case_id": "20260911_00534729_1",
+      "receipt": "20260911000314",
+      "issuer": "디티에스",
+      "cohort": "confirmation",
+      "status": "previous_issuer_overlap"
+    },
+    {
+      "case_id": "20260916_01649408_1",
+      "receipt": "20260916000544",
+      "issuer": "인텔리빅스",
+      "cohort": "confirmation",
+      "status": "outside_index_grade_A"
+    },
+    {
+      "case_id": "20260921_01797635_1",
+      "receipt": "20260921000209",
+      "issuer": "에이엘로봇",
+      "cohort": "confirmation",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20260921_01378005_1",
+      "receipt": "20260921000211",
+      "issuer": "이에스티",
+      "cohort": "confirmation",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20260921_00579342_1",
+      "receipt": "20260921000332",
+      "issuer": "영광",
+      "cohort": "confirmation",
+      "status": "outside_index_PER_family"
+    },
+    {
+      "case_id": "20260921_01025617_1",
+      "receipt": "20260921000405",
+      "issuer": "하나에어로",
+      "cohort": "confirmation",
+      "status": "outside_index_PER_family"
+    },
+    {
+      "case_id": "20260928_01863318_1",
+      "receipt": "20260928000260",
+      "issuer": "넥스아이",
+      "cohort": "confirmation",
+      "status": "local_summary_forecast_outside_scope"
+    },
+    {
+      "case_id": "20260929_01658035_1",
+      "receipt": "20260929000347",
+      "issuer": "옵토닉스",
+      "cohort": "confirmation",
+      "status": "outside_index_PER_family"
+    },
+    {
+      "case_id": "20261001_00784184_1",
+      "receipt": "20261001000579",
+      "issuer": "동원파츠",
+      "cohort": "confirmation",
+      "status": "eligible"
+    },
+    {
+      "case_id": "20261002_01880139_1",
+      "receipt": "20261002000390",
+      "issuer": "케이엠에프",
+      "cohort": "confirmation",
+      "status": "eligible"
+    },
+    {
+      "case_id": "20261008_00960234_1",
+      "receipt": "20261008000649",
+      "issuer": "영광와이케이엠씨",
+      "cohort": "confirmation",
+      "status": "eligible"
+    },
+    {
+      "case_id": "20261016_00618173_1",
+      "receipt": "20261016000412",
+      "issuer": "씨앤엠",
+      "cohort": "confirmation",
+      "status": "eligible"
+    },
+    {
+      "case_id": "20261016_01403198_1",
+      "receipt": "20261016000426",
+      "issuer": "제이앤티지",
+      "cohort": "confirmation",
+      "status": "outside_index_PER_family"
+    },
+    {
+      "case_id": "20261019_00299109_1",
+      "receipt": "20261019000368",
+      "issuer": "에스에프씨",
+      "cohort": "confirmation",
+      "status": "outside_index_PER_family"
+    }
+  ]
+}

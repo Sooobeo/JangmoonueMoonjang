@@ -1,0 +1,20 @@
+{
+  "answer": {
+    "decision": "수용",
+    "support": "proven",
+    "reason": "두 자료 모두 반도체·디스플레이 제조 환경과 관련된 장치를 다룬다. 발행사는 공정 환경의 온습도를 제어하는 THC를 개발·제작·납품하고(F1), 후보는 공정에서 발생하는 유해가스를 정화하는 스크러버를 제시한다(F2). 따라서 넓은 의미에서 제조 환경의 요인을 관리한다는 공통점은 확인된다.",
+    "remaining": "F2는 후보 장치의 가스 정화 기능만 설명하므로, 발행사와 동일한 방식의 제어 기능이나 온습도 제어 기능이 있다고 볼 수 없다. 두 제품의 제어 방식과 성능을 직접 비교하기에도 자료가 부족하다.",
+    "evidence_ids": [
+      "F1",
+      "F2"
+    ]
+  },
+  "id": "resp_0185d80e4e56ad0f016b08e25d374887d09d1efe8892dc68fb",
+  "seconds": 8.946331100014504,
+  "attempt": 31,
+  "wire_sha256": "0fdc823fe1a1d96ffe4748a61b9dc5633b79a5e7a8a9c060e02eaf881588afa1",
+  "response_sha256": "5efc31512ca424db4cc78c8b1190ac203d8437b51808c96c6923e7d649a204db",
+  "key": "trial/20230912000404-09/C/directional",
+  "expected": false,
+  "input_digest": "d13bff3ecb40a20667cd78f76842c5e02aa70889e03b34c076e75be0d71d6952"
+}

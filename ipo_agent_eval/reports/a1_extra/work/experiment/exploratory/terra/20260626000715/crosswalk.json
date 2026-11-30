@@ -1,0 +1,23 @@
+{
+  "canonical_a0_sha256": "3b3698ac7b8d80a32e0dd0e35141b2ae440a04dedc272f5c2029a7c79272c7b7",
+  "canonical_a0_response_id": "resp_0058fed6fbb7acf7016b0936e9f25887d08693f80d2bf007a9",
+  "canonical_registry_sha256": "174500db9d663b089ea6947820bfe84d3a9c1197a0d130696e6f95bddc43fa3e",
+  "canonical_grade_path": "blind/20260626000715/sealed.json",
+  "exploratory_c_sha256": "7fda635df972acc361dd248e369c160606aaba3d2d6a45d295ef1300383c40cf",
+  "c_scope": null,
+  "canonical_c_gate": {
+    "receipt": "20260626000715",
+    "ready": false,
+    "original_j2": 3,
+    "original_with_business": 3,
+    "issuer_excerpts": 5,
+    "supplementary_ticker": "011080",
+    "excluded_j2": [],
+    "reasons": [
+      "frozen original question list missing",
+      "could not determine industry of lower ticker-code companies at filing date"
+    ],
+    "candidate_count": 4,
+    "sources": 21
+  }
+}

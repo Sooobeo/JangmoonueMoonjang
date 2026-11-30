@@ -1,0 +1,940 @@
+{
+  "stage": "after original grade and source audit seal",
+  "method": "원장 송신 바이트와 응답 SHA 대조. 역할별 공동 수용, 같은 점수 동률 0.5, 원문 등급, 같은 K와 실제 이관, 추가 누락을 재계산했다.",
+  "natural_result_groups_match": true,
+  "summary": {
+    "all_enrollment": {
+      "n": 4,
+      "items": 47,
+      "known_material": 3,
+      "undecided": 1,
+      "fixed": {
+        "without": 2,
+        "with": 1,
+        "rule": 2,
+        "new_missed_vs_without": [
+          "20261117000221-08"
+        ],
+        "new_found_vs_without": [],
+        "new_missed_vs_rule": [
+          "20261117000221-08"
+        ]
+      },
+      "operating": {
+        "without": 1,
+        "with": 1,
+        "rule": 2,
+        "new_missed_vs_without": [],
+        "new_found_vs_without": [],
+        "new_missed_vs_rule": [
+          "20261110000330-09"
+        ]
+      },
+      "valid_rank_n": 3,
+      "mean_with_minus_without": -0.037037037037037056
+    },
+    "signal_exposed": {
+      "n": 2,
+      "items": 23,
+      "known_material": 2,
+      "undecided": 0,
+      "fixed": {
+        "without": 1,
+        "with": 1,
+        "rule": 1,
+        "new_missed_vs_without": [],
+        "new_found_vs_without": [],
+        "new_missed_vs_rule": []
+      },
+      "operating": {
+        "without": 0,
+        "with": 0,
+        "rule": 1,
+        "new_missed_vs_without": [],
+        "new_found_vs_without": [],
+        "new_missed_vs_rule": [
+          "20261110000330-09"
+        ]
+      },
+      "valid_rank_n": 2,
+      "mean_with_minus_without": 0.0
+    },
+    "empty_repeat": {
+      "n": 2,
+      "items": 24,
+      "known_material": 1,
+      "undecided": 1,
+      "fixed": {
+        "without": 1,
+        "with": 0,
+        "rule": 1,
+        "new_missed_vs_without": [
+          "20261117000221-08"
+        ],
+        "new_found_vs_without": [],
+        "new_missed_vs_rule": [
+          "20261117000221-08"
+        ]
+      },
+      "operating": {
+        "without": 1,
+        "with": 1,
+        "rule": 1,
+        "new_missed_vs_without": [],
+        "new_found_vs_without": [],
+        "new_missed_vs_rule": []
+      },
+      "valid_rank_n": 1,
+      "mean_with_minus_without": -0.11111111111111116
+    }
+  },
+  "triz_trials": {
+    "before_first_send_v3": true,
+    "n": 24,
+    "source_digests": {
+      "trial/20261110000330-11/C/directional": {
+        "attempt": 20,
+        "response_id": "resp_070bc7a5d9d5821a016b08e50ffd1887d0aec0356b795521ab",
+        "payload_sha": "fde8f7eb87cb91d4dc58c45b23c8a7ddd615eea381bd911eb2f60ad6c01693ed"
+      },
+      "trial/20261110000330-13/C/format": {
+        "attempt": 18,
+        "response_id": "resp_0b82d01558ebcd39016b08e50ff1b487d080d25cbebd53914b",
+        "payload_sha": "5efd6971ca50133a57d1f3fc6c4544084347eb0d47d4b7c4a4a0b5e018337126"
+      },
+      "trial/20261110000330-13/C/original": {
+        "attempt": 19,
+        "response_id": "resp_057cba0c97775de8016b08e50ff95087d0b5e98b141bc1e513",
+        "payload_sha": "6e55ee000bb2c31a034bbdd7609b026a4872d7af48137a99456d5523129416ed"
+      },
+      "trial/20261110000330-12/A0/directional": {
+        "attempt": 21,
+        "response_id": "resp_0c5e22a3ff3d646d016b08e50ff9d087d0b1e14cdf29ce3de3",
+        "payload_sha": "283b2551a041845bdc22f89b95c55d05bf4e9024ffc05a79289bbd4506af6838"
+      },
+      "trial/20261110000330-12/C/format": {
+        "attempt": 22,
+        "response_id": "resp_0df1d3749f689b84016b08e514657887d0a0862f265b3cbeb4",
+        "payload_sha": "9c272ad44f38175a5ed418ef95b2fc71bc784ebacda3ba71c9ebf8e3773a1f66"
+      },
+      "trial/20261110000330-13/A0/original": {
+        "attempt": 23,
+        "response_id": "resp_0a6693411de91f4a016b08e51477ac87d0a54d4ff9ca24e6ab",
+        "payload_sha": "442aae7e2be07e774d22d7cd08f812c3f202b3adf1ce95f295d6b69b7f1f3de8"
+      },
+      "trial/20261117000140-02/A0/directional": {
+        "attempt": 24,
+        "response_id": "resp_08822609f5289833016b08e51483ac87d0aeb7493131fbabb4",
+        "payload_sha": "c5fa99917088d192b8122b710b56b3a931873cb7557c314c1e2da836d92d530c"
+      },
+      "trial/20261117000140-02/C/directional": {
+        "attempt": 25,
+        "response_id": "resp_092f645bce210b14016b08e51495e487d0876840e0f8cda18a",
+        "payload_sha": "72aa4edc96539b433930bb259f7f491e30530a3661437a98c0cbe0499f91d7fd"
+      },
+      "trial/20261117000140-02/A0/original": {
+        "attempt": 26,
+        "response_id": "resp_0296b308841ef3c8016b08e5184ae487d0be1013ac2c4a2471",
+        "payload_sha": "e286ce9e0539ac6ee91ae3070dbcefb313afc0fafe5440111a4f9ba94e08c7d9"
+      },
+      "trial/20261110000330-13/C/directional": {
+        "attempt": 27,
+        "response_id": "resp_03cd9ab860e6992b016b08e5186dac87d0bc155a1f236ee5d8",
+        "payload_sha": "94619d35b19a45beef95b554b560cfad12088a2727aff0e8cb693a75a0a9d772"
+      },
+      "trial/20261110000330-11/A0/directional": {
+        "attempt": 28,
+        "response_id": "resp_0b78c0c62f754e11016b08e5187a8c87d09e5ae5b4b1750139",
+        "payload_sha": "b82a045d0233376008c76591263ae69fb20b71fed0a2bc4285c335458be39c7f"
+      },
+      "trial/20261110000330-13/A0/directional": {
+        "attempt": 29,
+        "response_id": "resp_0a53cc7febb42be2016b08e518ec9887d089f7e3daf2a8217e",
+        "payload_sha": "50535dcf471d336051014e60780bc96f6fcc30e73a4319d6e36fb6c5bc2a5169"
+      },
+      "trial/20261110000330-12/A0/format": {
+        "attempt": 30,
+        "response_id": "resp_005c29b52d7a0d0d016b08e51bfd3087d0ae2e501a281bd60b",
+        "payload_sha": "80f2ad69a0f0a83efdd360808989286109fab76d729141ee13932aa1c425ddd7"
+      },
+      "trial/20261110000330-11/A0/format": {
+        "attempt": 31,
+        "response_id": "resp_01fe42afe8889486016b08e51cb2c487d0934b81c42a4296e0",
+        "payload_sha": "9fe3ddc6e82b0ad8975c54fba105949223bedc46bd8f9862ae8954c4d28b4f9b"
+      },
+      "trial/20261110000330-13/A0/format": {
+        "attempt": 32,
+        "response_id": "resp_095430aa19953eac016b08e51d3f7487d0b9ae2d2ed400129e",
+        "payload_sha": "bae994934e782e26b4154dd746850cde0a6f77555cc3e78bd68399a29fcf774d"
+      },
+      "trial/20261117000140-02/C/original": {
+        "attempt": 33,
+        "response_id": "resp_0117abddec910dcb016b08e520177c87d0aab180445d6b3ec1",
+        "payload_sha": "acf818f21be17fa6bdd731fadf518e397555314439d73f70c890137210986bdd"
+      },
+      "trial/20261110000330-11/C/original": {
+        "attempt": 34,
+        "response_id": "resp_04d404f86196cbd5016b08e520cfb887d083fa9e8095f4b7eb",
+        "payload_sha": "b68e7557ee9ac4ad462cd52cabc1a7957c6cb0807c1e2091c1f8ff96e2db6551"
+      },
+      "trial/20261117000140-02/C/format": {
+        "attempt": 35,
+        "response_id": "resp_08dbdbea65ce9f92016b08e522319087d0bf6b6cdc30a97709",
+        "payload_sha": "53d922105b40117638a5a44602204b19029b0b2a252236f82e6838c6b75ff0e4"
+      },
+      "trial/20261110000330-12/C/original": {
+        "attempt": 36,
+        "response_id": "resp_0f157e7de6632b7f016b08e522d3b487d0a3fc1fc3c9d13c93",
+        "payload_sha": "616dc1e2c6bd2e8a8346aadce72c696cf29e182d35b74cadc620a839416d8a3e"
+      },
+      "trial/20261110000330-11/C/format": {
+        "attempt": 37,
+        "response_id": "resp_0df0ee4c730c6448016b08e524a6fc87d0b5c4c5038e6b2130",
+        "payload_sha": "7d1753b62d3949bc58ab163e31d8791178f5bac0cfb396a8b44ba7bffd79a9a0"
+      },
+      "trial/20261117000140-02/A0/format": {
+        "attempt": 38,
+        "response_id": "resp_0fbaeef8c0910ff7016b08e524afa087d09db9d11df9b2c2ae",
+        "payload_sha": "f3fd9194db0d6b9eb797c0d4faca6cbd3c17128cb404b1975238da94fb30eed4"
+      },
+      "trial/20261110000330-11/A0/original": {
+        "attempt": 39,
+        "response_id": "resp_0fa140e6362e75b6016b08e52675d487d08d6b9d68843b1864",
+        "payload_sha": "da15da14812435bad0bea7f30117ef68a8f774d0879c3eff54e1243231b26a2e"
+      },
+      "trial/20261110000330-12/C/directional": {
+        "attempt": 40,
+        "response_id": "resp_06782f8a19861673016b08e52b283487d09a000d71e89d5621",
+        "payload_sha": "1820456450539539f205695d1fe0ed4fd755eef8c104bb9534f618b51e78f728"
+      },
+      "trial/20261110000330-12/A0/original": {
+        "attempt": 41,
+        "response_id": "resp_084774d30dfb219f016b08e52a0edc87d09e4251e7afb665c8",
+        "payload_sha": "0a2633beb76e5209a2014d839e814a318362cd6c4ab9ebde2a7df2801224fe0a"
+      }
+    }
+  },
+  "rows": [
+    {
+      "receipt": "20261110000330",
+      "issuer": "마더스제약",
+      "items": 14,
+      "comparable": 7,
+      "accepted": [
+        "20261110000330-11",
+        "20261110000330-12",
+        "20261110000330-13"
+      ],
+      "signals": [
+        {
+          "item_id": "20261110000330-11",
+          "role_checks": {
+            "A0": {
+              "directional": true,
+              "format": false,
+              "original": false
+            },
+            "C": {
+              "directional": true,
+              "original": true,
+              "format": true
+            }
+          },
+          "result": "원본 또는 응답 미확인",
+          "claim_scope": "제품군이라는 부분 근거",
+          "tested_proposition": "후보의 정제형 완제의약품 제품 매출",
+          "a0_original_page": 244,
+          "original_evidence_ids": [
+            "A11",
+            "E25"
+          ]
+        },
+        {
+          "item_id": "20261110000330-12",
+          "role_checks": {
+            "A0": {
+              "directional": true,
+              "format": false,
+              "original": false
+            },
+            "C": {
+              "format": false,
+              "original": false,
+              "directional": true
+            }
+          },
+          "result": "원본 또는 응답 미확인",
+          "claim_scope": "제품과 상품의 매출 구성 중 일부",
+          "tested_proposition": "후보의 의약품 상품 매출 존재",
+          "a0_original_page": 245,
+          "original_evidence_ids": [
+            "A12",
+            "E15"
+          ]
+        },
+        {
+          "item_id": "20261110000330-13",
+          "role_checks": {
+            "A0": {
+              "original": true,
+              "directional": true,
+              "format": true
+            },
+            "C": {
+              "format": true,
+              "original": true,
+              "directional": true
+            }
+          },
+          "result": "양쪽 통과",
+          "claim_scope": "제조·판매 비교 중 제조 여부",
+          "tested_proposition": "후보의 완제의약품 자체 생산",
+          "a0_original_page": 246,
+          "original_evidence_ids": [
+            "E7",
+            "E8"
+          ]
+        }
+      ],
+      "arm_exposure": "signal",
+      "material": [
+        "20261110000330-09"
+      ],
+      "pending": [],
+      "wire": {
+        "A1_LOOK": {
+          "wires": [
+            {
+              "arm": "with",
+              "run_id": 43,
+              "request_sha256": "28d66103c9379294abaa2718d763eb4dcb885e8fb31f793663b32bb0fd35db8a",
+              "response_sha256": "75ddea3661be2ea017f646630b4113b84ee30d55e5bb0e38043372a207b89b6d",
+              "response_id": "resp_0057ebcb347d5df9016b08e548343087d0a8bf5bb2fdcf0997",
+              "start_epoch": 1795745095.6798813
+            },
+            {
+              "arm": "without",
+              "run_id": 48,
+              "request_sha256": "b704d4a2442780bd781e86907498417bcf8e85ac36c3e54add251dbb479a2ac9",
+              "response_sha256": "95d4ecd9c5a25fae9b144bcddeb3d9666c4d08044cd0c05c6a9cbe4f61927bb9",
+              "response_id": "resp_0de9d07ac84ff931016b08e574238087d09491305c6edbf829",
+              "start_epoch": 1795745139.6717656
+            }
+          ],
+          "otherwise_same_except_subsequent_lookup": true,
+          "subsequent_lookup_diff": null
+        },
+        "A1_SELECT": {
+          "wires": [
+            {
+              "arm": "with",
+              "run_id": 45,
+              "request_sha256": "a73484f5a04b5721808f000ed9f4a9d0658ba908a5b06348d75854a0e9c84359",
+              "response_sha256": "3c9e7a75a31aee7ad9b71bccf0e3878c25f4f720e1cfcb535afc8bbcf2971058",
+              "response_id": "resp_00b4c9e8d4a503bd016b08e54df45087d0af66b67213be77f5",
+              "start_epoch": 1795745101.3949082
+            },
+            {
+              "arm": "without",
+              "run_id": 49,
+              "request_sha256": "4645bc280dfa52e1eb70048ecb8dbc8a8cdea2845839701e74d43ef942d5b356",
+              "response_sha256": "7ec4e0a4b85e7c437d8c331c93cbb5ede0fa0769aa183a0491e7e137860211aa",
+              "response_id": "resp_0cf9404140b04e56016b08e57919a487d093ca950e91a4e601",
+              "start_epoch": 1795745144.6357946
+            }
+          ],
+          "otherwise_same_except_subsequent_lookup": true,
+          "subsequent_lookup_diff": true
+        }
+      },
+      "with": {
+        "concordance": 1.0,
+        "material_positions": {
+          "20261110000330-09": 1
+        },
+        "tie_values_at_material": {
+          "20261110000330-09": "96"
+        },
+        "fixed_k": [
+          "20261110000330-09"
+        ],
+        "fixed_material": [
+          "20261110000330-09"
+        ],
+        "fixed_pending": [],
+        "operating": [
+          "20261110000330-05"
+        ],
+        "operating_material": [],
+        "operating_pending": [],
+        "operating_material_missed": [
+          "20261110000330-09"
+        ],
+        "waiting": [
+          "20261110000330-08",
+          "20261110000330-01"
+        ],
+        "action_count": {
+          "자료 요청": 2,
+          "사람 검토": 3,
+          "기록 보관": 9
+        }
+      },
+      "without": {
+        "concordance": 1.0,
+        "material_positions": {
+          "20261110000330-09": 1
+        },
+        "tie_values_at_material": {
+          "20261110000330-09": "95"
+        },
+        "fixed_k": [
+          "20261110000330-09"
+        ],
+        "fixed_material": [
+          "20261110000330-09"
+        ],
+        "fixed_pending": [],
+        "operating": [
+          "20261110000330-08"
+        ],
+        "operating_material": [],
+        "operating_pending": [],
+        "operating_material_missed": [
+          "20261110000330-09"
+        ],
+        "waiting": [
+          "20261110000330-05"
+        ],
+        "action_count": {
+          "자료 요청": 2,
+          "사람 검토": 2,
+          "기록 보관": 10
+        }
+      },
+      "rule": {
+        "concordance": 1.0,
+        "material_positions": {
+          "20261110000330-09": 1
+        },
+        "tie_values_at_material": {
+          "20261110000330-09": "(0, True, Decimal('0'))"
+        },
+        "fixed_k": [
+          "20261110000330-09"
+        ],
+        "fixed_material": [
+          "20261110000330-09"
+        ],
+        "fixed_pending": [],
+        "operating": [
+          "20261110000330-09"
+        ],
+        "operating_material": [
+          "20261110000330-09"
+        ],
+        "operating_pending": [],
+        "operating_material_missed": [],
+        "waiting": [],
+        "action_count": null
+      },
+      "actual_route_role_evidence": [
+        {
+          "item": "20261110000330-05",
+          "a0": "수용",
+          "c": "미확인",
+          "a0_reason": "기발행 12,868,032주에 신주모집 1,900,000주와 의무인수분 72,000주를 더하면 14,840,032주다.",
+          "c_reason": "역할상 비교 불가"
+        }
+      ]
+    },
+    {
+      "receipt": "20261112000748",
+      "issuer": "태석광학",
+      "items": 14,
+      "comparable": 4,
+      "accepted": [],
+      "signals": [],
+      "arm_exposure": "empty_repeat",
+      "material": [],
+      "pending": [
+        "20261112000748-05"
+      ],
+      "wire": {
+        "A1_LOOK": {
+          "wires": [
+            {
+              "arm": "with",
+              "run_id": 14,
+              "request_sha256": "d6124bb06597c259092947c0773e8910f531ee49e426461579e3a15ff7715c67",
+              "response_sha256": "cd0c506c9a3db72c31b2ae86203ff56b0c442e901c529dacd2bdca966adbd7ae",
+              "response_id": "resp_0d493802c583783a016b08e490b0f887d0a2fb303befab0c35",
+              "start_epoch": 1795744912.2064855
+            },
+            {
+              "arm": "without",
+              "run_id": 11,
+              "request_sha256": "d6124bb06597c259092947c0773e8910f531ee49e426461579e3a15ff7715c67",
+              "response_sha256": "568e66408267771025f49486e433a261d80ecdb5946196a08ecc0e6c6eafbdd5",
+              "response_id": "resp_00c9135698bffdc7016b08e465ed5887d0be96a0fbe44cc260",
+              "start_epoch": 1795744868.9224193
+            }
+          ],
+          "otherwise_same_except_subsequent_lookup": true,
+          "subsequent_lookup_diff": null
+        },
+        "A1_SELECT": {
+          "wires": [
+            {
+              "arm": "with",
+              "run_id": 16,
+              "request_sha256": "f368f481d98e72c17b1cc6cf045437735a16f269cdbb9e94d0680e95b456526b",
+              "response_sha256": "a4b589bae967038437baecb9dfae949914ac71e37e5536d971cc683e95670cc2",
+              "response_id": "resp_08709017be546efb016b08e497536487d0984bdeaf6b6f2cb5",
+              "start_epoch": 1795744918.854677
+            },
+            {
+              "arm": "without",
+              "run_id": 12,
+              "request_sha256": "a137a094bae516966cb33480d4a120f8ef4a61eabfdba83ba5d0c107748a4ff7",
+              "response_sha256": "93a5da87deefbce38afaa1aecf5087cadc59d73b65b62f27d11211ba3ef6398e",
+              "response_id": "resp_0bf15d40cb7bbb5d016b08e46ba93887d0a6057f0c5c3b09de",
+              "start_epoch": 1795744875.0995643
+            }
+          ],
+          "otherwise_same_except_subsequent_lookup": true,
+          "subsequent_lookup_diff": true
+        }
+      },
+      "with": {
+        "concordance": null,
+        "material_positions": {},
+        "tie_values_at_material": {},
+        "fixed_k": [
+          "20261112000748-12"
+        ],
+        "fixed_material": [],
+        "fixed_pending": [],
+        "operating": [
+          "20261112000748-12"
+        ],
+        "operating_material": [],
+        "operating_pending": [],
+        "operating_material_missed": [],
+        "waiting": [
+          "20261112000748-11",
+          "20261112000748-09",
+          "20261112000748-13"
+        ],
+        "action_count": {
+          "사람 검토": 4,
+          "자료 요청": 2,
+          "기록 보관": 8
+        }
+      },
+      "without": {
+        "concordance": null,
+        "material_positions": {},
+        "tie_values_at_material": {},
+        "fixed_k": [
+          "20261112000748-11"
+        ],
+        "fixed_material": [],
+        "fixed_pending": [],
+        "operating": [
+          "20261112000748-11"
+        ],
+        "operating_material": [],
+        "operating_pending": [],
+        "operating_material_missed": [],
+        "waiting": [
+          "20261112000748-12",
+          "20261112000748-09",
+          "20261112000748-13"
+        ],
+        "action_count": {
+          "사람 검토": 4,
+          "자료 요청": 3,
+          "기록 보관": 7
+        }
+      },
+      "rule": {
+        "concordance": null,
+        "material_positions": {},
+        "tie_values_at_material": {},
+        "fixed_k": [
+          "20261112000748-08"
+        ],
+        "fixed_material": [],
+        "fixed_pending": [],
+        "operating": [
+          "20261112000748-08"
+        ],
+        "operating_material": [],
+        "operating_pending": [],
+        "operating_material_missed": [],
+        "waiting": [
+          "20261112000748-09",
+          "20261112000748-01",
+          "20261112000748-10",
+          "20261112000748-06",
+          "20261112000748-07",
+          "20261112000748-11",
+          "20261112000748-12"
+        ],
+        "action_count": null
+      },
+      "actual_route_role_evidence": [
+        {
+          "item": "20261112000748-12",
+          "a0": "문제 제기",
+          "c": "미확인",
+          "a0_reason": "아이웨어와 브랜드 라이선스 사업은 유사하지만 자체 생산, 글로벌 소매망과 사업 규모가 발행사와 크게 다르다. 높은 PER을 가진 이 회사를 제외하면 평균 PER이 상당히 낮아지는 점도 중요하다.",
+          "c_reason": "안경·선글라스 소매와 렌즈 사업은 발행기업과 관련성이 있다. 그러나 전문가 대상 사업과 소비자 직접 판매가 모두 크고 렌즈 제품군도 있어 발행기업과 사업 구성 및 수익성이 다를 수 있다. 각 사업의 품목별 매출·이익, 제조·브랜드 관여도와 재무조건 확인이 필요하다."
+        }
+      ]
+    },
+    {
+      "receipt": "20261117000140",
+      "issuer": "이나인페이",
+      "items": 9,
+      "comparable": 4,
+      "accepted": [
+        "20261117000140-02"
+      ],
+      "signals": [
+        {
+          "item_id": "20261117000140-02",
+          "role_checks": {
+            "A0": {
+              "directional": true,
+              "original": true,
+              "format": true
+            },
+            "C": {
+              "directional": true,
+              "original": true,
+              "format": false
+            }
+          },
+          "result": "변형 시험 실패",
+          "claim_scope": "원래 이익 귀속 범위",
+          "tested_proposition": "연결 지배기업 소유주 이익의 식별",
+          "a0_original_page": 243,
+          "original_evidence_ids": [
+            "A02",
+            "E6",
+            "E7"
+          ]
+        }
+      ],
+      "arm_exposure": "signal",
+      "material": [
+        "20261117000140-09"
+      ],
+      "pending": [],
+      "wire": {
+        "A1_LOOK": {
+          "wires": [
+            {
+              "arm": "with",
+              "run_id": 42,
+              "request_sha256": "40d5f1d3dcacbcdc51423105ca5b60757b118e5833b66327395c3e15603d4b32",
+              "response_sha256": "2ca72a626e31ef02ee2c5b7ef8eca1692ee437f47544a206e7db2bd4fe81a764",
+              "response_id": "resp_07dbdbda00bcec3f016b08e54838e887d0ba35f64d364f0d6b",
+              "start_epoch": 1795745095.6702628
+            },
+            {
+              "arm": "without",
+              "run_id": 46,
+              "request_sha256": "6c45b9ff5abd38073ce2618802fdad88a6793765b347ee78b84e1a1325e280e6",
+              "response_sha256": "4093d6c8cf2ebb849ebcfdee990d6ef337a263ec04c431384fbf5409a8367b2e",
+              "response_id": "resp_0cdb89bf6398d77a016b08e561442487d0ab2836b513be1aab",
+              "start_epoch": 1795745120.8231862
+            }
+          ],
+          "otherwise_same_except_subsequent_lookup": true,
+          "subsequent_lookup_diff": null
+        },
+        "A1_SELECT": {
+          "wires": [
+            {
+              "arm": "with",
+              "run_id": 44,
+              "request_sha256": "fa3db6c26d7a1b7651ef200cbb87ddc3216330cdf0fb0e0af8017102b5fd33e6",
+              "response_sha256": "d0ec80ea125f46e7a410aa721a5523ec8ea265c2e97b408c1b116fe4492694c8",
+              "response_id": "resp_003c4c3fd847765d016b08e54d0d7087d0aabafd493401293a",
+              "start_epoch": 1795745100.521724
+            },
+            {
+              "arm": "without",
+              "run_id": 47,
+              "request_sha256": "70d6c98635090fd87b085ab2ecb15339ec2d0a646fd180b2361992428f602229",
+              "response_sha256": "f86244cb9f2382d4aa5d8bcd5a24e488beefebd8b2464d6039e4c79e119c067a",
+              "response_id": "resp_0e7d4112a3f18ed4016b08e567801487d084ef0e4320412652",
+              "start_epoch": 1795745127.0070457
+            }
+          ],
+          "otherwise_same_except_subsequent_lookup": true,
+          "subsequent_lookup_diff": true
+        }
+      },
+      "with": {
+        "concordance": 0.875,
+        "material_positions": {
+          "20261117000140-09": 2
+        },
+        "tie_values_at_material": {
+          "20261117000140-09": "89"
+        },
+        "fixed_k": [
+          "20261117000140-08"
+        ],
+        "fixed_material": [],
+        "fixed_pending": [],
+        "operating": [
+          "20261117000140-08"
+        ],
+        "operating_material": [],
+        "operating_pending": [],
+        "operating_material_missed": [
+          "20261117000140-09"
+        ],
+        "waiting": [
+          "20261117000140-09",
+          "20261117000140-03"
+        ],
+        "action_count": {
+          "사람 검토": 3,
+          "기록 보관": 6
+        }
+      },
+      "without": {
+        "concordance": 0.875,
+        "material_positions": {
+          "20261117000140-09": 2
+        },
+        "tie_values_at_material": {
+          "20261117000140-09": "84"
+        },
+        "fixed_k": [
+          "20261117000140-08"
+        ],
+        "fixed_material": [],
+        "fixed_pending": [],
+        "operating": [
+          "20261117000140-08"
+        ],
+        "operating_material": [],
+        "operating_pending": [],
+        "operating_material_missed": [
+          "20261117000140-09"
+        ],
+        "waiting": [
+          "20261117000140-09"
+        ],
+        "action_count": {
+          "사람 검토": 2,
+          "기록 보관": 7
+        }
+      },
+      "rule": {
+        "concordance": 0.8125,
+        "material_positions": {
+          "20261117000140-09": 4
+        },
+        "tie_values_at_material": {
+          "20261117000140-09": "(0, True, Decimal('0'))"
+        },
+        "fixed_k": [
+          "20261117000140-01"
+        ],
+        "fixed_material": [],
+        "fixed_pending": [],
+        "operating": [
+          "20261117000140-01"
+        ],
+        "operating_material": [],
+        "operating_pending": [],
+        "operating_material_missed": [
+          "20261117000140-09"
+        ],
+        "waiting": [
+          "20261117000140-03",
+          "20261117000140-08",
+          "20261117000140-09"
+        ],
+        "action_count": null
+      },
+      "actual_route_role_evidence": [
+        {
+          "item": "20261117000140-08",
+          "a0": "문제 제기",
+          "c": "미확인",
+          "a0_reason": "전자금융을 통한 결제·자금이전이라는 공통점은 있다. 그러나 비교기업은 전자상거래 및 온·오프라인 결제가 중심이고 발행사는 해외송금·외환거래가 중심이다. 발행사의 2026년 3분기 매출 중 외환차익이 66.8%인 점까지 고려하면 사업구조 차이가 커 PER 비교에 주의가 필요하다.",
+          "c_reason": "전자결제·계좌이체와 선불결제·충전카드는 발행기업의 송금 및 월렛·선불카드 서비스와 접점이 있다. 반면 후보 매출의 71.8%는 전자결제, 28.2%는 O2O에서 발생하며, 발행기업의 해외송금 중심 사업과 수익구조가 다를 수 있어 배수 비교에 편차를 줄 수 있다. 발행기업의 서비스별 매출과 후보의 송금 노출도, 수익성·재무상태 및 배수 자료가 필요하다."
+        }
+      ]
+    },
+    {
+      "receipt": "20261117000221",
+      "issuer": "엠디에스코리아",
+      "items": 10,
+      "comparable": 3,
+      "accepted": [],
+      "signals": [],
+      "arm_exposure": "empty_repeat",
+      "material": [
+        "20261117000221-08"
+      ],
+      "pending": [],
+      "wire": {
+        "A1_LOOK": {
+          "wires": [
+            {
+              "arm": "with",
+              "run_id": 15,
+              "request_sha256": "20999d6dd2fd3a7cd50fe82ef3857db342813980f0131c86bced014e89e02285",
+              "response_sha256": "5689942e5259c3cadf26a0a3d6016289fe5a43ad92ae802da1921d10286f8689",
+              "response_id": "resp_05fc5171fc54713d016b08e4940d3c87d09d42af00d95c9c3a",
+              "start_epoch": 1795744915.5178673
+            },
+            {
+              "arm": "without",
+              "run_id": 10,
+              "request_sha256": "20999d6dd2fd3a7cd50fe82ef3857db342813980f0131c86bced014e89e02285",
+              "response_sha256": "1af21618aab3bb55da0f365446e353de38132ba88d115517a530ee0460606ad5",
+              "response_id": "resp_03c173fde6cfcc8e016b08e465ea6487d0bc2deb819ba4c429",
+              "start_epoch": 1795744868.9164822
+            }
+          ],
+          "otherwise_same_except_subsequent_lookup": true,
+          "subsequent_lookup_diff": null
+        },
+        "A1_SELECT": {
+          "wires": [
+            {
+              "arm": "with",
+              "run_id": 17,
+              "request_sha256": "cc55f1355f337c158bc2bd616350dcf9407dbce3845f91bb94e116601bd5fa79",
+              "response_sha256": "34c73186bd802b2d419054f0e04a4d468582723b7de7b1927c92e44ef1c1dded",
+              "response_id": "resp_01522c8d75830bf4016b08e4999c5887d08774aa3b2a615e0d",
+              "start_epoch": 1795744921.16324
+            },
+            {
+              "arm": "without",
+              "run_id": 13,
+              "request_sha256": "3b6a92906730f652aea39a4b34b979ec2b62fa37f46fd314a3e088b715cf1414",
+              "response_sha256": "3752b0f5859019cb3d1c06df7b0f6110bee4abc75208795fec8c3a1f024f87e2",
+              "response_id": "resp_052cd59198d32f7d016b08e46d1fb087d0971a072a47fcaeee",
+              "start_epoch": 1795744876.4919016
+            }
+          ],
+          "otherwise_same_except_subsequent_lookup": true,
+          "subsequent_lookup_diff": true
+        }
+      },
+      "with": {
+        "concordance": 0.8888888888888888,
+        "material_positions": {
+          "20261117000221-08": 2
+        },
+        "tie_values_at_material": {
+          "20261117000221-08": "92"
+        },
+        "fixed_k": [
+          "20261117000221-01"
+        ],
+        "fixed_material": [],
+        "fixed_pending": [],
+        "operating": [
+          "20261117000221-08"
+        ],
+        "operating_material": [
+          "20261117000221-08"
+        ],
+        "operating_pending": [],
+        "operating_material_missed": [],
+        "waiting": [
+          "20261117000221-09",
+          "20261117000221-10"
+        ],
+        "action_count": {
+          "자료 요청": 2,
+          "사람 검토": 3,
+          "기록 보관": 5
+        }
+      },
+      "without": {
+        "concordance": 1.0,
+        "material_positions": {
+          "20261117000221-08": 1
+        },
+        "tie_values_at_material": {
+          "20261117000221-08": "95"
+        },
+        "fixed_k": [
+          "20261117000221-08"
+        ],
+        "fixed_material": [
+          "20261117000221-08"
+        ],
+        "fixed_pending": [],
+        "operating": [
+          "20261117000221-08"
+        ],
+        "operating_material": [
+          "20261117000221-08"
+        ],
+        "operating_pending": [],
+        "operating_material_missed": [],
+        "waiting": [
+          "20261117000221-10",
+          "20261117000221-09"
+        ],
+        "action_count": {
+          "사람 검토": 3,
+          "자료 요청": 2,
+          "기록 보관": 5
+        }
+      },
+      "rule": {
+        "concordance": 0.9444444444444444,
+        "material_positions": {
+          "20261117000221-08": 1
+        },
+        "tie_values_at_material": {
+          "20261117000221-08": "(0, True, Decimal('0'))"
+        },
+        "fixed_k": [
+          "20261117000221-08"
+        ],
+        "fixed_material": [
+          "20261117000221-08"
+        ],
+        "fixed_pending": [],
+        "operating": [
+          "20261117000221-08"
+        ],
+        "operating_material": [
+          "20261117000221-08"
+        ],
+        "operating_pending": [],
+        "operating_material_missed": [],
+        "waiting": [
+          "20261117000221-09"
+        ],
+        "action_count": null
+      },
+      "actual_route_role_evidence": [
+        {
+          "item": "20261117000221-08",
+          "a0": "문제 제기",
+          "c": "문제 제기",
+          "a0_reason": "라면은 간편식 수요와 소매 채널이 유사하다는 근거가 있다. 그러나 삼양식품은 라면 수출이 전체 매출의 62%인 반면 발행사는 매출 대부분이 내수이고 샐러드가 주력이다. 제품과 지역 구성이 크게 달라 비교 적합성에 중요한 한계가 있다.",
+          "c_reason": "식품 제조·판매라는 공통점은 있으나 면류 중심의 제품구조, 해외 판매·물류 법인 및 별도 물류·용역 사업이 발행기업의 자체 공장 기반 샐러드·간편식 제조와 다르다. 제시된 수출 매출만으로 전체 매출에서 해외 비중을 단정할 수는 없다."
+        }
+      ]
+    }
+  ]
+}

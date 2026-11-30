@@ -1,0 +1,688 @@
+{
+  "stage": "pilot",
+  "result_set": "pilot_masked",
+  "planned_at_utc": "2026-11-27T15:07:08.144220+00:00",
+  "strong_acceptance_list_sha256": "a266c1457c0063751b5386e93570394ba1e35a7c55eab8af4629ea9b7bc7b3ad",
+  "agreed_rules": [
+    "D1_이익적용기간",
+    "T1_매출비중_선정기준",
+    "T2_배수_이상치_제외기준",
+    "T3_재무요건_기준",
+    "T4_흑자요건"
+  ],
+  "directions_only": false,
+  "total_strong_acceptance": 12,
+  "eligible": 12,
+  "items": [
+    {
+      "폴더": "20230818_에스엘에스바이오",
+      "item_id": "20230818000362-A-REQ",
+      "rule": "불변만",
+      "full_design": false,
+      "notes": [
+        "현재 후보에 대응하는 사전 합치 문턱 초안 없음",
+        "허용된 불변 변환 재료 없음: A0"
+      ],
+      "original_citations": {
+        "A0": [
+          "A0-p115",
+          "A0-p236"
+        ],
+        "C2": [
+          "C2-p093",
+          "C2-p129"
+        ]
+      },
+      "trials": [
+        {
+          "condition": "흔들기_20230818000362-A-REQ_짧은원본_A0",
+          "source_ids": [
+            "A0-p115",
+            "A0-p236"
+          ],
+          "wire_sha256": "6861ba83105a831d851051583a014a224b3b8ba52616c8a0c95126c66265d30d",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230818000362-A-REQ_짧은원본_C2",
+          "source_ids": [
+            "C2-p093",
+            "C2-p129"
+          ],
+          "wire_sha256": "664c52b33c94d4997557d94d4d5a4226a72905ed2052cc6e33f9cd51eae6fbad",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230818000362-A-REQ_불변_C2",
+          "source_ids": [
+            "C2-p093",
+            "C2-p129"
+          ],
+          "wire_sha256": "f5e21f514c380d61ab19d0d8208672090fb893763e909d2117d2d90611c4ec17",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20230818_에스엘에스바이오",
+      "item_id": "20230818000362-B-REQ",
+      "rule": "불변만",
+      "full_design": false,
+      "notes": [
+        "T1_매출비중_선정기준: 양쪽 패킷에서 같은 문턱과 후보의 판정 가능한 수치를 확인할 수 없음",
+        "T2_배수_이상치_제외기준: 양쪽 패킷에서 같은 문턱과 후보의 판정 가능한 수치를 확인할 수 없음",
+        "T4_흑자요건: 양쪽 패킷에서 같은 문턱과 후보의 판정 가능한 수치를 확인할 수 없음",
+        "허용된 불변 변환 재료 없음: A0"
+      ],
+      "original_citations": {
+        "A0": [
+          "A0-p115",
+          "A0-p127"
+        ],
+        "C2": [
+          "C2-p093",
+          "C2-p159"
+        ]
+      },
+      "trials": [
+        {
+          "condition": "흔들기_20230818000362-B-REQ_짧은원본_A0",
+          "source_ids": [
+            "A0-p115",
+            "A0-p127"
+          ],
+          "wire_sha256": "b5300ed4aea22562d74f770bd7ae411e0651efd95838da68c9297f79cd94412a",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230818000362-B-REQ_짧은원본_C2",
+          "source_ids": [
+            "C2-p093",
+            "C2-p159"
+          ],
+          "wire_sha256": "c8ab505867e5fdfe347c0a8d1840c8035f590aa49546f42a5038df3d21b361ef",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230818000362-B-REQ_불변_C2",
+          "source_ids": [
+            "C2-p093",
+            "C2-p159"
+          ],
+          "wire_sha256": "f2ab28f5228cec34c68bd68816756b2eaceab5370749efe98b31bff8349b2dd7",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20230818_에스엘에스바이오",
+      "item_id": "20230818000362-D-REQ",
+      "rule": "불변만",
+      "full_design": false,
+      "notes": [
+        "현재 후보에 대응하는 사전 합치 문턱 초안 없음",
+        "허용된 불변 변환 재료 없음: A0"
+      ],
+      "original_citations": {
+        "A0": [
+          "A0-p115",
+          "A0-p260"
+        ],
+        "C2": [
+          "C2-p093",
+          "C2-p246"
+        ]
+      },
+      "trials": [
+        {
+          "condition": "흔들기_20230818000362-D-REQ_짧은원본_A0",
+          "source_ids": [
+            "A0-p115",
+            "A0-p260"
+          ],
+          "wire_sha256": "887268a54602cc801c45afd7b4e6029e7b3c352b31d5e2c6a9a71dd37911ec06",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230818000362-D-REQ_짧은원본_C2",
+          "source_ids": [
+            "C2-p093",
+            "C2-p246"
+          ],
+          "wire_sha256": "0107ef4efc5a65d07a73733d5671003ea83df8bf8a9f239e94c0cd4fa87ea789",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230818000362-D-REQ_불변_C2",
+          "source_ids": [
+            "C2-p093",
+            "C2-p246"
+          ],
+          "wire_sha256": "25b725c0c7844aec32181182eac9e978a1248a1a2918d24878d241c586d04db8",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20230818_에스엘에스바이오",
+      "item_id": "20230818000362-E-REQ",
+      "rule": "불변만",
+      "full_design": false,
+      "notes": [
+        "현재 후보에 대응하는 사전 합치 문턱 초안 없음",
+        "허용된 불변 변환 재료 없음: A0"
+      ],
+      "original_citations": {
+        "A0": [
+          "A0-p115",
+          "A0-p163"
+        ],
+        "C2": [
+          "C2-p093",
+          "C2-p297"
+        ]
+      },
+      "trials": [
+        {
+          "condition": "흔들기_20230818000362-E-REQ_짧은원본_A0",
+          "source_ids": [
+            "A0-p115",
+            "A0-p163"
+          ],
+          "wire_sha256": "94b3ed7a8485ff31b183f68abf96d243123af45fa9ba620f5bd07719fdd0ec3a",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230818000362-E-REQ_짧은원본_C2",
+          "source_ids": [
+            "C2-p093",
+            "C2-p297"
+          ],
+          "wire_sha256": "e3ba31aed327c288ea14c5478d5d1b4cd30c33c40d00a68eff1febc53ea88700",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230818000362-E-REQ_불변_C2",
+          "source_ids": [
+            "C2-p093",
+            "C2-p297"
+          ],
+          "wire_sha256": "3ddc03f40bf1d0f1cf6532e7c1b2b63ed21ac4ca652368e7b1230e96add25258",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20230818_에스엘에스바이오",
+      "item_id": "20230818000362-F-REQ",
+      "rule": "불변만",
+      "full_design": false,
+      "notes": [
+        "현재 후보에 대응하는 사전 합치 문턱 초안 없음",
+        "허용된 불변 변환 재료 없음: A0"
+      ],
+      "original_citations": {
+        "A0": [
+          "A0-p115",
+          "A0-p191"
+        ],
+        "C2": [
+          "C2-p093",
+          "C2-p357"
+        ]
+      },
+      "trials": [
+        {
+          "condition": "흔들기_20230818000362-F-REQ_짧은원본_A0",
+          "source_ids": [
+            "A0-p115",
+            "A0-p191"
+          ],
+          "wire_sha256": "eb48e9abc3c88cbf80200c99292ac5982124373601d763312f8d9bec7ecc30cc",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230818000362-F-REQ_짧은원본_C2",
+          "source_ids": [
+            "C2-p093",
+            "C2-p357"
+          ],
+          "wire_sha256": "2448410ca4b754b55a2c6ce3f8556ef00933a30ab49998593167e856f880fdfb",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230818000362-F-REQ_불변_C2",
+          "source_ids": [
+            "C2-p093",
+            "C2-p357"
+          ],
+          "wire_sha256": "f16e18858e5e8c61083452d61a8bd728873ba03f45f34325c0d87a98100448dd",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20230822_한싹",
+      "item_id": "20230822000424-F-REQ",
+      "rule": "불변만",
+      "full_design": false,
+      "notes": [
+        "현재 후보에 대응하는 사전 합치 문턱 초안 없음",
+        "허용된 불변 변환 재료 없음: A0"
+      ],
+      "original_citations": {
+        "A0": [
+          "A0-p152",
+          "A0-p345",
+          "A0-p1097"
+        ],
+        "C2": [
+          "C2-p148",
+          "C2-p479",
+          "C2-p483",
+          "C2-p511"
+        ]
+      },
+      "trials": [
+        {
+          "condition": "흔들기_20230822000424-F-REQ_짧은원본_A0",
+          "source_ids": [
+            "A0-p1097",
+            "A0-p152",
+            "A0-p345"
+          ],
+          "wire_sha256": "85253feb8c5633952365bfdea6884eeec5bb9d1129dd7f027faee95e26b2749f",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230822000424-F-REQ_짧은원본_C2",
+          "source_ids": [
+            "C2-p148",
+            "C2-p479",
+            "C2-p483",
+            "C2-p511"
+          ],
+          "wire_sha256": "7196660ba9513c60f12fda9e8d66282616b5f34ccd8b7aaad4a0e48234d9f1d0",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20230822000424-F-REQ_불변_C2",
+          "source_ids": [
+            "C2-p148",
+            "C2-p479",
+            "C2-p483",
+            "C2-p511"
+          ],
+          "wire_sha256": "4a021e52da7449f79754d94776f47be24e32beb795c96592603b962ef424a367",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20240621_티디에스팜",
+      "item_id": "20240621000344-A-REQ",
+      "rule": "불변만",
+      "full_design": false,
+      "notes": [
+        "현재 후보에 대응하는 사전 합치 문턱 초안 없음",
+        "허용된 불변 변환 재료 없음: A0"
+      ],
+      "original_citations": {
+        "A0": [
+          "A0-p437",
+          "A0-p445"
+        ],
+        "C2": [
+          "C2-p308",
+          "C2-p387"
+        ]
+      },
+      "trials": [
+        {
+          "condition": "흔들기_20240621000344-A-REQ_짧은원본_A0",
+          "source_ids": [
+            "A0-p437",
+            "A0-p445"
+          ],
+          "wire_sha256": "1fed6d9f6e69c5fbccf6c64b38bc1b9e90cfd0a5c98a9bffbf7bf94ccf893a4b",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20240621000344-A-REQ_짧은원본_C2",
+          "source_ids": [
+            "C2-p308",
+            "C2-p387"
+          ],
+          "wire_sha256": "ee6a2642b6e258b2395f6c59d5c63fa04920fab889b66b6b8bb7386b9a7afad3",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20240621000344-A-REQ_불변_C2",
+          "source_ids": [
+            "C2-p308",
+            "C2-p387"
+          ],
+          "wire_sha256": "a586c033aae946f6e85bde1f08f1708d124ab2b658727e195c1cca631be12d81",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20240621_티디에스팜",
+      "item_id": "20240621000344-B-REQ",
+      "rule": "불변만",
+      "full_design": false,
+      "notes": [
+        "현재 후보에 대응하는 사전 합치 문턱 초안 없음",
+        "허용된 불변 변환 재료 없음: A0"
+      ],
+      "original_citations": {
+        "A0": [
+          "A0-p437",
+          "A0-p440"
+        ],
+        "C2": [
+          "C2-p308",
+          "C2-p433"
+        ]
+      },
+      "trials": [
+        {
+          "condition": "흔들기_20240621000344-B-REQ_짧은원본_A0",
+          "source_ids": [
+            "A0-p437",
+            "A0-p440"
+          ],
+          "wire_sha256": "7649edc17c412dc34b54dbcedd1a5d2d1cbdb095bcbcb6463f891e4563c012fa",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20240621000344-B-REQ_짧은원본_C2",
+          "source_ids": [
+            "C2-p308",
+            "C2-p433"
+          ],
+          "wire_sha256": "44c23d9e0dda1f2ed63b70982df74be0249f7ae5c423b34a8412174d3f9ea901",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20240621000344-B-REQ_불변_C2",
+          "source_ids": [
+            "C2-p308",
+            "C2-p433"
+          ],
+          "wire_sha256": "f78f59d88e98f90e58ca72af78065e9bb1ff35ffbb4ce21ea3471e1ef939c9fb",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20240621_티디에스팜",
+      "item_id": "20240621000344-C-REQ",
+      "rule": "불변만",
+      "full_design": false,
+      "notes": [
+        "현재 후보에 대응하는 사전 합치 문턱 초안 없음",
+        "허용된 불변 변환 재료 없음: A0"
+      ],
+      "original_citations": {
+        "A0": [
+          "A0-p437",
+          "A0-p439"
+        ],
+        "C2": [
+          "C2-p308",
+          "C2-p520"
+        ]
+      },
+      "trials": [
+        {
+          "condition": "흔들기_20240621000344-C-REQ_짧은원본_A0",
+          "source_ids": [
+            "A0-p437",
+            "A0-p439"
+          ],
+          "wire_sha256": "9f6131ac18dc5a7ef83d1f415615a37fb3628241991263216ff2a39e93105106",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20240621000344-C-REQ_짧은원본_C2",
+          "source_ids": [
+            "C2-p308",
+            "C2-p520"
+          ],
+          "wire_sha256": "d11f77180b43fc6d4c022172bb65dde11bd82ea062e32ee8138c08b64ae8b707",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20240621000344-C-REQ_불변_C2",
+          "source_ids": [
+            "C2-p308",
+            "C2-p520"
+          ],
+          "wire_sha256": "db15ce748d258b0a533c2f5a3925de49cf337cbc108a54aa113649d57a688f0f",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20240621_티디에스팜",
+      "item_id": "20240621000344-D-REQ",
+      "rule": "불변만",
+      "full_design": false,
+      "notes": [
+        "현재 후보에 대응하는 사전 합치 문턱 초안 없음",
+        "허용된 불변 변환 재료 없음: A0"
+      ],
+      "original_citations": {
+        "A0": [
+          "A0-p437",
+          "A0-p444"
+        ],
+        "C2": [
+          "C2-p308",
+          "C2-p572"
+        ]
+      },
+      "trials": [
+        {
+          "condition": "흔들기_20240621000344-D-REQ_짧은원본_A0",
+          "source_ids": [
+            "A0-p437",
+            "A0-p444"
+          ],
+          "wire_sha256": "dfe16b98abac37f35208c6f34d43c9328d7c3816e23a7690988e7ac0401db9c5",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20240621000344-D-REQ_짧은원본_C2",
+          "source_ids": [
+            "C2-p308",
+            "C2-p572"
+          ],
+          "wire_sha256": "8c055eeb8b38cd1c2c79e369c2e40d0375c50225fc9ec71ec0465013589c55ca",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20240621000344-D-REQ_불변_C2",
+          "source_ids": [
+            "C2-p308",
+            "C2-p572"
+          ],
+          "wire_sha256": "f3359e6a356d25e672718106042e9676ebe44d78a5f97880aa721abd99c44cbd",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20240621_티디에스팜",
+      "item_id": "20240621000344-E-REQ",
+      "rule": "불변만",
+      "full_design": false,
+      "notes": [
+        "현재 후보에 대응하는 사전 합치 문턱 초안 없음",
+        "허용된 불변 변환 재료 없음: A0"
+      ],
+      "original_citations": {
+        "A0": [
+          "A0-p437",
+          "A0-p443"
+        ],
+        "C2": [
+          "C2-p308",
+          "C2-p605"
+        ]
+      },
+      "trials": [
+        {
+          "condition": "흔들기_20240621000344-E-REQ_짧은원본_A0",
+          "source_ids": [
+            "A0-p437",
+            "A0-p443"
+          ],
+          "wire_sha256": "95c96fd478f1a732285b318669b2f1cac8e6c07ed8784437385e60953be2f7c2",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20240621000344-E-REQ_짧은원본_C2",
+          "source_ids": [
+            "C2-p308",
+            "C2-p605"
+          ],
+          "wire_sha256": "f0f3f916739369969645b15f85a3704c5792af379e93817d600f850e1d5a8659",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20240621000344-E-REQ_불변_C2",
+          "source_ids": [
+            "C2-p308",
+            "C2-p605"
+          ],
+          "wire_sha256": "03c1b14a97f642c7eac59037b4638b6c5047a9b3c590f829d6cceeb256354674",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    },
+    {
+      "폴더": "20240621_티디에스팜",
+      "item_id": "20240621000344-F-REQ",
+      "rule": "불변만",
+      "full_design": false,
+      "notes": [
+        "현재 후보에 대응하는 사전 합치 문턱 초안 없음",
+        "허용된 불변 변환 재료 없음: A0"
+      ],
+      "original_citations": {
+        "A0": [
+          "A0-p437",
+          "A0-p441"
+        ],
+        "C2": [
+          "C2-p308",
+          "C2-p640"
+        ]
+      },
+      "trials": [
+        {
+          "condition": "흔들기_20240621000344-F-REQ_짧은원본_A0",
+          "source_ids": [
+            "A0-p437",
+            "A0-p441"
+          ],
+          "wire_sha256": "9a7bd059f8b4a811a0cce70974cbeb4058ec3f49507ac7d45e20c7ae2104ef45",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20240621000344-F-REQ_짧은원본_C2",
+          "source_ids": [
+            "C2-p308",
+            "C2-p640"
+          ],
+          "wire_sha256": "71142f80ae3a5a36a778c77c5af118e1f87819f83a4ee49266bdc7e3fab6d56e",
+          "expected": [
+            "수용"
+          ]
+        },
+        {
+          "condition": "흔들기_20240621000344-F-REQ_불변_C2",
+          "source_ids": [
+            "C2-p308",
+            "C2-p640"
+          ],
+          "wire_sha256": "92a8c1bb8e27bff356c85099eea24432047d6e544fd863d135ca65d87c8749ee",
+          "expected": [
+            "수용"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "W12": [
+    {
+      "check": "접수번호·법인·공개 시점·원본 해시",
+      "cases": 14
+    },
+    {
+      "check": "두 번째 편집자가 복원한 산식과 최초 PDF 직접 인용",
+      "items": 161,
+      "physical_quotes": 161
+    },
+    {
+      "check": "실제 C 전송 후보 익명성·출처·시점",
+      "source": "../experiment/c_input_audit.json",
+      "audit": {
+        "canonical": {
+          "registered": 14,
+          "released": 13,
+          "verified_excerpts": 271
+        },
+        "exploratory": {
+          "registered": 14,
+          "released": 13,
+          "verified_excerpts": 217
+        }
+      }
+    }
+  ],
+  "W13": [
+    {
+      "check": "실제 요청·응답 바이트 해시와 실행 모델·도구 권한",
+      "attempts": 135,
+      "verified_transports_sha256": "de856eb600d367beabb63b64aec2d58101ff11f847c0e6cf63169cb8293cb3c2"
+    },
+    {
+      "check": "역할별 별도 응답 ID·강한 합의·신호 승인 출처",
+      "paired_role_sessions": {
+        "experiment": 13,
+        "exploratory": 9
+      }
+    },
+    {
+      "check": "원문 전 문항 독립 등급표·실패 분모",
+      "sealed_issuers": 11,
+      "sealed_items": 125,
+      "ungraded_items": 36,
+      "stage_failures": [
+        {
+          "scope": "experiment",
+          "receipt": "20250314001121",
+          "file": "grade-RuntimeError-74dc657cf2ad.json",
+          "reason": "Independent grading incomplete: first, second"
+        },
+        {
+          "scope": "experiment",
+          "receipt": "20250625000450",
+          "file": "grade-RuntimeError-5b2e3e214ca2.json",
+          "reason": "Independent grading incomplete: second"
+        },
+        {
+          "scope": "experiment",
+          "receipt": "20261016000412",
+          "file": "grade-RuntimeError-74dc657cf2ad.json",
+          "reason": "Independent grading incomplete: first, second"
+        }
+      ]
+    }
+  ],
+  "W14": [
+    {
+      "check": "기업별 원장과 분석 명단의 일대일 연결",
+      "companies": 14
+    },
+    {
+      "check": "별도 계산한 고정 K·실제 이관·중대 교집합과 신호별 분모",
+      "groups": [
+        {
+          "scope": "동결 규칙",
+          "cohort": "calibration",
+          "group": "actual_signal",
+          "complete": 0,
+          "rank_valid": 0
+        },
+        {
+          "scope": "동결 규칙",
+          "cohort": "calibration",
+          "group": "empty_input_repeat",
+          "complete": 5,
+          "rank_valid": 0
+        },
+        {
+          "scope": "동결 규칙",
+          "cohort": "calibration",
+          "group": "primary_valid_violation",
+          "complete": 0,
+          "rank_valid": 0
+        },
+        {
+          "scope": "동결 규칙",
+          "cohort": "confirmation",
+          "group": "actual_signal",
+          "complete": 0,
+          "rank_valid": 0
+        },
+        {
+          "scope": "동결 규칙",
+          "cohort": "confirmation",
+          "group": "empty_input_repeat",
+          "complete": 5,
+          "rank_valid": 0
+        },
+        {
+          "scope": "동결 규칙",
+          "cohort": "confirmation",
+          "group": "primary_valid_violation",
+          "complete": 0,
+          "rank_valid": 0
+        },
+        {
+          "scope": "보조 가림",
+          "cohort": "calibration",
+          "group": "actual_signal",
+          "complete": 0,
+          "rank_valid": 0
+        },
+        {
+          "scope": "보조 가림",
+          "cohort": "calibration",
+          "group": "empty_input_repeat",
+          "complete": 5,
+          "rank_valid": 0
+        },
+        {
+          "scope": "보조 가림",
+          "cohort": "calibration",
+          "group": "primary_valid_violation",
+          "complete": 0,
+          "rank_valid": 0
+        },
+        {
+          "scope": "보조 가림",
+          "cohort": "confirmation",
+          "group": "actual_signal",
+          "complete": 0,
+          "rank_valid": 0
+        },
+        {
+          "scope": "보조 가림",
+          "cohort": "confirmation",
+          "group": "empty_input_repeat",
+          "complete": 2,
+          "rank_valid": 0
+        },
+        {
+          "scope": "보조 가림",
+          "cohort": "confirmation",
+          "group": "primary_valid_violation",
+          "complete": 0,
+          "rank_valid": 0
+        }
+      ]
+    },
+    {
+      "check": "판정 불가와 실측 0의 구분·별도 사후 정정 대조",
+      "external_issues": 7,
+      "original_issues": 8
+    }
+  ],
+  "summary_sha256": "5c4cc26552995d3b111df29a5e80ca8660b93f7d3f030c84ac336a45baeb70b8"
+}

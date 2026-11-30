@@ -1,0 +1,550 @@
+{
+  "receipt": "20260105000155",
+  "ready": false,
+  "original_j2": 4,
+  "original_with_business": 0,
+  "issuer_excerpts": 2,
+  "supplementary_ticker": "0009K0",
+  "excluded_j2": [
+    {
+      "name": "한미약품",
+      "name_masked": "비교후보-01",
+      "corp_code": "00828497",
+      "status": "최종(본문 최종선정 문장)",
+      "per_in_filing": 48.36,
+      "name_ambiguous": false,
+      "listed_now": true,
+      "item_id": null,
+      "ticker": "128940",
+      "report": {
+        "name": "한미약품",
+        "ticker": "128940",
+        "cutoff": "2026-01-05",
+        "cutoff_precision_used": "day",
+        "published_precision": "day",
+        "search_snapshots": [
+          {
+            "url": "https://dart.fss.or.kr/dsab001/search.ax?currentPage=1&maxResults=100&startDate=20240704&endDate=20260104&textCrpNm=128940&publicType=A001&sort=date&series=desc",
+            "snapshot": "c_source/reports/2026-01-05/128940/A001.html",
+            "sha256": "9397d2e60034a5db98356b1e9142035e85311c730b4da5c5c6e365200905b1d6"
+          },
+          {
+            "url": "https://dart.fss.or.kr/dsab001/search.ax?currentPage=1&maxResults=100&startDate=20240704&endDate=20260104&textCrpNm=128940&publicType=A002&sort=date&series=desc",
+            "snapshot": "c_source/reports/2026-01-05/128940/A002.html",
+            "sha256": "38f0904210e54afc469e3a8ded6350289b5e91e356d24cc8bb7cfee17ec73bb6"
+          },
+          {
+            "url": "https://dart.fss.or.kr/dsab001/search.ax?currentPage=1&maxResults=100&startDate=20240704&endDate=20260104&textCrpNm=128940&publicType=A003&sort=date&series=desc",
+            "snapshot": "c_source/reports/2026-01-05/128940/A003.html",
+            "sha256": "7930653d94e28afff74aa95b44ad895fc1b33a3e91f553f88120a32cc8682b0d"
+          }
+        ],
+        "receipt": "20251114001959",
+        "period": "2025.09",
+        "title": "분기보고서 (2025.09)",
+        "corp_code": "00828497",
+        "published": "20251114",
+        "cover": {
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251114001959",
+          "snapshot": "c_source/reports/2026-01-05/128940/20251114001959/cover.html",
+          "sha256": "437a76ea1244e0e431a79520bce023e208fa6bf483ae7699ee473653f4dd5a9d"
+        },
+        "sections": [
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114001959&dcmNo=10881968&eleId=10&offset=87641&length=1205&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/128940/20251114001959/10.html",
+            "sha256": "47fbb260427e600f667789be47d9114c7852db52770ffdf5bf9b3c3a2c6af8a4",
+            "section": "1. 사업의 개요",
+            "document_id": "10881968"
+          },
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114001959&dcmNo=10881968&eleId=11&offset=88850&length=7677&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/128940/20251114001959/11.html",
+            "sha256": "9597cbccdaf437e49a41cbc6a1ba9486c9389e55bc57247bae50493bb554074b",
+            "section": "2. 주요 제품 및 서비스",
+            "document_id": "10881968"
+          },
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114001959&dcmNo=10881968&eleId=13&offset=135646&length=9135&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/128940/20251114001959/13.html",
+            "sha256": "3ea71bb871253a4f48008c894bc0587e3c3034f62960c2d320d7ca3b0fb57702",
+            "section": "4. 매출 및 수주상황",
+            "document_id": "10881968"
+          }
+        ]
+      },
+      "facts": {
+        "business": [
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114001959&dcmNo=10881968&eleId=10&offset=87641&length=1205&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/128940/20251114001959/10.html",
+            "sha256": "47fbb260427e600f667789be47d9114c7852db52770ffdf5bf9b3c3a2c6af8a4",
+            "section": "1. 사업의 개요",
+            "document_id": "10881968",
+            "receipt": "20251114001959",
+            "period": "2025.09",
+            "published": "20251114",
+            "precision": "day",
+            "location": "1. 사업의 개요 / p 4",
+            "quote": "당사는 의약품 제조 및 판매 사업을 영위하고 있으며, 연결종속회사 각 기업을 하나의 사업부문(의약품, 원료의약품, 해외의약품)으로 구분하고 있습니다. 1) 의약품 부문 한미약품(주)는 의약품 제조 및 판매를 주 목적사업으로 하고 있으며, 주요 제품으로는 복합고혈압치료제 '아모잘탄', 복합고지혈증치료제 '로수젯', 역류성식도염치료제 '에소메졸', 전립선비대증치료제 '한미탐스캡슐', 발기부전치료제 '팔팔정' 등이 있습니다. 또한 R&D를 통한 혁신 신약 개발에 주력하고 있습니다. 2) 원료의약품 부문 한미정밀화학(주)는 1984년에 설립된 원료의약품 전문회사입니다. 주요 생산품목인 세팔로스포린 계열의 항생제 시장과 일반 원료의약품 시장에서 우수한 품질로 인정받고 있습니다. 특히 2006년에는 무균원료부문에서 미연방식품의약국(FDA)의 실사를 받았습니다. 또한 2007년에는 APIs 합성공장을 새로 완공하여 세파계에 치중한 제품 라인업을 다변화하였습니다. 이 새로운 공장 또한 미국의 FDA, 독일의 BSG, 호주 TGA, 일본의 PMDA등으로부터 cGMP 제조시설의 적합 인증을 받았습니다. 현재 한미정밀화학은 다수의 다국적 제약회사들을 포함, 전세계 40여개 국가에 제품을 수출하고 있습니다. 3) 해외의약품 부문 북경한미약품유한공사는 지난 1996년 한미약품 주식회사가 출자해 설립하였습니다.의약품 연구개발에서부터 생산, 영업 등 전 분야를 수행할 수 있는 독자적인 제약회사로 발돋움한 북경한미약품유한공사는 꾸준한 성장세를 이어가고 있습니다. 주력 제품은 어린이용 정장제 '마미아이'와 기침가래약 '이탄징'이며, 성인용정장제 '매창안' 등 총 20여 품목을 판매하고 있습니다. 또한 2022년에 복합고혈압치료제 '메이야핑(한국 제품명 : 아모잘탄)'을 출시하였으며, 북경한미약품유한공사는 한국의 한미약품 주식회사와 R&D네트워크 시너지를 통해 글로벌 신약 개발에도 앞장서고 있습니다."
+          },
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114001959&dcmNo=10881968&eleId=11&offset=88850&length=7677&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/128940/20251114001959/11.html",
+            "sha256": "9597cbccdaf437e49a41cbc6a1ba9486c9389e55bc57247bae50493bb554074b",
+            "section": "2. 주요 제품 및 서비스",
+            "document_id": "10881968",
+            "receipt": "20251114001959",
+            "period": "2025.09",
+            "published": "20251114",
+            "precision": "day",
+            "location": "2. 주요 제품 및 서비스 / tr 6",
+            "quote": "품목군 적응증 제16기 3분기"
+          }
+        ],
+        "financials": [
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114001959&dcmNo=10881968&eleId=13&offset=135646&length=9135&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/128940/20251114001959/13.html",
+            "sha256": "3ea71bb871253a4f48008c894bc0587e3c3034f62960c2d320d7ca3b0fb57702",
+            "section": "4. 매출 및 수주상황",
+            "document_id": "10881968",
+            "receipt": "20251114001959",
+            "period": "2025.09",
+            "published": "20251114",
+            "precision": "day",
+            "location": "4. 매출 및 수주상황 / tr 7",
+            "quote": "의약품 제품 및 상품 (내수) 정제 437,810 576,016 542,068",
+            "table_headers": [
+              "사업부문 매출유형 품목 제16기 3분기 제15기 제14기"
+            ]
+          },
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114001959&dcmNo=10881968&eleId=13&offset=135646&length=9135&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/128940/20251114001959/13.html",
+            "sha256": "3ea71bb871253a4f48008c894bc0587e3c3034f62960c2d320d7ca3b0fb57702",
+            "section": "4. 매출 및 수주상황",
+            "document_id": "10881968",
+            "receipt": "20251114001959",
+            "period": "2025.09",
+            "published": "20251114",
+            "precision": "day",
+            "location": "4. 매출 및 수주상황 / tr 8",
+            "quote": "캡슐제 159,793 199,805 193,655",
+            "table_headers": [
+              "사업부문 매출유형 품목 제16기 3분기 제15기 제14기"
+            ]
+          }
+        ]
+      },
+      "supplementary": false
+    },
+    {
+      "name": "온코닉테라퓨틱스",
+      "name_masked": "비교후보-02",
+      "corp_code": "01632912",
+      "status": "최종(본문 최종선정 문장)",
+      "per_in_filing": 12.37,
+      "name_ambiguous": false,
+      "listed_now": true,
+      "item_id": null,
+      "ticker": "476060",
+      "report": {
+        "name": "온코닉테라퓨틱스",
+        "ticker": "476060",
+        "cutoff": "2026-01-05",
+        "cutoff_precision_used": "day",
+        "published_precision": "day",
+        "search_snapshots": [
+          {
+            "url": "https://dart.fss.or.kr/dsab001/search.ax?currentPage=1&maxResults=100&startDate=20240704&endDate=20260104&textCrpNm=476060&publicType=A001&sort=date&series=desc",
+            "snapshot": "c_source/reports/2026-01-05/476060/A001.html",
+            "sha256": "ddf2a31c2bd084a0caa1d9c639dac7a222fb7d60a0e35915227c3740c70cfb1f"
+          },
+          {
+            "url": "https://dart.fss.or.kr/dsab001/search.ax?currentPage=1&maxResults=100&startDate=20240704&endDate=20260104&textCrpNm=476060&publicType=A002&sort=date&series=desc",
+            "snapshot": "c_source/reports/2026-01-05/476060/A002.html",
+            "sha256": "e94134ecea3d7ea2315da5b1455fd179e106164c3fe5f3639a74c741ac197da3"
+          },
+          {
+            "url": "https://dart.fss.or.kr/dsab001/search.ax?currentPage=1&maxResults=100&startDate=20240704&endDate=20260104&textCrpNm=476060&publicType=A003&sort=date&series=desc",
+            "snapshot": "c_source/reports/2026-01-05/476060/A003.html",
+            "sha256": "d6d15a3592fb026c3ec8393d34b04d9ce3e24c184658f03588ee8edbf5dd70a6"
+          }
+        ],
+        "receipt": "20251111000205",
+        "period": "2025.09",
+        "title": "분기보고서 (2025.09)",
+        "corp_code": "01632912",
+        "published": "20251111",
+        "cover": {
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251111000205",
+          "snapshot": "c_source/reports/2026-01-05/476060/20251111000205/cover.html",
+          "sha256": "3b32aaed225ea0c5fdf16b1d60778431eb84d3a2fc163a7a90b11be7ae050584"
+        },
+        "sections": [
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251111000205&dcmNo=10871895&eleId=10&offset=56425&length=2432&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/476060/20251111000205/10.html",
+            "sha256": "4d15073fb38849c30aa4007bd7863432e496187dc9c586a7cd1d4f8919b73c24",
+            "section": "1. 사업의 개요",
+            "document_id": "10871895"
+          },
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251111000205&dcmNo=10871895&eleId=11&offset=58861&length=27512&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/476060/20251111000205/11.html",
+            "sha256": "22d6beb58ff848dbcebcb7a9b394e1220263add14054ea39f05192eed768ace6",
+            "section": "2. 주요 제품 및 서비스",
+            "document_id": "10871895"
+          },
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251111000205&dcmNo=10871895&eleId=13&offset=88300&length=16368&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/476060/20251111000205/13.html",
+            "sha256": "b9c80ba560e87c81e0b87b697fb6ea23c468629cf5e73b0ff62480e0f485b185",
+            "section": "4. 매출 및 수주상황",
+            "document_id": "10871895"
+          }
+        ]
+      },
+      "facts": {
+        "business": [
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251111000205&dcmNo=10871895&eleId=10&offset=56425&length=2432&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/476060/20251111000205/10.html",
+            "sha256": "4d15073fb38849c30aa4007bd7863432e496187dc9c586a7cd1d4f8919b73c24",
+            "section": "1. 사업의 개요",
+            "document_id": "10871895",
+            "receipt": "20251111000205",
+            "period": "2025.09",
+            "published": "20251111",
+            "precision": "day",
+            "location": "1. 사업의 개요 / p 4",
+            "quote": "온코닉테라퓨틱스㈜ (이하 당사)는 미충족 의료 수요(Unmet medical needs)가 큰 위산 유발 소화기질환 및 항암 분야의 글로벌 혁신 신약을 연구개발 하는 회사입니다. 당사는 바이오신약 대비 개발 비용 및 상업화 비용이 상대적으로 저렴하여, 질병으로 고통받고 있는 환자들에게 합리적인 비용의 신치료신약을 공급할 수 있는 저분자 화합물(Small molecule) 기반의 신약을 연구 개발하는데 집중하고 있으며, 시장 내 미충족 의료 수요(Unmet medical needs)가 큰 소화기질환 및 합성치사 항암 분야에서 저분자 합성신약과 대한 독보적인 기술 및 연구개발 역량을 가지고 있습니다."
+          },
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251111000205&dcmNo=10871895&eleId=10&offset=56425&length=2432&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/476060/20251111000205/10.html",
+            "sha256": "4d15073fb38849c30aa4007bd7863432e496187dc9c586a7cd1d4f8919b73c24",
+            "section": "1. 사업의 개요",
+            "document_id": "10871895",
+            "receipt": "20251111000205",
+            "period": "2025.09",
+            "published": "20251111",
+            "precision": "day",
+            "location": "1. 사업의 개요 / p 19",
+            "quote": "당사는 저분자 화합물 기반의 DDR저해 방식의 합성치사유도 항암제 연구 개발을 통해, 시장에서 성공한 PARP기전을 기반으로, 기존 단일 저해 기전을 넘어서는 이중(타겟)저해 기술 합성치사 항암제와 새로운 DDR타겟둘에 대한 연구개발에 집중 하고 있습니다. 합성치사 항암분야의 차세대 신약의 개발에 역량을 집중하고 있습니다."
+          }
+        ],
+        "financials": [
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251111000205&dcmNo=10871895&eleId=11&offset=58861&length=27512&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/476060/20251111000205/11.html",
+            "sha256": "22d6beb58ff848dbcebcb7a9b394e1220263add14054ea39f05192eed768ace6",
+            "section": "2. 주요 제품 및 서비스",
+            "document_id": "10871895",
+            "receipt": "20251111000205",
+            "period": "2025.09",
+            "published": "20251111",
+            "precision": "day",
+            "location": "2. 주요 제품 및 서비스 / tr 121",
+            "quote": "매출 자큐보정(Zastaprazan) 기술이전 수 출 2 9,078,100 3 9,006,228 1 21,056,033",
+            "table_headers": [
+              "매출 유형 품 목 2025연도 3분기 (제6기) 2024연도 (제5기) 2023연도 (제4기)"
+            ]
+          },
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251111000205&dcmNo=10871895&eleId=13&offset=88300&length=16368&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/476060/20251111000205/13.html",
+            "sha256": "b9c80ba560e87c81e0b87b697fb6ea23c468629cf5e73b0ff62480e0f485b185",
+            "section": "4. 매출 및 수주상황",
+            "document_id": "10871895",
+            "receipt": "20251111000205",
+            "period": "2025.09",
+            "published": "20251111",
+            "precision": "day",
+            "location": "4. 매출 및 수주상황 / tr 18",
+            "quote": "매출 자큐보정(Zastaprazan) 기술이전 수 출 2 9,078,100 3 9,006,228 1 21,056,033",
+            "table_headers": [
+              "매출 유형 품 목 2025연도 3분기 (제6기) 2024연도 (제5기) 2023연도 (제4기)"
+            ]
+          }
+        ]
+      },
+      "supplementary": false
+    },
+    {
+      "name": "보령",
+      "name_masked": "비교후보-03",
+      "corp_code": "00123143",
+      "status": "최종(본문 최종선정 문장)",
+      "per_in_filing": 13.71,
+      "name_ambiguous": false,
+      "listed_now": true,
+      "item_id": null,
+      "ticker": "003850",
+      "report": {
+        "name": "보령",
+        "ticker": "003850",
+        "cutoff": "2026-01-05",
+        "cutoff_precision_used": "day",
+        "published_precision": "day",
+        "search_snapshots": [
+          {
+            "url": "https://dart.fss.or.kr/dsab001/search.ax?currentPage=1&maxResults=100&startDate=20240704&endDate=20260104&textCrpNm=003850&publicType=A001&sort=date&series=desc",
+            "snapshot": "c_source/reports/2026-01-05/003850/A001.html",
+            "sha256": "41d4671ff907dfcccda066afa140fcfc4c3216a4f8f6defd7ed79865d456df48"
+          },
+          {
+            "url": "https://dart.fss.or.kr/dsab001/search.ax?currentPage=1&maxResults=100&startDate=20240704&endDate=20260104&textCrpNm=003850&publicType=A002&sort=date&series=desc",
+            "snapshot": "c_source/reports/2026-01-05/003850/A002.html",
+            "sha256": "eda280d3da25b7d26d739778a80cd38bbd5b4c11c3c574688bd7903aef9d56b5"
+          },
+          {
+            "url": "https://dart.fss.or.kr/dsab001/search.ax?currentPage=1&maxResults=100&startDate=20240704&endDate=20260104&textCrpNm=003850&publicType=A003&sort=date&series=desc",
+            "snapshot": "c_source/reports/2026-01-05/003850/A003.html",
+            "sha256": "bbb64b54242e4d24da33a080d9264251064c09dd85725f1c5b9c9df4bab31abd"
+          }
+        ],
+        "receipt": "20251114002650",
+        "period": "2025.09",
+        "title": "분기보고서 (2025.09)",
+        "corp_code": "00123143",
+        "published": "20251114",
+        "cover": {
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251114002650",
+          "snapshot": "c_source/reports/2026-01-05/003850/20251114002650/cover.html",
+          "sha256": "e1509ad77a3f59ed2749a4ed9ed8e2c9544098715528d0ff36f2d2cc367469b5"
+        },
+        "sections": [
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114002650&dcmNo=10883795&eleId=10&offset=28205&length=7192&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/003850/20251114002650/10.html",
+            "sha256": "5c4cd204e0ab2de244eaf19e12f49d8d7b9f0091d537ac2fb0e805e7fb871bb8",
+            "section": "1. 사업의 개요",
+            "document_id": "10883795"
+          },
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114002650&dcmNo=10883795&eleId=11&offset=35401&length=18853&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/003850/20251114002650/11.html",
+            "sha256": "4cf6e0bf892f09e533b9297797a1c7e3d4b0e49601e4f61593b691d9259975c7",
+            "section": "2. 주요 제품 및 서비스",
+            "document_id": "10883795"
+          },
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114002650&dcmNo=10883795&eleId=13&offset=84656&length=17536&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/003850/20251114002650/13.html",
+            "sha256": "e36bd0a8c8c550662c4ced682b46e478c3f848ac7b2b71e559e339798070c381",
+            "section": "4. 매출 및 수주상황",
+            "document_id": "10883795"
+          }
+        ]
+      },
+      "facts": {
+        "business": [
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114002650&dcmNo=10883795&eleId=10&offset=28205&length=7192&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/003850/20251114002650/10.html",
+            "sha256": "5c4cd204e0ab2de244eaf19e12f49d8d7b9f0091d537ac2fb0e805e7fb871bb8",
+            "section": "1. 사업의 개요",
+            "document_id": "10883795",
+            "receipt": "20251114002650",
+            "period": "2025.09",
+            "published": "20251114",
+            "precision": "day",
+            "location": "1. 사업의 개요 / p 4",
+            "quote": "보령의 Pharma(제약)사업은 수익성 강화를 최우선 목표로 두고 지속가능한 성장을 위해 한걸음씩 나아가고 있습니다. 당사는 제품 매출비중을 확대하는 '①자가제품력 극대화' , 3대 만성대사질환 전략품목 중심의 '②시장점유율 확대' , 핵심 사업 집중과 효율적인 운영을 통한 '③손익구조 개선' , Global CDMO와 필수의약품 제조 인프라 확대를 위한 '④제조역량 강화' 의 네가지 근본적인 혁신을 기반으로 중점 경영전략을 수립하였습니다. 이를 바탕으로 당사는 높은 수익성과 안정적인 현금창출능력을 보유한 '헬스케어 선도기업'이 되기 위해 노력하고 있습니다. 이를 바탕으로 당사는 COVID-19나 의정갈등 등 급변하는 외부환경의 변화 속에서도 견조한 실적을 시현하고 있습니다. 2025년 3분기 연결재무제표 기준 매출액은 전년 동기 대비 3.3% 성장한 2,800억원을 달성하였으며, 영업이익은 전년 동기 대비 51.3% 성장한 294억원을 기록하며 역대 최대 분기 영업이익을 경신하였습니다. 향후에도 당사는 수익성과 성장성 중심의 포트폴리오 재선정 효과로 제약사업의 성장을 이어갈 것이며, 컨슈머헬스케어 사업은 거래처 가동률 확대 및 사업 구조 최적화를 통해 재무 건전성을 강화하기 위해 노력할 것 입니다."
+          },
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114002650&dcmNo=10883795&eleId=10&offset=28205&length=7192&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/003850/20251114002650/10.html",
+            "sha256": "5c4cd204e0ab2de244eaf19e12f49d8d7b9f0091d537ac2fb0e805e7fb871bb8",
+            "section": "1. 사업의 개요",
+            "document_id": "10883795",
+            "receipt": "20251114002650",
+            "period": "2025.09",
+            "published": "20251114",
+            "precision": "day",
+            "location": "1. 사업의 개요 / tr 9",
+            "quote": "의약품 전문의약품 (ETC) 만성대사질환 고혈압 카나브 패밀리 (카나브, 듀카브, 투베로, 듀카로, 아카브, 듀카브플러스), 시나롱, 바이오아스트릭스, 엘오공, 엘제로, 엘제로젯 등"
+          }
+        ],
+        "financials": [
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114002650&dcmNo=10883795&eleId=11&offset=35401&length=18853&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/003850/20251114002650/11.html",
+            "sha256": "4cf6e0bf892f09e533b9297797a1c7e3d4b0e49601e4f61593b691d9259975c7",
+            "section": "2. 주요 제품 및 서비스",
+            "document_id": "10883795",
+            "receipt": "20251114002650",
+            "period": "2025.09",
+            "published": "20251114",
+            "precision": "day",
+            "location": "2. 주요 제품 및 서비스 / tr 7",
+            "quote": "제/상품 만성 대사 질환 고혈압/ 이상지질혈증 카나브 패밀리 고혈압 및 이상지질혈증 치료제 카나브정, 듀카브정, 투베로정, 듀카로정, 아카브정, 듀카브플러스정 119,143 15.4%",
+            "table_headers": [
+              "매출유형 질환군 질환명 품 목 용 도 주요상표 등 매출액 비 율"
+            ]
+          },
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114002650&dcmNo=10883795&eleId=11&offset=35401&length=18853&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/003850/20251114002650/11.html",
+            "sha256": "4cf6e0bf892f09e533b9297797a1c7e3d4b0e49601e4f61593b691d9259975c7",
+            "section": "2. 주요 제품 및 서비스",
+            "document_id": "10883795",
+            "receipt": "20251114002650",
+            "period": "2025.09",
+            "published": "20251114",
+            "precision": "day",
+            "location": "2. 주요 제품 및 서비스 / tr 8",
+            "quote": "바이오아스트릭스 항혈소판제 보령바이오아스트릭스캡슐 8,955 1.2%",
+            "table_headers": [
+              "매출유형 질환군 질환명 품 목 용 도 주요상표 등 매출액 비 율"
+            ]
+          }
+        ]
+      },
+      "supplementary": false
+    },
+    {
+      "name": "종근당",
+      "name_masked": "비교후보-04",
+      "corp_code": "00992871",
+      "status": "최종(본문 최종선정 문장)",
+      "per_in_filing": 19.92,
+      "name_ambiguous": false,
+      "listed_now": true,
+      "item_id": null,
+      "ticker": "185750",
+      "report": {
+        "name": "종근당",
+        "ticker": "185750",
+        "cutoff": "2026-01-05",
+        "cutoff_precision_used": "day",
+        "published_precision": "day",
+        "search_snapshots": [
+          {
+            "url": "https://dart.fss.or.kr/dsab001/search.ax?currentPage=1&maxResults=100&startDate=20240704&endDate=20260104&textCrpNm=185750&publicType=A001&sort=date&series=desc",
+            "snapshot": "c_source/reports/2026-01-05/185750/A001.html",
+            "sha256": "fead21e6ca8785fa1ba359b7ee296410c928e651625d2728086e37ddff7c6bc9"
+          },
+          {
+            "url": "https://dart.fss.or.kr/dsab001/search.ax?currentPage=1&maxResults=100&startDate=20240704&endDate=20260104&textCrpNm=185750&publicType=A002&sort=date&series=desc",
+            "snapshot": "c_source/reports/2026-01-05/185750/A002.html",
+            "sha256": "9ec69bc2005dbd681f6d6411470db28ccb309ede71d3517e269beeb48f54fbd7"
+          },
+          {
+            "url": "https://dart.fss.or.kr/dsab001/search.ax?currentPage=1&maxResults=100&startDate=20240704&endDate=20260104&textCrpNm=185750&publicType=A003&sort=date&series=desc",
+            "snapshot": "c_source/reports/2026-01-05/185750/A003.html",
+            "sha256": "f3fef4e0733d17cd62c5c0091dba312b37fc0e48939926df0ed05bf6bbcaf8d3"
+          }
+        ],
+        "receipt": "20251114001538",
+        "period": "2025.09",
+        "title": "분기보고서 (2025.09)",
+        "corp_code": "00992871",
+        "published": "20251114",
+        "cover": {
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251114001538",
+          "snapshot": "c_source/reports/2026-01-05/185750/20251114001538/cover.html",
+          "sha256": "d8b2c12f40f058de09150dba0e87ceb6993021be175c75dc81a299d61243cbdc"
+        },
+        "sections": [
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114001538&dcmNo=10880856&eleId=10&offset=104439&length=4172&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/185750/20251114001538/10.html",
+            "sha256": "2199ebac3ca7614526ecb94fef88db909d79c220e0e2c655c588579f4eeb9a02",
+            "section": "1. 사업의 개요",
+            "document_id": "10880856"
+          },
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114001538&dcmNo=10880856&eleId=11&offset=108615&length=24129&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/185750/20251114001538/11.html",
+            "sha256": "f519ca126202d931b5da5e72ec7e5d364a99bf81692c2aa46612c4b79922774b",
+            "section": "2. 주요 제품 및 서비스",
+            "document_id": "10880856"
+          },
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114001538&dcmNo=10880856&eleId=13&offset=181388&length=13945&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/185750/20251114001538/13.html",
+            "sha256": "8843ba4793901835ecda73fa96ed929f46e33b13e1b6a27d7d20dea10583fc33",
+            "section": "4. 매출 및 수주상황",
+            "document_id": "10880856"
+          }
+        ]
+      },
+      "facts": {
+        "business": [
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114001538&dcmNo=10880856&eleId=10&offset=104439&length=4172&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/185750/20251114001538/10.html",
+            "sha256": "2199ebac3ca7614526ecb94fef88db909d79c220e0e2c655c588579f4eeb9a02",
+            "section": "1. 사업의 개요",
+            "document_id": "10880856",
+            "receipt": "20251114001538",
+            "period": "2025.09",
+            "published": "20251114",
+            "precision": "day",
+            "location": "1. 사업의 개요 / p 4",
+            "quote": "가. 사업의 내용 당사는 국내 대형 제약사 중 하나로 1941년 전신인 궁본약방으로 설립되었으며, 1976년 유가증권 시장 상장 이후 2013년 인적분할에 따라 신규 상장하였습니다. 현재 전문의약품(ETC) 및 일반의약품(OTC) 사업을 영위하고 지속적으로 성장해 나가고 있습니다. 의약품 산업은 인간의 생명과 보건에 관련된 제품을 생산하는 정밀화학산업으로 국민 건강증진 및 건강권 확보와 직결된 산업으로 이에 따른 의약품 허가/제조/유통 등에 대한 정부의 규제가 타 산업에 비해 엄격한 편입니다. 또한, 해당 산업은 특허기술의 보호 장벽이 높고 신의약품 개발이 어려워 기술 우위에 따른 독점력이 강해 부가가치가 매우 높습니다."
+          },
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114001538&dcmNo=10880856&eleId=10&offset=104439&length=4172&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/185750/20251114001538/10.html",
+            "sha256": "2199ebac3ca7614526ecb94fef88db909d79c220e0e2c655c588579f4eeb9a02",
+            "section": "1. 사업의 개요",
+            "document_id": "10880856",
+            "receipt": "20251114001538",
+            "period": "2025.09",
+            "published": "20251114",
+            "precision": "day",
+            "location": "1. 사업의 개요 / p 5",
+            "quote": "현재 국내 제약시장은 빠르게 진행되고 있는 인구 고령화와 평균수명 증가 등의 요인에 기인한 의약품 수요증가로 5개년 평균 약 7.0%의 성장률을 기록하며 꾸준한 성장세를 나타내고 있습니다. 당사는 신약 및 개량신약, 제네릭 의약품에 대한 우수한 개발능력을 보유하고 있으며, 연간 매출액 대비 약 9~11% 가량의 R&D 투자를 집행하고 있습니다. 연구인력 및 R&D투자비용은 점진적으로 증가시켜 나갈 예정입니다. 당사의 신약 개발성과로 2004년 국내 신약 제8호 항암제 '캄토벨'과 2013년 국내 20번째 신약 허가를 받은 당뇨병 치료제(듀비에정) 그리고 국내 및 일본에서 품목 허가를 받은 세계 최초 네스프 바이오시밀러 '네스벨'이 출시 되었고, 2022년 7월에는 위염치료제 천연물 의약품인 지텍의 국내 품목 허가와 2022년 10월에는 루센티스 바이오시밀러인 루센비에스의 국내 품목 허가를 득하였으며 2023년 1월 출시되었습니다. 더불어 세계 최초의 네스프 바이오시밀러 '네스벨'이 국내와 일본에서 각각 품목 허가를 받아 출시되었으며, 2023년 11월에는 글로벌제약사인 노바티스사와 약 1조 7천억원 규모의 HDAC6 저해제인 CKD-510의 연구, 임상개발 및 상업화 권리에 대한 기술수출 계약을 체결한바 있습니다. 또한 표적항암제, 바이오신약 등 다양한 신약개발 임상을 진행하고 있습니다. 이와 더불어 글리아티린, 딜라트렌 등 다양한 질환군들을 기반으로 하는 기존제품 매출 증대와 더불어 신규 복합제 개발 및 OTC 출시 등의 신제품은 회사의 성장에 많은 기여를 하고 있습니다."
+          }
+        ],
+        "financials": [
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114001538&dcmNo=10880856&eleId=10&offset=104439&length=4172&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/185750/20251114001538/10.html",
+            "sha256": "2199ebac3ca7614526ecb94fef88db909d79c220e0e2c655c588579f4eeb9a02",
+            "section": "1. 사업의 개요",
+            "document_id": "10880856",
+            "receipt": "20251114001538",
+            "period": "2025.09",
+            "published": "20251114",
+            "precision": "day",
+            "location": "1. 사업의 개요 / tr 11",
+            "quote": "유한양행 20,084 18,091 17,264",
+            "table_headers": [
+              "구 분 매출액",
+              "2024년 2023년 2022년"
+            ]
+          },
+          {
+            "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20251114001538&dcmNo=10880856&eleId=10&offset=104439&length=4172&dtd=dart4.xsd",
+            "snapshot": "c_source/reports/2026-01-05/185750/20251114001538/10.html",
+            "sha256": "2199ebac3ca7614526ecb94fef88db909d79c220e0e2c655c588579f4eeb9a02",
+            "section": "1. 사업의 개요",
+            "document_id": "10880856",
+            "receipt": "20251114001538",
+            "period": "2025.09",
+            "published": "20251114",
+            "precision": "day",
+            "location": "1. 사업의 개요 / tr 12",
+            "quote": "종근당 15,593 16,496 14,723",
+            "table_headers": [
+              "구 분 매출액",
+              "2024년 2023년 2022년"
+            ]
+          }
+        ]
+      },
+      "supplementary": false
+    }
+  ],
+  "reasons": [
+    "frozen original question list missing",
+    "no verified original peer business excerpt"
+  ],
+  "candidate_count": 5,
+  "sources": 22
+}

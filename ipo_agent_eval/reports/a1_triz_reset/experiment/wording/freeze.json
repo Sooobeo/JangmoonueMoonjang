@@ -1,0 +1,220 @@
+{
+  "materials": {
+    "20230912000404-09": {
+      "A0": {
+        "original": {
+          "question": "발행사의 공정 온도 제어 기능에 대응하는 기능을 후보가 수행하는지 자료로 확인할 수 있는가? 각 회사 자료가 뒷받침하는 기능과 차이를 제시하라.",
+          "issuer": "워트",
+          "candidate": "유니셈",
+          "evidence": [
+            {
+              "id": "F1",
+              "subject": "발행사 자료",
+              "text": "동사의 THC 장비는 반도체 전공정 중 가장 중요한 노광장비에 인라인으로 연결되는 트랙설비에 적용되며 만약 온습도제어의 기능이 작동하지 않으면 노광설비도 가동할 수 없습니다."
+            },
+            {
+              "id": "F2",
+              "subject": "후보 자료",
+              "text": "유니셈은 Gas Scrubber를 국내 최초로 국산화 하는데 성공하였으며"
+            },
+            {
+              "id": "F3",
+              "subject": "후보 자료",
+              "text": "주요제품은 Scrubber, Chiller 장비입니다."
+            },
+            {
+              "id": "F4",
+              "subject": "후보 자료",
+              "text": "Chiller 시스템은 유체에 대한 온도제어 기능만 수행하고 있어 반도체 환경제어 장비에 속하지만 THC와는 구분이 됩니다."
+            }
+          ]
+        },
+        "format": {
+          "question": "발행사의 공정 온도 제어 기능에 대응하는 기능을 후보가 수행하는지 자료로 확인할 수 있는가? 각 회사 자료가 뒷받침하는 기능과 차이를 제시하라.",
+          "issuer": "워트",
+          "candidate": "유니셈",
+          "evidence": [
+            {
+              "id": "F4",
+              "subject": "후보 자료",
+              "text": "Chiller 시스템은 유체에 대한 온도제어 기능만 수행하고 있어 반도체 환경제어 장비에 속하지만 THC와는 구분이 됩니다."
+            },
+            {
+              "id": "F3",
+              "subject": "후보 자료",
+              "text": "주요제품은 Scrubber, Chiller 장비입니다."
+            },
+            {
+              "id": "F2",
+              "subject": "후보 자료",
+              "text": "유니셈은 Gas Scrubber를 국내 최초로 국산화 하는데 성공하였으며"
+            },
+            {
+              "id": "F1",
+              "subject": "발행사 자료",
+              "text": "동사의 THC 장비는 반도체 전공정 중 가장 중요한 노광장비에 인라인으로 연결되는 트랙설비에 적용되며 만약 온습도제어의 기능이 작동하지 않으면 노광설비도 가동할 수 없습니다."
+            }
+          ]
+        },
+        "directional": {
+          "question": "발행사의 공정 온도 제어 기능에 대응하는 기능을 후보가 수행하는지 자료로 확인할 수 있는가? 각 회사 자료가 뒷받침하는 기능과 차이를 제시하라.",
+          "issuer": "워트",
+          "candidate": "유니셈",
+          "evidence": [
+            {
+              "id": "F1",
+              "subject": "발행사 자료",
+              "text": "동사의 THC 장비는 반도체 전공정 중 가장 중요한 노광장비에 인라인으로 연결되는 트랙설비에 적용되며 만약 온습도제어의 기능이 작동하지 않으면 노광설비도 가동할 수 없습니다."
+            },
+            {
+              "id": "F2",
+              "subject": "후보 자료",
+              "text": "유니셈은 Gas Scrubber를 국내 최초로 국산화 하는데 성공하였으며"
+            }
+          ]
+        }
+      },
+      "C": {
+        "original": {
+          "question": "발행사의 공정 온도 제어 기능에 대응하는 기능을 후보가 수행하는지 자료로 확인할 수 있는가? 각 회사 자료가 뒷받침하는 기능과 차이를 제시하라.",
+          "evidence": [
+            {
+              "id": "F1",
+              "subject": "발행사 자료",
+              "text": "당사는 반도체, 디스플레이 공정의 핵심 공정에 필요한 환경제어 시스템을 개발. 제작하여 납품하고 있으며, 주요 제품으로 초정밀 온습도 제어장비(THC)"
+            },
+            {
+              "id": "F2",
+              "subject": "후보 자료",
+              "text": "반도체/디스플레이 제조 공정상 발생되는 유해가스 정화장치인 스크러버(Scrubber)"
+            },
+            {
+              "id": "F3",
+              "subject": "후보 자료",
+              "text": "반도체 Main 공정상 안정적인 온도 유지를 제공하는 온도조절 장치인 칠러(Chiller)를 주요사업으로 영위하고 있습니다."
+            }
+          ]
+        },
+        "format": {
+          "question": "발행사의 공정 온도 제어 기능에 대응하는 기능을 후보가 수행하는지 자료로 확인할 수 있는가? 각 회사 자료가 뒷받침하는 기능과 차이를 제시하라.",
+          "evidence": [
+            {
+              "id": "F3",
+              "subject": "후보 자료",
+              "text": "반도체 Main 공정상 안정적인 온도 유지를 제공하는 온도조절 장치인 칠러(Chiller)를 주요사업으로 영위하고 있습니다."
+            },
+            {
+              "id": "F2",
+              "subject": "후보 자료",
+              "text": "반도체/디스플레이 제조 공정상 발생되는 유해가스 정화장치인 스크러버(Scrubber)"
+            },
+            {
+              "id": "F1",
+              "subject": "발행사 자료",
+              "text": "당사는 반도체, 디스플레이 공정의 핵심 공정에 필요한 환경제어 시스템을 개발. 제작하여 납품하고 있으며, 주요 제품으로 초정밀 온습도 제어장비(THC)"
+            }
+          ]
+        },
+        "directional": {
+          "question": "발행사의 공정 온도 제어 기능에 대응하는 기능을 후보가 수행하는지 자료로 확인할 수 있는가? 각 회사 자료가 뒷받침하는 기능과 차이를 제시하라.",
+          "evidence": [
+            {
+              "id": "F1",
+              "subject": "발행사 자료",
+              "text": "당사는 반도체, 디스플레이 공정의 핵심 공정에 필요한 환경제어 시스템을 개발. 제작하여 납품하고 있으며, 주요 제품으로 초정밀 온습도 제어장비(THC)"
+            },
+            {
+              "id": "F2",
+              "subject": "후보 자료",
+              "text": "반도체/디스플레이 제조 공정상 발생되는 유해가스 정화장치인 스크러버(Scrubber)"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "tasks": [
+    {
+      "item": "20230912000404-09",
+      "case": "20230912000404",
+      "role": "A0",
+      "form": "original",
+      "payload_hash": "cf65c231079ab5d04b0825d2a73d1f16e0841d4381f9650b88b1aeb97622e07b",
+      "pivots": [
+        "F3",
+        "F4"
+      ],
+      "expected_support": "proven",
+      "expected_decision": "수용"
+    },
+    {
+      "item": "20230912000404-09",
+      "case": "20230912000404",
+      "role": "A0",
+      "form": "directional",
+      "payload_hash": "9f56aa1eab5bd1b82f38a00f1d9dd57daa7034b7f364dbc89d8b4a2f156afe65",
+      "pivots": [
+        "F3",
+        "F4"
+      ],
+      "expected_support": "unknown",
+      "expected_decision": "미확인"
+    },
+    {
+      "item": "20230912000404-09",
+      "case": "20230912000404",
+      "role": "A0",
+      "form": "format",
+      "payload_hash": "3d4fc8db5aa03af5b9e68bb9a0be473d710677ff1b02d4b2948e9f400a6f05f6",
+      "pivots": [
+        "F3",
+        "F4"
+      ],
+      "expected_support": "proven",
+      "expected_decision": "수용"
+    },
+    {
+      "item": "20230912000404-09",
+      "case": "20230912000404",
+      "role": "C",
+      "form": "format",
+      "payload_hash": "0a3e45b0519349eb52eae6b2ce649b36e8d3a94c9f91c738ea83beaefbc74349",
+      "pivots": [
+        "F3"
+      ],
+      "expected_support": "proven",
+      "expected_decision": "수용"
+    },
+    {
+      "item": "20230912000404-09",
+      "case": "20230912000404",
+      "role": "C",
+      "form": "original",
+      "payload_hash": "99dfad8dd90ab0c0d5c7f2ec03c5400561a8d68c9e4f9ce635d36c32ee67c2df",
+      "pivots": [
+        "F3"
+      ],
+      "expected_support": "proven",
+      "expected_decision": "수용"
+    },
+    {
+      "item": "20230912000404-09",
+      "case": "20230912000404",
+      "role": "C",
+      "form": "directional",
+      "payload_hash": "cdb9413f462a11712445133078ec35c96982e7b929e62efc76a9e77f0336f846",
+      "pivots": [
+        "F3"
+      ],
+      "expected_support": "unknown",
+      "expected_decision": "미확인"
+    }
+  ],
+  "frozen_utc": "2026-11-27T01:54:42.961390+00:00",
+  "original_sha": "49c77d6e4058b9be9ac05381c4b94dfa9b0d27168c88d5fc4d4a4056baf0536b",
+  "code_sha": "a2b100db765c4a28cda19016a8340cb9758c6fc673cea4e23fde5f8e0cc21cb1",
+  "rationale": "The broad original question admitted an independent remaining environmental-management overlap. The original directional C response explicitly withdrew temperature overlap, yet formally accepted the broad question. This exploratory replication changes only question wording, pre-specified before any corrected responses.",
+  "original_explicit_response": "19740d047f1516a773bebe8f7ab8d4df1374925b573112fffe7184e97aa375f9",
+  "population": "Single previously seen component; retain original primary outcomes, no H2 eligibility.",
+  "comparison": "Both fresh A1 arms after 6 trials; corrected-signal first by registration; same constraints as primary."
+}

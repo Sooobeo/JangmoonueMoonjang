@@ -1,0 +1,252 @@
+{
+  "receipt": "20250616000353",
+  "issuer": "삼양컴텍",
+  "source_pdf": "reports/a1_extra/work/enrollment/originals/20250616000353.pdf",
+  "sha256": "34b24fb1b0a898e196722db3d7fa019c97442ebb93bc1185a25933db6a5f22f2",
+  "items": [
+    {
+      "id": "20250616000353-01",
+      "family": "J1",
+      "target": "삼양컴텍",
+      "question": "발행사 적용 이익의 기간",
+      "choice": "적용 재무수치 2024년 온기 당기순이익과 2025년 1분기 연환산 당기순이익의 평균",
+      "category": "OTHER",
+      "quote": "적용 재무수치 2024년 온기 당기순이익과 2025년 1분기 연환산 당기순이익의 평균",
+      "pages": [
+        206,
+        207
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250616000353-02",
+      "family": "J1",
+      "target": "삼양컴텍",
+      "question": "이익의 회계상 귀속 범위",
+      "choice": "자료:금번 ㈜삼양컴텍의 희망 공모가격 산출 시 공동대표주관회사는 2024년 온기 지배주주순이익과 2025년 1분기 연환산 지배주주순이",
+      "category": "CONSOLIDATED_PARENT",
+      "quote": "자료:금번 ㈜삼양컴텍의 희망 공모가격 산출 시 공동대표주관회사는 2024년 온기 지배주주순이익과 2025년 1분기 연환산 지배주주순이",
+      "pages": [
+        207
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250616000353-03",
+      "family": "J3",
+      "target": "삼양컴텍",
+      "question": "비교기업 기준주가의 관측기간·선택",
+      "choice": "1개월 평균 종가, 1주일 평균 종가, 분석기준일 종가 중 최저가",
+      "category": null,
+      "quote": "가의 산술평균과 분석기준일 종가 중 가장 낮은 가액을 기준주가로 적용하였습니다.",
+      "pages": [
+        218,
+        216
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250616000353-04",
+      "family": "J3",
+      "target": "삼양컴텍",
+      "question": "비교기업 PER의 집계 방식",
+      "choice": "2024년과 2025년 1분기 기준 비교기업 PER의 산술평균",
+      "category": null,
+      "quote": "x 유사기업 PER[(③ + ④) / 2] ÷ 주식수(⑤) x {1 - 할인율(⑥)}",
+      "pages": [
+        206,
+        207
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250616000353-05",
+      "family": "J3",
+      "target": "삼양컴텍",
+      "question": "발행사 적용 주식 수",
+      "choice": "희석을 반영한 적용 주식수 42,232,095주",
+      "category": null,
+      "quote": "⑤ 주 42,232,095주",
+      "pages": [
+        207
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250616000353-06",
+      "family": "J3",
+      "target": "삼양컴텍",
+      "question": "주당 평가가액 계산",
+      "choice": "할인 전 주당 평가가액 10,300원",
+      "category": null,
+      "quote": "원 10,300원",
+      "pages": [
+        207
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250616000353-07",
+      "family": "J3",
+      "target": "삼양컴텍",
+      "question": "공모가 할인율과 밴드",
+      "choice": "할인율 35.92%~25.25%, 희망공모가 밴드 6,600~7,700원",
+      "category": null,
+      "quote": "⑥ 주당 평가가액에 대한 할인율 % 35.92% ~ 25.25%",
+      "pages": [
+        207,
+        219
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250616000353-08",
+      "family": "J2",
+      "target": "현대로템",
+      "question": "현대로템의 사업 비교 적합성",
+      "choice": "최종 비교기업",
+      "category": null,
+      "quote": "일자 현대로템 LIG넥스원 퍼스텍",
+      "pages": [
+        218,
+        216
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250616000353-09",
+      "family": "J2",
+      "target": "LIG넥스원",
+      "question": "LIG넥스원의 사업 비교 적합성",
+      "choice": "최종 비교기업",
+      "category": null,
+      "quote": "일자 현대로템 LIG넥스원 퍼스텍",
+      "pages": [
+        218,
+        216
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250616000353-10",
+      "family": "J2",
+      "target": "퍼스텍",
+      "question": "퍼스텍의 사업 비교 적합성",
+      "choice": "최종 비교기업",
+      "category": null,
+      "quote": "일자 현대로템 LIG넥스원 퍼스텍",
+      "pages": [
+        218,
+        216
+      ],
+      "impact": null,
+      "mandatory": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "주당 평가가액",
+      "status": "미확인",
+      "reason": "같은 산식의 원문 수치 부족"
+    },
+    {
+      "name": "할인율 역산 low",
+      "calculated": "35.92233009708737864077669903",
+      "published": "35.92",
+      "delta": "0.00233009708737864077669903",
+      "status": "통과",
+      "source": {
+        "band_low": {
+          "value": "6,600",
+          "unit": "원",
+          "ref": "207.14"
+        },
+        "price": {
+          "value": "10,300",
+          "unit": "원",
+          "ref": "207.11"
+        },
+        "discount_low_band": {
+          "value": "35.92",
+          "unit": "%",
+          "ref": "207.13"
+        }
+      }
+    },
+    {
+      "name": "할인율 역산 high",
+      "calculated": "25.24271844660194174757281553",
+      "published": "25.25",
+      "delta": "-0.00728155339805825242718447",
+      "status": "표시값 차이·반올림 및 원문 검토",
+      "source": {
+        "band_high": {
+          "value": "7,700",
+          "unit": "원",
+          "ref": "207.14"
+        },
+        "price": {
+          "value": "10,300",
+          "unit": "원",
+          "ref": "207.11"
+        },
+        "discount_high_band": {
+          "value": "25.25",
+          "unit": "%",
+          "ref": "207.13"
+        }
+      }
+    }
+  ],
+  "source_numbers": {
+    "income": null,
+    "multiple": null,
+    "shares": {
+      "value": "42,232,095",
+      "unit": "주",
+      "ref": "207.8"
+    },
+    "price": {
+      "value": "10,300",
+      "unit": "원",
+      "ref": "207.11"
+    },
+    "band_low": {
+      "value": "6,600",
+      "unit": "원",
+      "ref": "207.14"
+    },
+    "band_high": {
+      "value": "7,700",
+      "unit": "원",
+      "ref": "207.14"
+    },
+    "discount_low_band": {
+      "value": "35.92",
+      "unit": "%",
+      "ref": "207.13"
+    },
+    "discount_high_band": {
+      "value": "25.25",
+      "unit": "%",
+      "ref": "207.13"
+    }
+  },
+  "editor_notes": [
+    "적용이익은 2024년 온기와 2025년 1분기 연환산 지배주주순이익의 평균이다. 평균 이익과 최종 평균 PER은 제공된 원문에 단일 숫자로 인쇄되어 있지 않다.",
+    "적용 주식수는 희석 반영 수치이나 제공된 원문에는 구성 내역이 없다.",
+    "기준주가 설명의 1개월·1주일 날짜 범위는 서로 뒤바뀐 것으로 보이나, 실제 표는 각 평균과 분석기준일 종가 중 최저가를 적용한다.",
+    "제공된 원문에서 개별 손익 조정은 확인되지 않는다."
+  ],
+  "editor_attempt": 1,
+  "B_scope": "적용 이익·주식수·배수의 원문 행과 주당가·밴드 표시값 검산. 미확인 또는 반올림 차이는 공통필수 선정 전 별도 원문 검토."
+}

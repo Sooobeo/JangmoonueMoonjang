@@ -1,0 +1,105 @@
+{
+  "canonical_a0_sha256": "818c68fb89c1e44a69dfce3da71654c752065d39ec673e66e7ca90b982ce2a29",
+  "canonical_a0_response_id": "resp_0bad42c31ad8b887016b0935f798bc87d08d8060c8c607bf72",
+  "canonical_registry_sha256": "7190aa3fade43152325f526a9bcec5ba544079cb2912b932cb8bec7ea732e7f7",
+  "canonical_grade_path": "blind/20261008000649/sealed.json",
+  "exploratory_c_sha256": "c7b3370fb18c399bd352fbcf8b4fbc7cad38afd23b6e4fcd5694befe1ec15dfd",
+  "c_scope": null,
+  "canonical_c_gate": {
+    "receipt": "20261008000649",
+    "ready": false,
+    "original_j2": 4,
+    "original_with_business": 0,
+    "issuer_excerpts": 5,
+    "supplementary_ticker": null,
+    "excluded_j2": [
+      {
+        "name": "한솔아이원스",
+        "name_masked": "비교후보-01",
+        "corp_code": "00625942",
+        "status": "최종(본문 최종선정 문장)",
+        "per_in_filing": 17.37,
+        "name_ambiguous": false,
+        "listed_now": true,
+        "item_id": "20261008000649-10",
+        "ticker": "114810",
+        "reason": "filing did not verify the original peer legal code",
+        "report": {
+          "name": "한솔아이원스",
+          "ticker": "114810",
+          "cutoff": "2026-10-08",
+          "cutoff_precision_used": "day",
+          "published_precision": "day",
+          "issue": "RemoteProtocolError: Server disconnected without sending a response."
+        }
+      },
+      {
+        "name": "원익QnC",
+        "name_masked": "비교후보-03",
+        "corp_code": "00468374",
+        "status": "최종(본문 최종선정 문장)",
+        "per_in_filing": 14.47,
+        "name_ambiguous": false,
+        "listed_now": true,
+        "item_id": "20261008000649-11",
+        "ticker": "074600",
+        "reason": "filing did not verify the original peer legal code",
+        "report": {
+          "name": "원익QnC",
+          "ticker": "074600",
+          "cutoff": "2026-10-08",
+          "cutoff_precision_used": "day",
+          "published_precision": "day",
+          "issue": "RemoteProtocolError: Server disconnected without sending a response."
+        }
+      },
+      {
+        "name": "코미코",
+        "name_masked": "비교후보-04",
+        "corp_code": "00997812",
+        "status": "최종(본문 최종선정 문장)",
+        "per_in_filing": 43.55,
+        "name_ambiguous": false,
+        "listed_now": true,
+        "item_id": "20261008000649-12",
+        "ticker": "183300",
+        "reason": "filing did not verify the original peer legal code",
+        "report": {
+          "name": "코미코",
+          "ticker": "183300",
+          "cutoff": "2026-10-08",
+          "cutoff_precision_used": "day",
+          "published_precision": "day",
+          "issue": "RemoteProtocolError: Server disconnected without sending a response."
+        }
+      },
+      {
+        "name": "하나머티리얼즈",
+        "name_masked": "비교후보-02",
+        "corp_code": "00660750",
+        "status": "최종(본문 최종선정 문장)",
+        "per_in_filing": 16.24,
+        "name_ambiguous": false,
+        "listed_now": true,
+        "item_id": "20261008000649-13",
+        "ticker": "166090",
+        "reason": "filing did not verify the original peer legal code",
+        "report": {
+          "name": "하나머티리얼즈",
+          "ticker": "166090",
+          "cutoff": "2026-10-08",
+          "cutoff_precision_used": "day",
+          "published_precision": "day",
+          "issue": "RemoteProtocolError: Server disconnected without sending a response."
+        }
+      }
+    ],
+    "reasons": [
+      "no same-market candidate with verifiable earlier business material",
+      "could not determine industry of lower ticker-code companies at filing date",
+      "no verified original peer business excerpt"
+    ],
+    "candidate_count": 0,
+    "sources": 5
+  }
+}

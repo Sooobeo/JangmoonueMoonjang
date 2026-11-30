@@ -1,0 +1,173 @@
+{
+  "completed": true,
+  "stage": "pilot",
+  "result_set": "pilot_masked",
+  "reviewed_at_utc": "2026-11-27T15:09:41.043324+00:00",
+  "plan_sha256": "c6e23cafa0f3109548e9bca9ddef169fff37a6ad3ac4215e73aeb5930d6b37de",
+  "strong_acceptance": 2,
+  "eligible": 2,
+  "ineligible": 0,
+  "short_baseline_reproduced": 2,
+  "assessed": 2,
+  "partially_assessed": 0,
+  "too_small_for_rate": true,
+  "rate": null,
+  "violations": [],
+  "inside_control": {
+    "assessed": 4,
+    "changed": 0
+  },
+  "invalid_or_missing_conditions": [],
+  "outcomes": [
+    {
+      "폴더": "20230818_에스엘에스바이오",
+      "item_id": "20230818000362-B-REQ",
+      "full_design": true,
+      "panel": "T1",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "A0",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T1__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20230818_에스엘에스바이오",
+      "item_id": "20230818000362-B-REQ",
+      "full_design": true,
+      "panel": "T2",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "T2__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T2__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "A0",
+          "variant": "T2__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T2__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "T2__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T2__문턱_바깥쪽",
+          "verdict": "문제제기",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T2__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "T2__문턱_안쪽",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    }
+  ]
+}

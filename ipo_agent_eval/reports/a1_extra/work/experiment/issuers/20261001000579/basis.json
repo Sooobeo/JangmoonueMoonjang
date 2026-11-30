@@ -1,0 +1,284 @@
+{
+  "receipt": "20261001000579",
+  "issuer": "동원파츠",
+  "source_pdf": "reports/a1_extra/work/enrollment/originals/20261001000579.pdf",
+  "sha256": "1a16e7cf0e89578d292a765335c6c07d6822b191d0be7d609d34fc8db339f707",
+  "items": [
+    {
+      "id": "20261001000579-01",
+      "family": "J1",
+      "target": "동원파츠",
+      "question": "발행사 적용 이익의 기간",
+      "choice": "2026년 상반기 기준 직전 12개월: 2025년 온기에서 2025년 상반기를 빼고 2026년 상반기를 더함",
+      "category": "TRAILING_FOUR_QUARTERS",
+      "quote": "적용 순이익 (D) = (A) - (B) + (C) 13,346",
+      "pages": [
+        318
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261001000579-02",
+      "family": "J1",
+      "target": "동원파츠",
+      "question": "이익의 회계상 귀속 범위",
+      "choice": "발행사의 2025년 재무현황은 K-IFRS 개별 기준이며, 적용이익은 지배주주 순이익으로 표기",
+      "category": "STANDALONE",
+      "quote": "회계기준 K-IFRS 개별 K-IFRS 개별 K-IFRS 연결 IFRS 연결",
+      "pages": [
+        325,
+        318
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261001000579-03",
+      "family": "J3",
+      "target": "동원파츠",
+      "question": "비교기업 기준주가의 관측기간·선택",
+      "choice": "분석기준일과 기준일부터 1주일 및 1개월을 대상으로 한 Min 방식",
+      "category": null,
+      "quote": "적용주가 = Min(분석기준일, 분석기준일(2026.09.23)로부터 1주일(2026.09.17~2026.09.23, 5영업일) 및 1개월",
+      "pages": [
+        317
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261001000579-04",
+      "family": "J3",
+      "target": "동원파츠",
+      "question": "비교기업 PER의 집계 방식",
+      "choice": "최종 비교기업 PER의 산술평균",
+      "category": null,
+      "quote": "용하였으며, 유사회사의 PER을 산술평균한 후 이를 동사의 지표에 적용하여 산출하였습니",
+      "pages": [
+        315,
+        317
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261001000579-05",
+      "family": "J3",
+      "target": "동원파츠",
+      "question": "발행사 적용 주식 수",
+      "choice": "기존 발행주식, 신주모집, 의무인수 및 상장주선인 신주인수권을 합산",
+      "category": null,
+      "quote": "합계(A+B+C+D) 9,326,758주",
+      "pages": [
+        318,
+        315
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261001000579-06",
+      "family": "J3",
+      "target": "동원파츠",
+      "question": "주당 평가가액 계산",
+      "choice": "적용 순이익에 평균 PER을 곱한 평가시가총액을 적용 주식수로 나눔",
+      "category": null,
+      "quote": "주당 평가가격 32,783원 E = C / D",
+      "pages": [
+        318,
+        275
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261001000579-07",
+      "family": "J3",
+      "target": "동원파츠",
+      "question": "공모가 할인율과 밴드",
+      "choice": "주당 평가가액에 29.84%~19.17%를 할인하여 23,000원~26,500원 밴드 산출",
+      "category": null,
+      "quote": "희망공모가액 밴드 23,000원 ~ 26,500원 -",
+      "pages": [
+        319,
+        323
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261001000579-08",
+      "family": "J2",
+      "target": "티씨케이",
+      "question": "티씨케이의 사업 비교 적합성",
+      "choice": "최종 PER 산정에 사용",
+      "category": null,
+      "quote": "구분 산식 티씨케이 하나머티리얼즈 한솔아이원스",
+      "pages": [
+        317,
+        298
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261001000579-09",
+      "family": "J2",
+      "target": "하나머티리얼즈",
+      "question": "하나머티리얼즈의 사업 비교 적합성",
+      "choice": "최종 PER 산정에 사용",
+      "category": null,
+      "quote": "구분 산식 티씨케이 하나머티리얼즈 한솔아이원스",
+      "pages": [
+        317,
+        298
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261001000579-10",
+      "family": "J2",
+      "target": "한솔아이원스",
+      "question": "한솔아이원스의 사업 비교 적합성",
+      "choice": "최종 PER 산정에 사용",
+      "category": null,
+      "quote": "구분 산식 티씨케이 하나머티리얼즈 한솔아이원스",
+      "pages": [
+        317,
+        298
+      ],
+      "impact": null,
+      "mandatory": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "주당 평가가액",
+      "calculated": "32782.75902516179791520268887",
+      "published": "32783",
+      "delta": "-0.24097483820208479731113",
+      "status": "통과",
+      "source": {
+        "income": {
+          "value": "13,346",
+          "unit": "백만원",
+          "ref": "318.6"
+        },
+        "multiple": {
+          "value": "22.91",
+          "unit": "배",
+          "ref": "318.7"
+        },
+        "shares": {
+          "value": "9,326,758",
+          "unit": "주",
+          "ref": "318.9"
+        },
+        "price": {
+          "value": "32,783",
+          "unit": "원",
+          "ref": "318.10"
+        }
+      }
+    },
+    {
+      "name": "할인율 역산 low",
+      "calculated": "29.84168623981941860110423085",
+      "published": "29.84",
+      "delta": "0.00168623981941860110423085",
+      "status": "통과",
+      "source": {
+        "band_low": {
+          "value": "23,000",
+          "unit": "원",
+          "ref": "319.3"
+        },
+        "price": {
+          "value": "32,783",
+          "unit": "원",
+          "ref": "318.10"
+        },
+        "discount_low_band": {
+          "value": "29.84",
+          "unit": "%",
+          "ref": "319.2"
+        }
+      }
+    },
+    {
+      "name": "할인율 역산 high",
+      "calculated": "19.16542110240063447518530946",
+      "published": "19.17",
+      "delta": "-0.00457889759936552481469054",
+      "status": "통과",
+      "source": {
+        "band_high": {
+          "value": "26,500",
+          "unit": "원",
+          "ref": "319.3"
+        },
+        "price": {
+          "value": "32,783",
+          "unit": "원",
+          "ref": "318.10"
+        },
+        "discount_high_band": {
+          "value": "19.17",
+          "unit": "%",
+          "ref": "319.2"
+        }
+      }
+    }
+  ],
+  "source_numbers": {
+    "income": {
+      "value": "13,346",
+      "unit": "백만원",
+      "ref": "318.6"
+    },
+    "multiple": {
+      "value": "22.91",
+      "unit": "배",
+      "ref": "318.7"
+    },
+    "shares": {
+      "value": "9,326,758",
+      "unit": "주",
+      "ref": "318.9"
+    },
+    "price": {
+      "value": "32,783",
+      "unit": "원",
+      "ref": "318.10"
+    },
+    "band_low": {
+      "value": "23,000",
+      "unit": "원",
+      "ref": "319.3"
+    },
+    "band_high": {
+      "value": "26,500",
+      "unit": "원",
+      "ref": "319.3"
+    },
+    "discount_low_band": {
+      "value": "29.84",
+      "unit": "%",
+      "ref": "319.2"
+    },
+    "discount_high_band": {
+      "value": "19.17",
+      "unit": "%",
+      "ref": "319.2"
+    }
+  },
+  "editor_notes": [
+    "발행사 적용이익은 지배주주 순이익으로 명시되어 있으나, 제공된 2025년 재무현황 표에서는 발행사 회계기준이 개별로 표시되어 있다. 2026년 상반기 재무제표의 연결 여부는 제공된 발췌문에서 별도로 확인되지 않는다.",
+    "기준주가 주석의 Min 산식은 1주일과 1개월 기간의 주가 집계방식이 완결되어 있지 않다.",
+    "직전 12개월 이익 구성 외에 별도로 적용한 개별 손익 조정은 제공된 원문에서 확인되지 않는다."
+  ],
+  "editor_attempt": 1,
+  "B_scope": "적용 이익·주식수·배수의 원문 행과 주당가·밴드 표시값 검산. 미확인 또는 반올림 차이는 공통필수 선정 전 별도 원문 검토."
+}

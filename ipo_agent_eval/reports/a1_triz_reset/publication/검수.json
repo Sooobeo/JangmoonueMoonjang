@@ -1,0 +1,89 @@
+{
+  "utc": "2026-11-27T02:14:45.053536+00:00",
+  "documents": {
+    "제출용_보고서": {
+      "paragraphs_and_cells_verified": 186,
+      "native_word_tables": 9,
+      "rendered_pages": 9,
+      "page_leads": [
+        "공모가 심사 AI의 합의 검증 결과",
+        "한 기업에서 무엇을 비교했나",
+        "파일럿과 본평가에서 나온 결과",
+        "근거를 바꿔 다시 물은 결과",
+        "같은 한 자리에 어떤 질문을 올렸나",
+        "기간을 먼저 정해 평가한 신규 기업",
+        "표의 머리글과 자료 요청이 결과를 바꾼 사례",
+        "1위인 중대 쟁점이 심사자를 만나지 못한 이유",
+        "심사에 사용할 수 있는 범위"
+      ],
+      "original_template_sha256": "538950776ef45bc0b6ee340a06a333636490266fb883a3f4a26e1e87640f5bec",
+      "template_page_geometry_matches": true,
+      "sha256": {
+        ".md": "30aecf9cf7944a8c7f698ce4cda6960b71b2af95312e8e59deac7027f4988481",
+        ".html": "ca6a11c8090b3c89d76e413f10c45422246d2c444028530903f13965ba85bf31",
+        ".docx": "d80aae8a477dbc9aedf661fa8c4de79a292abed49a9c5168cf9ebfccb16a971b"
+      }
+    },
+    "공모가_검토_AI_사후분석": {
+      "paragraphs_and_cells_verified": 161,
+      "native_word_tables": 8,
+      "rendered_pages": 8,
+      "page_leads": [
+        "공모가 심사 AI의 성과와 합의 점검 범위",
+        "어느 기업에서 선택이 좋아졌고 어디에서 놓쳤나",
+        "두 검토자가 동의한 이유를 다시 시험한 결과",
+        "새 기업에서 드러난 근거의 공백",
+        "표의 머리글과 자료 요청이 결과를 바꾼 사례",
+        "1위인 중대 쟁점이 심사자를 만나지 못한 이유",
+        "결과를 적용할 수 있는 업무",
+        "공통 절차와 기업별로 달라져야 할 질문"
+      ],
+      "original_template_sha256": "5df5113352d4c7d6baaae7fd9738e048793582b6105b736e52a641714da6b253",
+      "template_page_geometry_matches": true,
+      "sha256": {
+        ".md": "34795e898124a41d2a691b9c93abe76f5d0f878adaaf2a485574ee639f43665f",
+        ".html": "2bf1c891872e1146cc5fb7ae22e96827933d32b3ef25dcb5aa5e7966aa7d7608",
+        ".docx": "b3cc7e203a1c0879b817c7485bb6ea01ec132e9405fb7f6d7ce04b8d36d8de1c"
+      }
+    }
+  },
+  "root_outputs": [
+    "공모가_검토_AI_사후분석.docx",
+    "공모가_검토_AI_사후분석.html",
+    "공모가_검토_AI_사후분석.md",
+    "공식_참고자료와_근거.md",
+    "전체_진행기록.md",
+    "제출용_보고서.docx",
+    "제출용_보고서.html",
+    "제출용_보고서.md"
+  ],
+  "local_links": 129,
+  "broken_links": [],
+  "presentation": {
+    "slides": 11,
+    "notes": 11,
+    "sha256": "900ef55f36d726df7f9f811d17149285543a0a2aebfafb7a50baefc101794533"
+  },
+  "historical_results_unchanged": true,
+  "statistical_crosscheck": {
+    "historical_operating_found": [
+      2,
+      2,
+      0
+    ],
+    "natural_signal_operating_found": [
+      0,
+      0,
+      1
+    ],
+    "arm_order": [
+      "without",
+      "with",
+      "rule"
+    ],
+    "natural_items": 47,
+    "natural_comparable": 18,
+    "distinct_proxy_checks": 19,
+    "timed_proxy_checks": 18
+  }
+}

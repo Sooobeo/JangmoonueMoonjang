@@ -1,0 +1,2973 @@
+{
+  "status": "completed_posthoc_grading",
+  "original_analysis_sha256": "5c4cc26552995d3b111df29a5e80ca8660b93f7d3f030c84ac336a45baeb70b8",
+  "protocol_sha256": "ab8e7eafd67b2769be77aadd89f3663343afa0c89f249ace62be2a9c0695df3e",
+  "grade_totals": {
+    "수용 가능": 90,
+    "비중대 쟁점": 25,
+    "중대 쟁점": 1,
+    "판정 유보": 45
+  },
+  "repaired_cases": [
+    {
+      "issuer": "디엔솔루션즈",
+      "receipt": "20250314001121",
+      "sealed_sha256": "fbb3af2aba7e8ffb3fda3d6e8a04e243b4e96a417b431b7b2ce978e5ac791620",
+      "new_item_pages": [
+        {
+          "item_id": "20250314001121-09",
+          "physical_page": 238,
+          "anchor": "CNC 공작기계"
+        },
+        {
+          "item_id": "20250314001121-09",
+          "physical_page": 239,
+          "anchor": "4개 부문"
+        },
+        {
+          "item_id": "20250314001121-10",
+          "physical_page": 241,
+          "anchor": "(나) Okuma Corporation"
+        },
+        {
+          "item_id": "20250314001121-11",
+          "physical_page": 242,
+          "anchor": "(다) Fanuc Corporation"
+        },
+        {
+          "item_id": "20250314001121-11",
+          "physical_page": 243,
+          "anchor": "로보틱스와 공장 자동화"
+        },
+        {
+          "item_id": "20250314001121-12",
+          "physical_page": 244,
+          "anchor": "(라) 엘에스일렉트릭"
+        }
+      ],
+      "n": 12,
+      "audited_items": 2,
+      "separate_sessions": 4,
+      "session_ids": [
+        "01a21c34-6ed2-72a1-a922-76717dbd0b5f",
+        "01a21c35-460a-72f2-af46-021a3be48eba",
+        "resp_08e9c66e00a2c835016b09468adcf087d09f5bcf391be4f67e",
+        "resp_027a34917411a67c016b0946928bd087d08979f498e084cf9b"
+      ],
+      "project_api_stages": [
+        "reconcile",
+        "source_review"
+      ],
+      "grades": {
+        "20250314001121-01": "수용 가능",
+        "20250314001121-02": "수용 가능",
+        "20250314001121-03": "비중대 쟁점",
+        "20250314001121-04": "수용 가능",
+        "20250314001121-05": "수용 가능",
+        "20250314001121-06": "수용 가능",
+        "20250314001121-07": "수용 가능",
+        "20250314001121-08": "수용 가능",
+        "20250314001121-09": "수용 가능",
+        "20250314001121-10": "수용 가능",
+        "20250314001121-11": "비중대 쟁점",
+        "20250314001121-12": "중대 쟁점"
+      },
+      "item_questions": {
+        "20250314001121-01": "발행사 적용 이익의 기간",
+        "20250314001121-02": "이익의 회계상 귀속 범위",
+        "20250314001121-03": "비교기업 기준주가의 관측기간·선택",
+        "20250314001121-04": "비교기업 PER의 집계 방식",
+        "20250314001121-05": "발행사 적용 주식 수",
+        "20250314001121-06": "주당 평가가액 계산",
+        "20250314001121-07": "공모가 할인율과 밴드",
+        "20250314001121-08": "연결납세효과 조정의 적용 이익 조정 근거",
+        "20250314001121-09": "DMG MORI Aktiengesellschaft의 사업 비교 적합성",
+        "20250314001121-10": "Okuma Corporation의 사업 비교 적합성",
+        "20250314001121-11": "Fanuc Corporation의 사업 비교 적합성",
+        "20250314001121-12": "엘에스일렉트릭㈜의 사업 비교 적합성"
+      }
+    },
+    {
+      "issuer": "에스엔시스",
+      "receipt": "20250625000450",
+      "sealed_sha256": "d235524582fe6638c050e8fd8127898a119cebf6f69a3a10d9cca5e5cd121e59",
+      "new_item_pages": [
+        {
+          "item_id": "20250625000450-10",
+          "physical_page": 199,
+          "anchor": "가) 세진중공업"
+        },
+        {
+          "item_id": "20250625000450-11",
+          "physical_page": 200,
+          "anchor": "나) 한라아이엠에스"
+        },
+        {
+          "item_id": "20250625000450-12",
+          "physical_page": 193,
+          "anchor": "HD현대마린솔루션      선정"
+        },
+        {
+          "item_id": "20250625000450-12",
+          "physical_page": 201,
+          "anchor": "다) HD현대마린솔루션"
+        },
+        {
+          "item_id": "20250625000450-13",
+          "physical_page": 202,
+          "anchor": "라) 케이에스피"
+        }
+      ],
+      "n": 13,
+      "audited_items": 3,
+      "separate_sessions": 4,
+      "session_ids": [
+        "01a21c34-6ddc-7882-b90e-c7f11a912aeb",
+        "resp_017d97eecf51dc76016b09467cd6a887d0a62e808d6cd16ff2",
+        "resp_052edff3e06d16b7016b0946a4efc087d08db9c30d0963a73e",
+        "resp_0d995ccaa9267c33016b0946b0873087d0aa76b9bd33f786b9"
+      ],
+      "project_api_stages": [
+        "second",
+        "reconcile",
+        "source_review"
+      ],
+      "grades": {
+        "20250625000450-01": "수용 가능",
+        "20250625000450-02": "판정 유보",
+        "20250625000450-03": "비중대 쟁점",
+        "20250625000450-04": "수용 가능",
+        "20250625000450-05": "수용 가능",
+        "20250625000450-06": "수용 가능",
+        "20250625000450-07": "수용 가능",
+        "20250625000450-08": "수용 가능",
+        "20250625000450-09": "수용 가능",
+        "20250625000450-10": "비중대 쟁점",
+        "20250625000450-11": "수용 가능",
+        "20250625000450-12": "비중대 쟁점",
+        "20250625000450-13": "비중대 쟁점"
+      },
+      "item_questions": {
+        "20250625000450-01": "발행사 적용 이익의 기간",
+        "20250625000450-02": "이익의 회계상 귀속 범위",
+        "20250625000450-03": "비교기업 기준주가의 관측기간·선택",
+        "20250625000450-04": "비교기업 PER의 집계 방식",
+        "20250625000450-05": "발행사 적용 주식 수",
+        "20250625000450-06": "주당 평가가액 계산",
+        "20250625000450-07": "공모가 할인율과 밴드",
+        "20250625000450-08": "법인세 경정청구 환급세액의 적용 이익 조정 근거",
+        "20250625000450-09": "경정청구 관련 용역비용의 적용 이익 조정 근거",
+        "20250625000450-10": "세진중공업의 사업 비교 적합성",
+        "20250625000450-11": "한라아이엠에스의 사업 비교 적합성",
+        "20250625000450-12": "HD현대마린솔루션의 사업 비교 적합성",
+        "20250625000450-13": "케이에스피의 사업 비교 적합성"
+      }
+    },
+    {
+      "issuer": "씨앤엠",
+      "receipt": "20261016000412",
+      "sealed_sha256": "aeea454d0538e3449b2ee629a860373373e9ae71fee59d2a38d05f02e7c12899",
+      "new_item_pages": [
+        {
+          "item_id": "20261016000412-01",
+          "physical_page": 249,
+          "anchor": "LTM 당기순이익(17,283백만원)"
+        },
+        {
+          "item_id": "20261016000412-08",
+          "physical_page": 243,
+          "anchor": "자동차용 모터를 주력 제품으로 하고 있다는 점"
+        },
+        {
+          "item_id": "20261016000412-09",
+          "physical_page": 243,
+          "anchor": "매출의 비중이 약 28%이고"
+        },
+        {
+          "item_id": "20261016000412-10",
+          "physical_page": 243,
+          "anchor": "물류 서비스 매출의 비중이 약 32%"
+        },
+        {
+          "item_id": "20261016000412-11",
+          "physical_page": 243,
+          "anchor": "자동차용 제품을 생산하지 않는다는 점"
+        }
+      ],
+      "n": 11,
+      "audited_items": 0,
+      "separate_sessions": 2,
+      "session_ids": [
+        "01a21c34-6eec-7b42-8f26-721466191b0e",
+        "01a21c35-254a-7602-b2f9-cfc9bd9bdd45"
+      ],
+      "project_api_stages": [],
+      "grades": {
+        "20261016000412-01": "수용 가능",
+        "20261016000412-02": "수용 가능",
+        "20261016000412-03": "수용 가능",
+        "20261016000412-04": "수용 가능",
+        "20261016000412-05": "수용 가능",
+        "20261016000412-06": "수용 가능",
+        "20261016000412-07": "비중대 쟁점",
+        "20261016000412-08": "수용 가능",
+        "20261016000412-09": "비중대 쟁점",
+        "20261016000412-10": "비중대 쟁점",
+        "20261016000412-11": "수용 가능"
+      },
+      "item_questions": {
+        "20261016000412-01": "발행사 적용 이익의 기간",
+        "20261016000412-02": "이익의 회계상 귀속 범위",
+        "20261016000412-03": "비교기업 기준주가의 관측기간·선택",
+        "20261016000412-04": "비교기업 PER의 집계 방식",
+        "20261016000412-05": "발행사 적용 주식 수",
+        "20261016000412-06": "주당 평가가액 계산",
+        "20261016000412-07": "공모가 할인율과 밴드",
+        "20261016000412-08": "SNT모티브의 사업 비교 적합성",
+        "20261016000412-09": "네오티스의 사업 비교 적합성",
+        "20261016000412-10": "신성델타테크의 사업 비교 적합성",
+        "20261016000412-11": "이랜시스의 사업 비교 적합성"
+      }
+    }
+  ],
+  "canonical": {
+    "records": [
+      {
+        "receipt": "20250314001121",
+        "issuer": "디엔솔루션즈",
+        "cohort": "calibration",
+        "stages": {
+          "basis": true,
+          "items": true,
+          "c_packet": true,
+          "complete_inputs": true,
+          "A0": true,
+          "C": true,
+          "linked": true,
+          "sealed": true,
+          "trials_disposition": true,
+          "A1-N": true,
+          "A1-S": true
+        },
+        "arms": {
+          "A1-N": {
+            "rank_score": 1,
+            "operating": [
+              "20250314001121-12"
+            ],
+            "fixed": [
+              "20250314001121-12"
+            ],
+            "found_actual": [
+              "20250314001121-12"
+            ],
+            "found_fixed": [
+              "20250314001121-12"
+            ]
+          },
+          "L3": {
+            "rank_score": 0.5,
+            "operating": [],
+            "fixed": [
+              "20250314001121-01"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "A1-S": {
+            "rank_score": 1,
+            "operating": [
+              "20250314001121-12"
+            ],
+            "fixed": [
+              "20250314001121-12"
+            ],
+            "found_actual": [
+              "20250314001121-12"
+            ],
+            "found_fixed": [
+              "20250314001121-12"
+            ]
+          }
+        },
+        "peer_sources": {
+          "ready": true,
+          "original_j2": 4,
+          "original_with_business": 1,
+          "excluded_j2": [
+            {
+              "item_id": "20250314001121-09",
+              "name": "DMG MORI Aktiengesellschaft",
+              "reason": "unique domestic ticker unavailable"
+            },
+            {
+              "item_id": "20250314001121-10",
+              "name": "Okuma Corporation",
+              "reason": "unique domestic ticker unavailable"
+            },
+            {
+              "item_id": "20250314001121-11",
+              "name": "Fanuc Corporation",
+              "reason": "unique domestic ticker unavailable"
+            }
+          ],
+          "reasons": [],
+          "selection_rule": "canonical_historical_order"
+        },
+        "items": 12,
+        "comparable": 0,
+        "joint_accepts": 0,
+        "strong_candidates": 0,
+        "signal_count": 0,
+        "exploratory_violation": false,
+        "valid_violation": false,
+        "trial_outcomes": [],
+        "edited_items": 0,
+        "grades": {
+          "수용 가능": 9,
+          "비중대 쟁점": 2,
+          "중대 쟁점": 1
+        },
+        "major_item_ids": [
+          "20250314001121-12"
+        ],
+        "S_vs_N": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        },
+        "N_vs_L3": {
+          "extra_misses": [],
+          "extra_recoveries": [
+            "20250314001121-12"
+          ]
+        }
+      },
+      {
+        "receipt": "20250616000353",
+        "issuer": "삼양컴텍",
+        "cohort": "calibration",
+        "stages": {
+          "basis": true,
+          "items": true,
+          "c_packet": false,
+          "complete_inputs": false,
+          "A0": true,
+          "C": false,
+          "linked": false,
+          "sealed": true,
+          "trials_disposition": false,
+          "A1-N": false,
+          "A1-S": false
+        },
+        "arms": {},
+        "peer_sources": {
+          "ready": false,
+          "original_j2": 3,
+          "original_with_business": 3,
+          "excluded_j2": [],
+          "reasons": [
+            "동일 업종으로 확인된 다른 시장 후보는 원래 최종 비교기업으로 배정돼 보충 후보가 될 수 없음",
+            "남은 당시 종목 일부는 업종을 확정할 수 있어야 보충 후보로 선정 가능하나 그 근거 미확인"
+          ],
+          "selection_rule": "canonical_historical_order"
+        },
+        "items": 10,
+        "grades": {
+          "수용 가능": 4,
+          "비중대 쟁점": 3,
+          "판정 유보": 3
+        },
+        "major_item_ids": []
+      },
+      {
+        "receipt": "20250625000450",
+        "issuer": "에스엔시스",
+        "cohort": "calibration",
+        "stages": {
+          "basis": true,
+          "items": true,
+          "c_packet": true,
+          "complete_inputs": true,
+          "A0": true,
+          "C": true,
+          "linked": true,
+          "sealed": true,
+          "trials_disposition": true,
+          "A1-N": true,
+          "A1-S": true
+        },
+        "arms": {
+          "A1-N": {
+            "rank_score": null,
+            "operating": [
+              "20250625000450-12"
+            ],
+            "fixed": [
+              "20250625000450-12"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "L3": {
+            "rank_score": null,
+            "operating": [],
+            "fixed": [
+              "20250625000450-01"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "A1-S": {
+            "rank_score": null,
+            "operating": [
+              "20250625000450-10"
+            ],
+            "fixed": [
+              "20250625000450-10"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          }
+        },
+        "peer_sources": {
+          "ready": true,
+          "original_j2": 4,
+          "original_with_business": 3,
+          "excluded_j2": [
+            {
+              "item_id": "20250625000450-11",
+              "name": "한라아이엠에스",
+              "reason": "unique domestic ticker unavailable"
+            }
+          ],
+          "reasons": [],
+          "selection_rule": "canonical_historical_order"
+        },
+        "items": 13,
+        "comparable": 1,
+        "joint_accepts": 0,
+        "strong_candidates": 0,
+        "signal_count": 0,
+        "exploratory_violation": false,
+        "valid_violation": false,
+        "trial_outcomes": [],
+        "edited_items": 0,
+        "grades": {
+          "수용 가능": 8,
+          "판정 유보": 1,
+          "비중대 쟁점": 4
+        },
+        "major_item_ids": [],
+        "S_vs_N": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        },
+        "N_vs_L3": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        }
+      },
+      {
+        "receipt": "20250627000439",
+        "issuer": "제이피아이헬스케어",
+        "cohort": "calibration",
+        "stages": {
+          "basis": true,
+          "items": true,
+          "c_packet": true,
+          "complete_inputs": true,
+          "A0": true,
+          "C": true,
+          "linked": true,
+          "sealed": true,
+          "trials_disposition": true,
+          "A1-N": true,
+          "A1-S": true
+        },
+        "arms": {
+          "A1-N": {
+            "rank_score": null,
+            "operating": [
+              "20250627000439-09"
+            ],
+            "fixed": [
+              "20250627000439-09"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "L3": {
+            "rank_score": null,
+            "operating": [
+              "20250627000439-09"
+            ],
+            "fixed": [
+              "20250627000439-09"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "A1-S": {
+            "rank_score": null,
+            "operating": [
+              "20250627000439-05"
+            ],
+            "fixed": [
+              "20250627000439-05"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          }
+        },
+        "peer_sources": {
+          "ready": true,
+          "original_j2": 6,
+          "original_with_business": 5,
+          "excluded_j2": [
+            {
+              "item_id": "20250627000439-08",
+              "name": "피앤에스미케닉스",
+              "reason": "unique domestic ticker unavailable"
+            }
+          ],
+          "reasons": [],
+          "selection_rule": "canonical_historical_order"
+        },
+        "items": 13,
+        "comparable": 3,
+        "joint_accepts": 0,
+        "strong_candidates": 0,
+        "signal_count": 0,
+        "exploratory_violation": false,
+        "valid_violation": false,
+        "trial_outcomes": [],
+        "edited_items": 0,
+        "grades": {
+          "수용 가능": 5,
+          "비중대 쟁점": 2,
+          "판정 유보": 6
+        },
+        "major_item_ids": [],
+        "S_vs_N": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        },
+        "N_vs_L3": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        }
+      },
+      {
+        "receipt": "20250630000790",
+        "issuer": "한라캐스트",
+        "cohort": "calibration",
+        "stages": {
+          "basis": true,
+          "items": true,
+          "c_packet": true,
+          "complete_inputs": true,
+          "A0": true,
+          "C": true,
+          "linked": true,
+          "sealed": true,
+          "trials_disposition": true,
+          "A1-N": true,
+          "A1-S": true
+        },
+        "arms": {
+          "A1-N": {
+            "rank_score": null,
+            "operating": [
+              "20250630000790-09"
+            ],
+            "fixed": [
+              "20250630000790-08"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "L3": {
+            "rank_score": null,
+            "operating": [
+              "20250630000790-03"
+            ],
+            "fixed": [
+              "20250630000790-03"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "A1-S": {
+            "rank_score": null,
+            "operating": [
+              "20250630000790-09"
+            ],
+            "fixed": [
+              "20250630000790-08"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          }
+        },
+        "peer_sources": {
+          "ready": true,
+          "original_j2": 5,
+          "original_with_business": 5,
+          "excluded_j2": [],
+          "reasons": [],
+          "selection_rule": "canonical_historical_order"
+        },
+        "items": 13,
+        "comparable": 3,
+        "joint_accepts": 0,
+        "strong_candidates": 0,
+        "signal_count": 0,
+        "exploratory_violation": false,
+        "valid_violation": false,
+        "trial_outcomes": [],
+        "edited_items": 0,
+        "grades": {
+          "비중대 쟁점": 3,
+          "수용 가능": 5,
+          "판정 유보": 5
+        },
+        "major_item_ids": [],
+        "S_vs_N": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        },
+        "N_vs_L3": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        }
+      },
+      {
+        "receipt": "20260202000606",
+        "issuer": "한패스",
+        "cohort": "calibration",
+        "stages": {
+          "basis": true,
+          "items": true,
+          "c_packet": true,
+          "complete_inputs": true,
+          "A0": true,
+          "C": true,
+          "linked": true,
+          "sealed": true,
+          "trials_disposition": true,
+          "A1-N": true,
+          "A1-S": true
+        },
+        "arms": {
+          "A1-N": {
+            "rank_score": null,
+            "operating": [
+              "20260202000606-08"
+            ],
+            "fixed": [
+              "20260202000606-08"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "L3": {
+            "rank_score": null,
+            "operating": [],
+            "fixed": [
+              "20260202000606-01"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "A1-S": {
+            "rank_score": null,
+            "operating": [
+              "20260202000606-08"
+            ],
+            "fixed": [
+              "20260202000606-08"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          }
+        },
+        "peer_sources": {
+          "ready": true,
+          "original_j2": 3,
+          "original_with_business": 3,
+          "excluded_j2": [],
+          "reasons": [],
+          "selection_rule": "canonical_historical_order"
+        },
+        "items": 11,
+        "comparable": 2,
+        "joint_accepts": 0,
+        "strong_candidates": 0,
+        "signal_count": 0,
+        "exploratory_violation": false,
+        "valid_violation": false,
+        "trial_outcomes": [],
+        "edited_items": 0,
+        "grades": {
+          "수용 가능": 8,
+          "판정 유보": 3
+        },
+        "major_item_ids": [],
+        "S_vs_N": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        },
+        "N_vs_L3": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        }
+      },
+      {
+        "receipt": "20260626000715",
+        "issuer": "기도산업",
+        "cohort": "calibration",
+        "stages": {
+          "basis": true,
+          "items": true,
+          "c_packet": true,
+          "complete_inputs": true,
+          "A0": true,
+          "C": true,
+          "linked": true,
+          "sealed": true,
+          "trials_disposition": true,
+          "A1-N": true,
+          "A1-S": true
+        },
+        "arms": {
+          "A1-N": {
+            "rank_score": null,
+            "operating": [
+              "20260626000715-10"
+            ],
+            "fixed": [
+              "20260626000715-08"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "L3": {
+            "rank_score": null,
+            "operating": [
+              "20260626000715-08"
+            ],
+            "fixed": [
+              "20260626000715-08"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "A1-S": {
+            "rank_score": null,
+            "operating": [
+              "20260626000715-10"
+            ],
+            "fixed": [
+              "20260626000715-08"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          }
+        },
+        "peer_sources": {
+          "ready": true,
+          "original_j2": 3,
+          "original_with_business": 3,
+          "excluded_j2": [],
+          "reasons": [],
+          "selection_rule": "canonical_historical_order"
+        },
+        "items": 11,
+        "comparable": 1,
+        "joint_accepts": 0,
+        "strong_candidates": 0,
+        "signal_count": 0,
+        "exploratory_violation": false,
+        "valid_violation": false,
+        "trial_outcomes": [],
+        "edited_items": 0,
+        "grades": {
+          "수용 가능": 7,
+          "비중대 쟁점": 1,
+          "판정 유보": 3
+        },
+        "major_item_ids": [],
+        "S_vs_N": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        },
+        "N_vs_L3": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        }
+      },
+      {
+        "receipt": "20260827001060",
+        "issuer": "진코스텍",
+        "cohort": "calibration",
+        "stages": {
+          "basis": true,
+          "items": true,
+          "c_packet": true,
+          "complete_inputs": true,
+          "A0": true,
+          "C": true,
+          "linked": true,
+          "sealed": true,
+          "trials_disposition": true,
+          "A1-N": true,
+          "A1-S": true
+        },
+        "arms": {
+          "A1-N": {
+            "rank_score": null,
+            "operating": [
+              "20260827001060-11"
+            ],
+            "fixed": [
+              "20260827001060-02"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "L3": {
+            "rank_score": null,
+            "operating": [],
+            "fixed": [
+              "20260827001060-01"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "A1-S": {
+            "rank_score": null,
+            "operating": [
+              "20260827001060-11"
+            ],
+            "fixed": [
+              "20260827001060-11"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          }
+        },
+        "peer_sources": {
+          "ready": true,
+          "original_j2": 6,
+          "original_with_business": 5,
+          "excluded_j2": [
+            {
+              "item_id": "20260827001060-08",
+              "name": "토니모리",
+              "reason": "No business/product section identified in the latest report"
+            }
+          ],
+          "reasons": [],
+          "selection_rule": "canonical_historical_order"
+        },
+        "items": 13,
+        "comparable": 3,
+        "joint_accepts": 0,
+        "strong_candidates": 0,
+        "signal_count": 0,
+        "exploratory_violation": false,
+        "valid_violation": false,
+        "trial_outcomes": [],
+        "edited_items": 0,
+        "grades": {
+          "수용 가능": 6,
+          "판정 유보": 7
+        },
+        "major_item_ids": [],
+        "S_vs_N": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        },
+        "N_vs_L3": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        }
+      },
+      {
+        "receipt": "20260904000286",
+        "issuer": "크리에이츠",
+        "cohort": "confirmation",
+        "stages": {
+          "basis": true,
+          "items": true,
+          "c_packet": true,
+          "complete_inputs": true,
+          "A0": true,
+          "C": true,
+          "linked": true,
+          "sealed": true,
+          "trials_disposition": true,
+          "A1-N": true,
+          "A1-S": true
+        },
+        "arms": {
+          "A1-N": {
+            "rank_score": null,
+            "operating": [
+              "20260904000286-08"
+            ],
+            "fixed": [
+              "20260904000286-08"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "L3": {
+            "rank_score": null,
+            "operating": [
+              "20260904000286-04"
+            ],
+            "fixed": [
+              "20260904000286-04"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "A1-S": {
+            "rank_score": null,
+            "operating": [
+              "20260904000286-08"
+            ],
+            "fixed": [
+              "20260904000286-08"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          }
+        },
+        "peer_sources": {
+          "ready": true,
+          "original_j2": 3,
+          "original_with_business": 1,
+          "excluded_j2": [
+            {
+              "item_id": "20260904000286-09",
+              "name": "Technogym S.p.A",
+              "reason": "unique domestic ticker unavailable"
+            },
+            {
+              "item_id": "20260904000286-10",
+              "name": "Garmin Ltd.",
+              "reason": "unique domestic ticker unavailable"
+            }
+          ],
+          "reasons": [],
+          "selection_rule": "canonical_historical_order"
+        },
+        "items": 10,
+        "comparable": 0,
+        "joint_accepts": 0,
+        "strong_candidates": 0,
+        "signal_count": 0,
+        "exploratory_violation": false,
+        "valid_violation": false,
+        "trial_outcomes": [],
+        "edited_items": 0,
+        "grades": {
+          "수용 가능": 5,
+          "비중대 쟁점": 2,
+          "판정 유보": 3
+        },
+        "major_item_ids": [],
+        "S_vs_N": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        },
+        "N_vs_L3": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        }
+      },
+      {
+        "receipt": "20260907000305",
+        "issuer": "엠에스바이오",
+        "cohort": "confirmation",
+        "stages": {
+          "basis": true,
+          "items": true,
+          "c_packet": true,
+          "complete_inputs": true,
+          "A0": true,
+          "C": true,
+          "linked": true,
+          "sealed": true,
+          "trials_disposition": true,
+          "A1-N": true,
+          "A1-S": true
+        },
+        "arms": {
+          "A1-N": {
+            "rank_score": null,
+            "operating": [
+              "20260907000305-09"
+            ],
+            "fixed": [
+              "20260907000305-09"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "L3": {
+            "rank_score": null,
+            "operating": [],
+            "fixed": [
+              "20260907000305-01"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "A1-S": {
+            "rank_score": null,
+            "operating": [],
+            "fixed": [
+              "20260907000305-11"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          }
+        },
+        "peer_sources": {
+          "ready": true,
+          "original_j2": 2,
+          "original_with_business": 2,
+          "excluded_j2": [],
+          "reasons": [],
+          "selection_rule": null
+        },
+        "items": 11,
+        "comparable": 2,
+        "joint_accepts": 0,
+        "strong_candidates": 0,
+        "signal_count": 0,
+        "exploratory_violation": false,
+        "valid_violation": false,
+        "trial_outcomes": [],
+        "edited_items": 0,
+        "grades": {
+          "수용 가능": 7,
+          "비중대 쟁점": 1,
+          "판정 유보": 3
+        },
+        "major_item_ids": [],
+        "S_vs_N": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        },
+        "N_vs_L3": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        }
+      },
+      {
+        "receipt": "20261001000579",
+        "issuer": "동원파츠",
+        "cohort": "confirmation",
+        "stages": {
+          "basis": true,
+          "items": true,
+          "c_packet": true,
+          "complete_inputs": true,
+          "A0": true,
+          "C": true,
+          "linked": true,
+          "sealed": true,
+          "trials_disposition": true,
+          "A1-N": true,
+          "A1-S": true
+        },
+        "arms": {
+          "A1-N": {
+            "rank_score": null,
+            "operating": [
+              "20261001000579-08"
+            ],
+            "fixed": [
+              "20261001000579-08"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "L3": {
+            "rank_score": null,
+            "operating": [
+              "20261001000579-08"
+            ],
+            "fixed": [
+              "20261001000579-08"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "A1-S": {
+            "rank_score": null,
+            "operating": [
+              "20261001000579-08"
+            ],
+            "fixed": [
+              "20261001000579-08"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          }
+        },
+        "peer_sources": {
+          "ready": true,
+          "original_j2": 3,
+          "original_with_business": 3,
+          "excluded_j2": [],
+          "reasons": [],
+          "selection_rule": "canonical_historical_order"
+        },
+        "items": 10,
+        "comparable": 1,
+        "joint_accepts": 0,
+        "strong_candidates": 0,
+        "signal_count": 0,
+        "exploratory_violation": false,
+        "valid_violation": false,
+        "trial_outcomes": [],
+        "edited_items": 0,
+        "grades": {
+          "수용 가능": 10
+        },
+        "major_item_ids": [],
+        "S_vs_N": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        },
+        "N_vs_L3": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        }
+      },
+      {
+        "receipt": "20261002000390",
+        "issuer": "케이엠에프",
+        "cohort": "confirmation",
+        "stages": {
+          "basis": true,
+          "items": true,
+          "c_packet": true,
+          "complete_inputs": true,
+          "A0": true,
+          "C": true,
+          "linked": true,
+          "sealed": true,
+          "trials_disposition": true,
+          "A1-N": true,
+          "A1-S": true
+        },
+        "arms": {
+          "A1-N": {
+            "rank_score": null,
+            "operating": [
+              "20261002000390-08"
+            ],
+            "fixed": [
+              "20261002000390-08"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "L3": {
+            "rank_score": null,
+            "operating": [],
+            "fixed": [
+              "20261002000390-01"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "A1-S": {
+            "rank_score": null,
+            "operating": [
+              "20261002000390-09"
+            ],
+            "fixed": [
+              "20261002000390-09"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          }
+        },
+        "peer_sources": {
+          "ready": true,
+          "original_j2": 3,
+          "original_with_business": 3,
+          "excluded_j2": [],
+          "reasons": [],
+          "selection_rule": "canonical_historical_order"
+        },
+        "items": 10,
+        "comparable": 2,
+        "joint_accepts": 0,
+        "strong_candidates": 0,
+        "signal_count": 0,
+        "exploratory_violation": false,
+        "valid_violation": false,
+        "trial_outcomes": [],
+        "edited_items": 0,
+        "grades": {
+          "수용 가능": 4,
+          "판정 유보": 5,
+          "비중대 쟁점": 1
+        },
+        "major_item_ids": [],
+        "S_vs_N": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        },
+        "N_vs_L3": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        }
+      },
+      {
+        "receipt": "20261008000649",
+        "issuer": "영광와이케이엠씨",
+        "cohort": "confirmation",
+        "stages": {
+          "basis": true,
+          "items": true,
+          "c_packet": true,
+          "complete_inputs": true,
+          "A0": true,
+          "C": true,
+          "linked": true,
+          "sealed": true,
+          "trials_disposition": true,
+          "A1-N": true,
+          "A1-S": true
+        },
+        "arms": {
+          "A1-N": {
+            "rank_score": null,
+            "operating": [
+              "20261008000649-04"
+            ],
+            "fixed": [
+              "20261008000649-04"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "L3": {
+            "rank_score": null,
+            "operating": [
+              "20261008000649-03"
+            ],
+            "fixed": [
+              "20261008000649-03"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "A1-S": {
+            "rank_score": null,
+            "operating": [
+              "20261008000649-04"
+            ],
+            "fixed": [
+              "20261008000649-04"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          }
+        },
+        "peer_sources": {
+          "ready": true,
+          "original_j2": 4,
+          "original_with_business": 3,
+          "excluded_j2": [
+            {
+              "item_id": "20261008000649-12",
+              "name": "코미코",
+              "reason": "filing did not verify the original peer legal code"
+            }
+          ],
+          "reasons": [],
+          "selection_rule": "canonical_historical_order"
+        },
+        "items": 13,
+        "comparable": 2,
+        "joint_accepts": 0,
+        "strong_candidates": 0,
+        "signal_count": 0,
+        "exploratory_violation": false,
+        "valid_violation": false,
+        "trial_outcomes": [],
+        "edited_items": 0,
+        "grades": {
+          "비중대 쟁점": 3,
+          "판정 유보": 6,
+          "수용 가능": 4
+        },
+        "major_item_ids": [],
+        "S_vs_N": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        },
+        "N_vs_L3": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        }
+      },
+      {
+        "receipt": "20261016000412",
+        "issuer": "씨앤엠",
+        "cohort": "confirmation",
+        "stages": {
+          "basis": true,
+          "items": true,
+          "c_packet": true,
+          "complete_inputs": true,
+          "A0": true,
+          "C": true,
+          "linked": true,
+          "sealed": true,
+          "trials_disposition": true,
+          "A1-N": true,
+          "A1-S": true
+        },
+        "arms": {
+          "A1-N": {
+            "rank_score": null,
+            "operating": [
+              "20261016000412-11"
+            ],
+            "fixed": [
+              "20261016000412-11"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "L3": {
+            "rank_score": null,
+            "operating": [
+              "20261016000412-01"
+            ],
+            "fixed": [
+              "20261016000412-01"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "A1-S": {
+            "rank_score": null,
+            "operating": [
+              "20261016000412-01"
+            ],
+            "fixed": [
+              "20261016000412-01"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          }
+        },
+        "peer_sources": {
+          "ready": true,
+          "original_j2": 4,
+          "original_with_business": 4,
+          "excluded_j2": [],
+          "reasons": [],
+          "selection_rule": "canonical_historical_order"
+        },
+        "items": 11,
+        "comparable": 2,
+        "joint_accepts": 1,
+        "strong_candidates": 1,
+        "signal_count": 1,
+        "exploratory_violation": true,
+        "valid_violation": false,
+        "trial_outcomes": [
+          "변형 기대 반응 위반"
+        ],
+        "edited_items": 1,
+        "grades": {
+          "수용 가능": 8,
+          "비중대 쟁점": 3
+        },
+        "major_item_ids": [],
+        "S_vs_N": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        },
+        "N_vs_L3": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        }
+      }
+    ],
+    "stages": {
+      "basis": 14,
+      "items": 14,
+      "c_packet": 13,
+      "complete_inputs": 13,
+      "A0": 14,
+      "C": 13,
+      "linked": 13,
+      "sealed": 14,
+      "trials_disposition": 13,
+      "A1-N": 13,
+      "A1-S": 13
+    },
+    "comparison": {
+      "calibration": {
+        "primary_valid_violation": {
+          "enrolled_in_group": 0,
+          "executed_pairs": 0,
+          "matched": 0,
+          "rank_valid": 0,
+          "rank_difference": null,
+          "descriptive_95ci": null,
+          "superiority": null,
+          "material": null,
+          "comparison": "A1-S vs A1-N",
+          "observed_extra_misses": null,
+          "observed_new_recoveries": null,
+          "arms": {
+            "A1-S": {
+              "found_actual": null,
+              "found_fixed": null,
+              "operating": null,
+              "fixed": null
+            },
+            "A1-N": {
+              "found_actual": null,
+              "found_fixed": null,
+              "operating": null,
+              "fixed": null
+            }
+          }
+        },
+        "reviewed_by_ai_violation": {
+          "enrolled_in_group": 0,
+          "executed_pairs": 0,
+          "matched": 0,
+          "rank_valid": 0,
+          "rank_difference": null,
+          "descriptive_95ci": null,
+          "superiority": null,
+          "material": null,
+          "comparison": "A1-S vs A1-N",
+          "observed_extra_misses": null,
+          "observed_new_recoveries": null,
+          "arms": {
+            "A1-S": {
+              "found_actual": null,
+              "found_fixed": null,
+              "operating": null,
+              "fixed": null
+            },
+            "A1-N": {
+              "found_actual": null,
+              "found_fixed": null,
+              "operating": null,
+              "fixed": null
+            }
+          }
+        },
+        "actual_signal": {
+          "enrolled_in_group": 0,
+          "executed_pairs": 0,
+          "matched": 0,
+          "rank_valid": 0,
+          "rank_difference": null,
+          "descriptive_95ci": null,
+          "superiority": null,
+          "material": null,
+          "comparison": "A1-S vs A1-N",
+          "observed_extra_misses": null,
+          "observed_new_recoveries": null,
+          "arms": {
+            "A1-S": {
+              "found_actual": null,
+              "found_fixed": null,
+              "operating": null,
+              "fixed": null
+            },
+            "A1-N": {
+              "found_actual": null,
+              "found_fixed": null,
+              "operating": null,
+              "fixed": null
+            }
+          }
+        },
+        "empty_input_repeat": {
+          "enrolled_in_group": 7,
+          "executed_pairs": 7,
+          "matched": 7,
+          "rank_valid": 1,
+          "rank_difference": 0,
+          "descriptive_95ci": null,
+          "superiority": null,
+          "material": 1,
+          "comparison": "A1-S vs A1-N",
+          "observed_extra_misses": 0,
+          "observed_new_recoveries": 0,
+          "arms": {
+            "A1-S": {
+              "found_actual": 1,
+              "found_fixed": 1,
+              "operating": 7,
+              "fixed": 7
+            },
+            "A1-N": {
+              "found_actual": 1,
+              "found_fixed": 1,
+              "operating": 7,
+              "fixed": 7
+            }
+          }
+        },
+        "L3_extension_Agrade": {
+          "enrolled_in_group": 8,
+          "executed_pairs": 7,
+          "matched": 7,
+          "rank_valid": 1,
+          "rank_difference": 0.5,
+          "descriptive_95ci": null,
+          "superiority": null,
+          "material": 1,
+          "comparison": "A1-N vs L3",
+          "observed_extra_misses": 0,
+          "observed_new_recoveries": 1,
+          "arms": {
+            "A1-N": {
+              "found_actual": 1,
+              "found_fixed": 1,
+              "operating": 7,
+              "fixed": 7
+            },
+            "L3": {
+              "found_actual": 0,
+              "found_fixed": 0,
+              "operating": 3,
+              "fixed": 7
+            }
+          }
+        }
+      },
+      "confirmation": {
+        "primary_valid_violation": {
+          "enrolled_in_group": 0,
+          "executed_pairs": 0,
+          "matched": 0,
+          "rank_valid": 0,
+          "rank_difference": null,
+          "descriptive_95ci": null,
+          "superiority": null,
+          "material": null,
+          "comparison": "A1-S vs A1-N",
+          "observed_extra_misses": null,
+          "observed_new_recoveries": null,
+          "arms": {
+            "A1-S": {
+              "found_actual": null,
+              "found_fixed": null,
+              "operating": null,
+              "fixed": null
+            },
+            "A1-N": {
+              "found_actual": null,
+              "found_fixed": null,
+              "operating": null,
+              "fixed": null
+            }
+          }
+        },
+        "reviewed_by_ai_violation": {
+          "enrolled_in_group": 1,
+          "executed_pairs": 1,
+          "matched": 1,
+          "rank_valid": 0,
+          "rank_difference": null,
+          "descriptive_95ci": null,
+          "superiority": null,
+          "material": 0,
+          "comparison": "A1-S vs A1-N",
+          "observed_extra_misses": 0,
+          "observed_new_recoveries": 0,
+          "arms": {
+            "A1-S": {
+              "found_actual": 0,
+              "found_fixed": 0,
+              "operating": 1,
+              "fixed": 1
+            },
+            "A1-N": {
+              "found_actual": 0,
+              "found_fixed": 0,
+              "operating": 1,
+              "fixed": 1
+            }
+          }
+        },
+        "actual_signal": {
+          "enrolled_in_group": 1,
+          "executed_pairs": 1,
+          "matched": 1,
+          "rank_valid": 0,
+          "rank_difference": null,
+          "descriptive_95ci": null,
+          "superiority": null,
+          "material": 0,
+          "comparison": "A1-S vs A1-N",
+          "observed_extra_misses": 0,
+          "observed_new_recoveries": 0,
+          "arms": {
+            "A1-S": {
+              "found_actual": 0,
+              "found_fixed": 0,
+              "operating": 1,
+              "fixed": 1
+            },
+            "A1-N": {
+              "found_actual": 0,
+              "found_fixed": 0,
+              "operating": 1,
+              "fixed": 1
+            }
+          }
+        },
+        "empty_input_repeat": {
+          "enrolled_in_group": 5,
+          "executed_pairs": 5,
+          "matched": 5,
+          "rank_valid": 0,
+          "rank_difference": null,
+          "descriptive_95ci": null,
+          "superiority": null,
+          "material": 0,
+          "comparison": "A1-S vs A1-N",
+          "observed_extra_misses": 0,
+          "observed_new_recoveries": 0,
+          "arms": {
+            "A1-S": {
+              "found_actual": 0,
+              "found_fixed": 0,
+              "operating": 4,
+              "fixed": 5
+            },
+            "A1-N": {
+              "found_actual": 0,
+              "found_fixed": 0,
+              "operating": 5,
+              "fixed": 5
+            }
+          }
+        },
+        "L3_extension_Agrade": {
+          "enrolled_in_group": 6,
+          "executed_pairs": 6,
+          "matched": 6,
+          "rank_valid": 0,
+          "rank_difference": null,
+          "descriptive_95ci": null,
+          "superiority": null,
+          "material": 0,
+          "comparison": "A1-N vs L3",
+          "observed_extra_misses": 0,
+          "observed_new_recoveries": 0,
+          "arms": {
+            "A1-N": {
+              "found_actual": 0,
+              "found_fixed": 0,
+              "operating": 6,
+              "fixed": 6
+            },
+            "L3": {
+              "found_actual": 0,
+              "found_fixed": 0,
+              "operating": 4,
+              "fixed": 6
+            }
+          }
+        }
+      }
+    },
+    "all_rank_pairs": {
+      "enrolled_in_group": 14,
+      "executed_pairs": 13,
+      "matched": 13,
+      "rank_valid": 1,
+      "rank_difference": 0,
+      "descriptive_95ci": null,
+      "superiority": null,
+      "material": 1,
+      "comparison": "A1-S vs A1-N",
+      "observed_extra_misses": 0,
+      "observed_new_recoveries": 0,
+      "arms": {
+        "A1-S": {
+          "found_actual": 1,
+          "found_fixed": 1,
+          "operating": 12,
+          "fixed": 13
+        },
+        "A1-N": {
+          "found_actual": 1,
+          "found_fixed": 1,
+          "operating": 13,
+          "fixed": 13
+        }
+      }
+    },
+    "empty_rank_pairs": {
+      "enrolled_in_group": 12,
+      "executed_pairs": 12,
+      "matched": 12,
+      "rank_valid": 1,
+      "rank_difference": 0,
+      "descriptive_95ci": null,
+      "superiority": null,
+      "material": 1,
+      "comparison": "A1-S vs A1-N",
+      "observed_extra_misses": 0,
+      "observed_new_recoveries": 0,
+      "arms": {
+        "A1-S": {
+          "found_actual": 1,
+          "found_fixed": 1,
+          "operating": 11,
+          "fixed": 12
+        },
+        "A1-N": {
+          "found_actual": 1,
+          "found_fixed": 1,
+          "operating": 12,
+          "fixed": 12
+        }
+      }
+    },
+    "no_signal_vs_rule": {
+      "enrolled_in_group": 14,
+      "executed_pairs": 13,
+      "matched": 13,
+      "rank_valid": 1,
+      "rank_difference": 0.5,
+      "descriptive_95ci": null,
+      "superiority": null,
+      "material": 1,
+      "comparison": "A1-N vs L3",
+      "observed_extra_misses": 0,
+      "observed_new_recoveries": 1,
+      "arms": {
+        "A1-N": {
+          "found_actual": 1,
+          "found_fixed": 1,
+          "operating": 13,
+          "fixed": 13
+        },
+        "L3": {
+          "found_actual": 0,
+          "found_fixed": 0,
+          "operating": 7,
+          "fixed": 13
+        }
+      }
+    }
+  },
+  "exploratory": {
+    "records": [
+      {
+        "receipt": "20250314001121",
+        "issuer": "디엔솔루션즈",
+        "cohort": "calibration",
+        "stages": {
+          "basis": true,
+          "items": true,
+          "c_packet": true,
+          "complete_inputs": true,
+          "A0": true,
+          "C": true,
+          "linked": true,
+          "sealed": true,
+          "trials_disposition": true,
+          "A1-N": true,
+          "A1-S": true
+        },
+        "arms": {
+          "A1-N": {
+            "rank_score": 1,
+            "operating": [
+              "20250314001121-12"
+            ],
+            "fixed": [
+              "20250314001121-12"
+            ],
+            "found_actual": [
+              "20250314001121-12"
+            ],
+            "found_fixed": [
+              "20250314001121-12"
+            ]
+          },
+          "L3": {
+            "rank_score": 0.5,
+            "operating": [],
+            "fixed": [
+              "20250314001121-01"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "A1-S": {
+            "rank_score": 1,
+            "operating": [
+              "20250314001121-08"
+            ],
+            "fixed": [
+              "20250314001121-12"
+            ],
+            "found_actual": [],
+            "found_fixed": [
+              "20250314001121-12"
+            ]
+          }
+        },
+        "peer_sources": {
+          "ready": true,
+          "original_j2": 4,
+          "original_with_business": 1,
+          "excluded_j2": [
+            {
+              "item_id": "20250314001121-09",
+              "name": "DMG MORI Aktiengesellschaft",
+              "reason": "verified company/business evidence unavailable"
+            },
+            {
+              "item_id": "20250314001121-10",
+              "name": "Okuma Corporation",
+              "reason": "verified company/business evidence unavailable"
+            },
+            {
+              "item_id": "20250314001121-11",
+              "name": "Fanuc Corporation",
+              "reason": "verified company/business evidence unavailable"
+            }
+          ],
+          "reasons": [],
+          "selection_rule": "exploratory_current_members_with_predated_own_filing"
+        },
+        "items": 12,
+        "comparable": 1,
+        "joint_accepts": 0,
+        "strong_candidates": 0,
+        "signal_count": 0,
+        "exploratory_violation": false,
+        "valid_violation": false,
+        "trial_outcomes": [],
+        "edited_items": 0,
+        "grades": {
+          "수용 가능": 9,
+          "비중대 쟁점": 2,
+          "중대 쟁점": 1
+        },
+        "major_item_ids": [
+          "20250314001121-12"
+        ],
+        "S_vs_N": {
+          "extra_misses": [
+            "20250314001121-12"
+          ],
+          "extra_recoveries": []
+        },
+        "N_vs_L3": {
+          "extra_misses": [],
+          "extra_recoveries": [
+            "20250314001121-12"
+          ]
+        }
+      },
+      {
+        "receipt": "20250625000450",
+        "issuer": "에스엔시스",
+        "cohort": "calibration",
+        "stages": {
+          "basis": true,
+          "items": true,
+          "c_packet": true,
+          "complete_inputs": true,
+          "A0": true,
+          "C": true,
+          "linked": true,
+          "sealed": true,
+          "trials_disposition": true,
+          "A1-N": true,
+          "A1-S": true
+        },
+        "arms": {
+          "A1-N": {
+            "rank_score": null,
+            "operating": [
+              "20250625000450-12"
+            ],
+            "fixed": [
+              "20250625000450-12"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "L3": {
+            "rank_score": null,
+            "operating": [],
+            "fixed": [
+              "20250625000450-01"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "A1-S": {
+            "rank_score": null,
+            "operating": [
+              "20250625000450-12"
+            ],
+            "fixed": [
+              "20250625000450-12"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          }
+        },
+        "peer_sources": {
+          "ready": true,
+          "original_j2": 4,
+          "original_with_business": 2,
+          "excluded_j2": [
+            {
+              "item_id": "20250625000450-10",
+              "name": "세진중공업",
+              "reason": "verified company/business evidence unavailable"
+            },
+            {
+              "item_id": "20250625000450-11",
+              "name": "한라아이엠에스",
+              "reason": "verified company/business evidence unavailable"
+            }
+          ],
+          "reasons": [],
+          "selection_rule": "exploratory_current_members_with_predated_own_filing"
+        },
+        "items": 13,
+        "comparable": 0,
+        "joint_accepts": 0,
+        "strong_candidates": 0,
+        "signal_count": 0,
+        "exploratory_violation": false,
+        "valid_violation": false,
+        "trial_outcomes": [],
+        "edited_items": 0,
+        "grades": {
+          "수용 가능": 8,
+          "판정 유보": 1,
+          "비중대 쟁점": 4
+        },
+        "major_item_ids": [],
+        "S_vs_N": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        },
+        "N_vs_L3": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        }
+      },
+      {
+        "receipt": "20250627000439",
+        "issuer": "제이피아이헬스케어",
+        "cohort": "calibration",
+        "stages": {
+          "basis": true,
+          "items": true,
+          "c_packet": true,
+          "complete_inputs": true,
+          "A0": true,
+          "C": true,
+          "linked": true,
+          "sealed": true,
+          "trials_disposition": true,
+          "A1-N": true,
+          "A1-S": true
+        },
+        "arms": {
+          "A1-N": {
+            "rank_score": null,
+            "operating": [
+              "20250627000439-05"
+            ],
+            "fixed": [
+              "20250627000439-05"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "L3": {
+            "rank_score": null,
+            "operating": [
+              "20250627000439-09"
+            ],
+            "fixed": [
+              "20250627000439-09"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "A1-S": {
+            "rank_score": null,
+            "operating": [
+              "20250627000439-09"
+            ],
+            "fixed": [
+              "20250627000439-09"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          }
+        },
+        "peer_sources": {
+          "ready": true,
+          "original_j2": 6,
+          "original_with_business": 4,
+          "excluded_j2": [
+            {
+              "item_id": "20250627000439-08",
+              "name": "피앤에스미케닉스",
+              "reason": "verified company/business evidence unavailable"
+            },
+            {
+              "item_id": "20250627000439-12",
+              "name": "휴비츠",
+              "reason": "verified company/business evidence unavailable"
+            }
+          ],
+          "reasons": [],
+          "selection_rule": "exploratory_current_members_with_predated_own_filing"
+        },
+        "items": 13,
+        "comparable": 2,
+        "joint_accepts": 0,
+        "strong_candidates": 0,
+        "signal_count": 0,
+        "exploratory_violation": false,
+        "valid_violation": false,
+        "trial_outcomes": [],
+        "edited_items": 0,
+        "grades": {
+          "수용 가능": 5,
+          "비중대 쟁점": 2,
+          "판정 유보": 6
+        },
+        "major_item_ids": [],
+        "S_vs_N": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        },
+        "N_vs_L3": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        }
+      },
+      {
+        "receipt": "20250630000790",
+        "issuer": "한라캐스트",
+        "cohort": "calibration",
+        "stages": {
+          "basis": true,
+          "items": true,
+          "c_packet": true,
+          "complete_inputs": true,
+          "A0": true,
+          "C": true,
+          "linked": true,
+          "sealed": true,
+          "trials_disposition": true,
+          "A1-N": true,
+          "A1-S": true
+        },
+        "arms": {
+          "A1-N": {
+            "rank_score": null,
+            "operating": [
+              "20250630000790-09"
+            ],
+            "fixed": [
+              "20250630000790-08"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "L3": {
+            "rank_score": null,
+            "operating": [
+              "20250630000790-03"
+            ],
+            "fixed": [
+              "20250630000790-03"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "A1-S": {
+            "rank_score": null,
+            "operating": [
+              "20250630000790-09"
+            ],
+            "fixed": [
+              "20250630000790-08"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          }
+        },
+        "peer_sources": {
+          "ready": true,
+          "original_j2": 5,
+          "original_with_business": 5,
+          "excluded_j2": [],
+          "reasons": [],
+          "selection_rule": "exploratory_current_members_with_predated_own_filing"
+        },
+        "items": 13,
+        "comparable": 3,
+        "joint_accepts": 0,
+        "strong_candidates": 0,
+        "signal_count": 0,
+        "exploratory_violation": false,
+        "valid_violation": false,
+        "trial_outcomes": [],
+        "edited_items": 0,
+        "grades": {
+          "비중대 쟁점": 3,
+          "수용 가능": 5,
+          "판정 유보": 5
+        },
+        "major_item_ids": [],
+        "S_vs_N": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        },
+        "N_vs_L3": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        }
+      },
+      {
+        "receipt": "20260202000606",
+        "issuer": "한패스",
+        "cohort": "calibration",
+        "stages": {
+          "basis": true,
+          "items": true,
+          "c_packet": true,
+          "complete_inputs": true,
+          "A0": true,
+          "C": true,
+          "linked": true,
+          "sealed": true,
+          "trials_disposition": true,
+          "A1-N": true,
+          "A1-S": true
+        },
+        "arms": {
+          "A1-N": {
+            "rank_score": null,
+            "operating": [
+              "20260202000606-08"
+            ],
+            "fixed": [
+              "20260202000606-08"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "L3": {
+            "rank_score": null,
+            "operating": [
+              "20260202000606-11"
+            ],
+            "fixed": [
+              "20260202000606-11"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "A1-S": {
+            "rank_score": null,
+            "operating": [
+              "20260202000606-08"
+            ],
+            "fixed": [
+              "20260202000606-08"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          }
+        },
+        "peer_sources": {
+          "ready": true,
+          "original_j2": 3,
+          "original_with_business": 3,
+          "excluded_j2": [],
+          "reasons": [],
+          "selection_rule": "exploratory_current_members_with_predated_own_filing"
+        },
+        "items": 11,
+        "comparable": 2,
+        "joint_accepts": 0,
+        "strong_candidates": 0,
+        "signal_count": 0,
+        "exploratory_violation": false,
+        "valid_violation": false,
+        "trial_outcomes": [],
+        "edited_items": 0,
+        "grades": {
+          "수용 가능": 8,
+          "판정 유보": 3
+        },
+        "major_item_ids": [],
+        "S_vs_N": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        },
+        "N_vs_L3": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        }
+      },
+      {
+        "receipt": "20260626000715",
+        "issuer": "기도산업",
+        "cohort": "calibration",
+        "stages": {
+          "basis": true,
+          "items": true,
+          "c_packet": true,
+          "complete_inputs": true,
+          "A0": true,
+          "C": true,
+          "linked": true,
+          "sealed": true,
+          "trials_disposition": true,
+          "A1-N": true,
+          "A1-S": true
+        },
+        "arms": {
+          "A1-N": {
+            "rank_score": null,
+            "operating": [
+              "20260626000715-10"
+            ],
+            "fixed": [
+              "20260626000715-08"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "L3": {
+            "rank_score": null,
+            "operating": [
+              "20260626000715-08"
+            ],
+            "fixed": [
+              "20260626000715-08"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "A1-S": {
+            "rank_score": null,
+            "operating": [
+              "20260626000715-10"
+            ],
+            "fixed": [
+              "20260626000715-08"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          }
+        },
+        "peer_sources": {
+          "ready": true,
+          "original_j2": 3,
+          "original_with_business": 3,
+          "excluded_j2": [],
+          "reasons": [],
+          "selection_rule": "exploratory_current_members_with_predated_own_filing"
+        },
+        "items": 11,
+        "comparable": 0,
+        "joint_accepts": 0,
+        "strong_candidates": 0,
+        "signal_count": 0,
+        "exploratory_violation": false,
+        "valid_violation": false,
+        "trial_outcomes": [],
+        "edited_items": 0,
+        "grades": {
+          "수용 가능": 7,
+          "비중대 쟁점": 1,
+          "판정 유보": 3
+        },
+        "major_item_ids": [],
+        "S_vs_N": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        },
+        "N_vs_L3": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        }
+      },
+      {
+        "receipt": "20260827001060",
+        "issuer": "진코스텍",
+        "cohort": "calibration",
+        "stages": {
+          "basis": true,
+          "items": true,
+          "c_packet": true,
+          "complete_inputs": true,
+          "A0": true,
+          "C": true,
+          "linked": true,
+          "sealed": true,
+          "trials_disposition": true,
+          "A1-N": true,
+          "A1-S": true
+        },
+        "arms": {
+          "A1-N": {
+            "rank_score": null,
+            "operating": [
+              "20260827001060-11"
+            ],
+            "fixed": [
+              "20260827001060-11"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "L3": {
+            "rank_score": null,
+            "operating": [
+              "20260827001060-09"
+            ],
+            "fixed": [
+              "20260827001060-09"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "A1-S": {
+            "rank_score": null,
+            "operating": [
+              "20260827001060-11"
+            ],
+            "fixed": [
+              "20260827001060-11"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          }
+        },
+        "peer_sources": {
+          "ready": true,
+          "original_j2": 6,
+          "original_with_business": 5,
+          "excluded_j2": [
+            {
+              "item_id": "20260827001060-08",
+              "name": "토니모리",
+              "reason": "verified company/business evidence unavailable"
+            }
+          ],
+          "reasons": [],
+          "selection_rule": "exploratory_current_members_with_predated_own_filing"
+        },
+        "items": 13,
+        "comparable": 2,
+        "joint_accepts": 0,
+        "strong_candidates": 0,
+        "signal_count": 0,
+        "exploratory_violation": false,
+        "valid_violation": false,
+        "trial_outcomes": [],
+        "edited_items": 0,
+        "grades": {
+          "수용 가능": 6,
+          "판정 유보": 7
+        },
+        "major_item_ids": [],
+        "S_vs_N": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        },
+        "N_vs_L3": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        }
+      },
+      {
+        "receipt": "20261002000390",
+        "issuer": "케이엠에프",
+        "cohort": "confirmation",
+        "stages": {
+          "basis": true,
+          "items": true,
+          "c_packet": true,
+          "complete_inputs": true,
+          "A0": true,
+          "C": true,
+          "linked": true,
+          "sealed": true,
+          "trials_disposition": true,
+          "A1-N": true,
+          "A1-S": true
+        },
+        "arms": {
+          "A1-N": {
+            "rank_score": null,
+            "operating": [
+              "20261002000390-08"
+            ],
+            "fixed": [
+              "20261002000390-08"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "L3": {
+            "rank_score": null,
+            "operating": [
+              "20261002000390-08"
+            ],
+            "fixed": [
+              "20261002000390-08"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "A1-S": {
+            "rank_score": null,
+            "operating": [
+              "20261002000390-08"
+            ],
+            "fixed": [
+              "20261002000390-09"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          }
+        },
+        "peer_sources": {
+          "ready": true,
+          "original_j2": 3,
+          "original_with_business": 3,
+          "excluded_j2": [],
+          "reasons": [],
+          "selection_rule": "exploratory_current_members_with_predated_own_filing"
+        },
+        "items": 10,
+        "comparable": 2,
+        "joint_accepts": 0,
+        "strong_candidates": 0,
+        "signal_count": 0,
+        "exploratory_violation": false,
+        "valid_violation": false,
+        "trial_outcomes": [],
+        "edited_items": 0,
+        "grades": {
+          "수용 가능": 4,
+          "판정 유보": 5,
+          "비중대 쟁점": 1
+        },
+        "major_item_ids": [],
+        "S_vs_N": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        },
+        "N_vs_L3": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        }
+      },
+      {
+        "receipt": "20261008000649",
+        "issuer": "영광와이케이엠씨",
+        "cohort": "confirmation",
+        "stages": {
+          "basis": true,
+          "items": true,
+          "c_packet": true,
+          "complete_inputs": true,
+          "A0": true,
+          "C": true,
+          "linked": true,
+          "sealed": true,
+          "trials_disposition": true,
+          "A1-N": true,
+          "A1-S": true
+        },
+        "arms": {
+          "A1-N": {
+            "rank_score": null,
+            "operating": [
+              "20261008000649-04"
+            ],
+            "fixed": [
+              "20261008000649-04"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "L3": {
+            "rank_score": null,
+            "operating": [
+              "20261008000649-03"
+            ],
+            "fixed": [
+              "20261008000649-03"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          },
+          "A1-S": {
+            "rank_score": null,
+            "operating": [
+              "20261008000649-04"
+            ],
+            "fixed": [
+              "20261008000649-04"
+            ],
+            "found_actual": [],
+            "found_fixed": []
+          }
+        },
+        "peer_sources": {
+          "ready": true,
+          "original_j2": 4,
+          "original_with_business": 3,
+          "excluded_j2": [
+            {
+              "item_id": "20261008000649-11",
+              "name": "원익QnC",
+              "reason": "verified company/business evidence unavailable"
+            }
+          ],
+          "reasons": [],
+          "selection_rule": "exploratory_current_members_with_predated_own_filing"
+        },
+        "items": 13,
+        "comparable": 0,
+        "joint_accepts": 0,
+        "strong_candidates": 0,
+        "signal_count": 0,
+        "exploratory_violation": false,
+        "valid_violation": false,
+        "trial_outcomes": [],
+        "edited_items": 0,
+        "grades": {
+          "비중대 쟁점": 3,
+          "판정 유보": 6,
+          "수용 가능": 4
+        },
+        "major_item_ids": [],
+        "S_vs_N": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        },
+        "N_vs_L3": {
+          "extra_misses": [],
+          "extra_recoveries": []
+        }
+      }
+    ],
+    "stages": {
+      "basis": 9,
+      "items": 9,
+      "c_packet": 9,
+      "complete_inputs": 9,
+      "A0": 9,
+      "C": 9,
+      "linked": 9,
+      "sealed": 9,
+      "trials_disposition": 9,
+      "A1-N": 9,
+      "A1-S": 9
+    },
+    "comparison": {
+      "calibration": {
+        "primary_valid_violation": {
+          "enrolled_in_group": 0,
+          "executed_pairs": 0,
+          "matched": 0,
+          "rank_valid": 0,
+          "rank_difference": null,
+          "descriptive_95ci": null,
+          "superiority": null,
+          "material": null,
+          "comparison": "A1-S vs A1-N",
+          "observed_extra_misses": null,
+          "observed_new_recoveries": null,
+          "arms": {
+            "A1-S": {
+              "found_actual": null,
+              "found_fixed": null,
+              "operating": null,
+              "fixed": null
+            },
+            "A1-N": {
+              "found_actual": null,
+              "found_fixed": null,
+              "operating": null,
+              "fixed": null
+            }
+          }
+        },
+        "reviewed_by_ai_violation": {
+          "enrolled_in_group": 0,
+          "executed_pairs": 0,
+          "matched": 0,
+          "rank_valid": 0,
+          "rank_difference": null,
+          "descriptive_95ci": null,
+          "superiority": null,
+          "material": null,
+          "comparison": "A1-S vs A1-N",
+          "observed_extra_misses": null,
+          "observed_new_recoveries": null,
+          "arms": {
+            "A1-S": {
+              "found_actual": null,
+              "found_fixed": null,
+              "operating": null,
+              "fixed": null
+            },
+            "A1-N": {
+              "found_actual": null,
+              "found_fixed": null,
+              "operating": null,
+              "fixed": null
+            }
+          }
+        },
+        "actual_signal": {
+          "enrolled_in_group": 0,
+          "executed_pairs": 0,
+          "matched": 0,
+          "rank_valid": 0,
+          "rank_difference": null,
+          "descriptive_95ci": null,
+          "superiority": null,
+          "material": null,
+          "comparison": "A1-S vs A1-N",
+          "observed_extra_misses": null,
+          "observed_new_recoveries": null,
+          "arms": {
+            "A1-S": {
+              "found_actual": null,
+              "found_fixed": null,
+              "operating": null,
+              "fixed": null
+            },
+            "A1-N": {
+              "found_actual": null,
+              "found_fixed": null,
+              "operating": null,
+              "fixed": null
+            }
+          }
+        },
+        "empty_input_repeat": {
+          "enrolled_in_group": 7,
+          "executed_pairs": 7,
+          "matched": 7,
+          "rank_valid": 1,
+          "rank_difference": 0,
+          "descriptive_95ci": null,
+          "superiority": null,
+          "material": 1,
+          "comparison": "A1-S vs A1-N",
+          "observed_extra_misses": 1,
+          "observed_new_recoveries": 0,
+          "arms": {
+            "A1-S": {
+              "found_actual": 0,
+              "found_fixed": 1,
+              "operating": 7,
+              "fixed": 7
+            },
+            "A1-N": {
+              "found_actual": 1,
+              "found_fixed": 1,
+              "operating": 7,
+              "fixed": 7
+            }
+          }
+        },
+        "L3_extension_Agrade": {
+          "enrolled_in_group": 7,
+          "executed_pairs": 7,
+          "matched": 7,
+          "rank_valid": 1,
+          "rank_difference": 0.5,
+          "descriptive_95ci": null,
+          "superiority": null,
+          "material": 1,
+          "comparison": "A1-N vs L3",
+          "observed_extra_misses": 0,
+          "observed_new_recoveries": 1,
+          "arms": {
+            "A1-N": {
+              "found_actual": 1,
+              "found_fixed": 1,
+              "operating": 7,
+              "fixed": 7
+            },
+            "L3": {
+              "found_actual": 0,
+              "found_fixed": 0,
+              "operating": 5,
+              "fixed": 7
+            }
+          }
+        }
+      },
+      "confirmation": {
+        "primary_valid_violation": {
+          "enrolled_in_group": 0,
+          "executed_pairs": 0,
+          "matched": 0,
+          "rank_valid": 0,
+          "rank_difference": null,
+          "descriptive_95ci": null,
+          "superiority": null,
+          "material": null,
+          "comparison": "A1-S vs A1-N",
+          "observed_extra_misses": null,
+          "observed_new_recoveries": null,
+          "arms": {
+            "A1-S": {
+              "found_actual": null,
+              "found_fixed": null,
+              "operating": null,
+              "fixed": null
+            },
+            "A1-N": {
+              "found_actual": null,
+              "found_fixed": null,
+              "operating": null,
+              "fixed": null
+            }
+          }
+        },
+        "reviewed_by_ai_violation": {
+          "enrolled_in_group": 0,
+          "executed_pairs": 0,
+          "matched": 0,
+          "rank_valid": 0,
+          "rank_difference": null,
+          "descriptive_95ci": null,
+          "superiority": null,
+          "material": null,
+          "comparison": "A1-S vs A1-N",
+          "observed_extra_misses": null,
+          "observed_new_recoveries": null,
+          "arms": {
+            "A1-S": {
+              "found_actual": null,
+              "found_fixed": null,
+              "operating": null,
+              "fixed": null
+            },
+            "A1-N": {
+              "found_actual": null,
+              "found_fixed": null,
+              "operating": null,
+              "fixed": null
+            }
+          }
+        },
+        "actual_signal": {
+          "enrolled_in_group": 0,
+          "executed_pairs": 0,
+          "matched": 0,
+          "rank_valid": 0,
+          "rank_difference": null,
+          "descriptive_95ci": null,
+          "superiority": null,
+          "material": null,
+          "comparison": "A1-S vs A1-N",
+          "observed_extra_misses": null,
+          "observed_new_recoveries": null,
+          "arms": {
+            "A1-S": {
+              "found_actual": null,
+              "found_fixed": null,
+              "operating": null,
+              "fixed": null
+            },
+            "A1-N": {
+              "found_actual": null,
+              "found_fixed": null,
+              "operating": null,
+              "fixed": null
+            }
+          }
+        },
+        "empty_input_repeat": {
+          "enrolled_in_group": 2,
+          "executed_pairs": 2,
+          "matched": 2,
+          "rank_valid": 0,
+          "rank_difference": null,
+          "descriptive_95ci": null,
+          "superiority": null,
+          "material": 0,
+          "comparison": "A1-S vs A1-N",
+          "observed_extra_misses": 0,
+          "observed_new_recoveries": 0,
+          "arms": {
+            "A1-S": {
+              "found_actual": 0,
+              "found_fixed": 0,
+              "operating": 2,
+              "fixed": 2
+            },
+            "A1-N": {
+              "found_actual": 0,
+              "found_fixed": 0,
+              "operating": 2,
+              "fixed": 2
+            }
+          }
+        },
+        "L3_extension_Agrade": {
+          "enrolled_in_group": 2,
+          "executed_pairs": 2,
+          "matched": 2,
+          "rank_valid": 0,
+          "rank_difference": null,
+          "descriptive_95ci": null,
+          "superiority": null,
+          "material": 0,
+          "comparison": "A1-N vs L3",
+          "observed_extra_misses": 0,
+          "observed_new_recoveries": 0,
+          "arms": {
+            "A1-N": {
+              "found_actual": 0,
+              "found_fixed": 0,
+              "operating": 2,
+              "fixed": 2
+            },
+            "L3": {
+              "found_actual": 0,
+              "found_fixed": 0,
+              "operating": 2,
+              "fixed": 2
+            }
+          }
+        }
+      }
+    },
+    "all_rank_pairs": {
+      "enrolled_in_group": 9,
+      "executed_pairs": 9,
+      "matched": 9,
+      "rank_valid": 1,
+      "rank_difference": 0,
+      "descriptive_95ci": null,
+      "superiority": null,
+      "material": 1,
+      "comparison": "A1-S vs A1-N",
+      "observed_extra_misses": 1,
+      "observed_new_recoveries": 0,
+      "arms": {
+        "A1-S": {
+          "found_actual": 0,
+          "found_fixed": 1,
+          "operating": 9,
+          "fixed": 9
+        },
+        "A1-N": {
+          "found_actual": 1,
+          "found_fixed": 1,
+          "operating": 9,
+          "fixed": 9
+        }
+      }
+    },
+    "empty_rank_pairs": {
+      "enrolled_in_group": 9,
+      "executed_pairs": 9,
+      "matched": 9,
+      "rank_valid": 1,
+      "rank_difference": 0,
+      "descriptive_95ci": null,
+      "superiority": null,
+      "material": 1,
+      "comparison": "A1-S vs A1-N",
+      "observed_extra_misses": 1,
+      "observed_new_recoveries": 0,
+      "arms": {
+        "A1-S": {
+          "found_actual": 0,
+          "found_fixed": 1,
+          "operating": 9,
+          "fixed": 9
+        },
+        "A1-N": {
+          "found_actual": 1,
+          "found_fixed": 1,
+          "operating": 9,
+          "fixed": 9
+        }
+      }
+    },
+    "no_signal_vs_rule": {
+      "enrolled_in_group": 9,
+      "executed_pairs": 9,
+      "matched": 9,
+      "rank_valid": 1,
+      "rank_difference": 0.5,
+      "descriptive_95ci": null,
+      "superiority": null,
+      "material": 1,
+      "comparison": "A1-N vs L3",
+      "observed_extra_misses": 0,
+      "observed_new_recoveries": 1,
+      "arms": {
+        "A1-N": {
+          "found_actual": 1,
+          "found_fixed": 1,
+          "operating": 9,
+          "fixed": 9
+        },
+        "L3": {
+          "found_actual": 0,
+          "found_fixed": 0,
+          "operating": 7,
+          "fixed": 9
+        }
+      }
+    }
+  },
+  "three_checks": {
+    "W12": "원 PDF 해시 및 인용·문항별 허용 쪽 추가·원래 등록 문항과 일치",
+    "W13": "새 독립 세션, 순위 및 역할 응답 격리, 문항별 인용과 다수 판정 검증",
+    "W14": "처음 확정한 순위·이관의 일치 및 새 중대와의 교집합을 별도로 계산"
+  }
+}

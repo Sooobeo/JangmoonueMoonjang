@@ -1,0 +1,191 @@
+{
+  "roster_count": 29,
+  "reviewed": 29,
+  "missing_reviews": [],
+  "approved_request_count": 28,
+  "reusable_results_count": 1,
+  "case_names_only_equivalence_checks": 58,
+  "case_names_only_equivalence_failures": 0,
+  "scope_rule": "고유명 자리에 자료에 이미 쓰이는 [고유명]만 사용하고 원문 어휘를 추가하지 않았다. 이름에 붙은 교육센터, 교과서, AD 등 관련 분류 표기는 그대로 남겼다.",
+  "numerals_inside_product_spellings_only": [],
+  "quantitative_and_negative_word_conversion_count": 0,
+  "manifest_sha256": "cf5c2274829ef305176785a933c6b01f56d64499f88540bd426333eb664ebd3b",
+  "decision_manifest": "ipo_agent_eval/reports/c2_redesign/extension/masking/extension_overlay_manifest.json",
+  "source_review": "ipo_agent_eval/reports/c2_redesign/extension/masking/extension_substitutions.json",
+  "cases": [
+    {
+      "folder": "20260105_카나프테라퓨틱스",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20260105_카나프테라퓨틱스/재식별.json",
+      "literal_rules": 18
+    },
+    {
+      "folder": "20260113_케이뱅크",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20260113_케이뱅크/재식별.json",
+      "literal_rules": 4
+    },
+    {
+      "folder": "20260119_아이엠바이오로직스",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20260119_아이엠바이오로직스/재식별.json",
+      "literal_rules": 12
+    },
+    {
+      "folder": "20260119_에스팀",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20260119_에스팀/재식별.json",
+      "literal_rules": 16
+    },
+    {
+      "folder": "20260211_코스모로보틱스",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20260211_코스모로보틱스/재식별.json",
+      "literal_rules": 5
+    },
+    {
+      "folder": "20260325_마키나락스",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20260325_마키나락스/재식별.json",
+      "literal_rules": 11
+    },
+    {
+      "folder": "20260402_폴레드",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20260402_폴레드/재식별.json",
+      "literal_rules": 8
+    },
+    {
+      "folder": "20260109_리센스메디컬",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20260109_리센스메디컬/재식별.json",
+      "literal_rules": 11
+    },
+    {
+      "folder": "20260120_메쥬",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20260120_메쥬/재식별.json",
+      "literal_rules": 11
+    },
+    {
+      "folder": "20260130_인벤테라",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20260130_인벤테라/재식별.json",
+      "literal_rules": 11
+    },
+    {
+      "folder": "20260522_레메디",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20260522_레메디/재식별.json",
+      "literal_rules": 4
+    },
+    {
+      "folder": "20260616_에이치엘지노믹스",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20260616_에이치엘지노믹스/재식별.json",
+      "literal_rules": 8
+    },
+    {
+      "folder": "20260624_딜리셔스",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20260624_딜리셔스/재식별.json",
+      "literal_rules": 11
+    },
+    {
+      "folder": "20260626_해치텍",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20260626_해치텍/재식별.json",
+      "literal_rules": 3
+    },
+    {
+      "folder": "20260821_멜콘",
+      "status": "unchanged",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20260821_멜콘/재식별.json",
+      "literal_rules": 0
+    },
+    {
+      "folder": "20260821_엘리스",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20260821_엘리스/재식별.json",
+      "literal_rules": 6
+    },
+    {
+      "folder": "20260825_래블업",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20260825_래블업/재식별.json",
+      "literal_rules": 7
+    },
+    {
+      "folder": "20260828_엠비디",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20260828_엠비디/재식별.json",
+      "literal_rules": 10
+    },
+    {
+      "folder": "20260908_바로팜",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20260908_바로팜/재식별.json",
+      "literal_rules": 14
+    },
+    {
+      "folder": "20260903_티앤이코리아",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20260903_티앤이코리아/재식별.json",
+      "literal_rules": 4
+    },
+    {
+      "folder": "20260911_디티에스",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20260911_디티에스/재식별.json",
+      "literal_rules": 5
+    },
+    {
+      "folder": "20260921_에이엘로봇",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20260921_에이엘로봇/재식별.json",
+      "literal_rules": 5
+    },
+    {
+      "folder": "20260921_영광",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20260921_영광/재식별.json",
+      "literal_rules": 5
+    },
+    {
+      "folder": "20260921_이에스티",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20260921_이에스티/재식별.json",
+      "literal_rules": 5
+    },
+    {
+      "folder": "20260921_하나에어로",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20260921_하나에어로/재식별.json",
+      "literal_rules": 5
+    },
+    {
+      "folder": "20261016_제이앤티지",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20261016_제이앤티지/재식별.json",
+      "literal_rules": 7
+    },
+    {
+      "folder": "20260928_넥스아이",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20260928_넥스아이/재식별.json",
+      "literal_rules": 14
+    },
+    {
+      "folder": "20261019_에스에프씨",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20261019_에스에프씨/재식별.json",
+      "literal_rules": 7
+    },
+    {
+      "folder": "20260929_옵토닉스",
+      "status": "amended",
+      "baseline_reidentification_source": "ipo_agent_eval/reports/c2_redesign/extension/results/extension/20260929_옵토닉스/재식별.json",
+      "literal_rules": 5
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "filename": "freeze_v3.json",
+  "frozen_input_sha256": "b2c26d3237f1229e74d8055a883b8c5cc947cd511f6438dca0a0c96c83929d6f",
+  "checked": [
+    {
+      "item": "20261110000330-11",
+      "role": "A0",
+      "pivots": [
+        "F3"
+      ],
+      "forms_count": 3,
+      "source_count": 3
+    },
+    {
+      "item": "20261110000330-11",
+      "role": "C",
+      "pivots": [
+        "F2"
+      ],
+      "forms_count": 3,
+      "source_count": 2
+    },
+    {
+      "item": "20261110000330-12",
+      "role": "A0",
+      "pivots": [
+        "F3"
+      ],
+      "forms_count": 3,
+      "source_count": 3
+    },
+    {
+      "item": "20261110000330-12",
+      "role": "C",
+      "pivots": [
+        "F3"
+      ],
+      "forms_count": 3,
+      "source_count": 3
+    },
+    {
+      "item": "20261110000330-13",
+      "role": "A0",
+      "pivots": [
+        "F2"
+      ],
+      "forms_count": 3,
+      "source_count": 2
+    },
+    {
+      "item": "20261110000330-13",
+      "role": "C",
+      "pivots": [
+        "F2",
+        "F3"
+      ],
+      "forms_count": 3,
+      "source_count": 3
+    },
+    {
+      "item": "20261117000140-02",
+      "role": "A0",
+      "pivots": [
+        "F3",
+        "F4"
+      ],
+      "forms_count": 3,
+      "source_count": 4
+    },
+    {
+      "item": "20261117000140-02",
+      "role": "C",
+      "pivots": [
+        "F3"
+      ],
+      "forms_count": 3,
+      "source_count": 3
+    }
+  ],
+  "wire_payload_hashes_verified": 24,
+  "source_and_format_direction_passed": true,
+  "renewed_direct_production_quote_verified": true,
+  "outcome_blinding": "기존 역할의 네 선정 행, 최초 자료, 시험 전 파일만 읽음. 변형 응답, 채점, 순위 미열람."
+}

@@ -3,12 +3,15 @@ $ErrorActionPreference = 'Stop'
 $word = $null
 $document = $null
 try {
+  Write-Output 'Starting Word'
   $word = New-Object -ComObject Word.Application
   $word.Visible = $false
   $word.DisplayAlerts = 0
-  $document = $word.Documents.Open($InputPath, $false, $true, $false)
-  $document.Fields.Update() | Out-Null
-  $document.ExportAsFixedFormat($OutputPath, 17)
+  Write-Output 'Opening document'
+  $document = $word.Documents.OpenNoRepairDialog($InputPath, $false, $true, $false)
+  Write-Output 'Exporting Word PDF'
+  $document.ExportAsFixedFormat($OutputPath, 17, $false, 0, 0, 1, 1, 0, $true, $false, 0, $false, $true, $false)
+  Write-Output 'PDF written'
   $document.Close(0)
   $document = $null
   $word.Quit()

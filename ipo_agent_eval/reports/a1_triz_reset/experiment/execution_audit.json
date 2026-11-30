@@ -1,0 +1,78 @@
+{
+  "model": "gpt-6.1-terra",
+  "returned_models": [
+    "gpt-6.1-terra"
+  ],
+  "provider_ids": 60,
+  "exact_payloads_verified": 60,
+  "accounting": {
+    "attempts": 60,
+    "known_usage": 60,
+    "unknown_or_pending": 0,
+    "known_standard_usd": 0.383287,
+    "accounted_ceiling_usd": 0.42957
+  },
+  "groups": {
+    "screen_new": {
+      "requests": 6,
+      "known_usage": 6,
+      "input_tokens": 2712,
+      "cached_input_tokens": 0,
+      "output_tokens": 2066,
+      "seconds": 45.6044772999885,
+      "standard_uncached_estimated_usd": 0.013042
+    },
+    "trial_historical": {
+      "requests": 24,
+      "known_usage": 24,
+      "input_tokens": 9504,
+      "cached_input_tokens": 0,
+      "output_tokens": 6442,
+      "seconds": 124.57912139993277,
+      "standard_uncached_estimated_usd": 0.041714
+    },
+    "trial_new": {
+      "requests": 12,
+      "known_usage": 12,
+      "input_tokens": 5399,
+      "cached_input_tokens": 0,
+      "output_tokens": 3695,
+      "seconds": 66.29597630002536,
+      "standard_uncached_estimated_usd": 0.023874
+    },
+    "A1_without": {
+      "requests": 8,
+      "known_usage": 8,
+      "input_tokens": 74793,
+      "cached_input_tokens": 0,
+      "output_tokens": 12998,
+      "seconds": 179.37687169999117,
+      "standard_uncached_estimated_usd": 0.139783
+    },
+    "A1_with": {
+      "requests": 8,
+      "known_usage": 8,
+      "input_tokens": 75422,
+      "cached_input_tokens": 0,
+      "output_tokens": 11680,
+      "seconds": 161.60075459996006,
+      "standard_uncached_estimated_usd": 0.133822
+    },
+    "A1_hold": {
+      "requests": 2,
+      "known_usage": 2,
+      "input_tokens": 17302,
+      "cached_input_tokens": 0,
+      "output_tokens": 2750,
+      "seconds": 35.05067430000054,
+      "standard_uncached_estimated_usd": 0.031052
+    }
+  },
+  "raw_ledger": "ledger.sqlite3",
+  "unavailable_costs": [
+    "personal human review",
+    "packet preparation labor",
+    "external invoice"
+  ],
+  "elapsed_basis": "sum of measured call latencies; groups overlap in execution time."
+}

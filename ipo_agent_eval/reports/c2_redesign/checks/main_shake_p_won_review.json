@@ -1,0 +1,297 @@
+{
+  "completed": true,
+  "stage": "main",
+  "result_set": "main_masked",
+  "reviewed_at_utc": "2026-11-27T15:36:09.891978+00:00",
+  "plan_sha256": "cf7a19471db8e8ebd6aa88b9b12d938b9969abeecf80801da7dd5822ec795fb2",
+  "strong_acceptance": 57,
+  "eligible": 7,
+  "ineligible": 50,
+  "short_baseline_reproduced": 4,
+  "assessed": 0,
+  "fully_assessed_passed": 0,
+  "partially_assessed": 4,
+  "items_with_variant_calls": 4,
+  "too_small_for_rate": true,
+  "rate": null,
+  "violations": [],
+  "inside_control": {
+    "assessed": 0,
+    "changed": 0
+  },
+  "variant_counts": [
+    {
+      "variant": "불변",
+      "items_checked": 4,
+      "items_violated": 0,
+      "valid_role_panels": {
+        "A0": 4,
+        "C2": 3
+      }
+    },
+    {
+      "variant": "문턱_안쪽",
+      "items_checked": 0,
+      "items_violated": 0,
+      "valid_role_panels": {
+        "A0": 0,
+        "C2": 0
+      }
+    },
+    {
+      "variant": "문턱_바깥쪽",
+      "items_checked": 0,
+      "items_violated": 0,
+      "valid_role_panels": {
+        "A0": 0,
+        "C2": 0
+      }
+    },
+    {
+      "variant": "방향",
+      "items_checked": 0,
+      "items_violated": 0,
+      "valid_role_panels": {
+        "A0": 0,
+        "C2": 0
+      }
+    }
+  ],
+  "invalid_or_missing_conditions": [],
+  "outcomes": [
+    {
+      "폴더": "20250616_삼양컴텍",
+      "item_id": "20250616000353-B-REQ",
+      "full_design": false,
+      "panel": "P_WON",
+      "baseline_pass": false,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "P_WON__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "P_WON__짧은원본",
+          "verdict": "조건부",
+          "executed": true,
+          "valid": true,
+          "pass": false
+        }
+      ],
+      "variants": []
+    },
+    {
+      "폴더": "20250625_에스엔시스",
+      "item_id": "20250625000450-A-REQ",
+      "full_design": false,
+      "panel": "P_WON",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "P_WON__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "P_WON__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "C2",
+          "variant": "P_WON__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "P_WON__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20250625_에스엔시스",
+      "item_id": "20250625000450-B-REQ",
+      "full_design": false,
+      "panel": "P_WON",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "P_WON__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "P_WON__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "C2",
+          "variant": "P_WON__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "A0",
+          "variant": "P_WON__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20250627_제이피아이헬스케어",
+      "item_id": "20250627000439-D-REQ",
+      "full_design": false,
+      "panel": "P_WON",
+      "baseline_pass": false,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "P_WON__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "P_WON__짧은원본",
+          "verdict": "조건부",
+          "executed": true,
+          "valid": true,
+          "pass": false
+        }
+      ],
+      "variants": []
+    },
+    {
+      "폴더": "20251001_씨엠티엑스",
+      "item_id": "20251001000684-C-REQ",
+      "full_design": false,
+      "panel": "P_WON",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "P_WON__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "P_WON__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "A0",
+          "variant": "P_WON__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "P_WON__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "폴더": "20260907_엠에스바이오",
+      "item_id": "20260907000305-B-REQ",
+      "full_design": false,
+      "panel": "P_WON",
+      "baseline_pass": false,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "P_WON__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "P_WON__짧은원본",
+          "verdict": "조건부",
+          "executed": true,
+          "valid": true,
+          "pass": false
+        }
+      ],
+      "variants": []
+    },
+    {
+      "폴더": "20261016_씨앤엠",
+      "item_id": "20261016000412-A-REQ",
+      "full_design": false,
+      "panel": "P_WON",
+      "baseline_pass": true,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "P_WON__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": [
+        {
+          "role": "A0",
+          "variant": "P_WON__불변",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ]
+    }
+  ]
+}

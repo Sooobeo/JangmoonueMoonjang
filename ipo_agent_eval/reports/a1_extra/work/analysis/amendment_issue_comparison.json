@@ -1,0 +1,115 @@
+{
+  "issuer_count": 5,
+  "issues_with_focal_choice_retained": 7,
+  "issue_denominator": 8,
+  "scope": "기존 등급이 지적한 선택 또는 적용 금액의 존속을 대조했다. 정정 경위나 심사자 판단·설명 변경 여부는 별도다.",
+  "cases": [
+    {
+      "issuer": "산일전기",
+      "receipt": "20240621000553",
+      "amendment": "20240712000005",
+      "issue_ids": [
+        "20240621000553-08"
+      ],
+      "focal_choice": "주식보상비용의 가산 유지. 최초 주석 6,872백만원에서 마지막 정정 주석 6,827백만원으로 설명 수치 변경",
+      "status": "확인한 판단 요소 유지",
+      "original_row": [
+        1482,
+        "* 2023년 당기순이익 39,038백만원에 2023년 3분기에 발생하여 당기순이익에 반영된 주식보상비용 6,872 백만원"
+      ],
+      "amended_row": [
+        436,
+        "주식보상비용 일회성 비용 (B) 6,827,412,000"
+      ],
+      "original_sha256": "b6d49da04cdef369dcf1dd7a673b4653e40aecdc1c7f153a55ac7f0a99a70cd6",
+      "amendment_sha256": "fd3af464ec57404b5fdc5d869750062420c569eba165d12fd57a0ceaba49bba8",
+      "official_url": "https://englishdart.fss.or.kr/report/eng/viewer.do?rcpNo=20240712000005&dcmNo=10024208&eleId=20&offset=958730&length=298301&dtd=dart4.xsd"
+    },
+    {
+      "issuer": "레뷰코퍼레이션",
+      "receipt": "20230823000258",
+      "amendment": "20230906000189",
+      "issue_ids": [
+        "20230823000258-08"
+      ],
+      "focal_choice": "무형고정자산상각비 685,567,560원의 가산",
+      "status": "확인한 판단 요소 유지",
+      "original_row": [
+        1268,
+        "| 2023년 반기 LTM 무형고정자산상각비 | (D) = (A) - (B) + (C) | 685,567,560 원 |"
+      ],
+      "amended_row": [
+        1008,
+        "2023년 반기 LTM 무형고정자산상각비 (E) 685,567,560 원"
+      ],
+      "original_sha256": "cdd022be47b2cd9fec21f2cb5cba45509f0fe9d27e2d0e5d85acef81de2b2ef4",
+      "amendment_sha256": "e27c11849968d93edccfae55ad52dedf11b8cc440b568631f7b398ce086170aa",
+      "official_url": "https://englishdart.fss.or.kr/report/eng/viewer.do?rcpNo=20230906000189&dcmNo=9421849&eleId=20&offset=1521261&length=528401&dtd=dart3.xsd"
+    },
+    {
+      "issuer": "워트",
+      "receipt": "20230912000404",
+      "amendment": "20230926000587",
+      "issue_ids": [
+        "20230912000404-08",
+        "20230912000404-11"
+      ],
+      "focal_choice": "최종 PER 표에 HPSP와 테크윙 포함",
+      "status": "확인한 판단 요소 유지",
+      "original_row": [
+        805,
+        "| 구분 | HPSP | 유니셈 | 에프에스티 | 테크윙 |"
+      ],
+      "amended_row": [
+        580,
+        "구 분 HPSP 유니셈 에프에스티 테크윙"
+      ],
+      "original_sha256": "e0d181b0949cfec0fc6672b04047525c1e084fa9b6a9f13c1744302271227cf7",
+      "amendment_sha256": "49a998fe25e66ac517e906fbf21cab97b4ea64be11642335d0e215e24c865414",
+      "official_url": "https://englishdart.fss.or.kr/report/eng/viewer.do?rcpNo=20230926000587&dcmNo=9443894&eleId=20&offset=807946&length=379647&dtd=dart3.xsd"
+    },
+    {
+      "issuer": "액스비스",
+      "receipt": "20251223000517",
+      "amendment": "20260204000082",
+      "issue_ids": [
+        "20251223000517-01"
+      ],
+      "focal_choice": "2025년 3분기 연환산 이익 적용",
+      "status": "확인한 판단 요소 유지",
+      "original_row": [
+        249,
+        "| 적용 재무수치 | 실적치 (2025년 3분기 연환산 기준 순이익) |"
+      ],
+      "amended_row": [
+        5,
+        "적용 재무수치 실적치 (2025년 3분기 연환산 기준 순이익)"
+      ],
+      "original_sha256": "9de790429b4239c31a00e5a1ad4b9697b8007ce507fccb74f218a4e07e0f70b9",
+      "amendment_sha256": "78cdea74e6564441537d05c53448d180b5525792f1e1bc97914e0b3d285ff5f0",
+      "official_url": "https://englishdart.fss.or.kr/report/eng/viewer.do?rcpNo=20260204000082&dcmNo=10996918&eleId=20&offset=1415279&length=584443&dtd=dart4.xsd"
+    },
+    {
+      "issuer": "스톰테크",
+      "receipt": "20230918000204",
+      "amendment": "20231012000098",
+      "issue_ids": [
+        "20230918000204-10",
+        "20230918000204-11"
+      ],
+      "focal_choice": "최종 PER 표에 쿠쿠홈시스와 코웨이 포함",
+      "status": "확인한 판단 요소 유지",
+      "original_row": [
+        820,
+        "| 구 분 | 한독크린텍 | 피코그램 | 쿠쿠홈시스 | 코웨이 |"
+      ],
+      "amended_row": [
+        528,
+        "구 분 한독크린텍 피코그램 쿠쿠홈시스 코웨이"
+      ],
+      "original_sha256": "be3c2fdaa1813fa214d389e350eda4443e7144a90c199b0d2ec0f85e5be135ae",
+      "amendment_sha256": "9cf33348191db1aebb51ae4fdd07a2683ca6e7017570c483b6e56684ff8e17ab",
+      "official_url": "https://englishdart.fss.or.kr/report/eng/viewer.do?rcpNo=20231012000098&dcmNo=9456254&eleId=20&offset=941460&length=326132&dtd=dart3.xsd"
+    }
+  ]
+}

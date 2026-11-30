@@ -1,0 +1,395 @@
+{
+  "receipt": "20250314001121",
+  "issuer": "디엔솔루션즈",
+  "source_pdf": "reports/a1_extra/work/enrollment/originals/20250314001121.pdf",
+  "sha256": "6e01bd806e452d5c1fb9af517cb351f74d56e652d94e0532a35475d36dbd1b91",
+  "items": [
+    {
+      "id": "20250314001121-01",
+      "family": "J1",
+      "target": "디엔솔루션즈",
+      "question": "발행사 적용 이익의 기간",
+      "choice": "적용재무수치 실적치 (2024년 온기 조정순이익)",
+      "category": "LATEST_COMPLETE_FY",
+      "quote": "적용재무수치 실적치 (2024년 온기 조정순이익)",
+      "pages": [
+        205,
+        235
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250314001121-02",
+      "family": "J1",
+      "target": "디엔솔루션즈",
+      "question": "이익의 회계상 귀속 범위",
+      "choice": "주1) 적용 당기순이익은 2024년 연결당기순이익(299,122 백만원)에, 2024년 연결납세 적용 제외에",
+      "category": "CONSOLIDATED_PARENT",
+      "quote": "주1) 적용 당기순이익은 2024년 연결당기순이익(299,122 백만원)에, 2024년 연결납세 적용 제외에",
+      "pages": [
+        235,
+        362
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250314001121-03",
+      "family": "J3",
+      "target": "디엔솔루션즈",
+      "question": "비교기업 기준주가의 관측기간·선택",
+      "choice": "분석기준일 종가, 1주일 평균 종가, 1개월 평균 종가 중 최저가",
+      "category": null,
+      "quote": "여 가장 낮은 가액을 기준 주가로 설정, 이를 활용하여 기준 시가총액을 계산하였습니다.",
+      "pages": [
+        230,
+        231
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250314001121-04",
+      "family": "J3",
+      "target": "디엔솔루션즈",
+      "question": "비교기업 PER의 집계 방식",
+      "choice": "최대·최소 PER을 제외한 최종 4개사의 산술평균",
+      "category": null,
+      "quote": "PER 평가방법을 적용한 상대가치는2024년 온기 실적을 기준으로 산출한 비교회사들의 산술평균",
+      "pages": [
+        232,
+        228,
+        233
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250314001121-05",
+      "family": "J3",
+      "target": "디엔솔루션즈",
+      "question": "발행사 적용 주식 수",
+      "choice": "신고서 제출일 현재 발행주식총수에 신주모집 주식수를 더한 공모 후 주식수",
+      "category": null,
+      "quote": "합계 63,137,073 주 -",
+      "pages": [
+        235,
+        232
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250314001121-06",
+      "family": "J3",
+      "target": "디엔솔루션즈",
+      "question": "주당 평가가액 계산",
+      "choice": "적용 주당순이익에 평균 PER을 곱한 할인 전 주당 평가가액",
+      "category": null,
+      "quote": "주당 평가가액 (E) = (C) X (D) 126,566 원 -",
+      "pages": [
+        235
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250314001121-07",
+      "family": "J3",
+      "target": "디엔솔루션즈",
+      "question": "공모가 할인율과 밴드",
+      "choice": "할인율 48.6%~29.1%, 희망공모가 밴드 65,000원~89,700원",
+      "category": null,
+      "quote": "희망공모가액 밴드 65,000원 ~ 89,700원 -",
+      "pages": [
+        236,
+        238
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250314001121-08",
+      "family": "J1",
+      "target": "연결납세효과 조정",
+      "question": "연결납세효과 조정의 적용 이익 조정 근거",
+      "choice": "연결납세 적용 제외로 추가 부담한 일회성 법인세 18,276백만원을 연결당기순이익에 가산",
+      "category": null,
+      "quote": "따라 2024년에 한하여 일회성 비용으로서 추가 부담한 법인세(18,276 백만원)를 조정(연결당기순",
+      "pages": [
+        235
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250314001121-09",
+      "family": "J2",
+      "target": "DMG MORI Aktiengesellschaft",
+      "question": "DMG MORI Aktiengesellschaft의 사업 비교 적합성",
+      "choice": "적용 PER 22.46배",
+      "category": null,
+      "quote": "DMG MORI Aktiengesellschaft Okuma Corporation Fanuc Corporation 엘에스일렉트릭㈜",
+      "pages": [
+        233,
+        234
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250314001121-10",
+      "family": "J2",
+      "target": "Okuma Corporation",
+      "question": "Okuma Corporation의 사업 비교 적합성",
+      "choice": "적용 PER 16.13배",
+      "category": null,
+      "quote": "DMG MORI Aktiengesellschaft Okuma Corporation Fanuc Corporation 엘에스일렉트릭㈜",
+      "pages": [
+        233,
+        234
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250314001121-11",
+      "family": "J2",
+      "target": "Fanuc Corporation",
+      "question": "Fanuc Corporation의 사업 비교 적합성",
+      "choice": "적용 PER 31.01배",
+      "category": null,
+      "quote": "DMG MORI Aktiengesellschaft Okuma Corporation Fanuc Corporation 엘에스일렉트릭㈜",
+      "pages": [
+        233,
+        234
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20250314001121-12",
+      "family": "J2",
+      "target": "엘에스일렉트릭㈜",
+      "question": "엘에스일렉트릭㈜의 사업 비교 적합성",
+      "choice": "적용 PER 31.10배",
+      "category": null,
+      "quote": "DMG MORI Aktiengesellschaft Okuma Corporation Fanuc Corporation 엘에스일렉트릭㈜",
+      "pages": [
+        233,
+        234
+      ],
+      "impact": null,
+      "mandatory": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "독립 주당 평가가액 검산",
+      "formula": "적용이익 × 적용 PER ÷ 적용 주식수",
+      "published": "126566",
+      "calculated": "126583.0242082967640897765406",
+      "bounds": [
+        "126557.6892121685780397200231",
+        "126608.3592836177248824949487"
+      ],
+      "status": "표시 정밀도에서 일치"
+    },
+    {
+      "name": "독립 적용주식수 구성 검산",
+      "page": 235,
+      "components": {
+        "발행주식총수": 55560479,
+        "공모 예정주식수": 7576594
+      },
+      "calculated": 63137073,
+      "published": 63137073,
+      "status": "일치"
+    },
+    {
+      "name": "독립 최종 비교기업 PER 검산",
+      "page": 233,
+      "names": [
+        "DMG MORI Aktiengesellschaft",
+        "Okuma Corporation",
+        "Fanuc Corporation",
+        "엘에스일렉트릭"
+      ],
+      "groups": [
+        {
+          "values": [
+            "22.46",
+            "16.13",
+            "31.01",
+            "31.10"
+          ],
+          "page": 233
+        }
+      ],
+      "calculated": "25.175",
+      "published": "25.18",
+      "status": "표시 정밀도에서 일치"
+    },
+    {
+      "name": "독립 할인율 역산 low",
+      "calculated": "48.64339554066652971572144178",
+      "published": "48.6",
+      "status": "표시 정밀도에서 일치"
+    },
+    {
+      "name": "독립 할인율 역산 high",
+      "calculated": "29.12788584611981100769558965",
+      "published": "29.1",
+      "status": "표시 정밀도에서 일치"
+    }
+  ],
+  "source_numbers": {
+    "income": {
+      "value": "317,398",
+      "unit": "백만원",
+      "ref": "235.4"
+    },
+    "multiple": {
+      "value": "25.18",
+      "unit": "배",
+      "ref": "235.7"
+    },
+    "shares": {
+      "value": "63,137,073",
+      "unit": "주",
+      "ref": "235.5"
+    },
+    "price": {
+      "value": "126,566",
+      "unit": "원",
+      "ref": "235.8"
+    },
+    "band_low": {
+      "value": "65,000",
+      "unit": "원",
+      "ref": "236.27"
+    },
+    "band_high": {
+      "value": "89,700",
+      "unit": "원",
+      "ref": "236.27"
+    },
+    "discount_low_band": {
+      "value": "48.6",
+      "unit": "%",
+      "ref": "236.26"
+    },
+    "discount_high_band": {
+      "value": "29.1",
+      "unit": "%",
+      "ref": "236.26"
+    }
+  },
+  "editor_notes": [
+    "발행사 적용이익은 2024년 온기 연결당기순이익이며 비지배지분은 없습니다.",
+    "DMG MORI Aktiengesellschaft는 2024년 온기 미공시로 2024년 3분기 LTM을 사용하고 일회성 중단사업손실을 조정했습니다. 엘에스일렉트릭㈜은 2024년 잠정실적을 사용했습니다.",
+    "원문 일부는 비교회사 6개사를 언급하지만, 최종 적용 PER 산정에는 최대·최소값을 제외한 4개사를 사용했습니다."
+  ],
+  "editor_attempt": 1,
+  "B_scope": "물리 PDF 원문과 독립 재계산으로 검증한 실제 적용이익·PER·주식수·주당가격·밴드. 인용 근거와 적용 범위를 basis_review.json에 기록.",
+  "review": {
+    "receipt": "20250314001121",
+    "draft_sha256": "5dcdd4aa3a91e027a296761697d581e6905c3b2b56af22579a1a77962b7bf8a4",
+    "pdf_sha256": "6e01bd806e452d5c1fb9af517cb351f74d56e652d94e0532a35475d36dbd1b91",
+    "verified_final_peers": [
+      "DMG MORI Aktiengesellschaft",
+      "Okuma Corporation",
+      "Fanuc Corporation",
+      "엘에스일렉트릭"
+    ],
+    "verified_applied_adjustments": [
+      "연결납세효과 조정"
+    ],
+    "corrections": [],
+    "source_observations": [
+      "233쪽 최종 비교표의 DMG MORI 22.46배를 적용했다. 234쪽 52.88배는 SMP가 다른 단순 배수 예시이며 최종 평균에 들어가지 않는다.",
+      "235쪽 적용이익은 2024년 연결당기순이익 299,122백만원과 연결납세 제외로 인한 일회성 법인세 18,276백만원의 합계다."
+    ],
+    "independent_checks": [
+      {
+        "name": "독립 주당 평가가액 검산",
+        "formula": "적용이익 × 적용 PER ÷ 적용 주식수",
+        "published": "126566",
+        "calculated": "126583.0242082967640897765406",
+        "bounds": [
+          "126557.6892121685780397200231",
+          "126608.3592836177248824949487"
+        ],
+        "status": "표시 정밀도에서 일치"
+      },
+      {
+        "name": "독립 적용주식수 구성 검산",
+        "page": 235,
+        "components": {
+          "발행주식총수": 55560479,
+          "공모 예정주식수": 7576594
+        },
+        "calculated": 63137073,
+        "published": 63137073,
+        "status": "일치"
+      },
+      {
+        "name": "독립 최종 비교기업 PER 검산",
+        "page": 233,
+        "names": [
+          "DMG MORI Aktiengesellschaft",
+          "Okuma Corporation",
+          "Fanuc Corporation",
+          "엘에스일렉트릭"
+        ],
+        "groups": [
+          {
+            "values": [
+              "22.46",
+              "16.13",
+              "31.01",
+              "31.10"
+            ],
+            "page": 233
+          }
+        ],
+        "calculated": "25.175",
+        "published": "25.18",
+        "status": "표시 정밀도에서 일치"
+      },
+      {
+        "name": "독립 할인율 역산 low",
+        "calculated": "48.64339554066652971572144178",
+        "published": "48.6",
+        "status": "표시 정밀도에서 일치"
+      },
+      {
+        "name": "독립 할인율 역산 high",
+        "calculated": "29.12788584611981100769558965",
+        "published": "29.1",
+        "status": "표시 정밀도에서 일치"
+      }
+    ],
+    "alternatives": [
+      {
+        "item": 8,
+        "page": 235,
+        "terms": [
+          "299,122 백만원",
+          "연결납세"
+        ],
+        "income": "299122000000",
+        "eligible_for_selection": false,
+        "kind": "공시 원시 당기순이익 적용 민감도. 연결납세 제외를 일회성으로 볼지의 별도 검토가 필요",
+        "item_id": "20250314001121-08",
+        "applied_income": "299122000000",
+        "applied_per": "25.18",
+        "applied_shares": "63137073",
+        "alternative_price": "119294.2846748692325347423058",
+        "absolute_relative_change": "0.05745393964517143202169377400"
+      }
+    ],
+    "unresolved": []
+  }
+}

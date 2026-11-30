@@ -1,0 +1,23 @@
+{
+  "answer": {
+    "decision": "수용",
+    "support": "proven",
+    "reason": "삼진제약 후보 자료의 매출액 항목에 정제가 167,849백만원(54.3%)과 84,069백만원(56.9%)으로 기재되어 있다. 주사제 매출은 별도 제형의 근거다.",
+    "remaining": "정제의 개별 품목명과 각 금액의 기간별 열 대응은 제시된 근거만으로 명확하지 않다. 후보 자료의 사실을 발행사인 마더스제약에 귀속할 수 없다.",
+    "evidence_ids": [
+      "F3",
+      "F00",
+      "F0",
+      "F2",
+      "F1"
+    ]
+  },
+  "id": "resp_00773760fe46a5e9016b08e5ed7db487d08f99cad8715edba3",
+  "seconds": 4.798943600006169,
+  "attempt": 12,
+  "wire_sha256": "1cb405d9e87957afb7eba5d7b76e64a7d822bd55f0047fe00f14af0dbbce708d",
+  "response_sha256": "24c724457c4dd67c98db21122c6b8348719d8801dd601879337d43bd56de3fc2",
+  "key": "trial/20261110000330-11/A0/format",
+  "expected": true,
+  "input_digest": "3a903c03765df75f6e81f62df9c50230ca1862d92a7654999aa249b60e30c1a3"
+}

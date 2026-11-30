@@ -1,0 +1,31 @@
+{
+  "receipt": "20250625000450",
+  "ready": true,
+  "original_j2": 4,
+  "original_with_business": 2,
+  "issuer_excerpts": 2,
+  "supplementary_ticker": "033100",
+  "excluded_j2": [
+    {
+      "item_id": "20250625000450-10",
+      "name": "세진중공업",
+      "reason": "verified company/business evidence unavailable"
+    },
+    {
+      "item_id": "20250625000450-11",
+      "name": "한라아이엠에스",
+      "reason": "verified company/business evidence unavailable"
+    }
+  ],
+  "reasons": [],
+  "candidate_count": 3,
+  "sources": 12,
+  "selection_rule": "exploratory_current_members_with_predated_own_filing",
+  "canonical_reasons": [
+    "frozen original question list missing",
+    "no same-market candidate with verifiable earlier business material",
+    "could not determine industry of lower ticker-code companies at filing date",
+    "no verified original peer business excerpt"
+  ],
+  "sha256": "d48727dcb29a644d0b70f1905fcc6c178254ee6a3f1bb3bb5ca45fceff193022"
+}

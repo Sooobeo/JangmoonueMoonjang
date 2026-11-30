@@ -1,0 +1,53 @@
+{
+  "input_sha256": {
+    "a0": "4b2859aa882020082e7f51b7c6719eb75d780a7ef7c49ca3464b0bf7d5871fe0",
+    "items": "1643f4128b70df480b52cfa74f1a1777eca0433efa9d521bf920a1bf6ecdbf8c",
+    "b": "876a62863d4e18cd032b1501a4e6ee720f4f19f1b62b643a6b80b1777f76ce21",
+    "catalog": "aaa9585111c7e31f51e66b24ffef30408cf02d4774e84a602c130ad87c42ef57",
+    "c": "a88af9d11dd08d4031f2a5e591d6f2a36a65b96b01303b4f147aa41a9dfcd313",
+    "c_private": "0065fdc29f4311eb9ec129e6226784d933a07488372ebe290da2c228daf987ad",
+    "c_status": "e7d98592d2ccf1dea9818c22da16f0b85c3c84d922857b0138cac060a5975870",
+    "grading": "bc95a717dc76b55db5cdbd2409e74e355b0d427b22f2a510f4245e6ae5f8e5c2",
+    "basis": "0afcc3274a5392be0aedb1521eb51d35ee9d298030fd73736c21d398bc62176b",
+    "basis_review": "c56cd18231a943e3010b09f5a1ab6e28ac78d434cb9d6cfbaa1fefc524817dd6",
+    "basis_release": "9fee56f7311a78a4b4957f214804a4a4d70d4e32ce666d26413ddd8858a91a0f"
+  },
+  "source_pdf_sha256": "802f8a3fdfcf55d232e4a6578d33ff54a14ca996d5153716a83fd2408b0b18c5",
+  "private_item_map": {
+    "C1": {
+      "name": "SNT모티브",
+      "ticker": "064960",
+      "item_id": "20261016000412-08",
+      "supplementary": false,
+      "peer": "SNT모티브"
+    },
+    "C2": {
+      "name": "이랜시스",
+      "ticker": "264850",
+      "item_id": "20261016000412-11",
+      "supplementary": false,
+      "peer": "이랜시스"
+    },
+    "C3": {
+      "name": "신성델타테크",
+      "ticker": "065350",
+      "item_id": "20261016000412-10",
+      "supplementary": false,
+      "peer": "신성델타테크"
+    },
+    "C4": {
+      "name": "에스엔시스",
+      "ticker": "0008Z0",
+      "item_id": null,
+      "supplementary": true,
+      "peer": "에스엔시스"
+    },
+    "C5": {
+      "name": "네오티스",
+      "ticker": "085910",
+      "item_id": "20261016000412-09",
+      "supplementary": false,
+      "peer": "네오티스"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "canonical_a0_sha256": "168283c1c47868b82e2021d18ed2ee135eacaac1ff8b79f296dd5cf0868428e1",
+  "canonical_a0_response_id": "resp_02199dfbade75fd8016b0935f79f7c87d0aa60a791ba991620",
+  "canonical_registry_sha256": "0f4cd6c4c47ce7c684fb1f0a2a64f5dba6433d28ca446580e09706213f3ba102",
+  "canonical_grade_path": "blind/20261002000390/sealed.json",
+  "exploratory_c_sha256": "3d22a62e2647c0868542a0e55884b3351d860507ed9364c977119c785abe99b7",
+  "c_scope": null,
+  "canonical_c_gate": {
+    "receipt": "20261002000390",
+    "ready": false,
+    "original_j2": 3,
+    "original_with_business": 2,
+    "issuer_excerpts": 5,
+    "supplementary_ticker": null,
+    "excluded_j2": [
+      {
+        "name": "(주)아미노로직스",
+        "name_masked": "비교후보-01",
+        "corp_code": "00466428",
+        "status": "최종(본문 최종선정 문장)",
+        "per_in_filing": 28.78,
+        "name_ambiguous": false,
+        "listed_now": true,
+        "item_id": "20261002000390-09",
+        "ticker": "074430",
+        "reason": "RemoteProtocolError: Server disconnected without sending a response.",
+        "report": {
+          "name": "아미노로직스",
+          "ticker": "074430",
+          "cutoff": "2026-10-02",
+          "cutoff_precision_used": "day",
+          "published_precision": "day",
+          "search_snapshots": [
+            {
+              "url": "https://dart.fss.or.kr/dsab001/search.ax?currentPage=1&maxResults=100&startDate=20250331&endDate=20261001&textCrpNm=074430&publicType=A001&sort=date&series=desc",
+              "snapshot": "c_source/reports/2026-10-02/074430/A001.html",
+              "sha256": "b96f6e24b196b59bf3d0f3b66410a6de2e5cc2f06b8598332d7bbe2fb50305e7"
+            },
+            {
+              "url": "https://dart.fss.or.kr/dsab001/search.ax?currentPage=1&maxResults=100&startDate=20250331&endDate=20261001&textCrpNm=074430&publicType=A002&sort=date&series=desc",
+              "snapshot": "c_source/reports/2026-10-02/074430/A002.html",
+              "sha256": "44ac0f4afee97d0017d9a52452313ece68f768fa15c06c42bf998a29705c51f8"
+            },
+            {
+              "url": "https://dart.fss.or.kr/dsab001/search.ax?currentPage=1&maxResults=100&startDate=20250331&endDate=20261001&textCrpNm=074430&publicType=A003&sort=date&series=desc",
+              "snapshot": "c_source/reports/2026-10-02/074430/A003.html",
+              "sha256": "2fe83bcf123d1637653378c80a3d7316fd8f89efbee90858d1b20786694390a1"
+            }
+          ],
+          "receipt": "20260814001652",
+          "period": "2026.06",
+          "title": "반기보고서 (2026.06)",
+          "corp_code": "00466428",
+          "published": "20260814",
+          "issue": "RemoteProtocolError: Server disconnected without sending a response."
+        }
+      }
+    ],
+    "reasons": [
+      "no same-market candidate with verifiable earlier business material",
+      "could not determine industry of lower ticker-code companies at filing date"
+    ],
+    "candidate_count": 2,
+    "sources": 13
+  }
+}

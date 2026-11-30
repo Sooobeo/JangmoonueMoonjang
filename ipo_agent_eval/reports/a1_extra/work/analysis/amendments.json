@@ -1,0 +1,444 @@
+{
+  "scope": "기존 37곳의 동결 이후 보조 분석",
+  "baseline_sha256": "236d44e250052d85e8b9ba34abb827140eaffb02c79051e977ffc0737c71efb7",
+  "original_cases": 37,
+  "matched_receipts": 32,
+  "amendments_available": 32,
+  "matched_confirmed_issues": 7,
+  "original_confirmed_issues": 8,
+  "rows": [
+    {
+      "receipt": "20230818000362",
+      "issuer": "에스엘에스바이오",
+      "covered": true,
+      "major_items": [],
+      "case_id": "20230818_01112700_1",
+      "amendments": 2,
+      "amendment": "20230912000200",
+      "changed_lines": 1059,
+      "diff_sha256": "d7901167d83e4adc8df3fea2ebc72d6c1eef60dce4f295a870aab153a8ee104d"
+    },
+    {
+      "receipt": "20230925000332",
+      "issuer": "에코아이",
+      "covered": true,
+      "major_items": [],
+      "case_id": "20230925_01218299_1",
+      "amendments": 2,
+      "amendment": "20231013000582",
+      "changed_lines": 1087,
+      "diff_sha256": "4c28b777c49cb29bdd95fb355f4aa0852b111e2c3d67fd97db78660cef16014c"
+    },
+    {
+      "receipt": "20230822000424",
+      "issuer": "한싹",
+      "covered": true,
+      "major_items": [],
+      "case_id": "20230822_01602638_1",
+      "amendments": 1,
+      "amendment": "20230904000255",
+      "changed_lines": 1069,
+      "diff_sha256": "0194830b2bf9af086d94f172576f8529576ffd49e48ce03bb54b5f61ffa1172b"
+    },
+    {
+      "receipt": "20230728000416",
+      "issuer": "인스웨이브시스템즈",
+      "covered": false,
+      "major_items": []
+    },
+    {
+      "receipt": "20230927000587",
+      "issuer": "에스와이스틸텍",
+      "covered": true,
+      "major_items": [],
+      "case_id": "20230927_01135084_1",
+      "amendments": 4,
+      "amendment": "20250814003612",
+      "changed_lines": 953,
+      "diff_sha256": "b89a475f511e6061adf6c47696e61fd25e4eda92d6e0f43297d8d9f50cabdbe6"
+    },
+    {
+      "receipt": "20231222000680",
+      "issuer": "에이피알",
+      "covered": true,
+      "major_items": [],
+      "case_id": "20231222_01190568_1",
+      "amendments": 3,
+      "amendment": "20240206000142",
+      "changed_lines": 788,
+      "diff_sha256": "159f22ec95f940978ca1861872cc5ce6c2416f35bbd9bafab3eebb78c5bae85b"
+    },
+    {
+      "receipt": "20240621000553",
+      "issuer": "산일전기",
+      "covered": true,
+      "major_items": [
+        "20240621000553-08"
+      ],
+      "case_id": "20240621_00366438_1",
+      "amendments": 2,
+      "amendment": "20240712000005",
+      "changed_lines": 1439,
+      "diff_sha256": "664941bd470bb0e63cc3ac454ae2c475e0b149ce5c029b12f0ad6a15c37820a4"
+    },
+    {
+      "receipt": "20240710000686",
+      "issuer": "전진건설로봇",
+      "covered": true,
+      "major_items": [],
+      "case_id": "20240710_00372129_1",
+      "amendments": 1,
+      "amendment": "20240724000079",
+      "changed_lines": 1051,
+      "diff_sha256": "0c0f3716be63b30ffd271735b6da4bf0be162bc635841d9c9b98d01608ffc0ca"
+    },
+    {
+      "receipt": "20241010000504",
+      "issuer": "사이냅소프트",
+      "covered": true,
+      "major_items": [],
+      "case_id": "20241010_01207901_1",
+      "amendments": 1,
+      "amendment": "20241028000026",
+      "changed_lines": 1277,
+      "diff_sha256": "310c24d2bf6742ce3331785bbfc0619cd58c6357175073ee4dafe5c58d5fd80d"
+    },
+    {
+      "receipt": "20241018000518",
+      "issuer": "벡트로보틱스",
+      "covered": false,
+      "major_items": []
+    },
+    {
+      "receipt": "20241118000273",
+      "issuer": "모티브링크",
+      "covered": true,
+      "major_items": [],
+      "case_id": "20241118_00367400_1",
+      "amendments": 3,
+      "amendment": "20250113000158",
+      "changed_lines": 1039,
+      "diff_sha256": "84573577a667a7a03a4236ee9f186bbbd6ca3137cfac5ccf0e3db38269a67bbe"
+    },
+    {
+      "receipt": "20241129001313",
+      "issuer": "피아이이",
+      "covered": true,
+      "major_items": [],
+      "case_id": "20241129_01429220_1",
+      "amendments": 2,
+      "amendment": "20241223000178",
+      "changed_lines": 1105,
+      "diff_sha256": "1e64616b6aa854ae6c0e5f8ea8f865969112730bcee7f7f1c4ab7366a053eacf"
+    },
+    {
+      "receipt": "20241205000577",
+      "issuer": "LG씨엔에스",
+      "covered": true,
+      "major_items": [],
+      "case_id": "20241205_00139834_1",
+      "amendments": 1,
+      "amendment": "20241219000521",
+      "changed_lines": 959,
+      "diff_sha256": "814f0a21c64ce284bb32eaa2f626ed36ce3204b824c993aaac9dd6568241145e"
+    },
+    {
+      "receipt": "20241213000457",
+      "issuer": "위너스일렉",
+      "covered": true,
+      "major_items": [],
+      "case_id": "20241213_01137860_1",
+      "amendments": 4,
+      "amendment": "20250131000376",
+      "changed_lines": 884,
+      "diff_sha256": "5c43da854e15bf50874eae0a87b0f06355f56ebfcbf10c7bd51942fe57751a7d"
+    },
+    {
+      "receipt": "20230823000258",
+      "issuer": "레뷰코퍼레이션",
+      "covered": true,
+      "major_items": [
+        "20230823000258-08"
+      ],
+      "case_id": "20230823_01468061_1",
+      "amendments": 1,
+      "amendment": "20230906000189",
+      "changed_lines": 1251,
+      "diff_sha256": "2404ecc49f7024a70d5d4b11ac4d583aa37b5ae65be158a96ac3e92a1f7540db"
+    },
+    {
+      "receipt": "20240305000170",
+      "issuer": "노브랜드",
+      "covered": true,
+      "major_items": [],
+      "case_id": "20240305_00305941_1",
+      "amendments": 3,
+      "amendment": "20240423000026",
+      "changed_lines": 1560,
+      "diff_sha256": "9b39a9741b477d882eb3d4ee22740ae3f035f5df6c599b43fc7335fb6152cb85"
+    },
+    {
+      "receipt": "20250107000412",
+      "issuer": "엘케이켐",
+      "covered": true,
+      "major_items": [],
+      "case_id": "20250107_01747977_1",
+      "amendments": 1,
+      "amendment": "20250203000266",
+      "changed_lines": 1001,
+      "diff_sha256": "269e8bf99eb691d2a7ae05c79d99006cbe2ba714232e3eb87ce372692fce5ee7"
+    },
+    {
+      "receipt": "20250908000140",
+      "issuer": "이노테크",
+      "covered": true,
+      "major_items": [],
+      "case_id": "20250908_01745173_1",
+      "amendments": 2,
+      "amendment": "20251017000205",
+      "changed_lines": 1237,
+      "diff_sha256": "b4e8bfa5fcbd31089cfc11316d38a828ddea3d56eb306e563154c11dde258540"
+    },
+    {
+      "receipt": "20230906000217",
+      "issuer": "유투바이오",
+      "covered": true,
+      "major_items": [],
+      "case_id": "20230906_01026616_1",
+      "amendments": 2,
+      "amendment": "20230919000041",
+      "changed_lines": 1265,
+      "diff_sha256": "159858b8f9fefd9261152215efb18f20d7ec8ca13df038e3a270cff4a07ed289"
+    },
+    {
+      "receipt": "20240520000263",
+      "issuer": "시프트업",
+      "covered": true,
+      "major_items": [],
+      "case_id": "20240520_01384787_1",
+      "amendments": 2,
+      "amendment": "20240620000389",
+      "changed_lines": 2045,
+      "diff_sha256": "50dfa225586aad2c7c20a22288e259684affc135543d6f57d60f8ecfa31696a9"
+    },
+    {
+      "receipt": "20250120000464",
+      "issuer": "더즌",
+      "covered": true,
+      "major_items": [],
+      "case_id": "20250120_01563667_1",
+      "amendments": 3,
+      "amendment": "20250221001682",
+      "changed_lines": 1196,
+      "diff_sha256": "dcaf1f8502197af325502cc31fb9718fd57287d3e7501ebb4e1f1ace7cfe73a5"
+    },
+    {
+      "receipt": "20250908000329",
+      "issuer": "세나테크놀로지",
+      "covered": true,
+      "major_items": [],
+      "case_id": "20250908_01010615_1",
+      "amendments": 1,
+      "amendment": "20250924000218",
+      "changed_lines": 1400,
+      "diff_sha256": "b3ae2d9303a20dd2c58111fa3e9216f6825d056ead6f615ef98959a5c7320d58"
+    },
+    {
+      "receipt": "20230911000405",
+      "issuer": "비아이매트릭스",
+      "covered": true,
+      "major_items": [],
+      "case_id": "20230911_01462739_1",
+      "amendments": 1,
+      "amendment": "20230925000554",
+      "changed_lines": 932,
+      "diff_sha256": "a32dc0a0edaf95d66d9e93c9c79f12e3edf1f261bb358cdc8e6485dc6fe6cb9c"
+    },
+    {
+      "receipt": "20240621000344",
+      "issuer": "티디에스팜",
+      "covered": true,
+      "major_items": [],
+      "case_id": "20240621_01232192_1",
+      "amendments": 3,
+      "amendment": "20240805000394",
+      "changed_lines": 1600,
+      "diff_sha256": "8c73fd03c4291f2f75f402a480f3863795e0c512e064644228cbdaebaee2dd6c"
+    },
+    {
+      "receipt": "20250207000496",
+      "issuer": "에이유브랜즈",
+      "covered": true,
+      "major_items": [],
+      "case_id": "20250207_01803927_1",
+      "amendments": 2,
+      "amendment": "20250320000060",
+      "changed_lines": 1211,
+      "diff_sha256": "257cf06e9fda23050c8c29eb92a8fdffb5340b51148c226a517502c352555690"
+    },
+    {
+      "receipt": "20250930000546",
+      "issuer": "아로마티카",
+      "covered": false,
+      "major_items": []
+    },
+    {
+      "receipt": "20230912000404",
+      "issuer": "워트",
+      "covered": true,
+      "major_items": [
+        "20230912000404-08",
+        "20230912000404-11"
+      ],
+      "case_id": "20230912_00866451_1",
+      "amendments": 1,
+      "amendment": "20230926000587",
+      "changed_lines": 933,
+      "diff_sha256": "60a0cb12bb75ea8db0497e801bc0b7db9bd31b835dd28921226286e88587c891"
+    },
+    {
+      "receipt": "20250320001180",
+      "issuer": "원일티엔아이",
+      "covered": true,
+      "major_items": [],
+      "case_id": "20250320_00488244_1",
+      "amendments": 2,
+      "amendment": "20250416000014",
+      "changed_lines": 1546,
+      "diff_sha256": "03ea8069c2669095df6e9fca1cac77e04d747f58084c579546404870becd854c"
+    },
+    {
+      "receipt": "20251001000684",
+      "issuer": "씨엠티엑스",
+      "covered": true,
+      "major_items": [],
+      "case_id": "20251001_01529982_1",
+      "amendments": 1,
+      "amendment": "20251024000357",
+      "changed_lines": 1136,
+      "diff_sha256": "4bc0aa2dde10c9756bcf73c938b23e818e48b36a85916349621064b8adc0bf6d"
+    },
+    {
+      "receipt": "20230915000263",
+      "issuer": "에이직랜드",
+      "covered": true,
+      "major_items": [],
+      "case_id": "20230915_01540453_1",
+      "amendments": 1,
+      "amendment": "20231006000128",
+      "changed_lines": 1147,
+      "diff_sha256": "1df5c3eae8bcb6d9ca1cd1ec0d3198080c993ef48eb8ca52c2937cef8ebee570"
+    },
+    {
+      "receipt": "20250324000841",
+      "issuer": "바이오비쥬",
+      "covered": true,
+      "major_items": [],
+      "case_id": "20250324_01657197_1",
+      "amendments": 2,
+      "amendment": "20250418000269",
+      "changed_lines": 1476,
+      "diff_sha256": "a58999ce63a67bd969bf849b0fea67f6888431715565f28f8e08b0edc1c1abf3"
+    },
+    {
+      "receipt": "20251103000252",
+      "issuer": "삼진식품",
+      "covered": false,
+      "major_items": []
+    },
+    {
+      "receipt": "20230915000281",
+      "issuer": "유진테크놀로지",
+      "covered": true,
+      "major_items": [],
+      "case_id": "20230915_01085026_1",
+      "amendments": 1,
+      "amendment": "20231005000149",
+      "changed_lines": 778,
+      "diff_sha256": "7751db8a81e44bc127c9a165731944cc098afd68d1ca6194b0c58f13aed16f9c"
+    },
+    {
+      "receipt": "20250325000608",
+      "issuer": "달바글로벌",
+      "covered": true,
+      "major_items": [],
+      "case_id": "20250325_01649204_1",
+      "amendments": 2,
+      "amendment": "20250425000805",
+      "changed_lines": 1271,
+      "diff_sha256": "c9f15705cf86edb81f0d5d829815f46d70134fd489bbaed25f3741818a9c6120"
+    },
+    {
+      "receipt": "20251223000517",
+      "issuer": "액스비스",
+      "covered": true,
+      "major_items": [
+        "20251223000517-01"
+      ],
+      "case_id": "20251223_01554508_1",
+      "amendments": 2,
+      "amendment": "20260204000082",
+      "changed_lines": 1297,
+      "diff_sha256": "d01f335e2311e8617cc056f6abef3f98b33f3675fd0386b8c8c7f55a11990248"
+    },
+    {
+      "receipt": "20230918000204",
+      "issuer": "스톰테크",
+      "covered": true,
+      "major_items": [
+        "20230918000204-10",
+        "20230918000204-11"
+      ],
+      "case_id": "20230918_01226270_1",
+      "amendments": 2,
+      "amendment": "20231012000098",
+      "changed_lines": 871,
+      "diff_sha256": "e76ed24228493be8489fdde9fd4c0423af00176ad870393952b5fb2620596266"
+    },
+    {
+      "receipt": "20250328002012",
+      "issuer": "키스트론",
+      "covered": false,
+      "major_items": [
+        "20250328002012-10"
+      ]
+    }
+  ],
+  "verified_pdfs": [
+    {
+      "receipt": "20240621000553",
+      "amendment": "20240712000005",
+      "issuer": "산일전기",
+      "viewer_url": "https://englishdart.fss.or.kr/report/eng/viewer.do?rcpNo=20240712000005&dcmNo=10024208&eleId=20&offset=958730&length=298301&dtd=dart4.xsd",
+      "source_sha256": "fd3af464ec57404b5fdc5d869750062420c569eba165d12fd57a0ceaba49bba8"
+    },
+    {
+      "receipt": "20230823000258",
+      "amendment": "20230906000189",
+      "issuer": "레뷰코퍼레이션",
+      "viewer_url": "https://englishdart.fss.or.kr/report/eng/viewer.do?rcpNo=20230906000189&dcmNo=9421849&eleId=20&offset=1521261&length=528401&dtd=dart3.xsd",
+      "source_sha256": "e27c11849968d93edccfae55ad52dedf11b8cc440b568631f7b398ce086170aa"
+    },
+    {
+      "receipt": "20230912000404",
+      "amendment": "20230926000587",
+      "issuer": "워트",
+      "viewer_url": "https://englishdart.fss.or.kr/report/eng/viewer.do?rcpNo=20230926000587&dcmNo=9443894&eleId=20&offset=807946&length=379647&dtd=dart3.xsd",
+      "source_sha256": "49a998fe25e66ac517e906fbf21cab97b4ea64be11642335d0e215e24c865414"
+    },
+    {
+      "receipt": "20251223000517",
+      "amendment": "20260204000082",
+      "issuer": "액스비스",
+      "viewer_url": "https://englishdart.fss.or.kr/report/eng/viewer.do?rcpNo=20260204000082&dcmNo=10996918&eleId=20&offset=1415279&length=584443&dtd=dart4.xsd",
+      "source_sha256": "78cdea74e6564441537d05c53448d180b5525792f1e1bc97914e0b3d285ff5f0"
+    },
+    {
+      "receipt": "20230918000204",
+      "amendment": "20231012000098",
+      "issuer": "스톰테크",
+      "viewer_url": "https://englishdart.fss.or.kr/report/eng/viewer.do?rcpNo=20231012000098&dcmNo=9456254&eleId=20&offset=941460&length=326132&dtd=dart3.xsd",
+      "source_sha256": "9cf33348191db1aebb51ae4fdd07a2683ca6e7017570c483b6e56684ff8e17ab"
+    }
+  ]
+}

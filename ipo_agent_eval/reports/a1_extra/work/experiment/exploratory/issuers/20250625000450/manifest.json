@@ -1,0 +1,39 @@
+{
+  "input_sha256": {
+    "a0": "76de9f04a35ff98c684e61099fe15c13aeee409b15e020caea693f831ffe1236",
+    "items": "05389ee601223515eac6478070effccc305417dc4dd6c28374bc0a3717c5193f",
+    "b": "0523ad5bbb70716c7c64fca6740845e07a8cf2eecd35d11e57d06110278540f6",
+    "catalog": "0063e3d7ff12ae21802560b2f7581e8b489b1267c9902393cb7ec293ff3d6019",
+    "c": "d48727dcb29a644d0b70f1905fcc6c178254ee6a3f1bb3bb5ca45fceff193022",
+    "c_private": "39956a43c3f31516746b318d05db0f7751672d1238d818c84da25b3bae71fb00",
+    "c_status": "53f5499151dc42cd9aea37c94602ab718107e197869ed103bbcfc45eef3940b3",
+    "grading": "82bffe4a2243ecaab73a1457a47333732a54475a9eef0e33f1a4316ac668788c",
+    "basis": "1d7e2fcb220c815b6a428ab57b5ef0d70ee89c59e2c4e59446138469528db725",
+    "basis_review": "fb48f2136ccdf84aee38ca747777ebb8cf2fcb50d45b4d4bc9cc231d505dec2e",
+    "basis_release": "83d0e0f1cfed384a994a603bd1b40e98827c59d100b825df4bfad21b9800c8a9"
+  },
+  "source_pdf_sha256": "dec234b0239aff89fe315e4b13c1737cd2f7c45ba9ca4d67f5e49412afc21cdd",
+  "private_item_map": {
+    "C1": {
+      "name": "케이에스피",
+      "ticker": "073010",
+      "item_id": "20250625000450-13",
+      "supplementary": false,
+      "peer": "케이에스피"
+    },
+    "C2": {
+      "name": "제룡전기",
+      "ticker": "033100",
+      "item_id": null,
+      "supplementary": true,
+      "peer": "제룡전기"
+    },
+    "C3": {
+      "name": "HD현대마린솔루션",
+      "ticker": "443060",
+      "item_id": "20250625000450-12",
+      "supplementary": false,
+      "peer": "HD현대마린솔루션"
+    }
+  }
+}

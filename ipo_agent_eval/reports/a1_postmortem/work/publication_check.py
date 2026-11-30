@@ -32,6 +32,12 @@ def check(pdf_path):
         rows = list(csv.DictReader(stream))
     assert len({r["DART 접수번호"] for r in rows}) == len(rows) == 37
     assert sum(int(r["등록 문항 수"]) for r in rows) == 406
+    complete = [r for r in rows if r["완료 쌍"] == "완료"]
+    assert len(complete) == 27
+    assert sum(r["두 방식 공통 검토 후보 문항"].count("문항 ") for r in complete) == 44
+    assert sum(r["공통 검토 후보의 확정 중대"].count("문항 ") for r in complete) == 8
+    assert sum(int(r["공통 검토 후보 밖 판정 유보 수"]) for r in complete) == 46
+    assert sum(int(r["한 자리에서 가능한 확정 중대 최대 수"]) for r in complete) == 6
 
     replay = read(WORK / "policy_replay.json")
     assert replay["input_sha256"] == checksum(OUT.parent / "a1_main/v1/analysis/results.json")
@@ -63,7 +69,7 @@ def check(pdf_path):
     body = docxml.find("w:body", ns)
     tables = len(body.findall("w:tbl", ns))
     text_count = len(body.findall(".//w:p", ns))
-    assert tables == 6 and text_count == 152
+    assert tables == 6 and text_count == 155
 
     checked_links = {}
     for file in sorted(OUT.rglob("*.md")):

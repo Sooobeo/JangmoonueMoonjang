@@ -1,0 +1,223 @@
+[
+  {
+    "id": "20261016000412-01",
+    "family": "J1",
+    "question": "발행사 적용 이익의 기간",
+    "target": "씨앤엠",
+    "original_choice": "2026년 반기 당기순이익을 2배 연환산",
+    "original_category": "ANNUALIZED_INTERIM",
+    "pages": [
+      247,
+      248,
+      249
+    ],
+    "evidence": [
+      {
+        "id": "D247.064d6f9289",
+        "page": 247,
+        "quote": "적용 당기순이익 F=E×2 18,990 주3)"
+      }
+    ]
+  },
+  {
+    "id": "20261016000412-02",
+    "family": "J1",
+    "question": "이익의 회계상 귀속 범위",
+    "target": "씨앤엠",
+    "original_choice": "연결 당기순이익 적용; 종속기업 지분을 100% 보유하여 비지배지분 없음",
+    "original_category": "CONSOLIDATED_PARENT",
+    "pages": [
+      248,
+      247,
+      384
+    ],
+    "evidence": [
+      {
+        "id": "D248.6b046075a4",
+        "page": 248,
+        "quote": "주3) 동사의 적용 당기순이익은 2026년 반기 연결 당기순이익(9,495,214천원)을 연환산(×2)한 값입니다. 동사는 연결대"
+      }
+    ]
+  },
+  {
+    "id": "20261016000412-03",
+    "family": "J3",
+    "question": "비교기업 기준주가의 관측기간·선택",
+    "target": "씨앤엠",
+    "original_choice": "분석기준일, 5영업일 평균, 20영업일 평균 시가총액 중 최저값",
+    "original_category": null,
+    "pages": [
+      243,
+      244,
+      247
+    ],
+    "evidence": [
+      {
+        "id": "D243.830f74147e",
+        "page": 243,
+        "quote": "평균 시가총액 및 20영업일 평균 시가총액 중 가장 낮은 값을 적용하였습니다."
+      }
+    ]
+  },
+  {
+    "id": "20261016000412-04",
+    "family": "J3",
+    "question": "비교기업 PER의 집계 방식",
+    "target": "씨앤엠",
+    "original_choice": "비교기업 4개사 PER의 산술평균",
+    "original_category": null,
+    "pages": [
+      247,
+      246
+    ],
+    "evidence": [
+      {
+        "id": "D247.d3062a1583",
+        "page": 247,
+        "quote": "적용 PER(배) D 24.96 C의 산술평균"
+      }
+    ]
+  },
+  {
+    "id": "20261016000412-05",
+    "family": "J3",
+    "question": "발행사 적용 주식 수",
+    "target": "씨앤엠",
+    "original_choice": "적용주식수 29,550,000주",
+    "original_category": null,
+    "pages": [
+      248,
+      246,
+      247
+    ],
+    "evidence": [
+      {
+        "id": "D248.2c87a58d6a",
+        "page": 248,
+        "quote": "적용주식수 29,550,000 -"
+      }
+    ]
+  },
+  {
+    "id": "20261016000412-06",
+    "family": "J3",
+    "question": "주당 평가가액 계산",
+    "target": "씨앤엠",
+    "original_choice": "할인 전 주당 평가가액 16,041원",
+    "original_category": null,
+    "pages": [
+      247
+    ],
+    "evidence": [
+      {
+        "id": "D247.dfb3068583",
+        "page": 247,
+        "quote": "주당 평가가액(원) I=G÷H 16,041 -"
+      }
+    ]
+  },
+  {
+    "id": "20261016000412-07",
+    "family": "J3",
+    "question": "공모가 할인율과 밴드",
+    "target": "씨앤엠",
+    "original_choice": "희망공모가 10,000~13,000원, 대응 할인율 37.66%~18.96%",
+    "original_category": null,
+    "pages": [
+      250,
+      249,
+      253
+    ],
+    "evidence": [
+      {
+        "id": "D250.8cb0ecfd13",
+        "page": 250,
+        "quote": "희망공모가액 밴드 10,000원 ~ 13,000원 -"
+      }
+    ]
+  },
+  {
+    "id": "20261016000412-08",
+    "family": "J2",
+    "question": "SNT모티브의 사업 비교 적합성",
+    "target": "SNT모티브",
+    "original_choice": "최종 비교기업; PER 7.18배",
+    "original_category": null,
+    "pages": [
+      247,
+      242,
+      246,
+      243
+    ],
+    "evidence": [
+      {
+        "id": "D247.1c14f3af05",
+        "page": 247,
+        "quote": "SNT모티브 69,628 48,688 97,377"
+      }
+    ]
+  },
+  {
+    "id": "20261016000412-09",
+    "family": "J2",
+    "question": "네오티스의 사업 비교 적합성",
+    "target": "네오티스",
+    "original_choice": "최종 비교기업; PER 19.73배",
+    "original_category": null,
+    "pages": [
+      247,
+      242,
+      246,
+      243
+    ],
+    "evidence": [
+      {
+        "id": "D247.8cfafcd96b",
+        "page": 247,
+        "quote": "네오티스 4,246 5,423 10,846"
+      }
+    ]
+  },
+  {
+    "id": "20261016000412-10",
+    "family": "J2",
+    "question": "신성델타테크의 사업 비교 적합성",
+    "target": "신성델타테크",
+    "original_choice": "최종 비교기업; PER 28.15배",
+    "original_category": null,
+    "pages": [
+      247,
+      242,
+      246,
+      243
+    ],
+    "evidence": [
+      {
+        "id": "D247.31c121e414",
+        "page": 247,
+        "quote": "신성델타테크 21,716 15,289 30,578"
+      }
+    ]
+  },
+  {
+    "id": "20261016000412-11",
+    "family": "J2",
+    "question": "이랜시스의 사업 비교 적합성",
+    "target": "이랜시스",
+    "original_choice": "최종 비교기업; PER 44.78배",
+    "original_category": null,
+    "pages": [
+      247,
+      242,
+      246,
+      243
+    ],
+    "evidence": [
+      {
+        "id": "D247.7951cd058d",
+        "page": 247,
+        "quote": "이랜시스 4,241 1,944 3,888"
+      }
+    ]
+  }
+]

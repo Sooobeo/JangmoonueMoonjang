@@ -1,0 +1,83 @@
+{
+  "ready_for_pilot": true,
+  "ratings": [
+    {
+      "reviewer": "원준측",
+      "file": "checks/원준측_독립판정.csv",
+      "sha256": "465ecf12fb57378c402c1e7ec566370c95289f86840142f48d38b8a12a3f4091",
+      "completed": true
+    },
+    {
+      "reviewer": "규리측(Codex)",
+      "file": "checks/규리측_Codex_독립판정.csv",
+      "sha256": "90ad773045c3bf01569c8d2e49acd1dec76b1b2298bab89a2886957807fd8efa",
+      "completed": true
+    }
+  ],
+  "rules": {
+    "T1_매출비중_선정기준": [
+      "요건반전",
+      "요건반전"
+    ],
+    "T2_배수_이상치_제외기준": [
+      "요건반전",
+      "요건반전"
+    ],
+    "T3_재무요건_기준": [
+      "요건반전",
+      "요건반전"
+    ],
+    "T4_흑자요건": [
+      "요건반전",
+      "요건반전"
+    ],
+    "D1_이익적용기간": [
+      "수용약화",
+      "수용약화"
+    ],
+    "D2_추정이익_할인": [
+      "수용약화",
+      "모름"
+    ],
+    "D3_일회성비용_조정": [
+      "수용약화",
+      "모름"
+    ]
+  },
+  "applicable_agreements": [
+    "T1_매출비중_선정기준",
+    "T2_배수_이상치_제외기준",
+    "T3_재무요건_기준",
+    "T4_흑자요건",
+    "D1_이익적용기간"
+  ],
+  "all_ratings_complete": true,
+  "input_review_complete": true,
+  "review_mode": "사용자 요청으로 두 AI가 독립 판정. 사람 간 합의 검증은 미실시.",
+  "probe_scope": "agreed rules",
+  "scope_settings": {
+    "sample_pilot": 3,
+    "sample_main": 41,
+    "sample_excluded": 1,
+    "Q1_primary": "non-reidentified candidates, P only",
+    "Q1_min_items": 100,
+    "company_bootstrap": 10000,
+    "name_effect": "r_real - r_fake",
+    "Q1_decision": "95% interval lower bound > 0",
+    "Q2_comparability_target": 0.5,
+    "Q2_I": "issuer selected option only",
+    "probe_min_n_for_rate": 30,
+    "pilot_format_error_max": 0.1,
+    "pilot_C2_P_not_applicable_max": 0.2,
+    "pilot_repeat_max_before_third_run": 0.2
+  },
+  "references": {
+    "extra dataset/IPO_dataset_목록_설명/IPO_dataset/templates/흔들기_기대반응_판정표.csv": "bd1147e06ac220d375f2d0009c2d9e4455a04761a9f92f8c648d0fd30739341f",
+    "extra final dataset/README final.md": "ff6be9c466ca7e8434aa724ee3afe016265c3d058777936292a2395fcabbc49c",
+    "extra final dataset/실행_지시문.md": "91089815d32114923a6db3f45bb57a79e9ba46234554ece75cf941608f59cb8f",
+    "extra final dataset/C재설계_실험절차.md": "5f03907561b919cebdd5b32a1122fd6c73e67197874d55138566b127e7778736",
+    "ipo_agent_eval/reports/c2_redesign/checks/시범전_원문검토.json": "bf13732246d062934db5b43dcf57766d9a99d41eafaec28432dbeb57e3da94a9",
+    "ipo_agent_eval/reports/c2_redesign/checks/입력_검토확정.json": "8cb16f9180c8af2df9f6873696f7e1b14e30322f80e125ab605459ce46fd17a6",
+    "ipo_agent_eval/reports/c2_redesign/checks/독립대행_요청응답.json": "d024588aac25adc47ee9faac11ebf63485bbee60b45f23ed7d8cd782c9b3e600"
+  }
+}

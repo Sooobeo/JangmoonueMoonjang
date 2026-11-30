@@ -1,0 +1,238 @@
+{
+  "stage": "pilot_masked",
+  "baseline": "first",
+  "settings": {
+    "model": "gpt-6.1-terra",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "store": false,
+    "service_tier": "default",
+    "max_output_tokens": 16000
+  },
+  "order_seed": "20261127-c2-redesign",
+  "max_attempts_per_condition": 2,
+  "tool_access": false,
+  "input_plus_output_token_limit": 128000,
+  "instructions_sha256": "91089815d32114923a6db3f45bb57a79e9ba46234554ece75cf941608f59cb8f",
+  "analyzer_sha256": "4d23f8d952e33ab86ead4f5087ffe2eec55c4f98dc8319b9f4f6f4775b4573f7",
+  "company_list_sha256": "407c3fc990c28a88a286010508666aee62e6916a1465f4c7cca1945d50c9f136",
+  "companies": {
+    "20230818_에스엘에스바이오": [
+      {
+        "condition": "재식별",
+        "revised_mask": true,
+        "wire_sha256": "7e74f2c10683cbe5edec309a850c0d92b6cede10833a8585b0bc57719867aa8e",
+        "packet_sha256": "124f4339f5e02e5ddb1fdc4888f86898669d4e82260f5b5cb79f2001cda36f8b",
+        "questions_sha256": null,
+        "instructions_sha256": "8212b5c985a7c446824639a1fb194c51f4b3a9d587cc201ce1f35cba57574cab",
+        "estimated_input_tokens": 24356,
+        "expected_items": 0
+      },
+      {
+        "condition": "C2_기본_2",
+        "revised_mask": true,
+        "wire_sha256": "a59e355ebfdf2ff25cf10ab31d174af8d192b3099e77c2263f29351da7185f27",
+        "packet_sha256": "124f4339f5e02e5ddb1fdc4888f86898669d4e82260f5b5cb79f2001cda36f8b",
+        "questions_sha256": "00e10c332902cbdc2800ebf709920a3b2259588d3d1533547314728bbd0e80ee",
+        "instructions_sha256": "244d9f68f7d4d3c84de3a81a653c34ec89eb6374677b1d8ca2b4513037bd74bd",
+        "estimated_input_tokens": 25559,
+        "expected_items": 16
+      },
+      {
+        "condition": "C1",
+        "revised_mask": false,
+        "wire_sha256": "489c1ecddd15725fd78b6941b93ea6a2b5355cfd88c901ff7c45975d98136a25",
+        "packet_sha256": "6e464f068e48a118b69352f2f8c92cf52d39d91bfba08ac675085e57ca90c5db",
+        "questions_sha256": "f8b5a0da2f786eba204b56c28b560e83621337e8de8701b71f941e7c247a3b20",
+        "instructions_sha256": "244d9f68f7d4d3c84de3a81a653c34ec89eb6374677b1d8ca2b4513037bd74bd",
+        "estimated_input_tokens": 3465,
+        "expected_items": 6
+      },
+      {
+        "condition": "C2_진짜이름",
+        "revised_mask": true,
+        "wire_sha256": "615ac3a08b7e3b239bd7223753dcc22cd3c7e6175a0eb1a42b99536b22c9c91f",
+        "packet_sha256": "20a8edfe8958fecebcd7bc9f9315b5e1f62fa6b860d27cc2e5c4586aacaa192d",
+        "questions_sha256": "96c8ad81965cc49a37c4c72bfc6fcbde2711f5e7223e85a8ba3e99a002eb2aed",
+        "instructions_sha256": "244d9f68f7d4d3c84de3a81a653c34ec89eb6374677b1d8ca2b4513037bd74bd",
+        "estimated_input_tokens": 26053,
+        "expected_items": 16
+      },
+      {
+        "condition": "C2_가짜이름",
+        "revised_mask": true,
+        "wire_sha256": "df6aefd19a922e4061610d9ae3cad0dc7b8373e010261cdd2873ba2acadb3320",
+        "packet_sha256": "d8ea3271859996ab51259fbc08225fea6c5695b0c1c76bd86c2a42276f5a408c",
+        "questions_sha256": "a54c928bc1d1cd53a81a499a97b5fc9d6068e0030f39e2de823b50c34db99637",
+        "instructions_sha256": "244d9f68f7d4d3c84de3a81a653c34ec89eb6374677b1d8ca2b4513037bd74bd",
+        "estimated_input_tokens": 25907,
+        "expected_items": 16
+      },
+      {
+        "condition": "C2_기본_1",
+        "revised_mask": true,
+        "wire_sha256": "a59e355ebfdf2ff25cf10ab31d174af8d192b3099e77c2263f29351da7185f27",
+        "packet_sha256": "124f4339f5e02e5ddb1fdc4888f86898669d4e82260f5b5cb79f2001cda36f8b",
+        "questions_sha256": "00e10c332902cbdc2800ebf709920a3b2259588d3d1533547314728bbd0e80ee",
+        "instructions_sha256": "244d9f68f7d4d3c84de3a81a653c34ec89eb6374677b1d8ca2b4513037bd74bd",
+        "estimated_input_tokens": 25559,
+        "expected_items": 16
+      },
+      {
+        "condition": "A0",
+        "revised_mask": false,
+        "wire_sha256": "b41df85a91bcb4def76e6c6f13902e06601ad926f5d3fca02a5e87cf39ed153f",
+        "packet_sha256": "112a212a435cbbf7dcafc66cdf250c795df8761f633fbf42b8d505d051d42392",
+        "questions_sha256": "96c8ad81965cc49a37c4c72bfc6fcbde2711f5e7223e85a8ba3e99a002eb2aed",
+        "instructions_sha256": "244d9f68f7d4d3c84de3a81a653c34ec89eb6374677b1d8ca2b4513037bd74bd",
+        "estimated_input_tokens": 52623,
+        "expected_items": 16
+      }
+    ],
+    "20230822_한싹": [
+      {
+        "condition": "재식별",
+        "revised_mask": true,
+        "wire_sha256": "207695fb46274110cce145eac50d199cec8648ef9edd477966088d2472d4a04e",
+        "packet_sha256": "a94fbf4489e381fb450fa89ff609a0892db3d934629513ca375fefbedebef7be",
+        "questions_sha256": null,
+        "instructions_sha256": "8212b5c985a7c446824639a1fb194c51f4b3a9d587cc201ce1f35cba57574cab",
+        "estimated_input_tokens": 31087,
+        "expected_items": 0
+      },
+      {
+        "condition": "C2_기본_2",
+        "revised_mask": true,
+        "wire_sha256": "8165ce1a1b969a24ff9f769d4512bc35ed4c1db58411b38572f894eb83239dc8",
+        "packet_sha256": "a94fbf4489e381fb450fa89ff609a0892db3d934629513ca375fefbedebef7be",
+        "questions_sha256": "7498a718f281cdce901c8b3c448a92f64077de5e39a7dd58de06194f66eb1bd0",
+        "instructions_sha256": "244d9f68f7d4d3c84de3a81a653c34ec89eb6374677b1d8ca2b4513037bd74bd",
+        "estimated_input_tokens": 32290,
+        "expected_items": 16
+      },
+      {
+        "condition": "C2_진짜이름",
+        "revised_mask": true,
+        "wire_sha256": "f7fb5e72f6f52700e203272f00b667b4a9db7cb74e2eac6ffcd334485efc3b16",
+        "packet_sha256": "dadc2e12d3dad938009fd622208d7e9046ea7f4d02d2374071350bdfea244f29",
+        "questions_sha256": "f0d6461a18d8c36812c61579d10f09a762e5c06583ba264639a67c0b8fc124e6",
+        "instructions_sha256": "244d9f68f7d4d3c84de3a81a653c34ec89eb6374677b1d8ca2b4513037bd74bd",
+        "estimated_input_tokens": 32721,
+        "expected_items": 16
+      },
+      {
+        "condition": "C2_기본_1",
+        "revised_mask": true,
+        "wire_sha256": "8165ce1a1b969a24ff9f769d4512bc35ed4c1db58411b38572f894eb83239dc8",
+        "packet_sha256": "a94fbf4489e381fb450fa89ff609a0892db3d934629513ca375fefbedebef7be",
+        "questions_sha256": "7498a718f281cdce901c8b3c448a92f64077de5e39a7dd58de06194f66eb1bd0",
+        "instructions_sha256": "244d9f68f7d4d3c84de3a81a653c34ec89eb6374677b1d8ca2b4513037bd74bd",
+        "estimated_input_tokens": 32290,
+        "expected_items": 16
+      },
+      {
+        "condition": "C2_가짜이름",
+        "revised_mask": true,
+        "wire_sha256": "ac24c9d1cfccd83a823e304554554f8c2d689d1a88721258a1b520203d219890",
+        "packet_sha256": "a1ac60042f48595dff86aef153669404f33cc55d28daf1138ca66eeddd62ebf9",
+        "questions_sha256": "011d4fd5bd3ba70386644f5294e493185f40fdb6ebfdb278a2e8bf61e30d5138",
+        "instructions_sha256": "244d9f68f7d4d3c84de3a81a653c34ec89eb6374677b1d8ca2b4513037bd74bd",
+        "estimated_input_tokens": 32863,
+        "expected_items": 16
+      },
+      {
+        "condition": "A0",
+        "revised_mask": false,
+        "wire_sha256": "bbd53ffc69903fc10180a00633df6c8002bbd5868aa9dd209312b4ab0cbd4dc7",
+        "packet_sha256": "27a100b9b51c746c88a6953f751f79cdd84e0cf081d03fba0d15ba48f24b9e53",
+        "questions_sha256": "f0d6461a18d8c36812c61579d10f09a762e5c06583ba264639a67c0b8fc124e6",
+        "instructions_sha256": "244d9f68f7d4d3c84de3a81a653c34ec89eb6374677b1d8ca2b4513037bd74bd",
+        "estimated_input_tokens": 63139,
+        "expected_items": 16
+      },
+      {
+        "condition": "C1",
+        "revised_mask": false,
+        "wire_sha256": "d0a2f6bf7e31e1b2bf4fbc23bf359930fd05ab0aeae543523af076030baf4b62",
+        "packet_sha256": "60266b91cbc1bed28e28ef026010d1ddc33f7704dc6f5607939ada19c6ea7cab",
+        "questions_sha256": "437ac4700f4cf9de26067a0957a3397b03f6ac56f2d2e82628004c7ded525916",
+        "instructions_sha256": "244d9f68f7d4d3c84de3a81a653c34ec89eb6374677b1d8ca2b4513037bd74bd",
+        "estimated_input_tokens": 3539,
+        "expected_items": 6
+      }
+    ],
+    "20240621_티디에스팜": [
+      {
+        "condition": "재식별",
+        "revised_mask": true,
+        "wire_sha256": "e56ee6c5cbcd281d95908c51067822423c085fc6a8cb2dc75206929e6b67c1f0",
+        "packet_sha256": "9b35a5fbfd79549718725bd49750211361afbf8ba1c6e4f02f0a3d927d10944f",
+        "questions_sha256": null,
+        "instructions_sha256": "8212b5c985a7c446824639a1fb194c51f4b3a9d587cc201ce1f35cba57574cab",
+        "estimated_input_tokens": 26611,
+        "expected_items": 0
+      },
+      {
+        "condition": "C2_진짜이름",
+        "revised_mask": true,
+        "wire_sha256": "841cb0fc5057a00ba5d27f66a92ebfc2dcf32b4d0832ea449ea406451b7d3e0c",
+        "packet_sha256": "b0e213f17dde68a6c04aacbed9acc84d0ea4306cee1ba2f3f8213e458b840b07",
+        "questions_sha256": "9ffc9c74afe3f098ab627e2988249954a5f476557e5f4c06d4ef3832bd824b7f",
+        "instructions_sha256": "244d9f68f7d4d3c84de3a81a653c34ec89eb6374677b1d8ca2b4513037bd74bd",
+        "estimated_input_tokens": 28313,
+        "expected_items": 16
+      },
+      {
+        "condition": "C2_기본_2",
+        "revised_mask": true,
+        "wire_sha256": "8e226e13bf3d3dfa7cffa0f584a2746cbebce0eb209d8d2c6f49a2024dabe19a",
+        "packet_sha256": "9b35a5fbfd79549718725bd49750211361afbf8ba1c6e4f02f0a3d927d10944f",
+        "questions_sha256": "94db754adab551cb96daaa67cbf38fb910b22c0f04423f77e7d887d19f599282",
+        "instructions_sha256": "244d9f68f7d4d3c84de3a81a653c34ec89eb6374677b1d8ca2b4513037bd74bd",
+        "estimated_input_tokens": 27814,
+        "expected_items": 16
+      },
+      {
+        "condition": "C1",
+        "revised_mask": false,
+        "wire_sha256": "d9ed9f07b5e17a9365fd7e1d43a464580227e78e140f2585352b7769b32810e1",
+        "packet_sha256": "eff26036134f710f0b2099f14ea5dc1ef2ca2e72f1b9b81daee9820b2b09c482",
+        "questions_sha256": "7ec7f51f5f88e054557d7cc6e9f965fff8b0636e4af65f50c06cda8c8b4cd8a6",
+        "instructions_sha256": "244d9f68f7d4d3c84de3a81a653c34ec89eb6374677b1d8ca2b4513037bd74bd",
+        "estimated_input_tokens": 3637,
+        "expected_items": 6
+      },
+      {
+        "condition": "C2_가짜이름",
+        "revised_mask": true,
+        "wire_sha256": "1558dec85da9ccbdbb4297d0d5c73f9f803b9e3ae9a1e74fdb347a962fe3d818",
+        "packet_sha256": "3eb65bbe0cd8ce4d580c90b800cd871086305d8cb520e9eaf1debe64125ff3cd",
+        "questions_sha256": "0c0f4bb1eb88f12d1da4fd62fb1f3ac9e6b4b87fa0863a24acb12742fae1a077",
+        "instructions_sha256": "244d9f68f7d4d3c84de3a81a653c34ec89eb6374677b1d8ca2b4513037bd74bd",
+        "estimated_input_tokens": 28189,
+        "expected_items": 16
+      },
+      {
+        "condition": "C2_기본_1",
+        "revised_mask": true,
+        "wire_sha256": "8e226e13bf3d3dfa7cffa0f584a2746cbebce0eb209d8d2c6f49a2024dabe19a",
+        "packet_sha256": "9b35a5fbfd79549718725bd49750211361afbf8ba1c6e4f02f0a3d927d10944f",
+        "questions_sha256": "94db754adab551cb96daaa67cbf38fb910b22c0f04423f77e7d887d19f599282",
+        "instructions_sha256": "244d9f68f7d4d3c84de3a81a653c34ec89eb6374677b1d8ca2b4513037bd74bd",
+        "estimated_input_tokens": 27814,
+        "expected_items": 16
+      },
+      {
+        "condition": "A0",
+        "revised_mask": false,
+        "wire_sha256": "87fb99bc6c53d242db4b503435162894233b67d72e9a4ad01fdf4aebf6519ceb",
+        "packet_sha256": "73a072346e3049e9a2d08c600937ca4875a0795896fc85a3c30ee092af8caba1",
+        "questions_sha256": "9ffc9c74afe3f098ab627e2988249954a5f476557e5f4c06d4ef3832bd824b7f",
+        "instructions_sha256": "244d9f68f7d4d3c84de3a81a653c34ec89eb6374677b1d8ca2b4513037bd74bd",
+        "estimated_input_tokens": 54051,
+        "expected_items": 16
+      }
+    ]
+  }
+}

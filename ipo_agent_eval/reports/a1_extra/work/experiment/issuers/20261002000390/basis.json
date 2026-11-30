@@ -1,0 +1,283 @@
+{
+  "receipt": "20261002000390",
+  "issuer": "케이엠에프",
+  "source_pdf": "reports/a1_extra/work/enrollment/originals/20261002000390.pdf",
+  "sha256": "a1153499f5660ba485639ad39c225cceeb8f555995ba1cfbb11bc27d4bd39be6",
+  "items": [
+    {
+      "id": "20261002000390-01",
+      "family": "J1",
+      "target": "케이엠에프",
+      "question": "발행사 적용 이익의 기간",
+      "choice": "2026년 반기 기준 직전 4개 분기 당기순이익",
+      "category": "TRAILING_FOUR_QUARTERS",
+      "quote": "적용 당기순이익 (D) = (A) - (B) + (C) 13,019 백만원",
+      "pages": [
+        206
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261002000390-02",
+      "family": "J1",
+      "target": "케이엠에프",
+      "question": "이익의 회계상 귀속 범위",
+      "choice": "발행사 적용이익의 별도·연결 귀속은 명시되지 않음",
+      "category": "UNKNOWN",
+      "quote": "2026년 반기 LTM 당기순이익 13,018,901,267원 [A] (주1), (주2)",
+      "pages": [
+        206,
+        202,
+        203
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261002000390-03",
+      "family": "J3",
+      "target": "케이엠에프",
+      "question": "비교기업 기준주가의 관측기간·선택",
+      "choice": "분석기준일 종가, 1주일 및 1개월 평균 종가 중 최저가",
+      "category": null,
+      "quote": "중 가장 낮은 가액을 적용하여 산출하였습니다.",
+      "pages": [
+        201
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261002000390-04",
+      "family": "J3",
+      "target": "케이엠에프",
+      "question": "비교기업 PER의 집계 방식",
+      "choice": "비교기업 PER의 산술평균",
+      "category": null,
+      "quote": "기준으로 산출한 비교기업들의 산술평균 PER 배수를 동사의 2026년 반기 직전 12개월 누적 순이익",
+      "pages": [
+        205,
+        206
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261002000390-05",
+      "family": "J3",
+      "target": "케이엠에프",
+      "question": "발행사 적용 주식 수",
+      "choice": "기발행주식, 공모 신주, 의무인수분 및 신주인수권을 포함한 8,533,285주",
+      "category": null,
+      "quote": "합계 8,533,285주 -",
+      "pages": [
+        207,
+        206
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261002000390-06",
+      "family": "J3",
+      "target": "케이엠에프",
+      "question": "주당 평가가액 계산",
+      "choice": "할인 전 주당 평가가액 28,271원",
+      "category": null,
+      "quote": "주당 평가가액 28,271원 [G] = [E] / [F]",
+      "pages": [
+        206
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261002000390-07",
+      "family": "J3",
+      "target": "케이엠에프",
+      "question": "공모가 할인율과 밴드",
+      "choice": "할인율 46.94%~37.04%, 희망공모가 밴드 15,000원~17,800원",
+      "category": null,
+      "quote": "평가액 대비 할인율 46.94%~37.04% 주1)",
+      "pages": [
+        207
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261002000390-08",
+      "family": "J2",
+      "target": "(주)셀로맥스사이언스",
+      "question": "(주)셀로맥스사이언스의 사업 비교 적합성",
+      "choice": "최종 적용 PER 산정에 포함, PER 14.81배",
+      "category": null,
+      "quote": "구분 산식 (주)셀로맥스사이언스 (주)아미노로직스 (주)바이오에프디엔씨",
+      "pages": [
+        206,
+        200
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261002000390-09",
+      "family": "J2",
+      "target": "(주)아미노로직스",
+      "question": "(주)아미노로직스의 사업 비교 적합성",
+      "choice": "최종 적용 PER 산정에 포함, PER 28.78배",
+      "category": null,
+      "quote": "구분 산식 (주)셀로맥스사이언스 (주)아미노로직스 (주)바이오에프디엔씨",
+      "pages": [
+        206,
+        200
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20261002000390-10",
+      "family": "J2",
+      "target": "(주)바이오에프디엔씨",
+      "question": "(주)바이오에프디엔씨의 사업 비교 적합성",
+      "choice": "최종 적용 PER 산정에 포함, PER 12.00배",
+      "category": null,
+      "quote": "구분 산식 (주)셀로맥스사이언스 (주)아미노로직스 (주)바이오에프디엔씨",
+      "pages": [
+        206,
+        200
+      ],
+      "impact": null,
+      "mandatory": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "주당 평가가액",
+      "calculated": "28270.50080684167937669959459",
+      "published": "28271",
+      "delta": "-0.49919315832062330040541",
+      "status": "통과",
+      "source": {
+        "income": {
+          "value": "13,018,901,267",
+          "unit": "원",
+          "ref": "206.18"
+        },
+        "multiple": {
+          "value": "18.53",
+          "unit": "배",
+          "ref": "206.19"
+        },
+        "shares": {
+          "value": "8,533,285",
+          "unit": "주",
+          "ref": "206.21"
+        },
+        "price": {
+          "value": "28,271",
+          "unit": "원",
+          "ref": "206.22"
+        }
+      }
+    },
+    {
+      "name": "할인율 역산 low",
+      "calculated": "46.94209614092179264971171872",
+      "published": "46.94",
+      "delta": "0.00209614092179264971171872",
+      "status": "통과",
+      "source": {
+        "band_low": {
+          "value": "15,000",
+          "unit": "원",
+          "ref": "207.26"
+        },
+        "price": {
+          "value": "28,271",
+          "unit": "원",
+          "ref": "206.22"
+        },
+        "discount_low_band": {
+          "value": "46.94",
+          "unit": "%",
+          "ref": "207.25"
+        }
+      }
+    },
+    {
+      "name": "할인율 역산 high",
+      "calculated": "37.03795408722719394432457288",
+      "published": "37.04",
+      "delta": "-0.00204591277280605567542712",
+      "status": "통과",
+      "source": {
+        "band_high": {
+          "value": "17,800",
+          "unit": "원",
+          "ref": "207.26"
+        },
+        "price": {
+          "value": "28,271",
+          "unit": "원",
+          "ref": "206.22"
+        },
+        "discount_high_band": {
+          "value": "37.04",
+          "unit": "%",
+          "ref": "207.25"
+        }
+      }
+    }
+  ],
+  "source_numbers": {
+    "income": {
+      "value": "13,018,901,267",
+      "unit": "원",
+      "ref": "206.18"
+    },
+    "multiple": {
+      "value": "18.53",
+      "unit": "배",
+      "ref": "206.19"
+    },
+    "shares": {
+      "value": "8,533,285",
+      "unit": "주",
+      "ref": "206.21"
+    },
+    "price": {
+      "value": "28,271",
+      "unit": "원",
+      "ref": "206.22"
+    },
+    "band_low": {
+      "value": "15,000",
+      "unit": "원",
+      "ref": "207.26"
+    },
+    "band_high": {
+      "value": "17,800",
+      "unit": "원",
+      "ref": "207.26"
+    },
+    "discount_low_band": {
+      "value": "46.94",
+      "unit": "%",
+      "ref": "207.25"
+    },
+    "discount_high_band": {
+      "value": "37.04",
+      "unit": "%",
+      "ref": "207.25"
+    }
+  },
+  "editor_notes": [
+    "위험요소에서는 발행사 이익을 반기 연환산으로 설명하지만, 실제 희망공모가 산출표는 직전 4개 분기 LTM을 적용한다.",
+    "발행사의 2025년 재무수치는 별도 기준으로 제시되지만, 적용 LTM 전체의 회계상 귀속은 명시되지 않았다.",
+    "적용주식수에는 신주인수권 50,000주가 포함되며, 행사기간까지 1년 이상 남은 주식매수선택권 30,000주는 제외됐다. 상장예정주식수 8,483,285주와 적용주식수는 다르다."
+  ],
+  "editor_attempt": 1,
+  "B_scope": "적용 이익·주식수·배수의 원문 행과 주당가·밴드 표시값 검산. 미확인 또는 반올림 차이는 공통필수 선정 전 별도 원문 검토."
+}

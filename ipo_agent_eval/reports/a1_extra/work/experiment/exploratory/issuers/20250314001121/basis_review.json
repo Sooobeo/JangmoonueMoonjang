@@ -1,0 +1,99 @@
+{
+  "receipt": "20250314001121",
+  "draft_sha256": "5dcdd4aa3a91e027a296761697d581e6905c3b2b56af22579a1a77962b7bf8a4",
+  "pdf_sha256": "6e01bd806e452d5c1fb9af517cb351f74d56e652d94e0532a35475d36dbd1b91",
+  "verified_final_peers": [
+    "DMG MORI Aktiengesellschaft",
+    "Okuma Corporation",
+    "Fanuc Corporation",
+    "엘에스일렉트릭"
+  ],
+  "verified_applied_adjustments": [
+    "연결납세효과 조정"
+  ],
+  "corrections": [],
+  "source_observations": [
+    "233쪽 최종 비교표의 DMG MORI 22.46배를 적용했다. 234쪽 52.88배는 SMP가 다른 단순 배수 예시이며 최종 평균에 들어가지 않는다.",
+    "235쪽 적용이익은 2024년 연결당기순이익 299,122백만원과 연결납세 제외로 인한 일회성 법인세 18,276백만원의 합계다."
+  ],
+  "independent_checks": [
+    {
+      "name": "독립 주당 평가가액 검산",
+      "formula": "적용이익 × 적용 PER ÷ 적용 주식수",
+      "published": "126566",
+      "calculated": "126583.0242082967640897765406",
+      "bounds": [
+        "126557.6892121685780397200231",
+        "126608.3592836177248824949487"
+      ],
+      "status": "표시 정밀도에서 일치"
+    },
+    {
+      "name": "독립 적용주식수 구성 검산",
+      "page": 235,
+      "components": {
+        "발행주식총수": 55560479,
+        "공모 예정주식수": 7576594
+      },
+      "calculated": 63137073,
+      "published": 63137073,
+      "status": "일치"
+    },
+    {
+      "name": "독립 최종 비교기업 PER 검산",
+      "page": 233,
+      "names": [
+        "DMG MORI Aktiengesellschaft",
+        "Okuma Corporation",
+        "Fanuc Corporation",
+        "엘에스일렉트릭"
+      ],
+      "groups": [
+        {
+          "values": [
+            "22.46",
+            "16.13",
+            "31.01",
+            "31.10"
+          ],
+          "page": 233
+        }
+      ],
+      "calculated": "25.175",
+      "published": "25.18",
+      "status": "표시 정밀도에서 일치"
+    },
+    {
+      "name": "독립 할인율 역산 low",
+      "calculated": "48.64339554066652971572144178",
+      "published": "48.6",
+      "status": "표시 정밀도에서 일치"
+    },
+    {
+      "name": "독립 할인율 역산 high",
+      "calculated": "29.12788584611981100769558965",
+      "published": "29.1",
+      "status": "표시 정밀도에서 일치"
+    }
+  ],
+  "alternatives": [
+    {
+      "item": 8,
+      "page": 235,
+      "terms": [
+        "299,122 백만원",
+        "연결납세"
+      ],
+      "income": "299122000000",
+      "eligible_for_selection": false,
+      "kind": "공시 원시 당기순이익 적용 민감도. 연결납세 제외를 일회성으로 볼지의 별도 검토가 필요",
+      "item_id": "20250314001121-08",
+      "applied_income": "299122000000",
+      "applied_per": "25.18",
+      "applied_shares": "63137073",
+      "alternative_price": "119294.2846748692325347423058",
+      "absolute_relative_change": "0.05745393964517143202169377400"
+    }
+  ],
+  "unresolved": []
+}

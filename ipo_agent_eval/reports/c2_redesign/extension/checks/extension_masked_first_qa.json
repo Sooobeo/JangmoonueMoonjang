@@ -1,0 +1,822 @@
+{
+  "baseline": "first",
+  "stage": "extension_masked",
+  "expected_companies": 29,
+  "companies": 29,
+  "P_items_planned": 356,
+  "P_complete_paired": 356,
+  "P_potential_from_unmatched_peers": 46,
+  "identified_peers": 155,
+  "unidentified_peers": 23,
+  "unknown_peers": 0,
+  "unidentified_issuers": 14,
+  "all_P": {
+    "items": 356,
+    "companies": 29,
+    "repeat_changed": 26,
+    "repeat_fraction": 0.07303370786516854,
+    "fake_changed": 31,
+    "real_changed": 30,
+    "fake_fraction": 0.08707865168539326,
+    "real_fraction": 0.08426966292134831,
+    "effect": -0.0028089887640449437,
+    "cluster_bootstrap_95": [
+      -0.03672316384180791,
+      0.028985507246376812
+    ]
+  },
+  "unidentified_P": {
+    "items": 46,
+    "companies": 15,
+    "repeat_changed": 4,
+    "repeat_fraction": 0.08695652173913043,
+    "fake_changed": 2,
+    "real_changed": 6,
+    "fake_fraction": 0.043478260869565216,
+    "real_fraction": 0.13043478260869565,
+    "effect": 0.08695652173913043,
+    "cluster_bootstrap_95": [
+      0.02,
+      0.17391304347826086
+    ]
+  },
+  "main_P_potential": 52,
+  "combined_unidentified_P_upper_bound": 98,
+  "minimum_required": 100,
+  "minimum_reachable": false,
+  "by_case": {
+    "20260105_카나프테라퓨틱스": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 14,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 0,
+        "real_changed": 0,
+        "fake_fraction": 0.0,
+        "real_fraction": 0.0,
+        "effect": 0.0,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 0
+      }
+    },
+    "20260109_리센스메디컬": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 10,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 1,
+        "real_changed": 1,
+        "fake_fraction": 0.1,
+        "real_fraction": 0.1,
+        "effect": 0.0,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 0
+      }
+    },
+    "20260113_케이뱅크": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 8,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 0,
+        "real_changed": 1,
+        "fake_fraction": 0.0,
+        "real_fraction": 0.125,
+        "effect": 0.125,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 2,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 0,
+        "real_changed": 1,
+        "fake_fraction": 0.0,
+        "real_fraction": 0.5,
+        "effect": 0.5,
+        "cluster_bootstrap_95": null
+      }
+    },
+    "20260119_아이엠바이오로직스": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 10,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 2,
+        "real_changed": 0,
+        "fake_fraction": 0.2,
+        "real_fraction": 0.0,
+        "effect": -0.2,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 2,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 0,
+        "real_changed": 0,
+        "fake_fraction": 0.0,
+        "real_fraction": 0.0,
+        "effect": 0.0,
+        "cluster_bootstrap_95": null
+      }
+    },
+    "20260119_에스팀": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 14,
+        "companies": 1,
+        "repeat_changed": 3,
+        "repeat_fraction": 0.21428571428571427,
+        "fake_changed": 4,
+        "real_changed": 3,
+        "fake_fraction": 0.2857142857142857,
+        "real_fraction": 0.21428571428571427,
+        "effect": -0.07142857142857142,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 0
+      }
+    },
+    "20260120_메쥬": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 14,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 0,
+        "real_changed": 0,
+        "fake_fraction": 0.0,
+        "real_fraction": 0.0,
+        "effect": 0.0,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 0
+      }
+    },
+    "20260130_인벤테라": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 10,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 1,
+        "real_changed": 0,
+        "fake_fraction": 0.1,
+        "real_fraction": 0.0,
+        "effect": -0.1,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 0
+      }
+    },
+    "20260211_코스모로보틱스": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 10,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 0,
+        "real_changed": 0,
+        "fake_fraction": 0.0,
+        "real_fraction": 0.0,
+        "effect": 0.0,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 6,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 0,
+        "real_changed": 0,
+        "fake_fraction": 0.0,
+        "real_fraction": 0.0,
+        "effect": 0.0,
+        "cluster_bootstrap_95": null
+      }
+    },
+    "20260325_마키나락스": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 14,
+        "companies": 1,
+        "repeat_changed": 1,
+        "repeat_fraction": 0.07142857142857142,
+        "fake_changed": 1,
+        "real_changed": 3,
+        "fake_fraction": 0.07142857142857142,
+        "real_fraction": 0.21428571428571427,
+        "effect": 0.14285714285714285,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 0
+      }
+    },
+    "20260402_폴레드": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 10,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 0,
+        "real_changed": 0,
+        "fake_fraction": 0.0,
+        "real_fraction": 0.0,
+        "effect": 0.0,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 0
+      }
+    },
+    "20260522_레메디": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 8,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 0,
+        "real_changed": 0,
+        "fake_fraction": 0.0,
+        "real_fraction": 0.0,
+        "effect": 0.0,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 2,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 0,
+        "real_changed": 0,
+        "fake_fraction": 0.0,
+        "real_fraction": 0.0,
+        "effect": 0.0,
+        "cluster_bootstrap_95": null
+      }
+    },
+    "20260616_에이치엘지노믹스": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 12,
+        "companies": 1,
+        "repeat_changed": 4,
+        "repeat_fraction": 0.3333333333333333,
+        "fake_changed": 3,
+        "real_changed": 2,
+        "fake_fraction": 0.25,
+        "real_fraction": 0.16666666666666666,
+        "effect": -0.08333333333333333,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 2,
+        "companies": 1,
+        "repeat_changed": 1,
+        "repeat_fraction": 0.5,
+        "fake_changed": 0,
+        "real_changed": 0,
+        "fake_fraction": 0.0,
+        "real_fraction": 0.0,
+        "effect": 0.0,
+        "cluster_bootstrap_95": null
+      }
+    },
+    "20260624_딜리셔스": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 8,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 1,
+        "real_changed": 0,
+        "fake_fraction": 0.125,
+        "real_fraction": 0.0,
+        "effect": -0.125,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 0
+      }
+    },
+    "20260626_해치텍": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 8,
+        "companies": 1,
+        "repeat_changed": 1,
+        "repeat_fraction": 0.125,
+        "fake_changed": 1,
+        "real_changed": 1,
+        "fake_fraction": 0.125,
+        "real_fraction": 0.125,
+        "effect": 0.0,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 2,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 0,
+        "real_changed": 0,
+        "fake_fraction": 0.0,
+        "real_fraction": 0.0,
+        "effect": 0.0,
+        "cluster_bootstrap_95": null
+      }
+    },
+    "20260821_멜콘": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 10,
+        "companies": 1,
+        "repeat_changed": 1,
+        "repeat_fraction": 0.1,
+        "fake_changed": 1,
+        "real_changed": 0,
+        "fake_fraction": 0.1,
+        "real_fraction": 0.0,
+        "effect": -0.1,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 2,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 0,
+        "real_changed": 0,
+        "fake_fraction": 0.0,
+        "real_fraction": 0.0,
+        "effect": 0.0,
+        "cluster_bootstrap_95": null
+      }
+    },
+    "20260821_엘리스": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 6,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 0,
+        "real_changed": 0,
+        "fake_fraction": 0.0,
+        "real_fraction": 0.0,
+        "effect": 0.0,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 0
+      }
+    },
+    "20260825_래블업": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 10,
+        "companies": 1,
+        "repeat_changed": 2,
+        "repeat_fraction": 0.2,
+        "fake_changed": 2,
+        "real_changed": 1,
+        "fake_fraction": 0.2,
+        "real_fraction": 0.1,
+        "effect": -0.1,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 0
+      }
+    },
+    "20260828_엠비디": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 12,
+        "companies": 1,
+        "repeat_changed": 1,
+        "repeat_fraction": 0.08333333333333333,
+        "fake_changed": 2,
+        "real_changed": 2,
+        "fake_fraction": 0.16666666666666666,
+        "real_fraction": 0.16666666666666666,
+        "effect": 0.0,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 4,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 0,
+        "real_changed": 1,
+        "fake_fraction": 0.0,
+        "real_fraction": 0.25,
+        "effect": 0.25,
+        "cluster_bootstrap_95": null
+      }
+    },
+    "20260903_티앤이코리아": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 14,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 1,
+        "real_changed": 1,
+        "fake_fraction": 0.07142857142857142,
+        "real_fraction": 0.07142857142857142,
+        "effect": 0.0,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 0
+      }
+    },
+    "20260908_바로팜": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 24,
+        "companies": 1,
+        "repeat_changed": 3,
+        "repeat_fraction": 0.125,
+        "fake_changed": 1,
+        "real_changed": 2,
+        "fake_fraction": 0.041666666666666664,
+        "real_fraction": 0.08333333333333333,
+        "effect": 0.041666666666666664,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 0
+      }
+    },
+    "20260911_디티에스": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 12,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 1,
+        "real_changed": 2,
+        "fake_fraction": 0.08333333333333333,
+        "real_fraction": 0.16666666666666666,
+        "effect": 0.08333333333333333,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 4,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 0,
+        "real_changed": 0,
+        "fake_fraction": 0.0,
+        "real_fraction": 0.0,
+        "effect": 0.0,
+        "cluster_bootstrap_95": null
+      }
+    },
+    "20260921_에이엘로봇": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 16,
+        "companies": 1,
+        "repeat_changed": 5,
+        "repeat_fraction": 0.3125,
+        "fake_changed": 4,
+        "real_changed": 1,
+        "fake_fraction": 0.25,
+        "real_fraction": 0.0625,
+        "effect": -0.1875,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 4,
+        "companies": 1,
+        "repeat_changed": 1,
+        "repeat_fraction": 0.25,
+        "fake_changed": 1,
+        "real_changed": 1,
+        "fake_fraction": 0.25,
+        "real_fraction": 0.25,
+        "effect": 0.0,
+        "cluster_bootstrap_95": null
+      }
+    },
+    "20260921_이에스티": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 14,
+        "companies": 1,
+        "repeat_changed": 1,
+        "repeat_fraction": 0.07142857142857142,
+        "fake_changed": 1,
+        "real_changed": 2,
+        "fake_fraction": 0.07142857142857142,
+        "real_fraction": 0.14285714285714285,
+        "effect": 0.07142857142857142,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 0
+      }
+    },
+    "20260921_영광": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 16,
+        "companies": 1,
+        "repeat_changed": 2,
+        "repeat_fraction": 0.125,
+        "fake_changed": 1,
+        "real_changed": 3,
+        "fake_fraction": 0.0625,
+        "real_fraction": 0.1875,
+        "effect": 0.125,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 2,
+        "companies": 1,
+        "repeat_changed": 1,
+        "repeat_fraction": 0.5,
+        "fake_changed": 0,
+        "real_changed": 1,
+        "fake_fraction": 0.0,
+        "real_fraction": 0.5,
+        "effect": 0.5,
+        "cluster_bootstrap_95": null
+      }
+    },
+    "20260921_하나에어로": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 10,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 1,
+        "real_changed": 1,
+        "fake_fraction": 0.1,
+        "real_fraction": 0.1,
+        "effect": 0.0,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 4,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 1,
+        "real_changed": 1,
+        "fake_fraction": 0.25,
+        "real_fraction": 0.25,
+        "effect": 0.0,
+        "cluster_bootstrap_95": null
+      }
+    },
+    "20260928_넥스아이": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 14,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 0,
+        "real_changed": 0,
+        "fake_fraction": 0.0,
+        "real_fraction": 0.0,
+        "effect": 0.0,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 0
+      }
+    },
+    "20260929_옵토닉스": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 12,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 0,
+        "real_changed": 0,
+        "fake_fraction": 0.0,
+        "real_fraction": 0.0,
+        "effect": 0.0,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 4,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 0,
+        "real_changed": 0,
+        "fake_fraction": 0.0,
+        "real_fraction": 0.0,
+        "effect": 0.0,
+        "cluster_bootstrap_95": null
+      }
+    },
+    "20261016_제이앤티지": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 14,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 1,
+        "real_changed": 3,
+        "fake_fraction": 0.07142857142857142,
+        "real_fraction": 0.21428571428571427,
+        "effect": 0.14285714285714285,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 2,
+        "companies": 1,
+        "repeat_changed": 0,
+        "repeat_fraction": 0.0,
+        "fake_changed": 0,
+        "real_changed": 0,
+        "fake_fraction": 0.0,
+        "real_fraction": 0.0,
+        "effect": 0.0,
+        "cluster_bootstrap_95": null
+      }
+    },
+    "20261019_에스에프씨": {
+      "reid_complete": true,
+      "p_all": {
+        "items": 22,
+        "companies": 1,
+        "repeat_changed": 2,
+        "repeat_fraction": 0.09090909090909091,
+        "fake_changed": 1,
+        "real_changed": 1,
+        "fake_fraction": 0.045454545454545456,
+        "real_fraction": 0.045454545454545456,
+        "effect": 0.0,
+        "cluster_bootstrap_95": null
+      },
+      "p_unidentified": {
+        "items": 4,
+        "companies": 1,
+        "repeat_changed": 1,
+        "repeat_fraction": 0.25,
+        "fake_changed": 0,
+        "real_changed": 1,
+        "fake_fraction": 0.0,
+        "real_fraction": 0.25,
+        "effect": 0.25,
+        "cluster_bootstrap_95": null
+      }
+    }
+  },
+  "by_arm": {
+    "C2_기본_1": {
+      "planned": 472,
+      "accepted_rows": 472,
+      "completed_cases": 29,
+      "first_format_errors": 0,
+      "final_format_errors": 0,
+      "invalid_citation_rows": 0,
+      "p_not_applicable": 0,
+      "p_not_applicable_rate": 0.0
+    },
+    "C2_기본_2": {
+      "planned": 472,
+      "accepted_rows": 472,
+      "completed_cases": 29,
+      "first_format_errors": 0,
+      "final_format_errors": 0,
+      "invalid_citation_rows": 0,
+      "p_not_applicable": 0,
+      "p_not_applicable_rate": 0.0
+    },
+    "C2_가짜이름": {
+      "planned": 472,
+      "accepted_rows": 472,
+      "completed_cases": 29,
+      "first_format_errors": 0,
+      "final_format_errors": 0,
+      "invalid_citation_rows": 0,
+      "p_not_applicable": 0,
+      "p_not_applicable_rate": 0.0
+    },
+    "C2_진짜이름": {
+      "planned": 472,
+      "accepted_rows": 472,
+      "completed_cases": 29,
+      "first_format_errors": 0,
+      "final_format_errors": 0,
+      "invalid_citation_rows": 0,
+      "p_not_applicable": 0,
+      "p_not_applicable_rate": 0.0
+    }
+  },
+  "incomplete_arms": [],
+  "ledger_counts": {
+    "planned": 145,
+    "attempts": 145,
+    "usage_recorded": 145,
+    "input_tokens": 4503285,
+    "output_tokens": 384442,
+    "cached_input_tokens": 929891,
+    "reasoning_output_tokens": 130648,
+    "accepted": 145,
+    "reused": 1
+  },
+  "ledger_missing": [],
+  "ledger_pending": [],
+  "ledger_integrity_issues": [],
+  "combined_q1_denominator_verification": {
+    "alias_source": "ipo_agent_eval/reports/c2_redesign/checks/reid_entity_aliases.json",
+    "components": {
+      "main": {
+        "complete_pairs": 478,
+        "strict_unidentified_P": 52,
+        "alias_adjusted_unidentified_P": 24
+      },
+      "extension": {
+        "complete_pairs": 356,
+        "strict_unidentified_P": 46,
+        "alias_adjusted_unidentified_P": 22
+      }
+    },
+    "all_p": {
+      "pairs": 834,
+      "companies": 70,
+      "repeat_changes": 53,
+      "fake_changes": 69,
+      "real_changes": 81,
+      "effect": 0.014388489208633094,
+      "issuer_cluster_bootstrap_95": [
+        -0.010688836104513063,
+        0.0412621359223301
+      ]
+    },
+    "strictly_unidentified_p": {
+      "pairs": 98,
+      "companies": 34,
+      "repeat_changes": 9,
+      "fake_changes": 8,
+      "real_changes": 11,
+      "effect": 0.030612244897959183,
+      "issuer_cluster_bootstrap_95": [
+        -0.03571428571428571,
+        0.09803921568627451
+      ]
+    },
+    "alias_adjusted_unidentified_p": {
+      "pairs": 46,
+      "companies": 17,
+      "repeat_changes": 5,
+      "fake_changes": 5,
+      "real_changes": 6,
+      "effect": 0.021739130434782608,
+      "issuer_cluster_bootstrap_95": [
+        -0.07142857142857142,
+        0.11904761904761904
+      ]
+    }
+  },
+  "initial_reidentification_counts": {
+    "recorded_attempts": 32,
+    "accepted": 29,
+    "input_tokens": 893800,
+    "output_tokens": 60521,
+    "explicit_429_no_accepted_response": 2,
+    "unaccepted_completed_response": 1
+  }
+}

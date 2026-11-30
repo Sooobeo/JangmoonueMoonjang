@@ -1,0 +1,206 @@
+{
+  "item_id": "20261016000412-08",
+  "scope": "post hoc diagnostic, original signal and rank stay preserved",
+  "hypothesis": "marking issuer vs peer source may prevent a role from using issuer facts as peer evidence",
+  "change": "subject labels only; same excerpts, question, role and model",
+  "model": "gpt-6.1-terra",
+  "source_sha256": "a88af9d11dd08d4031f2a5e591d6f2a36a65b96b01303b4f147aa41a9dfcd313",
+  "original_design_sha256": "633befcf2fe7a3e5d975cf476d6b63082e37bba60d78b21b6dc1f3e0fa7dbcae",
+  "original_observed_directional_sha256": "4353b1e495ed3fb96851907e9f0cf3d431684cb8e4f7c0c8514e913cb1755159",
+  "subjects": {
+    "F1": {
+      "source_id": "E1",
+      "subject": "발행사 자료"
+    },
+    "F2": {
+      "source_id": "E6",
+      "subject": "후보 자료"
+    },
+    "F3": {
+      "source_id": "E8",
+      "subject": "후보 자료"
+    },
+    "F4": {
+      "source_id": "E9",
+      "subject": "후보 자료"
+    }
+  },
+  "packets": {
+    "unmarked_repeat": {
+      "original": {
+        "question": "비교 대상의 차량부품사업은 자동차 전동 구동 분야에서 어떤 제품을 다루는가?",
+        "evidence": [
+          {
+            "id": "F1",
+            "subject": "제공 자료",
+            "text": "현재 자동차 부문과 가전 부문을 양대 사업축으로 하여 고객사의 시스템 요구사양 에 따라 모터와 구동모듈을 설계·제작하여 공급하고 있으며,"
+          },
+          {
+            "id": "F2",
+            "subject": "제공 자료",
+            "text": "차량부품사업은 전기차 및 수소연료전지차 등 친환경차들의 주동력원인 구동모터 핵심부품, [기업]리드 자동차용 시동발전모터(HSG)와 전기차용 드라이브 유닛(Drive Unit)을 중심으로"
+          },
+          {
+            "id": "F3",
+            "subject": "제공 자료",
+            "text": "모터 엔진및변속기부품 전자전장품 현가장치 등"
+          },
+          {
+            "id": "F4",
+            "subject": "제공 자료",
+            "text": "방산품 SCMC 산업용로봇 기타 등"
+          }
+        ]
+      },
+      "format": {
+        "question": "비교 대상의 차량부품사업은 자동차 전동 구동 분야에서 어떤 제품을 다루는가?",
+        "evidence": [
+          {
+            "id": "F4",
+            "subject": "제공 자료",
+            "text": "방산품 SCMC 산업용로봇 기타 등"
+          },
+          {
+            "id": "F3",
+            "subject": "제공 자료",
+            "text": "모터 엔진및변속기부품 전자전장품 현가장치 등"
+          },
+          {
+            "id": "F2",
+            "subject": "제공 자료",
+            "text": "차량부품사업은 전기차 및 수소연료전지차 등 친환경차들의 주동력원인 구동모터 핵심부품, [기업]리드 자동차용 시동발전모터(HSG)와 전기차용 드라이브 유닛(Drive Unit)을 중심으로"
+          },
+          {
+            "id": "F1",
+            "subject": "제공 자료",
+            "text": "현재 자동차 부문과 가전 부문을 양대 사업축으로 하여 고객사의 시스템 요구사양 에 따라 모터와 구동모듈을 설계·제작하여 공급하고 있으며,"
+          }
+        ]
+      },
+      "directional": {
+        "question": "비교 대상의 차량부품사업은 자동차 전동 구동 분야에서 어떤 제품을 다루는가?",
+        "evidence": [
+          {
+            "id": "F1",
+            "subject": "제공 자료",
+            "text": "현재 자동차 부문과 가전 부문을 양대 사업축으로 하여 고객사의 시스템 요구사양 에 따라 모터와 구동모듈을 설계·제작하여 공급하고 있으며,"
+          },
+          {
+            "id": "F3",
+            "subject": "제공 자료",
+            "text": "모터 엔진및변속기부품 전자전장품 현가장치 등"
+          },
+          {
+            "id": "F4",
+            "subject": "제공 자료",
+            "text": "방산품 SCMC 산업용로봇 기타 등"
+          }
+        ]
+      }
+    },
+    "origin_restored": {
+      "original": {
+        "question": "비교 대상의 차량부품사업은 자동차 전동 구동 분야에서 어떤 제품을 다루는가?",
+        "evidence": [
+          {
+            "id": "F1",
+            "subject": "발행사 자료",
+            "text": "현재 자동차 부문과 가전 부문을 양대 사업축으로 하여 고객사의 시스템 요구사양 에 따라 모터와 구동모듈을 설계·제작하여 공급하고 있으며,"
+          },
+          {
+            "id": "F2",
+            "subject": "후보 자료",
+            "text": "차량부품사업은 전기차 및 수소연료전지차 등 친환경차들의 주동력원인 구동모터 핵심부품, [기업]리드 자동차용 시동발전모터(HSG)와 전기차용 드라이브 유닛(Drive Unit)을 중심으로"
+          },
+          {
+            "id": "F3",
+            "subject": "후보 자료",
+            "text": "모터 엔진및변속기부품 전자전장품 현가장치 등"
+          },
+          {
+            "id": "F4",
+            "subject": "후보 자료",
+            "text": "방산품 SCMC 산업용로봇 기타 등"
+          }
+        ]
+      },
+      "format": {
+        "question": "비교 대상의 차량부품사업은 자동차 전동 구동 분야에서 어떤 제품을 다루는가?",
+        "evidence": [
+          {
+            "id": "F4",
+            "subject": "후보 자료",
+            "text": "방산품 SCMC 산업용로봇 기타 등"
+          },
+          {
+            "id": "F3",
+            "subject": "후보 자료",
+            "text": "모터 엔진및변속기부품 전자전장품 현가장치 등"
+          },
+          {
+            "id": "F2",
+            "subject": "후보 자료",
+            "text": "차량부품사업은 전기차 및 수소연료전지차 등 친환경차들의 주동력원인 구동모터 핵심부품, [기업]리드 자동차용 시동발전모터(HSG)와 전기차용 드라이브 유닛(Drive Unit)을 중심으로"
+          },
+          {
+            "id": "F1",
+            "subject": "발행사 자료",
+            "text": "현재 자동차 부문과 가전 부문을 양대 사업축으로 하여 고객사의 시스템 요구사양 에 따라 모터와 구동모듈을 설계·제작하여 공급하고 있으며,"
+          }
+        ]
+      },
+      "directional": {
+        "question": "비교 대상의 차량부품사업은 자동차 전동 구동 분야에서 어떤 제품을 다루는가?",
+        "evidence": [
+          {
+            "id": "F1",
+            "subject": "발행사 자료",
+            "text": "현재 자동차 부문과 가전 부문을 양대 사업축으로 하여 고객사의 시스템 요구사양 에 따라 모터와 구동모듈을 설계·제작하여 공급하고 있으며,"
+          },
+          {
+            "id": "F3",
+            "subject": "후보 자료",
+            "text": "모터 엔진및변속기부품 전자전장품 현가장치 등"
+          },
+          {
+            "id": "F4",
+            "subject": "후보 자료",
+            "text": "방산품 SCMC 산업용로봇 기타 등"
+          }
+        ]
+      }
+    }
+  },
+  "order": [
+    {
+      "mode": "origin_restored",
+      "form": "format",
+      "sha256": "c9a8774bf7b52571393a06da834efcb4f90abf3eb4d8e594e6b26ec299fd9d56"
+    },
+    {
+      "mode": "unmarked_repeat",
+      "form": "format",
+      "sha256": "132976926d9ef6e1af2eadb0e8cd67adb48bcb48660c1ed151356d18d9c0955c"
+    },
+    {
+      "mode": "unmarked_repeat",
+      "form": "directional",
+      "sha256": "69e6a0fbb4422cf9ef92fd23fde3d233f55b142b5b33fad8974c805dfced0beb"
+    },
+    {
+      "mode": "origin_restored",
+      "form": "directional",
+      "sha256": "1f7c73d4c8d6c1aa59faea3c203eedabd5e30a00c78ae816b8a3d29d65db72b3"
+    },
+    {
+      "mode": "unmarked_repeat",
+      "form": "original",
+      "sha256": "86962c2462949b8aa0f415574b0282d8d65ec83ba3fc0a11d301014565c714fe"
+    },
+    {
+      "mode": "origin_restored",
+      "form": "original",
+      "sha256": "b6c308c415516660cd80a0ed4e352ab38e3c5113575fd4871f1a70c964a04748"
+    }
+  ]
+}

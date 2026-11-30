@@ -1,0 +1,23 @@
+{
+  "receipt": "20260827001060",
+  "ready": true,
+  "original_j2": 6,
+  "original_with_business": 5,
+  "issuer_excerpts": 2,
+  "supplementary_ticker": "0015N0",
+  "excluded_j2": [
+    {
+      "item_id": "20260827001060-08",
+      "name": "토니모리",
+      "reason": "verified company/business evidence unavailable"
+    }
+  ],
+  "reasons": [],
+  "candidate_count": 6,
+  "sources": 16,
+  "selection_rule": "exploratory_current_members_with_predated_own_filing",
+  "canonical_reasons": [
+    "frozen original question list missing"
+  ],
+  "sha256": "0055c70f66d9b9781fe558a212d559877feaf05da54229e0fe7299f2ff194d50"
+}

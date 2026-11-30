@@ -1,0 +1,357 @@
+{
+  "receipt": "20260626000715",
+  "issuer": "기도산업",
+  "source_pdf": "reports/a1_extra/work/enrollment/originals/20260626000715.pdf",
+  "sha256": "64a8255b97a001ea87379e77e8d8dea7d99c1049b7e99decdac318117ea3cbf6",
+  "items": [
+    {
+      "id": "20260626000715-01",
+      "family": "J1",
+      "target": "기도산업",
+      "question": "발행사 적용 이익의 기간",
+      "choice": "적용 재무수치 실적치(2026년 1분기 기준 LTM 지배기업지분 조정 당기순이익)",
+      "category": "TRAILING_FOUR_QUARTERS",
+      "quote": "적용 재무수치 실적치(2026년 1분기 기준 LTM 지배기업지분 조정 당기순이익)",
+      "pages": [
+        206,
+        223
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260626000715-02",
+      "family": "J1",
+      "target": "기도산업",
+      "question": "이익의 회계상 귀속 범위",
+      "choice": "주1) 2026년 1분기 LTM 기준 지배기업 지분 당기순이익에 해당합니다.",
+      "category": "CONSOLIDATED_PARENT",
+      "quote": "주1) 2026년 1분기 LTM 기준 지배기업 지분 당기순이익에 해당합니다.",
+      "pages": [
+        222,
+        227,
+        228
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260626000715-03",
+      "family": "J3",
+      "target": "기도산업",
+      "question": "비교기업 기준주가의 관측기간·선택",
+      "choice": "2026년 6월 19일 기준 1개월·1주일 평균 종가와 기준일 종가 중 최저가",
+      "category": null,
+      "quote": "비교기업의 주가 (D)=Min(A,B,C) 6,580 3,440 78,000",
+      "pages": [
+        220
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260626000715-04",
+      "family": "J3",
+      "target": "기도산업",
+      "question": "비교기업 PER의 집계 방식",
+      "choice": "비교기업 3사의 2026년 1분기 LTM PER 산술평균",
+      "category": null,
+      "quote": "PER 평가방법을 적용한 상대가치는 2026년 1분기 LTM 실적을 기준으로 산출한 비교기업들의 산술평균 PER",
+      "pages": [
+        221,
+        222
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260626000715-05",
+      "family": "J3",
+      "target": "기도산업",
+      "question": "발행사 적용 주식 수",
+      "choice": "기발행 보통주와 공모 신주를 합산한 5,843,707주",
+      "category": null,
+      "quote": "합계 5,843,707주 -",
+      "pages": [
+        223,
+        221,
+        222
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260626000715-06",
+      "family": "J3",
+      "target": "기도산업",
+      "question": "주당 평가가액 계산",
+      "choice": "할인 전 주당 평가가액 36,246원",
+      "category": null,
+      "quote": "주당 평가가액 (G) = (E) X (F) 36,246원 -",
+      "pages": [
+        222
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260626000715-07",
+      "family": "J3",
+      "target": "기도산업",
+      "question": "공모가 할인율과 밴드",
+      "choice": "할인율 31.58%~21.65%, 희망공모가 밴드 24,800~28,400원",
+      "category": null,
+      "quote": "평가액 대비 할인율 31.58%~21.65% 주2",
+      "pages": [
+        223,
+        226
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260626000715-08",
+      "family": "J1",
+      "target": "지분법이익 조정",
+      "question": "지분법이익 조정의 적용 이익 조정 근거",
+      "choice": "분할로 관계기업에서 제외된 투자지분의 LTM 지분법이익을 세후 8,496,236,989원 차감",
+      "category": null,
+      "quote": "지분법이익 조정 (B) 8,496,236,989원 주2",
+      "pages": [
+        222,
+        223
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260626000715-09",
+      "family": "J2",
+      "target": "호전실업",
+      "question": "호전실업의 사업 비교 적합성",
+      "choice": "최종 비교기업, PER 4.94배",
+      "category": null,
+      "quote": "구분 산식 호전실업 노브랜드 영원무역",
+      "pages": [
+        222,
+        214
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260626000715-10",
+      "family": "J2",
+      "target": "노브랜드",
+      "question": "노브랜드의 사업 비교 적합성",
+      "choice": "최종 비교기업, PER 18.84배",
+      "category": null,
+      "quote": "구분 산식 호전실업 노브랜드 영원무역",
+      "pages": [
+        222,
+        214
+      ],
+      "impact": null,
+      "mandatory": false
+    },
+    {
+      "id": "20260626000715-11",
+      "family": "J2",
+      "target": "영원무역",
+      "question": "영원무역의 사업 비교 적합성",
+      "choice": "최종 비교기업, PER 6.24배",
+      "category": null,
+      "quote": "구분 산식 호전실업 노브랜드 영원무역",
+      "pages": [
+        222,
+        214
+      ],
+      "impact": null,
+      "mandatory": false
+    }
+  ],
+  "checks": [
+    {
+      "name": "독립 주당 평가가액 검산",
+      "formula": "적용이익 × 적용 PER ÷ 적용 주식수",
+      "published": "36246",
+      "calculated": "36254.94095625430912261685947",
+      "bounds": [
+        "36236.83159428124989839497429",
+        "36273.05031822822396810791506"
+      ],
+      "status": "표시 정밀도에서 일치"
+    },
+    {
+      "name": "독립 적용주식수 구성 검산",
+      "page": 223,
+      "components": {
+        "발행주식총수": 4493707,
+        "신주발행(공모)": 1350000
+      },
+      "calculated": 5843707,
+      "published": 5843707,
+      "status": "일치"
+    },
+    {
+      "name": "독립 최종 비교기업 PER 검산",
+      "page": 222,
+      "names": [
+        "호전실업",
+        "노브랜드",
+        "영원무역"
+      ],
+      "groups": [
+        {
+          "values": [
+            "4.94",
+            "18.84",
+            "6.24"
+          ],
+          "page": 222
+        }
+      ],
+      "calculated": "10.00666666666666666666666667",
+      "published": "10.01",
+      "status": "표시 정밀도에서 일치"
+    },
+    {
+      "name": "독립 할인율 역산 low",
+      "calculated": "31.57865695525023450863543563",
+      "published": "31.58",
+      "status": "표시 정밀도에서 일치"
+    },
+    {
+      "name": "독립 할인율 역산 high",
+      "calculated": "21.64652651327042984053412790",
+      "published": "21.65",
+      "status": "표시 정밀도에서 일치"
+    }
+  ],
+  "source_numbers": {
+    "income": {
+      "value": "21,165,160,065",
+      "unit": "원",
+      "ref": "222.20"
+    },
+    "multiple": {
+      "value": "10.01",
+      "unit": "배",
+      "ref": "222.23"
+    },
+    "shares": {
+      "value": "5,843,707",
+      "unit": "주",
+      "ref": "222.21"
+    },
+    "price": {
+      "value": "36,246",
+      "unit": "원",
+      "ref": "222.24"
+    },
+    "band_low": {
+      "value": "24,800",
+      "unit": "원",
+      "ref": "223.31"
+    },
+    "band_high": {
+      "value": "28,400",
+      "unit": "원",
+      "ref": "223.31"
+    },
+    "discount_low_band": {
+      "value": "31.58",
+      "unit": "%",
+      "ref": "223.30"
+    },
+    "discount_high_band": {
+      "value": "21.65",
+      "unit": "%",
+      "ref": "223.30"
+    }
+  },
+  "editor_notes": [
+    "원문은 적용 법인세율 21.7%의 산식을 ‘1-법인세비용차감전순이익 / 지배주주순이익’으로 기재한다.",
+    "조정 대상 지분법이익과 연결손익계산서상 전체 지분법손익의 차이에 대한 세부 내역은 제시되지 않았다."
+  ],
+  "editor_attempt": 1,
+  "B_scope": "물리 PDF 원문과 독립 재계산으로 검증한 실제 적용이익·PER·주식수·주당가격·밴드. 인용 근거와 적용 범위를 basis_review.json에 기록.",
+  "review": {
+    "receipt": "20260626000715",
+    "draft_sha256": "0bef6455dc2b5223d1c98990325b0ec34791e963ecbb867573e3c8a97eccb2a8",
+    "pdf_sha256": "64a8255b97a001ea87379e77e8d8dea7d99c1049b7e99decdac318117ea3cbf6",
+    "verified_final_peers": [
+      "호전실업",
+      "노브랜드",
+      "영원무역"
+    ],
+    "verified_applied_adjustments": [
+      "지분법이익 조정"
+    ],
+    "corrections": [],
+    "source_observations": [
+      "206·222쪽에서 2026년 1분기 LTM의 지배기업지분 조정 순이익을 실제 적용했다. 222쪽 세후 지분법이익 차감이 실제 산식에 연결된다.",
+      "223쪽 적용 주식수 구성에서는 기존 보통주와 공모 신주만 기재됐다."
+    ],
+    "independent_checks": [
+      {
+        "name": "독립 주당 평가가액 검산",
+        "formula": "적용이익 × 적용 PER ÷ 적용 주식수",
+        "published": "36246",
+        "calculated": "36254.94095625430912261685947",
+        "bounds": [
+          "36236.83159428124989839497429",
+          "36273.05031822822396810791506"
+        ],
+        "status": "표시 정밀도에서 일치"
+      },
+      {
+        "name": "독립 적용주식수 구성 검산",
+        "page": 223,
+        "components": {
+          "발행주식총수": 4493707,
+          "신주발행(공모)": 1350000
+        },
+        "calculated": 5843707,
+        "published": 5843707,
+        "status": "일치"
+      },
+      {
+        "name": "독립 최종 비교기업 PER 검산",
+        "page": 222,
+        "names": [
+          "호전실업",
+          "노브랜드",
+          "영원무역"
+        ],
+        "groups": [
+          {
+            "values": [
+              "4.94",
+              "18.84",
+              "6.24"
+            ],
+            "page": 222
+          }
+        ],
+        "calculated": "10.00666666666666666666666667",
+        "published": "10.01",
+        "status": "표시 정밀도에서 일치"
+      },
+      {
+        "name": "독립 할인율 역산 low",
+        "calculated": "31.57865695525023450863543563",
+        "published": "31.58",
+        "status": "표시 정밀도에서 일치"
+      },
+      {
+        "name": "독립 할인율 역산 high",
+        "calculated": "21.64652651327042984053412790",
+        "published": "21.65",
+        "status": "표시 정밀도에서 일치"
+      }
+    ],
+    "alternatives": [],
+    "unresolved": []
+  }
+}

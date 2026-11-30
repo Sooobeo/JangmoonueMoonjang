@@ -1,0 +1,364 @@
+{
+  "issuer": "마더스제약",
+  "receipt": "20261110000330",
+  "corp_code": "01136597",
+  "doc": "11648141",
+  "source_pdf": "reports/a1_triz_reset/reviews/natural/filings_source/20261110000330.pdf",
+  "source_url": "https://dart.fss.or.kr/pdf/download/pdf.do?rcp_no=20261110000330&dcm_no=11648141",
+  "sha256": "54d0b6b73eb37d7c6fefe5b2f2d72857468392597127f660f8816273dcd634b7",
+  "items": [
+    {
+      "family": "J1",
+      "question": "발행사 적용 이익의 기간",
+      "target": "마더스제약",
+      "choice": "적용 재무수치 실적치 (2026년 3분기말 기준 직전 4분기(LTM) 지배기업 당기순이익)",
+      "category": "TRAILING_FOUR_QUARTERS",
+      "pages": [
+        229,
+        251,
+        258,
+        259,
+        339,
+        343
+      ],
+      "quote": "적용 재무수치 실적치 (2026년 3분기말 기준 직전 4분기(LTM) 지배기업 당기순이익)",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261110000330-01"
+    },
+    {
+      "family": "J1",
+      "question": "이익의 회계상 귀속 범위",
+      "target": "마더스제약",
+      "choice": "기준 당기순이익은 2026년 3분기말 기준 직전 4분기(LTM)의 지배주주 귀속 당기순이익의",
+      "category": "CONSOLIDATED_PARENT",
+      "pages": [
+        251,
+        258,
+        343
+      ],
+      "quote": "기준 당기순이익은 2026년 3분기말 기준 직전 4분기(LTM)의 지배주주 귀속 당기순이익의",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261110000330-02"
+    },
+    {
+      "family": "J3",
+      "question": "비교기업 기준주가의 관측기간·선택",
+      "target": "최종 비교기업",
+      "choice": "기준 주가 = Min(분석기준일로부터 1개월 간 종가 산술평균, 분석기준일로부터 1주일 간 종가 산술평균, 분석기준",
+      "category": null,
+      "pages": [
+        250,
+        247,
+        248,
+        249
+      ],
+      "quote": "기준 주가 = Min(분석기준일로부터 1개월 간 종가 산술평균, 분석기준일로부터 1주일 간 종가 산술평균, 분석기준",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261110000330-03"
+    },
+    {
+      "family": "J3",
+      "question": "비교기업 PER의 집계 방식",
+      "target": "최종 비교기업",
+      "choice": "(2) 비교기업 평균 PER 산출",
+      "category": null,
+      "pages": [
+        250,
+        240,
+        241,
+        247
+      ],
+      "quote": "(2) 비교기업 평균 PER 산출",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261110000330-04"
+    },
+    {
+      "family": "J3",
+      "question": "발행사 적용 주식 수",
+      "target": "마더스제약",
+      "choice": "적용 주식수 B 14,840,032 (주2)",
+      "category": null,
+      "pages": [
+        251,
+        230
+      ],
+      "quote": "적용 주식수 B 14,840,032 (주2)",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261110000330-05"
+    },
+    {
+      "family": "J3",
+      "question": "주당 평가가액 계산",
+      "target": "마더스제약",
+      "choice": "주당 평가가액 E = C x D 19,785 -",
+      "category": null,
+      "pages": [
+        251,
+        229,
+        230,
+        250
+      ],
+      "quote": "주당 평가가액 E = C x D 19,785 -",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261110000330-06"
+    },
+    {
+      "family": "J3",
+      "question": "공모가 할인율과 밴드",
+      "target": "마더스제약",
+      "choice": "평가액 대비 할인율(주1) 44.40% ~ 26.71%",
+      "category": null,
+      "pages": [
+        252,
+        230
+      ],
+      "quote": "평가액 대비 할인율(주1) 44.40% ~ 26.71%",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261110000330-07"
+    },
+    {
+      "family": "J2",
+      "question": "동아에스티의 사업 비교 적합성",
+      "target": "동아에스티",
+      "choice": "공시 최종 PER 산정에 포함",
+      "category": null,
+      "pages": [
+        241,
+        242,
+        239,
+        240,
+        250,
+        316,
+        320
+      ],
+      "quote": "동아에스티, 경보제약, HK이노엔, 삼진제약,",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261110000330-08"
+    },
+    {
+      "family": "J2",
+      "question": "경보제약의 사업 비교 적합성",
+      "target": "경보제약",
+      "choice": "공시 최종 PER 산정에 포함",
+      "category": null,
+      "pages": [
+        242,
+        243,
+        239,
+        240,
+        241,
+        250,
+        316,
+        320
+      ],
+      "quote": "(나) 경보제약",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261110000330-09"
+    },
+    {
+      "family": "J2",
+      "question": "HK이노엔의 사업 비교 적합성",
+      "target": "HK이노엔",
+      "choice": "공시 최종 PER 산정에 포함",
+      "category": null,
+      "pages": [
+        243,
+        244,
+        239,
+        240,
+        241,
+        250,
+        316,
+        320
+      ],
+      "quote": "(다) HK이노엔",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261110000330-10"
+    },
+    {
+      "family": "J2",
+      "question": "삼진제약의 사업 비교 적합성",
+      "target": "삼진제약",
+      "choice": "공시 최종 PER 산정에 포함",
+      "category": null,
+      "pages": [
+        244,
+        245,
+        239,
+        240,
+        241,
+        250,
+        316,
+        320
+      ],
+      "quote": "(라) 삼진제약",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261110000330-11"
+    },
+    {
+      "family": "J2",
+      "question": "경동제약의 사업 비교 적합성",
+      "target": "경동제약",
+      "choice": "공시 최종 PER 산정에 포함",
+      "category": null,
+      "pages": [
+        245,
+        246,
+        239,
+        240,
+        241,
+        250,
+        316,
+        320
+      ],
+      "quote": "(마) 경동제약",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261110000330-12"
+    },
+    {
+      "family": "J2",
+      "question": "명인제약의 사업 비교 적합성",
+      "target": "명인제약",
+      "choice": "공시 최종 PER 산정에 포함",
+      "category": null,
+      "pages": [
+        245,
+        246,
+        239,
+        240,
+        241,
+        250,
+        316,
+        320
+      ],
+      "quote": "(바) 명인제약",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261110000330-13"
+    },
+    {
+      "family": "J2",
+      "question": "보령의 사업 비교 적합성",
+      "target": "보령",
+      "choice": "공시 최종 PER 산정에 포함",
+      "category": null,
+      "pages": [
+        246,
+        247,
+        239,
+        240,
+        241,
+        250,
+        316,
+        320
+      ],
+      "quote": "(사) 보령",
+      "impact": null,
+      "mandatory": false,
+      "id": "20261110000330-14"
+    }
+  ],
+  "checks": [
+    {
+      "name": "기간·귀속·조정",
+      "pages": [
+        229,
+        251,
+        258,
+        259
+      ],
+      "result": "11,204 − 10,685 + 18,797 = 19,316백만원. 2025년 온기에서 전년 3분기 누적을 차감하고 2026년 3분기 누적을 가산한 지배주주 순이익.",
+      "scope": "실제 3분기 LTM 이익에 법률 충당부채 설정·환입이 함께 포함된다. 259쪽의 19,468백만원은 기간과 충당부채·세효과가 함께 달라진 별도 경상가정이다. 순수 기간 효과의 가격 영향은 산출하지 않았다."
+    },
+    {
+      "name": "비교기업 평균 PER",
+      "pages": [
+        250,
+        240,
+        241,
+        247
+      ],
+      "per_by_company": {
+        "동아에스티": 38.65,
+        "경보제약": 24.29,
+        "HK이노엔": 11.3,
+        "삼진제약": 11.19,
+        "경동제약": 8.48,
+        "명인제약": 6.58,
+        "보령": 5.92
+      },
+      "mean": 15.201428571428572,
+      "published": "15.20",
+      "result": "표시 정밀도 안에서 일치"
+    },
+    {
+      "name": "주식 수",
+      "pages": [
+        251,
+        230
+      ],
+      "components_shares": [
+        12868032,
+        1900000,
+        72000
+      ],
+      "sum": 14840032,
+      "result": "합계 일치"
+    },
+    {
+      "name": "주당 평가가액",
+      "pages": [
+        251,
+        229,
+        230,
+        250
+      ],
+      "income_krw": 19316000000,
+      "published_per": "15.20",
+      "applied_shares": 14840032,
+      "published_value_krw": 19785,
+      "recalculated_krw": 19784.5395481627,
+      "using_unrounded_per_interval_krw": [
+        19778.03147594291,
+        19791.04762038249
+      ],
+      "result": "원 반올림 일치"
+    },
+    {
+      "name": "할인·밴드",
+      "pages": [
+        252,
+        230
+      ],
+      "rate_percent_lower_and_upper": [
+        "44.40",
+        "26.71"
+      ],
+      "band_krw": [
+        11000,
+        14500
+      ],
+      "reverse_discount_percent": [
+        44.40232499368208,
+        26.712155673490017
+      ],
+      "band_at_displayed_rate_krw": [
+        11000.46,
+        14500.4265
+      ],
+      "result": "표시 할인율 반올림 범위 일치"
+    }
+  ]
+}

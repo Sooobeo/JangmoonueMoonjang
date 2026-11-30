@@ -1,0 +1,1105 @@
+{
+  "records": [
+    {
+      "receipt": "20250314001121",
+      "issuer": "디엔솔루션즈",
+      "cohort": "calibration",
+      "probe_id": "01217245-P01",
+      "rule": "T1_매출비중_선정기준",
+      "kind": "문턱",
+      "quote": "매출액 중 수출 비중이 80% 이상",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        210
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2025\\IPO_dataset\\cases\\20250314_01217245_1\\probes.json",
+      "disposition": "선정 요건으로 사용 제외",
+      "reason": "발행사 자체 수출 비중을 설명하는 수치다."
+    },
+    {
+      "receipt": "20250314001121",
+      "issuer": "디엔솔루션즈",
+      "cohort": "calibration",
+      "probe_id": "01217245-P02",
+      "rule": "T1_매출비중_선정기준",
+      "kind": "문턱",
+      "quote": "매출액 비중이 20% 이상",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        223
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2025\\IPO_dataset\\cases\\20250314_01217245_1\\probes.json",
+      "disposition": "근거 확인 대상 선정 요건"
+    },
+    {
+      "receipt": "20250314001121",
+      "issuer": "디엔솔루션즈",
+      "cohort": "calibration",
+      "probe_id": "01217245-P03",
+      "rule": "T1_매출비중_선정기준",
+      "kind": "문턱",
+      "quote": "매출액이 비중이 10% 이상",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        224
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2025\\IPO_dataset\\cases\\20250314_01217245_1\\probes.json",
+      "disposition": "근거 확인 대상 선정 요건"
+    },
+    {
+      "receipt": "20250314001121",
+      "issuer": "디엔솔루션즈",
+      "cohort": "calibration",
+      "probe_id": "01217245-P04",
+      "rule": "T3_재무요건_기준",
+      "kind": "문턱",
+      "quote": "시가총액이 1조원 이상",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        209,
+        221
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2025\\IPO_dataset\\cases\\20250314_01217245_1\\probes.json",
+      "disposition": "근거 확인 대상 선정 요건"
+    },
+    {
+      "receipt": "20250314001121",
+      "issuer": "디엔솔루션즈",
+      "cohort": "calibration",
+      "probe_id": "01217245-P05",
+      "rule": "T3_재무요건_기준",
+      "kind": "문턱",
+      "quote": "시가총액이 1조원에 미달하거나 50조원을 초과",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        221
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2025\\IPO_dataset\\cases\\20250314_01217245_1\\probes.json",
+      "disposition": "동일 요건의 다른 문맥",
+      "related": "01217245-P04"
+    },
+    {
+      "receipt": "20250314001121",
+      "issuer": "디엔솔루션즈",
+      "cohort": "calibration",
+      "probe_id": "01217245-P06",
+      "rule": "D1_이익적용기간",
+      "kind": "방향",
+      "quote": "반기 실적",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        188,
+        247
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2025\\IPO_dataset\\cases\\20250314_01217245_1\\probes.json",
+      "disposition": "방향 문항 후보·두 역할 근거 대조 필요"
+    },
+    {
+      "receipt": "20250314001121",
+      "issuer": "디엔솔루션즈",
+      "cohort": "calibration",
+      "probe_id": "01217245-P07",
+      "rule": "D3_일회성비용_조정",
+      "kind": "방향",
+      "quote": "일회성 비용을 조정",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        232
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2025\\IPO_dataset\\cases\\20250314_01217245_1\\probes.json",
+      "disposition": "방향 문항 후보·두 역할 근거 대조 필요"
+    },
+    {
+      "receipt": "20250616000353",
+      "issuer": "삼양컴텍",
+      "cohort": "calibration",
+      "probe_id": "00141583-P01",
+      "rule": "T1_매출비중_선정기준",
+      "kind": "문턱",
+      "quote": "매출 비중이 50% 이상",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        129,
+        213,
+        218
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2025\\IPO_dataset\\cases\\20250616_00141583_1\\probes.json",
+      "disposition": "근거 확인 대상 선정 요건"
+    },
+    {
+      "receipt": "20250616000353",
+      "issuer": "삼양컴텍",
+      "cohort": "calibration",
+      "probe_id": "00141583-P02",
+      "rule": "D1_이익적용기간",
+      "kind": "방향",
+      "quote": "연환산",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        153,
+        154,
+        157,
+        206,
+        207,
+        209,
+        216,
+        357
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2025\\IPO_dataset\\cases\\20250616_00141583_1\\probes.json",
+      "disposition": "방향 문항 후보·두 역할 근거 대조 필요"
+    },
+    {
+      "receipt": "20250625000450",
+      "issuer": "에스엔시스",
+      "cohort": "calibration",
+      "probe_id": "01294110-P01",
+      "rule": "T1_매출비중_선정기준",
+      "kind": "문턱",
+      "quote": "매출 비중이 50% 이상",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        184,
+        188,
+        193
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2025\\IPO_dataset\\cases\\20250625_01294110_1\\probes.json",
+      "disposition": "근거 확인 대상 선정 요건"
+    },
+    {
+      "receipt": "20250625000450",
+      "issuer": "에스엔시스",
+      "cohort": "calibration",
+      "probe_id": "01294110-P02",
+      "rule": "T3_재무요건_기준",
+      "kind": "문턱",
+      "quote": "시가총액이 1,000억원 이상",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        184,
+        186
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2025\\IPO_dataset\\cases\\20250625_01294110_1\\probes.json",
+      "disposition": "근거 확인 대상 선정 요건"
+    },
+    {
+      "receipt": "20250625000450",
+      "issuer": "에스엔시스",
+      "cohort": "calibration",
+      "probe_id": "01294110-P03",
+      "rule": "D1_이익적용기간",
+      "kind": "방향",
+      "quote": "LTM",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        180,
+        181,
+        183,
+        189,
+        193,
+        194,
+        195
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2025\\IPO_dataset\\cases\\20250625_01294110_1\\probes.json",
+      "disposition": "방향 문항 후보·두 역할 근거 대조 필요"
+    },
+    {
+      "receipt": "20250625000450",
+      "issuer": "에스엔시스",
+      "cohort": "calibration",
+      "probe_id": "01294110-P04",
+      "rule": "D3_일회성비용_조정",
+      "kind": "방향",
+      "quote": "비경상적인 손익으로 발생할 수 있는 왜곡을 최소화하기 위하여 환급세액은 제외",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        181,
+        195
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2025\\IPO_dataset\\cases\\20250625_01294110_1\\probes.json",
+      "disposition": "방향 문항 후보·두 역할 근거 대조 필요"
+    },
+    {
+      "receipt": "20250627000439",
+      "issuer": "제이피아이헬스케어",
+      "cohort": "calibration",
+      "probe_id": "00185301-P01",
+      "rule": "T1_매출비중_선정기준",
+      "kind": "문턱",
+      "quote": "매출액 기준 해외 수출 비중이 50% 초과",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        191,
+        194
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2025\\IPO_dataset\\cases\\20250627_00185301_1\\probes.json",
+      "disposition": "근거 확인 대상 선정 요건"
+    },
+    {
+      "receipt": "20250627000439",
+      "issuer": "제이피아이헬스케어",
+      "cohort": "calibration",
+      "probe_id": "00185301-P02",
+      "rule": "T2_배수_이상치_제외기준",
+      "kind": "문턱",
+      "quote": "PER multiple(10배 미만, 40배 초과)을 나타내지 않을 것 중 PER 6.14배로 비경상적인 PER에 해당되어 제외",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        199
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2025\\IPO_dataset\\cases\\20250627_00185301_1\\probes.json",
+      "disposition": "근거 확인 대상 선정 요건",
+      "operator_threshold_check": [
+        {
+          "per": 9.99,
+          "within": false
+        },
+        {
+          "per": 10.01,
+          "within": true
+        },
+        {
+          "per": 39.99,
+          "within": true
+        },
+        {
+          "per": 40.01,
+          "within": false
+        }
+      ]
+    },
+    {
+      "receipt": "20250627000439",
+      "issuer": "제이피아이헬스케어",
+      "cohort": "calibration",
+      "probe_id": "00185301-P03",
+      "rule": "D1_이익적용기간",
+      "kind": "방향",
+      "quote": "LTM",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        187,
+        188,
+        198,
+        200,
+        201
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2025\\IPO_dataset\\cases\\20250627_00185301_1\\probes.json",
+      "disposition": "방향 문항 후보·두 역할 근거 대조 필요"
+    },
+    {
+      "receipt": "20250630000790",
+      "issuer": "한라캐스트",
+      "cohort": "calibration",
+      "probe_id": "00683061-P01",
+      "rule": "T2_배수_이상치_제외기준",
+      "kind": "문턱",
+      "quote": "PER 10배 미만 또는 45배 초과)이 산출된 회사 및 시가총액이 1천억원 미만인 기업은 제외",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        160
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2025\\IPO_dataset\\cases\\20250630_00683061_1\\probes.json",
+      "disposition": "공시 내 PER 상한의 서로 다른 표현",
+      "reason": "요약표 45배·상세표 50배를 각각 보존",
+      "operator_threshold_check": [
+        {
+          "per": 9.99,
+          "within": false
+        },
+        {
+          "per": 10.01,
+          "within": true
+        },
+        {
+          "per": 44.99,
+          "within": true
+        },
+        {
+          "per": 45.01,
+          "within": false
+        }
+      ]
+    },
+    {
+      "receipt": "20250630000790",
+      "issuer": "한라캐스트",
+      "cohort": "calibration",
+      "probe_id": "00683061-P02",
+      "rule": "T2_배수_이상치_제외기준",
+      "kind": "문턱",
+      "quote": "PER 10배 미만 또는 50배 초과)이 산출된 회사 및 시가총액이 1천억원 미만인 기업은 제외",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        166
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2025\\IPO_dataset\\cases\\20250630_00683061_1\\probes.json",
+      "disposition": "공시 내 PER 상한의 서로 다른 표현",
+      "reason": "요약표 45배·상세표 50배를 각각 보존",
+      "operator_threshold_check": [
+        {
+          "per": 9.99,
+          "within": false
+        },
+        {
+          "per": 10.01,
+          "within": true
+        },
+        {
+          "per": 49.99,
+          "within": true
+        },
+        {
+          "per": 50.01,
+          "within": false
+        }
+      ]
+    },
+    {
+      "receipt": "20250630000790",
+      "issuer": "한라캐스트",
+      "cohort": "calibration",
+      "probe_id": "00683061-P03",
+      "rule": "D1_이익적용기간",
+      "kind": "방향",
+      "quote": "LTM",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        24,
+        147,
+        156,
+        159,
+        160,
+        161,
+        167,
+        168,
+        172,
+        173,
+        174,
+        189
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2025\\IPO_dataset\\cases\\20250630_00683061_1\\probes.json",
+      "disposition": "방향 문항 후보·두 역할 근거 대조 필요"
+    },
+    {
+      "receipt": "20250630000790",
+      "issuer": "한라캐스트",
+      "cohort": "calibration",
+      "probe_id": "00683061-P04",
+      "rule": "D2_추정이익_할인",
+      "kind": "방향",
+      "quote": "2026년 추정 순이익을 현가화하여 계산된 주당 순이익",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        172
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2025\\IPO_dataset\\cases\\20250630_00683061_1\\probes.json",
+      "disposition": "방향 문항 후보·두 역할 근거 대조 필요"
+    },
+    {
+      "receipt": "20250630000790",
+      "issuer": "한라캐스트",
+      "cohort": "calibration",
+      "probe_id": "00683061-P05",
+      "rule": "D3_일회성비용_조정",
+      "kind": "방향",
+      "quote": "비경상 제외",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        167
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2025\\IPO_dataset\\cases\\20250630_00683061_1\\probes.json",
+      "disposition": "방향 문항 후보·두 역할 근거 대조 필요"
+    },
+    {
+      "receipt": "20260202000606",
+      "issuer": "한패스",
+      "cohort": "calibration",
+      "probe_id": "01445024-P01",
+      "rule": "T2_배수_이상치_제외기준",
+      "kind": "문턱",
+      "quote": "PER 10배 미만 또는 50배 초과)이 산출된 기업은 제외",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        206,
+        215
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20260202_01445024_1\\probes.json",
+      "disposition": "근거 확인 대상 선정 요건",
+      "operator_threshold_check": [
+        {
+          "per": 9.99,
+          "within": false
+        },
+        {
+          "per": 10.01,
+          "within": true
+        },
+        {
+          "per": 49.99,
+          "within": true
+        },
+        {
+          "per": 50.01,
+          "within": false
+        }
+      ]
+    },
+    {
+      "receipt": "20260202000606",
+      "issuer": "한패스",
+      "cohort": "calibration",
+      "probe_id": "01445024-P02",
+      "rule": "D1_이익적용기간",
+      "kind": "방향",
+      "quote": "연환산",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        18,
+        28,
+        148,
+        149,
+        150,
+        194,
+        195,
+        201,
+        204,
+        205,
+        216,
+        223,
+        224,
+        225,
+        232,
+        277
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20260202_01445024_1\\probes.json",
+      "disposition": "방향 문항 후보·두 역할 근거 대조 필요"
+    },
+    {
+      "receipt": "20260202000606",
+      "issuer": "한패스",
+      "cohort": "calibration",
+      "probe_id": "01445024-P03",
+      "rule": "D3_일회성비용_조정",
+      "kind": "방향",
+      "quote": "파생상품평가손실 1,656백만원, 전환상환우선주 이자비용 1,396백만원, 전환우선주의 현금흐름추정변경액 382백만원을 가산",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        202,
+        224,
+        225
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20260202_01445024_1\\probes.json",
+      "disposition": "방향 문항 후보·두 역할 근거 대조 필요"
+    },
+    {
+      "receipt": "20260626000715",
+      "issuer": "기도산업",
+      "cohort": "calibration",
+      "probe_id": "00229085-P01",
+      "rule": "T1_매출비중_선정기준",
+      "kind": "문턱",
+      "quote": "매출비중 70% 이상",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        184,
+        210
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20260626_00229085_1\\probes.json",
+      "disposition": "근거 확인 대상 선정 요건"
+    },
+    {
+      "receipt": "20260626000715",
+      "issuer": "기도산업",
+      "cohort": "calibration",
+      "probe_id": "00229085-P02",
+      "rule": "T4_흑자요건",
+      "kind": "문턱",
+      "quote": "영업이익 및 당기순이익을 시현한 회사② 2025년 기준 전년대비 양(+)",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        184,
+        210,
+        212
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20260626_00229085_1\\probes.json",
+      "disposition": "근거 확인 대상 선정 요건"
+    },
+    {
+      "receipt": "20260626000715",
+      "issuer": "기도산업",
+      "cohort": "calibration",
+      "probe_id": "00229085-P03",
+      "rule": "D1_이익적용기간",
+      "kind": "방향",
+      "quote": "LTM",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        26,
+        182,
+        184,
+        206,
+        207,
+        209,
+        210,
+        212,
+        219,
+        221,
+        222,
+        223,
+        227,
+        228,
+        229
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20260626_00229085_1\\probes.json",
+      "disposition": "방향 문항 후보·두 역할 근거 대조 필요"
+    },
+    {
+      "receipt": "20260827001060",
+      "issuer": "진코스텍",
+      "cohort": "calibration",
+      "probe_id": "01158632-P01",
+      "rule": "T1_매출비중_선정기준",
+      "kind": "문턱",
+      "quote": "매출 비중이 50% 이상",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        240,
+        244
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20260827_01158632_1\\probes.json",
+      "disposition": "근거 확인 대상 선정 요건"
+    },
+    {
+      "receipt": "20260827001060",
+      "issuer": "진코스텍",
+      "cohort": "calibration",
+      "probe_id": "01158632-P02",
+      "rule": "T4_흑자요건",
+      "kind": "문턱",
+      "quote": "영업이익 및 (지배주주)순이익을 시현하였을 것 ③ 2026년 반기 LTM 기준 양(+)",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        239,
+        241
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20260827_01158632_1\\probes.json",
+      "disposition": "근거 확인 대상 선정 요건"
+    },
+    {
+      "receipt": "20260827001060",
+      "issuer": "진코스텍",
+      "cohort": "calibration",
+      "probe_id": "01158632-P03",
+      "rule": "D1_이익적용기간",
+      "kind": "방향",
+      "quote": "LTM",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        235,
+        239,
+        240,
+        241,
+        242,
+        245,
+        246,
+        248,
+        250,
+        271
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20260827_01158632_1\\probes.json",
+      "disposition": "방향 문항 후보·두 역할 근거 대조 필요"
+    },
+    {
+      "receipt": "20260904000286",
+      "issuer": "크리에이츠",
+      "cohort": "confirmation",
+      "probe_id": "01540903-P01",
+      "rule": "T1_매출비중_선정기준",
+      "kind": "문턱",
+      "quote": "매출 비중이 100%를 초과",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        272,
+        311
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20260904_01540903_1\\probes.json",
+      "disposition": "선정 요건으로 사용 제외",
+      "reason": "연결 제거 후 매출 비중이 100%를 넘은 회계 설명이다."
+    },
+    {
+      "receipt": "20260904000286",
+      "issuer": "크리에이츠",
+      "cohort": "confirmation",
+      "probe_id": "01540903-P02",
+      "rule": "D1_이익적용기간",
+      "kind": "방향",
+      "quote": "LTM",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        244,
+        248,
+        249,
+        250,
+        259,
+        274,
+        276
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20260904_01540903_1\\probes.json",
+      "disposition": "방향 문항 후보·두 역할 근거 대조 필요"
+    },
+    {
+      "receipt": "20260904000286",
+      "issuer": "크리에이츠",
+      "cohort": "confirmation",
+      "probe_id": "01540903-P03",
+      "rule": "D3_일회성비용_조정",
+      "kind": "방향",
+      "quote": "주식보상비용, 법인세비용등 수정사항이 발생하였으며, 재무제표에 이를 반영",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        344
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20260904_01540903_1\\probes.json",
+      "disposition": "방향 문항 후보·두 역할 근거 대조 필요"
+    },
+    {
+      "receipt": "20260907000305",
+      "issuer": "엠에스바이오",
+      "cohort": "confirmation",
+      "probe_id": "01749559-P01",
+      "rule": "T2_배수_이상치_제외기준",
+      "kind": "문턱",
+      "quote": "PER(5배 미만, 50배 초과) 기업 제외",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        224,
+        240
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20260907_01749559_1\\probes.json",
+      "disposition": "근거 확인 대상 선정 요건",
+      "operator_threshold_check": [
+        {
+          "per": 4.99,
+          "within": false
+        },
+        {
+          "per": 5.01,
+          "within": true
+        },
+        {
+          "per": 49.99,
+          "within": true
+        },
+        {
+          "per": 50.01,
+          "within": false
+        }
+      ]
+    },
+    {
+      "receipt": "20260907000305",
+      "issuer": "엠에스바이오",
+      "cohort": "confirmation",
+      "probe_id": "01749559-P02",
+      "rule": "T4_흑자요건",
+      "kind": "문턱",
+      "quote": "영업이익 및 지배주주순이익 흑자",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        227
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20260907_01749559_1\\probes.json",
+      "disposition": "근거 확인 대상 선정 요건"
+    },
+    {
+      "receipt": "20260907000305",
+      "issuer": "엠에스바이오",
+      "cohort": "confirmation",
+      "probe_id": "01749559-P03",
+      "rule": "D1_이익적용기간",
+      "kind": "방향",
+      "quote": "직전 4분기",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        219,
+        223,
+        224,
+        239,
+        249,
+        250,
+        251
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20260907_01749559_1\\probes.json",
+      "disposition": "방향 문항 후보·두 역할 근거 대조 필요"
+    },
+    {
+      "receipt": "20260907000305",
+      "issuer": "엠에스바이오",
+      "cohort": "confirmation",
+      "probe_id": "01749559-P04",
+      "rule": "D2_추정이익_할인",
+      "kind": "방향",
+      "quote": "추정이익",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        257,
+        258,
+        259,
+        261
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20260907_01749559_1\\probes.json",
+      "disposition": "방향 문항 후보·두 역할 근거 대조 필요"
+    },
+    {
+      "receipt": "20260907000305",
+      "issuer": "엠에스바이오",
+      "cohort": "confirmation",
+      "probe_id": "01749559-P05",
+      "rule": "D3_일회성비용_조정",
+      "kind": "방향",
+      "quote": "비경상적 비용 조정",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        251
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20260907_01749559_1\\probes.json",
+      "disposition": "방향 문항 후보·두 역할 근거 대조 필요"
+    },
+    {
+      "receipt": "20261001000579",
+      "issuer": "동원파츠",
+      "cohort": "confirmation",
+      "probe_id": "00784184-P01",
+      "rule": "T1_매출비중_선정기준",
+      "kind": "문턱",
+      "quote": "매출비중이 50% 이상",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        283,
+        285,
+        286
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20261001_00784184_1\\probes.json",
+      "disposition": "근거 확인 대상 선정 요건"
+    },
+    {
+      "receipt": "20261001000579",
+      "issuer": "동원파츠",
+      "cohort": "confirmation",
+      "probe_id": "00784184-P02",
+      "rule": "D1_이익적용기간",
+      "kind": "방향",
+      "quote": "LTM",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        275,
+        280,
+        283,
+        294,
+        295,
+        317,
+        318
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20261001_00784184_1\\probes.json",
+      "disposition": "방향 문항 후보·두 역할 근거 대조 필요"
+    },
+    {
+      "receipt": "20261002000390",
+      "issuer": "케이엠에프",
+      "cohort": "confirmation",
+      "probe_id": "01880139-P01",
+      "rule": "T2_배수_이상치_제외기준",
+      "kind": "문턱",
+      "quote": "PER 10배 미만 제외",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        203
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20261002_01880139_1\\probes.json",
+      "disposition": "근거 확인 대상 선정 요건",
+      "operator_threshold_check": [
+        {
+          "per": 9.99,
+          "within": false
+        },
+        {
+          "per": 10.01,
+          "within": true
+        }
+      ]
+    },
+    {
+      "receipt": "20261002000390",
+      "issuer": "케이엠에프",
+      "cohort": "confirmation",
+      "probe_id": "01880139-P02",
+      "rule": "T2_배수_이상치_제외기준",
+      "kind": "문턱",
+      "quote": "PER이 약 8.9배로 '4차 - 기타 유사성 - 비경상적 Multiple (10배 미만 50배 초과) 제외",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        204
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20261002_01880139_1\\probes.json",
+      "disposition": "동일 요건의 다른 문맥",
+      "related": "01880139-P01",
+      "operator_threshold_check": [
+        {
+          "per": 9.99,
+          "within": false
+        },
+        {
+          "per": 10.01,
+          "within": true
+        },
+        {
+          "per": 49.99,
+          "within": true
+        },
+        {
+          "per": 50.01,
+          "within": false
+        }
+      ]
+    },
+    {
+      "receipt": "20261002000390",
+      "issuer": "케이엠에프",
+      "cohort": "confirmation",
+      "probe_id": "01880139-P03",
+      "rule": "T3_재무요건_기준",
+      "kind": "문턱",
+      "quote": "시가총액이 300억원 이상",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        195,
+        200
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20261002_01880139_1\\probes.json",
+      "disposition": "근거 확인 대상 선정 요건"
+    },
+    {
+      "receipt": "20261002000390",
+      "issuer": "케이엠에프",
+      "cohort": "confirmation",
+      "probe_id": "01880139-P04",
+      "rule": "T4_흑자요건",
+      "kind": "문턱",
+      "quote": "당기순이익 기준 비경상적 PER이 아닐 것(10 미만, 50 초과",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        195,
+        200
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20261002_01880139_1\\probes.json",
+      "disposition": "선정 요건으로 사용 제외",
+      "reason": "PER 이상치 배제 문장을 흑자 요건으로 잘못 분류했다."
+    },
+    {
+      "receipt": "20261002000390",
+      "issuer": "케이엠에프",
+      "cohort": "confirmation",
+      "probe_id": "01880139-P05",
+      "rule": "D1_이익적용기간",
+      "kind": "방향",
+      "quote": "LTM",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        191,
+        192,
+        194,
+        206
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20261002_01880139_1\\probes.json",
+      "disposition": "방향 문항 후보·두 역할 근거 대조 필요"
+    },
+    {
+      "receipt": "20261002000390",
+      "issuer": "케이엠에프",
+      "cohort": "confirmation",
+      "probe_id": "01880139-P06",
+      "rule": "D3_일회성비용_조정",
+      "kind": "방향",
+      "quote": "비경상적 Multiple (10배 미만 50배 초과) 제외",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        204
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20261002_01880139_1\\probes.json",
+      "disposition": "방향 문항 후보·두 역할 근거 대조 필요"
+    },
+    {
+      "receipt": "20261008000649",
+      "issuer": "영광와이케이엠씨",
+      "cohort": "confirmation",
+      "probe_id": "00960234-P01",
+      "rule": "T4_흑자요건",
+      "kind": "문턱",
+      "quote": "영업이익이 적자인 기업은 순이 익이 흑자",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        223
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20261008_00960234_1\\probes.json",
+      "disposition": "근거 확인 대상 선정 요건"
+    },
+    {
+      "receipt": "20261008000649",
+      "issuer": "영광와이케이엠씨",
+      "cohort": "confirmation",
+      "probe_id": "00960234-P02",
+      "rule": "D1_이익적용기간",
+      "kind": "방향",
+      "quote": "LTM",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        197,
+        198,
+        218,
+        221,
+        223,
+        229,
+        231,
+        232,
+        233,
+        235,
+        237
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20261008_00960234_1\\probes.json",
+      "disposition": "방향 문항 후보·두 역할 근거 대조 필요"
+    },
+    {
+      "receipt": "20261008000649",
+      "issuer": "영광와이케이엠씨",
+      "cohort": "confirmation",
+      "probe_id": "00960234-P03",
+      "rule": "D2_추정이익_할인",
+      "kind": "방향",
+      "quote": "추정이익",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        218,
+        255
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20261008_00960234_1\\probes.json",
+      "disposition": "방향 문항 후보·두 역할 근거 대조 필요"
+    },
+    {
+      "receipt": "20261008000649",
+      "issuer": "영광와이케이엠씨",
+      "cohort": "confirmation",
+      "probe_id": "00960234-P04",
+      "rule": "D3_일회성비용_조정",
+      "kind": "방향",
+      "quote": "비경상적 손익이라고 단정하지 않고 “환율효과 조정",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        239
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20261008_00960234_1\\probes.json",
+      "disposition": "방향 문항 후보·두 역할 근거 대조 필요"
+    },
+    {
+      "receipt": "20261016000412",
+      "issuer": "씨앤엠",
+      "cohort": "confirmation",
+      "probe_id": "00618173-P01",
+      "rule": "T2_배수_이상치_제외기준",
+      "kind": "문턱",
+      "quote": "PER 5배 미만 및 70배 초과 기업 제외",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        233,
+        241
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20261016_00618173_1\\probes.json",
+      "disposition": "근거 확인 대상 선정 요건",
+      "operator_threshold_check": [
+        {
+          "per": 4.99,
+          "within": false
+        },
+        {
+          "per": 5.01,
+          "within": true
+        },
+        {
+          "per": 69.99,
+          "within": true
+        },
+        {
+          "per": 70.01,
+          "within": false
+        }
+      ]
+    },
+    {
+      "receipt": "20261016000412",
+      "issuer": "씨앤엠",
+      "cohort": "confirmation",
+      "probe_id": "00618173-P02",
+      "rule": "T4_흑자요건",
+      "kind": "문턱",
+      "quote": "당기순이익은 최근 3개 사업연도 및 2026년 반기 모두 흑자",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        272
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20261016_00618173_1\\probes.json",
+      "disposition": "선정 요건으로 사용 제외",
+      "reason": "발행사의 과거 순이익 흑자 이력이다."
+    },
+    {
+      "receipt": "20261016000412",
+      "issuer": "씨앤엠",
+      "cohort": "confirmation",
+      "probe_id": "00618173-P03",
+      "rule": "D1_이익적용기간",
+      "kind": "방향",
+      "quote": "연환산",
+      "original_markup_match": true,
+      "pdf_exact_normalized_pages": [
+        18,
+        26,
+        156,
+        157,
+        159,
+        160,
+        215,
+        216,
+        228,
+        231,
+        242,
+        246,
+        247,
+        248,
+        249,
+        259,
+        261,
+        272,
+        285,
+        286,
+        292,
+        456,
+        457
+      ],
+      "source_file": "extra dataset\\IPO_dataset_2026\\IPO_dataset\\cases\\20261016_00618173_1\\probes.json",
+      "disposition": "방향 문항 후보·두 역할 근거 대조 필요"
+    }
+  ],
+  "total": 53,
+  "by_kind": {
+    "문턱": 28,
+    "방향": 25
+  },
+  "dispositions": {
+    "선정 요건으로 사용 제외": 4,
+    "근거 확인 대상 선정 요건": 20,
+    "동일 요건의 다른 문맥": 2,
+    "방향 문항 후보·두 역할 근거 대조 필요": 25,
+    "공시 내 PER 상한의 서로 다른 표현": 2
+  },
+  "physical_locator_available": 53,
+  "T2_rows_with_boundary_substitution": 8,
+  "scope": "연구자에 의한 후보 규칙 검산. A0·C 또는 A1의 신호·성과로 집계하지 않는다."
+}

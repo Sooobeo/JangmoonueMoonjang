@@ -1,0 +1,152 @@
+{
+  "audit_date": "2026-11-28",
+  "mask_manifest": "ipo_agent_eval/reports/c2_redesign/masking/main_overlay_manifest.json",
+  "mask_manifest_sha256": "e191244fa6ce5d47432ac1b84bc03b42ce4c0c73f2f26c139ebd19080f220f1a",
+  "case_count": 41,
+  "base_rendering_equality_checks": 82,
+  "overlay_rendering_equality_checks": 82,
+  "rendering_equality_exceptions": 0,
+  "changed_paragraph_count": 608,
+  "literal_rules_count": 290,
+  "negation_or_threshold_substitutions": 0,
+  "rules_containing_numeric_brand_spellings": [
+    {
+      "folder": "20231222_에이피알",
+      "literal": "숨37˚",
+      "generic": "발효 스킨케어 브랜드",
+      "occurrences": 2
+    },
+    {
+      "folder": "20240305_노브랜드",
+      "literal": "한세예스24홀딩스",
+      "generic": "지주회사",
+      "occurrences": 2
+    },
+    {
+      "folder": "20250120_더즌",
+      "literal": "아마란스10",
+      "generic": "기업용 업무 플랫폼",
+      "occurrences": 1
+    },
+    {
+      "folder": "20250324_바이오비쥬",
+      "literal": "SMART-RC²",
+      "generic": "식물세포 배양 기술",
+      "occurrences": 1
+    },
+    {
+      "folder": "20260626_기도산업",
+      "literal": "한세예스24홀딩스",
+      "generic": "지주회사",
+      "occurrences": 1
+    },
+    {
+      "folder": "20261002_케이엠에프",
+      "literal": "SMART-RC²",
+      "generic": "식물세포 배양 기술",
+      "occurrences": 1
+    }
+  ],
+  "nonessential_name_wording_review": [
+    {
+      "folder": "20230915_유진테크놀로지",
+      "literal": "삼성SDI",
+      "used": "대형 이차전지 고객사",
+      "source_paragraph_id": "C2-p008",
+      "affected_paragraph_ids": [
+        "C2-p008",
+        "C2-p009",
+        "C2-p014",
+        "C2-p376"
+      ],
+      "future_wording": "대형 이차전지 기업",
+      "interpretation": "발행사 고객으로도 나오지만 후보 문단에서는 공동개발 기업이다. 모든 문단의 고객사 표기는 역할을 좁힌다.",
+      "c2_basic_sha256": "6b1e0bcf6c0eac598c172c89b9d083d86672abf62875555073f04822bc907290"
+    },
+    {
+      "folder": "20230927_에스와이스틸텍",
+      "literal": "NRC 공법",
+      "used": "비철거형 합성거푸집 공법",
+      "source_paragraph_id": "C2-p296",
+      "affected_paragraph_ids": [
+        "C2-p284",
+        "C2-p295",
+        "C2-p298",
+        "C2-p335"
+      ],
+      "future_wording": "공장에서 기둥·보를 제작해 현장에 설치하는 공법",
+      "interpretation": "현재 대체어가 비철거형 합성거푸집을 추가로 단정한다.",
+      "c2_basic_sha256": "5046eceb4a827e6bfd8b2e791316e90d73f79feccb116b08da7ff4d9d2f02046"
+    },
+    {
+      "folder": "20260202_한패스",
+      "literal": "오케스트라",
+      "used": "금융 솔루션 제품 A",
+      "source_paragraph_id": "C2-p177",
+      "affected_paragraph_ids": [
+        "C2-p177"
+      ],
+      "future_wording": "채널 통합 개발 도구",
+      "interpretation": "현재 대체어는 일반 금융 솔루션으로 기능을 덜 구체적으로 표시한다. 같은 문단에 도구 기능 설명이 남아 있다.",
+      "c2_basic_sha256": "c5ebcbb499ba853d6bc30e0446cbe7808785a5b08daae477921a38b8727ee632"
+    },
+    {
+      "folder": "20260202_한패스",
+      "literal": "파로스",
+      "used": "금융 솔루션 제품 C",
+      "source_paragraph_id": "C2-p178",
+      "affected_paragraph_ids": [
+        "C2-p178"
+      ],
+      "future_wording": "클라우드 기반 중소기업용 ERP",
+      "interpretation": "현재 대체어는 일반 금융 솔루션이다. 같은 문장에 클라우드 ERP 기능은 남아 있다.",
+      "c2_basic_sha256": "c5ebcbb499ba853d6bc30e0446cbe7808785a5b08daae477921a38b8727ee632"
+    },
+    {
+      "folder": "20260202_한패스",
+      "literal": "프라임케어",
+      "used": "보안·관리 서비스",
+      "source_paragraph_id": "C2-p264",
+      "affected_paragraph_ids": [
+        "C2-p264",
+        "C2-p288",
+        "C2-p289",
+        "C2-p290",
+        "C2-p291",
+        "C2-p292",
+        "C2-p293",
+        "C2-p295",
+        "C2-p296",
+        "C2-p297"
+      ],
+      "future_wording": "EAI 원격 유지보수 서비스",
+      "interpretation": "현재 대체어의 보안 범주는 더 넓다. 같은 행에 원격 유지보수 내용은 남아 있다.",
+      "c2_basic_sha256": "c5ebcbb499ba853d6bc30e0446cbe7808785a5b08daae477921a38b8727ee632"
+    },
+    {
+      "folder": "20260827_진코스텍",
+      "literal": "OGM",
+      "used": "화장품 맞춤 제조 방식",
+      "source_paragraph_id": "C2-p318",
+      "affected_paragraph_ids": [
+        "C2-p318"
+      ],
+      "future_wording": "판매국 맞춤 글로벌 제조·서비스",
+      "interpretation": "현재 대체어는 제조 방식에 집중한다. 같은 문장에 판매 국가·유통·법적 규제를 고려한 서비스 설명은 남아 있다.",
+      "c2_basic_sha256": "8184c4dd693746eaa46ecd5d0fc0a568a3eeaf63d7e14a0b40c5585ab7ff2bca"
+    },
+    {
+      "folder": "20261002_케이엠에프",
+      "literal": "K-NUTRA",
+      "used": "건강기능식품 관계사",
+      "source_paragraph_id": "C2-p135",
+      "affected_paragraph_ids": [
+        "C2-p135"
+      ],
+      "future_wording": "건강기능식품 브랜드",
+      "interpretation": "원문은 관계사가 아니라 브랜드 사업으로 분류한다.",
+      "c2_basic_sha256": "62944102f049c36c0332d929846ced720003be0c2eea01f13fe6b865a4d50ba1"
+    }
+  ],
+  "handling": "재식별 재호출 시작 뒤에 검토했고 단계 중간의 입력 혼용을 막기 위해 현재 보정 파일을 수정하지 않았다."
+}

@@ -1,0 +1,53 @@
+{
+  "input_sha256": {
+    "a0": "7019ba863353783a843bd1c6d81525344e097b7f89906ca1dc25c791748a7ec2",
+    "items": "e58440de3f7917971e78e05d0ba72aa7c3acc363d0bfddc8d765522f1336d43b",
+    "b": "dab8e5ed872348c222003a46f7f442afca101e55bb487c2e0cf35cfcf686049c",
+    "catalog": "943a4f8ebf9fa1f7a3343336d829b53c08fe3d1253d27944864669a70df400a5",
+    "c": "12037287733eccb13e48502c45fe7415ad8f36e574c5128a5a974f638b9e35b2",
+    "c_private": "728cc1c4793c641a74e9a43e51944f710dc601299e65937f6da3702dc5909e64",
+    "c_status": "a6534358339699af4d43fd84e50600d9c14f8d9c723536c0456816be50e88a42",
+    "grading": "41c4fa6673d96de0398b751ae667b6e2f32aeeb68d736a5fd20cc013c582d645",
+    "basis": "9f89a0a6ded3565cfd0d72137d2a6c3d452b82d5ae7059eacc4d38a16f0e14d9",
+    "basis_review": "7d738524dd2683689762937e563cc07e6cd4cfce023d1015fecb32a32f0eff64",
+    "basis_release": "b3d339ea5a737d94d3db764af2b95178436eefb1e1899bae5ee4267b0866259c"
+  },
+  "source_pdf_sha256": "cddd699e6424a164868fbd33d97c36cdc244389a0556ec7c6e0695ce9a6acb9f",
+  "private_item_map": {
+    "C1": {
+      "name": "뷰웍스",
+      "ticker": "100120",
+      "item_id": "20250627000439-13",
+      "supplementary": false,
+      "peer": "뷰웍스"
+    },
+    "C2": {
+      "name": "메디아나",
+      "ticker": "041920",
+      "item_id": "20250627000439-11",
+      "supplementary": false,
+      "peer": "메디아나"
+    },
+    "C3": {
+      "name": "인바디",
+      "ticker": "041830",
+      "item_id": null,
+      "supplementary": true,
+      "peer": "인바디"
+    },
+    "C4": {
+      "name": "리메드",
+      "ticker": "302550",
+      "item_id": "20250627000439-10",
+      "supplementary": false,
+      "peer": "리메드"
+    },
+    "C5": {
+      "name": "나노엔텍",
+      "ticker": "039860",
+      "item_id": "20250627000439-09",
+      "supplementary": false,
+      "peer": "나노엔텍"
+    }
+  }
+}

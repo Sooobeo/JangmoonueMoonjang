@@ -1,0 +1,129 @@
+{
+  "stage": "pilot",
+  "baseline": "first",
+  "expected_model": "gpt-6.1-terra",
+  "counts": {
+    "planned": 21,
+    "attempts": 21,
+    "usage_recorded": 21,
+    "input_tokens": 603207,
+    "output_tokens": 41166,
+    "cached_input_tokens": 84861,
+    "reasoning_output_tokens": 8889,
+    "accepted": 21
+  },
+  "by_condition": {
+    "A0": {
+      "planned": 3,
+      "attempts": 3,
+      "usage_recorded": 3,
+      "input_tokens": 169459,
+      "output_tokens": 7055,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 1135,
+      "accepted": 3
+    },
+    "C1": {
+      "planned": 3,
+      "attempts": 3,
+      "usage_recorded": 3,
+      "input_tokens": 10287,
+      "output_tokens": 3349,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 1473,
+      "accepted": 3
+    },
+    "C2_가짜이름": {
+      "planned": 3,
+      "attempts": 3,
+      "usage_recorded": 3,
+      "input_tokens": 86166,
+      "output_tokens": 7038,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 1316,
+      "accepted": 3
+    },
+    "C2_기본_1": {
+      "planned": 3,
+      "attempts": 3,
+      "usage_recorded": 3,
+      "input_tokens": 84870,
+      "output_tokens": 7071,
+      "cached_input_tokens": 84861,
+      "reasoning_output_tokens": 1297,
+      "accepted": 3
+    },
+    "C2_기본_2": {
+      "planned": 3,
+      "attempts": 3,
+      "usage_recorded": 3,
+      "input_tokens": 84870,
+      "output_tokens": 6845,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 1117,
+      "accepted": 3
+    },
+    "C2_진짜이름": {
+      "planned": 3,
+      "attempts": 3,
+      "usage_recorded": 3,
+      "input_tokens": 86294,
+      "output_tokens": 6889,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 1133,
+      "accepted": 3
+    },
+    "재식별": {
+      "planned": 3,
+      "attempts": 3,
+      "usage_recorded": 3,
+      "input_tokens": 81261,
+      "output_tokens": 2919,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 1418,
+      "accepted": 3
+    }
+  },
+  "observed_response_ids": 21,
+  "max_observed_input_tokens": 63021,
+  "max_observed_output_tokens": 2830,
+  "usage_cost_usd_at_project_standard_rates": 0.809037,
+  "first_attempt_estimate_at_full_output_limit_usd": 2.285685,
+  "rates_per_million_tokens_usd": {
+    "input": 1.0,
+    "output": 5.0
+  },
+  "pricing_note": "Project standard approximation at uncached input/output rates. Unknown usage, actual invoices, separate perturbation requests and previously booked reused requests are not included.",
+  "verified_initial_requests": {
+    "20230818_에스엘에스바이오": [
+      "재식별",
+      "C2_기본_2",
+      "C1",
+      "C2_진짜이름",
+      "C2_가짜이름",
+      "C2_기본_1",
+      "A0"
+    ],
+    "20230822_한싹": [
+      "재식별",
+      "C2_기본_2",
+      "C2_진짜이름",
+      "C2_기본_1",
+      "C2_가짜이름",
+      "A0",
+      "C1"
+    ],
+    "20240621_티디에스팜": [
+      "재식별",
+      "C2_진짜이름",
+      "C2_기본_2",
+      "C1",
+      "C2_가짜이름",
+      "C2_기본_1",
+      "A0"
+    ]
+  },
+  "pending_attempts": [],
+  "missing_results": [],
+  "integrity_issues": []
+}

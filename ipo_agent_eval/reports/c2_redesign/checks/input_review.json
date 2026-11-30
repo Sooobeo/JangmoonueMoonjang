@@ -1,0 +1,1965 @@
+{
+  "reviewed_on": "2026-11-27",
+  "method": "발행사 주당 평가에 적용한 순이익의 공시 산식과 주석을 확인했다. 비교기업 PER 계산에 사용한 이익 기간과 구별했다.",
+  "scope": {
+    "case_count": 45,
+    "issuer_calculation_keys_reviewed": 31,
+    "choice_corrections": 0,
+    "team_report_keys_outside_this_review": 14,
+    "reviewed_by_role": {
+      "시범": 3,
+      "본실험": 27,
+      "제외": 1
+    },
+    "reviewed_by_option": {
+      "3": 23,
+      "2": 5,
+      "1": 3
+    }
+  },
+  "option_2": {
+    "previous": "최근 반기(또는 분기) 실적을 연환산(반기×2, 분기×4)한 당기순이익",
+    "revised": "최근 누적 중간기간(3·6·9개월) 실적을 12개월로 환산(각각 ×4, ×2, ×4/3)한 당기순이익",
+    "packet_counts": {
+      "A0_패킷.md": 45,
+      "C2_기본.md": 45,
+      "C2_가짜이름.md": 45,
+      "C2_진짜이름.md": 45
+    },
+    "builder": "extra final dataset/C재설계_데이터/C재설계_데이터/도구/build_c2.py",
+    "confirmed_nine_month_receipts": [
+      "20231222000680",
+      "20240305000170",
+      "20241118000273",
+      "20251223000517"
+    ]
+  },
+  "pilot_input_review": [
+    {
+      "folder": "20230818_에스엘에스바이오",
+      "rcept_no": "20230818000362",
+      "verified_option": [
+        3
+      ],
+      "c2_packet": "extra final dataset/C재설계_데이터/C재설계_데이터/cases/20230818_에스엘에스바이오/C2_기본.md",
+      "a0_packet": "extra final dataset/C재설계_데이터/C재설계_데이터/cases/20230818_에스엘에스바이오/A0_패킷.md",
+      "c2_exact_name_hits": [],
+      "c2_financial": [
+        {
+          "paragraph_id": "C2-p085",
+          "line": 93,
+          "text": "[C2-p085] [발행사 X] | 구 분 | 2023.01.01~2023.06.30 | 2022.01.01~2022.12.31 | 2021.01.01~2021.12.31 |"
+        },
+        {
+          "paragraph_id": "C2-p088",
+          "line": 96,
+          "text": "[C2-p088] [발행사 X] | 당기순이익 | 990,121,873 | 2,826,043,673 | 57,890,953 |"
+        }
+      ],
+      "c2_criterion": {
+        "paragraph_id": "C2-p093",
+        "line": 104,
+        "text": "[C2-p093] [선정 기준] | 2차 | 사업 유사성 | 다음 중 하나에 해당하는 기업① 2022년 온기 기준 의약품 품질관리 사업을 영위② 2022년 온기 기준 신약개발지원(CRO) 유관 사업 매출 비중이 50% 이상 |"
+      },
+      "c2_identification_clues": [
+        {
+          "clue": "NTMD",
+          "paragraph_id": "C2-p003",
+          "line": 8,
+          "text": "[C2-p003] [발행사 X] 당사는 또한 독자적인 NTMD 기술을 이용한 진단키트를 개발 중이며 이를 통해 혁신적인 진단기술을 통한 글로벌 진단 전문회사로 도약할 계획입니다."
+        }
+      ],
+      "a0_explicit_choice": {
+        "paragraph_id": "A0-p428",
+        "line": 440,
+        "text": "[A0-p428] [주관사 설명] | 주1) 적용 당기순이익은 2023년 2분기 LTM 기준 당기순이익입니다.주2) 적용 PER는 비교기업의 2023년 2분기 기준 최근 12개월 (지배지분)당기순이익에 파생상품평가손익에 따른 영향을 제거한 조정 당기순이익 실적 기준 PER의 평균입니다.주3) 적용주식수는 증권신고서 제출일 현재 발행주식총수 6,865,603주에 신주발행주식수 770,000주, 상장주선인 의무인수 38,500주를 합산하여 산정하였습니다. 구분 | 주식 수(주) | 비고 |"
+      },
+      "ltm_calculable_from_c2": true,
+      "missing_ltm_evidence_recoverable": {
+        "line": 101,
+        "current_interim_net_income_krw": 990121873,
+        "prior_interim_net_income_krw": 990361324,
+        "prior_full_year_net_income_krw": 2826043673,
+        "recomputed_ltm_krw": 2825804222,
+        "path": "extra dataset/IPO_dataset_2023/IPO_dataset/cases/20230818_01112700_1/A0_원문/03_발행인_재무.md",
+        "text": "| VII. 당기순이익(손실) |  |  | 990,121,873 |  | 990,361,324 |"
+      },
+      "ltm_calculable_from_c2_before_enrichment": false,
+      "ltm_enriched_passage": {
+        "paragraph_id": "C2-p363",
+        "line": 381,
+        "text": "[C2-p363] [발행사 X] 발행사 비교기간 당기순이익 (개별, 공시 재무제표 기준) 2022년 온기 2,826,043,673원. 2022년 상반기 990,361,324원. 2023년 상반기 990,121,873원."
+      },
+      "ltm_context_before_enrichment": "2023년 상반기와 2022·2021년 온기 순이익만 있다. 2022년 상반기 순이익이 필요하다."
+    },
+    {
+      "folder": "20230822_한싹",
+      "rcept_no": "20230822000424",
+      "verified_option": [
+        3
+      ],
+      "c2_packet": "extra final dataset/C재설계_데이터/C재설계_데이터/cases/20230822_한싹/C2_기본.md",
+      "a0_packet": "extra final dataset/C재설계_데이터/C재설계_데이터/cases/20230822_한싹/A0_패킷.md",
+      "c2_exact_name_hits": [],
+      "c2_financial": [
+        {
+          "paragraph_id": "C2-p106",
+          "line": 114,
+          "text": "[C2-p106] [발행사 X] | 구분 | 2023.01.01~ 2023.06.30 | 2022.01.01~ 2022.12.31 | 2021.01.01~ 2021.12.31 |"
+        },
+        {
+          "paragraph_id": "C2-p109",
+          "line": 117,
+          "text": "[C2-p109] [발행사 X] | 당기순이익 | 592,903,151 | 2,205,418,963 | 3,633,973,594 |"
+        },
+        {
+          "paragraph_id": "C2-p138",
+          "line": 146,
+          "text": "[C2-p138] [발행사 X] | 구분 | 2023.01.01~ 2023.06.30 | 2022.01.01~ 2022.12.31 | 2021.01.01~ 2021.12.31 | 2020.01.01~ 2020.12.31 |"
+        },
+        {
+          "paragraph_id": "C2-p141",
+          "line": 149,
+          "text": "[C2-p141] [발행사 X] | 당기순이익 | 451,897,075 | 1,810,960,088 | 3,354,684,145 | 1,834,765,796 |"
+        }
+      ],
+      "c2_criterion": {
+        "paragraph_id": "C2-p148",
+        "line": 159,
+        "text": "[C2-p148] [선정 기준] | 3차 | 사업 유사성 | ① 보안 솔루션 공급 및 보안컨설팅 등 보안 관련 서비스 제공 등 보안 관련 매출액 50% 이상② 유지보수 외에 제품 매출액 비중 50% 이상③ 네트워크 보안 분야 사업 영위 |"
+      },
+      "c2_identification_clues": [
+        {
+          "clue": "페타온 포캐스터",
+          "paragraph_id": "C2-p263",
+          "line": 277,
+          "text": "[C2-p263] [후보 B] 1) AI이상탐지 솔루션 페타온 포캐스터(1) 제품개요당사 제품 '페타온 포캐스터'는 [고유명](인공지능IT운영자동화시스템) 제품으로 인공지능(AI) 기반의 ICT 시스템 이상 탐지 및 예측 솔루션입니다. 당사 제품은 빅데이터 기술 및 인공지능을 이용하여 ICT 시스템의 이상을 탐지 및 예측"
+        },
+        {
+          "clue": "TouchEn",
+          "paragraph_id": "C2-p318",
+          "line": 332,
+          "text": "비스 환경에서의 키보드보안, 웹보안, 백신, 방화벽 | [고유명] keyTouchEn transKeyTouchEn webTouchEn firewall 등 | 2,306(11.2) | 4,880(10.4) | 3,867(8.9) |"
+        },
+        {
+          "clue": "eWalker Security Solution",
+          "paragraph_id": "C2-p360",
+          "line": 374,
+          "text": "-p360] [후보 D] 보안솔루션 사업의 경우, 동사의 주요 제품인 'eWalker Security Solution' 은 비업무용사이트 접속을 차단하는 패키지 형태의 소프트웨어입니다. 동사가 파악한 바 관련 산업에 종사하는 기업은 동사 외에 소만사, 지란지교시큐리티 및 다수의 소규모 기업들이 존재합니다.현재는 시장의 규"
+        }
+      ],
+      "a0_explicit_choice": {
+        "paragraph_id": "A0-p494",
+        "line": 506,
+        "text": "[A0-p494] [주관사 설명] | 주1) | 적용 당기순이익은 발행회사 (주)한싹의 최근 4개분기(2023년 2분기~2022년 3분기) 지배기업 당기순이익 4,154,763,556원 기준입니다. |"
+      },
+      "ltm_calculable_from_c2": true,
+      "missing_ltm_evidence_recoverable": {
+        "line": 134,
+        "current_interim_net_income_krw": 592903151,
+        "prior_interim_net_income_krw": -1356441422,
+        "prior_full_year_net_income_krw": 2205418963,
+        "recomputed_ltm_krw": 4154763536,
+        "path": "extra dataset/IPO_dataset_2023/IPO_dataset/cases/20230822_01602638_1/A0_원문/03_발행인_재무.md",
+        "text": "| 당기순이익 | 592,903,151 | (1,356,441,422) | 2,205,418,963 | 3,633,973,594 |"
+      },
+      "ltm_calculable_from_c2_before_enrichment": false,
+      "ltm_enriched_passage": {
+        "paragraph_id": "C2-p517",
+        "line": 535,
+        "text": "[C2-p517] [발행사 X] 발행사 비교기간 당기순이익 (연결, 공시 재무제표 기준) 2022년 온기 2,205,418,963원. 2022년 상반기 -1,356,441,422원. 2023년 상반기 592,903,151원."
+      },
+      "ltm_context_before_enrichment": "연결·별도 2023년 상반기와 과거 온기 재무는 있다. 2022년 상반기 순이익이 필요하다. 원문에 기재된 LTM과 단순 합산은 20원 차이로 백만원 수치가 같다."
+    },
+    {
+      "folder": "20240621_티디에스팜",
+      "rcept_no": "20240621000344",
+      "verified_option": [
+        3
+      ],
+      "c2_packet": "extra final dataset/C재설계_데이터/C재설계_데이터/cases/20240621_티디에스팜/C2_기본.md",
+      "a0_packet": "extra final dataset/C재설계_데이터/C재설계_데이터/cases/20240621_티디에스팜/A0_패킷.md",
+      "c2_exact_name_hits": [],
+      "c2_financial": [
+        {
+          "paragraph_id": "C2-p281",
+          "line": 289,
+          "text": "[C2-p281] [발행사 X] | 구분 | 2021년도 | 2022년도 | 2023년도 | 2023년도 1분기 | 2024년도 1분기 |"
+        },
+        {
+          "paragraph_id": "C2-p301",
+          "line": 309,
+          "text": "[C2-p301] [발행사 X] | 당기순이익 | 2,063 | 3,456 | 4,688 | 1,105 | 809 |"
+        }
+      ],
+      "c2_criterion": {
+        "paragraph_id": "C2-p308",
+        "line": 319,
+        "text": "[C2-p308] [선정 기준] | 3 차 | 사업 유사성 | (주)발행사 X의 주요 제품인 '카타플라스마'를 판매하는 기업 |"
+      },
+      "c2_identification_clues": [
+        {
+          "clue": "카타플라스마",
+          "paragraph_id": "C2-p036",
+          "line": 41,
+          "text": "[C2-p036] [발행사 X] (TDDS) 중 카타플라스마"
+        },
+        {
+          "clue": "프렌즈 아이드롭",
+          "paragraph_id": "C2-p391",
+          "line": 405,
+          "text": "[고유명]', 상처유형별 케어 밴드 '[고유명]', 프리미엄 인공눈물 '프렌즈 아이드롭' 시리즈 등 가정의 건강과 행복을 위해 손쉽게 구입할 수 있는 일반의약품 및 헬스케어 제품들을 공급하고 있습니다.- 후보 B은 축적된 기술과 인력을 바탕으로 1980년대 중앙연구소를 설립한 이후 1992년에는 일본 쥬가이 제약과 공동으"
+        }
+      ],
+      "a0_explicit_choice": {
+        "paragraph_id": "A0-p910",
+        "line": 922,
+        "text": "[A0-p910] [주관사 설명] | ① | 2024년 1분기 LTM 기준 당기순이익 | 4,392,286 천원 | 4. 공모가격에 대한 의견 - 나. 희망공모가액의 산출방법 - (3) 희망공모가액의 산출 참고 |"
+      },
+      "ltm_calculable_from_c2": true,
+      "missing_ltm_evidence_recoverable": null,
+      "ltm_calculable_from_c2_before_enrichment": true,
+      "ltm_enriched_passage": {
+        "paragraph_id": "C2-p646",
+        "line": 664,
+        "text": "[C2-p646] [발행사 X] 발행사 비교기간 당기순이익 (개별, 공시 재무제표 기준) 2023년 온기 4,687,961,787원. 2023년 1분기 1,104,636,098원. 2024년 1분기 808,960,569원."
+      },
+      "ltm_context_before_enrichment": "2023년 온기 4,688백만원 + 2024년 1분기 809백만원 − 2023년 1분기 1,105백만원 = 4,392백만원이다. 카타플라스마는 사업 판단 재료다."
+    }
+  ],
+  "issuer_calculation_source_index": [
+    {
+      "folder": "20230818_에스엘에스바이오",
+      "rcept_no": "20230818000362",
+      "role": "시범",
+      "previous_option": [
+        3
+      ],
+      "verified_option": [
+        3
+      ],
+      "nine_month_annualization": false,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2023/IPO_dataset/cases/20230818_01112700_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        1050,
+        1055
+      ],
+      "evidence": [
+        {
+          "line": 1050,
+          "text": "| 적용 당기순이익(A) | 2,826백만원 | 주1) |"
+        },
+        {
+          "line": 1055,
+          "text": "| 주1) 적용 당기순이익은 2023년 2분기 LTM 기준 당기순이익입니다.주2) 적용 PER는 비교기업의 2023년 2분기 기준 최근 12개월 (지배지분)당기순이익에 파생상품평가손익에 따른 영향을 제거한 조정 당기순이익 실적 기준 PER의 평균입니다.주3) 적용주식수는 증권신고서 제출일 현재 발행주식총수 6,865,603주에 신주발행주식수 770,000주, 상장주선인 의무인수 38,500주를 합산하여 산정하였습니다. 구분 | 주식 수(주) | 비고 |"
+        }
+      ]
+    },
+    {
+      "folder": "20230822_한싹",
+      "rcept_no": "20230822000424",
+      "role": "시범",
+      "previous_option": [
+        3
+      ],
+      "verified_option": [
+        3
+      ],
+      "nine_month_annualization": false,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2023/IPO_dataset/cases/20230822_01602638_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        993,
+        998
+      ],
+      "evidence": [
+        {
+          "line": 993,
+          "text": "| 적용 당기순이익 | 4,155 백만원 | A (주1) |"
+        },
+        {
+          "line": 998,
+          "text": "| 주1) | 적용 당기순이익은 발행회사 (주)한싹의 최근 4개분기(2023년 2분기~2022년 3분기) 지배기업 당기순이익 4,154,763,556원 기준입니다. |"
+        }
+      ]
+    },
+    {
+      "folder": "20230823_레뷰코퍼레이션",
+      "rcept_no": "20230823000258",
+      "role": "본실험",
+      "previous_option": [
+        3
+      ],
+      "verified_option": [
+        3
+      ],
+      "nine_month_annualization": false,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2023/IPO_dataset/cases/20230823_01468061_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        1258,
+        1263
+      ],
+      "evidence": [
+        {
+          "line": 1258,
+          "text": "| 적용 순이익 | (A) | 5,941 백만원 | 주1), 주2) |"
+        },
+        {
+          "line": 1263,
+          "text": "| 주1) | 적용 순이익은 2023년 반기 기준 최근 12개월 (지배주주) 순이익 5,255,631,730원에서 무형고정자산상각비 685,,567,560원을 가산한 금액 5,941,199,290원 입니다. (주)레뷰코퍼레이션은 2019년 6월 당사의 지분 100%를 보유했던 지배기업 레뷰홀딩스투 주식회사에 대한 역합병을 진행하였으며, 이 과정에서 취득한 무형자산은 내용연수 5년 기준으로 정액법을 적용하여 상각 중입니다.무형고정자산상각비는 회사의 영업과는 무관하며, 현금 유출이 발생하지 않는 회계적 비용이자 이후 내용연수 종료되면 사업연도에 영향을 미치거나 재발생하지 않는 일시적 비용이기 때문에 동사의 기업가치 평가 시 해당 비용의 효과를 제거(해당 비용을 당기순이익에 가산)하고 평가를 진행하였습니다. |"
+        }
+      ]
+    },
+    {
+      "folder": "20230911_비아이매트릭스",
+      "rcept_no": "20230911000405",
+      "role": "본실험",
+      "previous_option": [
+        3
+      ],
+      "verified_option": [
+        3
+      ],
+      "nine_month_annualization": false,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2023/IPO_dataset/cases/20230911_01462739_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        935,
+        940
+      ],
+      "evidence": [
+        {
+          "line": 935,
+          "text": "| 적용 당기순이익 | 3,543 백만원 | A (주1) |"
+        },
+        {
+          "line": 940,
+          "text": "| (주1) | 적용 당기순이익은 발행회사 (주)비아이매트릭스의 최근 4개분기(2022년 3분기~2023년 2분기) 지배기업 당기순이익(2,607,249,836원)에서 비경상적 손실 효과를 제거하기 위해 파생상품평가손실 935,750,175원을 더하였습니다. |"
+        }
+      ]
+    },
+    {
+      "folder": "20230912_워트",
+      "rcept_no": "20230912000404",
+      "role": "본실험",
+      "previous_option": [
+        3
+      ],
+      "verified_option": [
+        3
+      ],
+      "nine_month_annualization": false,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2023/IPO_dataset/cases/20230912_00866451_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        864,
+        869
+      ],
+      "evidence": [
+        {
+          "line": 864,
+          "text": "| 적용 당기순이익(천원,A) | 4,500,303 | 주1 |"
+        },
+        {
+          "line": 869,
+          "text": "| 주1) | 적용 순이익은 2023년 2분기 기준 과거 12개월(LTM) 당기순이익입니다. |"
+        }
+      ]
+    },
+    {
+      "folder": "20230915_에이직랜드",
+      "rcept_no": "20230915000263",
+      "role": "본실험",
+      "previous_option": [
+        3
+      ],
+      "verified_option": [
+        3
+      ],
+      "nine_month_annualization": false,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2023/IPO_dataset/cases/20230915_01540453_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        1180,
+        1189
+      ],
+      "evidence": [
+        {
+          "line": 1180,
+          "text": "| 적용 순이익 | (A) | 6,175 백만원 | 주1) |"
+        },
+        {
+          "line": 1185,
+          "text": "| 주1) | 단위: 백만원 | 산식 | 2022년 상반기 | 2022년 | 2023년 상반기 | 과거 12개월 합계 |"
+        },
+        {
+          "line": 1189,
+          "text": "| 조정당기순이익 | (A)-(B)+(C) | 2,614 | 6,530 | 2,258 | 6,175 |"
+        }
+      ]
+    },
+    {
+      "folder": "20230915_유진테크놀로지",
+      "rcept_no": "20230915000281",
+      "role": "본실험",
+      "previous_option": [
+        3
+      ],
+      "verified_option": [
+        3
+      ],
+      "nine_month_annualization": false,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2023/IPO_dataset/cases/20230915_01085026_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        791,
+        796
+      ],
+      "evidence": [
+        {
+          "line": 791,
+          "text": "| 적용 당기순이익 | 5,386백만원 | A, 주1) |"
+        },
+        {
+          "line": 796,
+          "text": "| 주1) | 적용 당기순이익은 발행회사 ㈜유진테크놀로지의 최근 4개분기(2022년 3분기 ~ 2023년 2분기) 지배기업 당기순이익 5,386,034,982원 기준입니다. |"
+        }
+      ]
+    },
+    {
+      "folder": "20230918_스톰테크",
+      "rcept_no": "20230918000204",
+      "role": "본실험",
+      "previous_option": [
+        3
+      ],
+      "verified_option": [
+        3
+      ],
+      "nine_month_annualization": false,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2023/IPO_dataset/cases/20230918_01226270_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        834,
+        839
+      ],
+      "evidence": [
+        {
+          "line": 834,
+          "text": "| 적용 당기순이익(백만원) | 9,515 | (A) |"
+        },
+        {
+          "line": 839,
+          "text": "| 주1) 적용순이익은 2023년반기기준 최근 12개월 당기순이익을 적용하였습니다. |"
+        }
+      ]
+    },
+    {
+      "folder": "20230925_에코아이",
+      "rcept_no": "20230925000332",
+      "role": "본실험",
+      "previous_option": [
+        3
+      ],
+      "verified_option": [
+        3
+      ],
+      "nine_month_annualization": false,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2023/IPO_dataset/cases/20230925_01218299_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        1007,
+        1012
+      ],
+      "evidence": [
+        {
+          "line": 1007,
+          "text": "| 적용 당기순이익 | 17,474 백만원 | A (주1) |"
+        },
+        {
+          "line": 1012,
+          "text": "| 주1) | 적용 당기순이익은 발행회사 ㈜에코아이의 최근 4개분기(2023년 2분기~2022년 3분기) 지배기업 당기순이익 17,473,873,310원 기준입니다. |"
+        }
+      ]
+    },
+    {
+      "folder": "20230927_에스와이스틸텍",
+      "rcept_no": "20230927000587",
+      "role": "본실험",
+      "previous_option": [
+        3
+      ],
+      "verified_option": [
+        3
+      ],
+      "nine_month_annualization": false,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2023/IPO_dataset/cases/20230927_01135084_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        684,
+        689
+      ],
+      "evidence": [
+        {
+          "line": 684,
+          "text": "| 적용 당기순이익 | 9,640 백만원 | A (주1) |"
+        },
+        {
+          "line": 689,
+          "text": "| 주1) | 적용 당기순이익은 발행회사 에스와이스틸텍(주)의 최근 4개분기(2023년 2분기~2022년 3분기) 당기순이익 9,639,735,053원 기준입니다. |"
+        }
+      ]
+    },
+    {
+      "folder": "20231222_에이피알",
+      "rcept_no": "20231222000680",
+      "role": "본실험",
+      "previous_option": [
+        2
+      ],
+      "verified_option": [
+        2
+      ],
+      "nine_month_annualization": true,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2023/IPO_dataset/cases/20231222_01190568_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        723,
+        728
+      ],
+      "evidence": [
+        {
+          "line": 723,
+          "text": "| 적용 당기순이익 | 76,587,421,321 | A, 주1) |"
+        },
+        {
+          "line": 728,
+          "text": "| 주1) | 적용 순이익은 2023년 3분기 연환산 당기순이익을 적용하여 계산하였습니다. |"
+        }
+      ]
+    },
+    {
+      "folder": "20240305_노브랜드",
+      "rcept_no": "20240305000170",
+      "role": "본실험",
+      "previous_option": [
+        2
+      ],
+      "verified_option": [
+        2
+      ],
+      "nine_month_annualization": true,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2024/IPO_dataset/cases/20240305_00305941_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        1464,
+        1471
+      ],
+      "evidence": [
+        {
+          "line": 1464,
+          "text": "| 적용 당기순이익 | 11,107,927,455 | A, 주1) |"
+        },
+        {
+          "line": 1470,
+          "text": "| 2023년 3분기 당기순이익(A) | 세무조사 법인세 추징액(B) | 조정순이익(C) | 2023년 3분기 연환산 순이익(A+B)*4/3 |"
+        },
+        {
+          "line": 1471,
+          "text": "| 4,820,429,371 | 3,510,516,220 | 8,330,945,591 | 11,107,927,455 |"
+        }
+      ]
+    },
+    {
+      "folder": "20240520_시프트업",
+      "rcept_no": "20240520000263",
+      "role": "제외",
+      "previous_option": [
+        3
+      ],
+      "verified_option": [
+        3
+      ],
+      "nine_month_annualization": false,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2024/IPO_dataset/cases/20240520_01384787_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        2150,
+        2160
+      ],
+      "evidence": [
+        {
+          "line": 2150,
+          "text": "| 적용 당기순이익 | (A) | 106,595 백만원 | 주1) |"
+        },
+        {
+          "line": 2155,
+          "text": "| 주1) 적용순이익은 2024년 1분기 기준 최근 4개분기의 당기순이익의 합계이며 상세 산출 내역은 다음과 같습니다. |"
+        },
+        {
+          "line": 2160,
+          "text": "| 적용 순이익 | (E) = (A) - (B) + (C) | 106,595 백만원 |"
+        }
+      ]
+    },
+    {
+      "folder": "20240621_산일전기",
+      "rcept_no": "20240621000553",
+      "role": "본실험",
+      "previous_option": [
+        3
+      ],
+      "verified_option": [
+        3
+      ],
+      "nine_month_annualization": false,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2024/IPO_dataset/cases/20240621_00366438_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        1474,
+        1480
+      ],
+      "evidence": [
+        {
+          "line": 1474,
+          "text": "| 적용 당기순이익 | 52,979,533,558 | (A), 주1) |"
+        },
+        {
+          "line": 1479,
+          "text": "| 주1) | 적용 당기순이익은 동사의 2024 년도 1 분기 기준 과거 12 개월 (LTM) 당기순이익으로 다음과 같이 산출하였습니다. (단위: 원) |"
+        },
+        {
+          "line": 1480,
+          "text": "| 2023년당기순이익(A) | 2023년 1분기당기순이익(B) | 2024년 1분기당기순이익(C) | 2024 년도 1 분기 기준과거 12 개월 (LTM) 당기순이익(D) = (A) - (B) + (C) |"
+        }
+      ]
+    },
+    {
+      "folder": "20240621_티디에스팜",
+      "rcept_no": "20240621000344",
+      "role": "시범",
+      "previous_option": [
+        3
+      ],
+      "verified_option": [
+        3
+      ],
+      "nine_month_annualization": false,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2024/IPO_dataset/cases/20240621_01232192_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        1359,
+        1370
+      ],
+      "evidence": [
+        {
+          "line": 1359,
+          "text": "| 적용 당기순이익 | (A) | 4,392,286 | 주1) |"
+        },
+        {
+          "line": 1364,
+          "text": "| 주1) 적용 순이익은 2024년 1분기 기준 최근 4개분기의 당기순이익의 합계이며, 상세 산출내역은 다음과 같습니다. |"
+        },
+        {
+          "line": 1370,
+          "text": "| 적용 순이익 | (D) = (A) - (B) + (C) | 4,392,286 |"
+        }
+      ]
+    },
+    {
+      "folder": "20240710_전진건설로봇",
+      "rcept_no": "20240710000686",
+      "role": "본실험",
+      "previous_option": [
+        3
+      ],
+      "verified_option": [
+        3
+      ],
+      "nine_month_annualization": false,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2024/IPO_dataset/cases/20240710_00372129_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        1116,
+        1119
+      ],
+      "evidence": [
+        {
+          "line": 1116,
+          "text": "| 2023년 온기(a) | 28,947,782,333 |  |"
+        },
+        {
+          "line": 1117,
+          "text": "| 2024년 1분기(b) | 7,987,597,765 |  |"
+        },
+        {
+          "line": 1118,
+          "text": "| 2023년 1분기(c) | 7,429,403,160 |  |"
+        },
+        {
+          "line": 1119,
+          "text": "| 적용 순이익(B = a+b-c) | 29,505,976,938 | (A) |"
+        }
+      ]
+    },
+    {
+      "folder": "20241010_사이냅소프트",
+      "rcept_no": "20241010000504",
+      "role": "본실험",
+      "previous_option": [
+        3
+      ],
+      "verified_option": [
+        3
+      ],
+      "nine_month_annualization": false,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2024/IPO_dataset/cases/20241010_01207901_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        513,
+        519
+      ],
+      "evidence": [
+        {
+          "line": 513,
+          "text": "| 당기순이익 | 6,808,900천원 | A |"
+        },
+        {
+          "line": 519,
+          "text": "| 주2) | 적용 당기순이익은 2024년 반기 기준 최근 4개분기 합산 실적입니다. |"
+        }
+      ]
+    },
+    {
+      "folder": "20241118_모티브링크",
+      "rcept_no": "20241118000273",
+      "role": "본실험",
+      "previous_option": [
+        2
+      ],
+      "verified_option": [
+        2
+      ],
+      "nine_month_annualization": true,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2024/IPO_dataset/cases/20241118_00367400_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        591,
+        596
+      ],
+      "evidence": [
+        {
+          "line": 591,
+          "text": "| 주1) | 적용 당기순이익은 2024년 3분기 말 기준 연환산 지배기업지분 당기순이익에 해당합니다. |"
+        },
+        {
+          "line": 594,
+          "text": "| 2024년 3분기 지배기업지분 당기순이익 | 2,403,055,139 | A | - |"
+        },
+        {
+          "line": 595,
+          "text": "| 연환산 추가 반영 당기순이익 | 801,018,380 | B | - |"
+        },
+        {
+          "line": 596,
+          "text": "| 2024년 3분기 기준 연환산 지배기업지분 당기순이익 | 3,204,073,519 | A + B | - |"
+        }
+      ]
+    },
+    {
+      "folder": "20241129_피아이이",
+      "rcept_no": "20241129001313",
+      "role": "본실험",
+      "previous_option": [
+        3
+      ],
+      "verified_option": [
+        3
+      ],
+      "nine_month_annualization": false,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2024/IPO_dataset/cases/20241129_01429220_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        638,
+        650
+      ],
+      "evidence": [
+        {
+          "line": 638,
+          "text": "| 적용 당기순이익 | (A) | 11,980,772,212원 | 주1) |"
+        },
+        {
+          "line": 643,
+          "text": "| 주1) | 적용 당기순이익은 2024년 3분기말 기준 최근 12개월(LTM) 지배기업지분 당기순이익을 적용하여 산출하였습니다. |"
+        },
+        {
+          "line": 650,
+          "text": "| 적용 당기순이익 | 11,980,772,212 | E = A + B + C + D |"
+        }
+      ]
+    },
+    {
+      "folder": "20241205_LG씨엔에스",
+      "rcept_no": "20241205000577",
+      "role": "본실험",
+      "previous_option": [
+        3
+      ],
+      "verified_option": [
+        3
+      ],
+      "nine_month_annualization": false,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2024/IPO_dataset/cases/20241205_00139834_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        587,
+        590
+      ],
+      "evidence": [
+        {
+          "line": 587,
+          "text": "| 적용 순이익 | (A) | 백만원 | 383,656 |"
+        },
+        {
+          "line": 590,
+          "text": "| 주1) | 적용 순이익은 2024년 3분기 기준 최근 4개 분기(LTM) 지배주주순이익입니다. |"
+        }
+      ]
+    },
+    {
+      "folder": "20241213_위너스일렉",
+      "rcept_no": "20241213000457",
+      "role": "본실험",
+      "previous_option": [
+        3
+      ],
+      "verified_option": [
+        3
+      ],
+      "nine_month_annualization": false,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2024/IPO_dataset/cases/20241213_01137860_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        932,
+        937
+      ],
+      "evidence": [
+        {
+          "line": 932,
+          "text": "| 적용 당기순이익 | (A) | 2,881,965,231원 | 주1 |"
+        },
+        {
+          "line": 937,
+          "text": "| 주1) | 적용 당기순이익은 2024년 3분기 말 기준 최근 4개 분기 누적(LTM) 당기순이익에 해당합니다. |"
+        }
+      ]
+    },
+    {
+      "folder": "20250107_엘케이켐",
+      "rcept_no": "20250107000412",
+      "role": "본실험",
+      "previous_option": [
+        3
+      ],
+      "verified_option": [
+        3
+      ],
+      "nine_month_annualization": false,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2025/IPO_dataset/cases/20250107_01747977_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        368,
+        381
+      ],
+      "evidence": [
+        {
+          "line": 368,
+          "text": "| 적용 당기순이익 | (A) | 8,196,631 | 주1) |"
+        },
+        {
+          "line": 373,
+          "text": "| 주1) | 적용 당기순이익은 2024년 3분기말 기준 최근 12개월(LTM) 지배기업지분 당기순이익에서 RCPS 발행과 관련하여 비경상적으로 발생한 손실 효과를 제거하기 위해 파생상품평가 관련 손익을 조정하여 산출되었습니다. 해당 RCPS는 2024년 8월 16일 전량 보통주로 전환이 완료됨에 따라 RCPS와 관련하여 추가로 인식하게 되는 손익은 없습니다. |"
+        },
+        {
+          "line": 381,
+          "text": "| 적용 당기순이익 | 8,196,631 | E = A + B - C - D + E |"
+        }
+      ]
+    },
+    {
+      "folder": "20250120_더즌",
+      "rcept_no": "20250120000464",
+      "role": "본실험",
+      "previous_option": [
+        3
+      ],
+      "verified_option": [
+        3
+      ],
+      "nine_month_annualization": false,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2025/IPO_dataset/cases/20250120_01563667_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        544,
+        554
+      ],
+      "evidence": [
+        {
+          "line": 544,
+          "text": "| 적용 당기순이익 | A | 11,760,417 천원 | 주1) |"
+        },
+        {
+          "line": 549,
+          "text": "| 주1) | 적용 순이익은 2024년 3분기 기준 최근 4개 분기의 지배주주 소유지분 당기순이익을 적용하였습니다. 상세 산출내역은 다음과 같습니다. |"
+        },
+        {
+          "line": 554,
+          "text": "| 적용 순이익 | D = A - B + C | 11,760,417 천원 |"
+        }
+      ]
+    },
+    {
+      "folder": "20250207_에이유브랜즈",
+      "rcept_no": "20250207000496",
+      "role": "본실험",
+      "previous_option": [
+        3
+      ],
+      "verified_option": [
+        3
+      ],
+      "nine_month_annualization": false,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2025/IPO_dataset/cases/20250207_01803927_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        449,
+        459
+      ],
+      "evidence": [
+        {
+          "line": 449,
+          "text": "| 적용 당기순이익 | (A) | 10,658,266 천원 | 주1) |"
+        },
+        {
+          "line": 454,
+          "text": "| 주1) | 적용 순이익은 2024년 3분기 기준 최근 4개분기의 지배주주 당기순이익의 합계이며, 상세 산출내역은 다음과 같습니다. |"
+        },
+        {
+          "line": 459,
+          "text": "| 적용 순이익 | (D) = (A) - (B) + (C) | 10,658,266 천원 |"
+        }
+      ]
+    },
+    {
+      "folder": "20250320_원일티엔아이",
+      "rcept_no": "20250320001180",
+      "role": "본실험",
+      "previous_option": [
+        1
+      ],
+      "verified_option": [
+        1
+      ],
+      "nine_month_annualization": false,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2025/IPO_dataset/cases/20250320_00488244_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        554,
+        560
+      ],
+      "evidence": [
+        {
+          "line": 554,
+          "text": "| 당기순이익 | 7,871백만원 | A |"
+        },
+        {
+          "line": 560,
+          "text": "| 주2) | 적용 당기순이익은 2024년 온기 기준 실적입니다. |"
+        }
+      ]
+    },
+    {
+      "folder": "20250324_바이오비쥬",
+      "rcept_no": "20250324000841",
+      "role": "본실험",
+      "previous_option": [
+        1
+      ],
+      "verified_option": [
+        1
+      ],
+      "nine_month_annualization": false,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2025/IPO_dataset/cases/20250324_01657197_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        468,
+        478
+      ],
+      "evidence": [
+        {
+          "line": 468,
+          "text": "| 적용 순이익 | (A) | 8,120,389,961원 | 주1) |"
+        },
+        {
+          "line": 473,
+          "text": "| 주1) | 적용 당기순이익의 경우 2024년 당기순이익에서 2024년 07월 04일 보통주로 기 전환된 종류주식와 관련하여 발생한 비현금성비용(전환권부채평가손실)을 합산하여 산정하였습니다. 상세내용은 아래와 같습니다. |"
+        },
+        {
+          "line": 476,
+          "text": "| 2024년 온기 연결당기순이익 | 7,188,175,504 | A |"
+        },
+        {
+          "line": 478,
+          "text": "| 적용 당기순이익 | 8,120,389,961 | A+B |"
+        }
+      ]
+    },
+    {
+      "folder": "20250325_달바글로벌",
+      "rcept_no": "20250325000608",
+      "role": "본실험",
+      "previous_option": [
+        1
+      ],
+      "verified_option": [
+        1
+      ],
+      "nine_month_annualization": false,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2025/IPO_dataset/cases/20250325_01649204_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        572,
+        578
+      ],
+      "evidence": [
+        {
+          "line": 572,
+          "text": "| 적용 당기순이익 | 48,382,137,423 | A, 주1) |"
+        },
+        {
+          "line": 577,
+          "text": "| 주1) | 적용 순이익은 2024년 온기 지배주주순이익에 파생상품평가손실을 환입한 실적입니다. 동사는 2024년 4월18일 전환상환우선주 전량이 보통주로 전환되었으며 이에 향후 파생상품평가손실은 더이상 반영되지 않는 비경상적 비용입니다. 전환상환우선주의 보통주 전환시 재무상태표에는 금융부채(파생상품평가부채)가 자본으로 대체(자본 및 자본잉여금 반영), 손익계산서에서는 기초부터 전환일까지의 파생상품의 공정가치평가손익만큼 금융비용(영업외손익)이 반영됩니다. 따라서 동사의 경우 2024년01월01일 ~2024년04월18일까지 발생한 평가손실 32,973,160천원은 일시적 금융비용으로 2025년부터는 발생하지 않게되므로 조정하였습니다.적용 당기순이익 산출 내역은 다음과 같습니다. 재무현황 | 재무수치(원) |"
+        },
+        {
+          "line": 578,
+          "text": "| 2024년 온기 지배주주순이익 | 15,408,977,423 |"
+        }
+      ]
+    },
+    {
+      "folder": "20250908_세나테크놀로지",
+      "rcept_no": "20250908000329",
+      "role": "본실험",
+      "previous_option": [
+        3
+      ],
+      "verified_option": [
+        3
+      ],
+      "nine_month_annualization": false,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2025/IPO_dataset/cases/20250908_01010615_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        667,
+        676
+      ],
+      "evidence": [
+        {
+          "line": 667,
+          "text": "| 적용 당기순이익 | (A) | 20,549 백만원 | 주1) |"
+        },
+        {
+          "line": 674,
+          "text": "| 2025년 반기 LTM 당기순이익 | 18,796 백만원 | (A) |"
+        },
+        {
+          "line": 676,
+          "text": "| 적용 당기순이익 | 20,549 백만원 | (C) = (A)+(B) |"
+        }
+      ]
+    },
+    {
+      "folder": "20250908_이노테크",
+      "rcept_no": "20250908000140",
+      "role": "본실험",
+      "previous_option": [
+        3
+      ],
+      "verified_option": [
+        3
+      ],
+      "nine_month_annualization": false,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2025/IPO_dataset/cases/20250908_01745173_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        668,
+        671
+      ],
+      "evidence": [
+        {
+          "line": 668,
+          "text": "| 2024년 온기 지배주주 당기순이익 | (A) | 5,031,937 천원 |"
+        },
+        {
+          "line": 669,
+          "text": "| 2024년 상반기지배주주 당기순이익 | (B) | 3,077,915 천원 |"
+        },
+        {
+          "line": 670,
+          "text": "| 2025년 상반기지배주주 당기순이익 | (C) | 6,617,551 천원 |"
+        },
+        {
+          "line": 671,
+          "text": "| 적용 당기순이익 | (D) = (A) - (B) + (C) | 8,571,572 천원 |"
+        }
+      ]
+    },
+    {
+      "folder": "20251001_씨엠티엑스",
+      "rcept_no": "20251001000684",
+      "role": "본실험",
+      "previous_option": [
+        2
+      ],
+      "verified_option": [
+        2
+      ],
+      "nine_month_annualization": false,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2025/IPO_dataset/cases/20251001_01529982_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        661,
+        671
+      ],
+      "evidence": [
+        {
+          "line": 661,
+          "text": "| 2025년 반기 순이익 | (-) 45,785 백만원 | A | 주1 |"
+        },
+        {
+          "line": 663,
+          "text": "| 2025년 반기 조정 순이익 | 22,827 백만원 | C=A+B |  |"
+        },
+        {
+          "line": 664,
+          "text": "| 적용 당기순이익 | 45,655 백만원 | D=Cx2 | 주3 |"
+        },
+        {
+          "line": 671,
+          "text": "| (주3) | 2025년 반기 조정순이익에 2를 곱한 값인 2025년 반기 연환산 조정 당기순이익을 적용 당기순이익으로 사용하였습니다. |"
+        }
+      ]
+    },
+    {
+      "folder": "20251223_액스비스",
+      "rcept_no": "20251223000517",
+      "role": "본실험",
+      "previous_option": [
+        2
+      ],
+      "verified_option": [
+        2
+      ],
+      "nine_month_annualization": true,
+      "issuer_calculation_source": "extra dataset/IPO_dataset_2025/IPO_dataset/cases/20251223_01554508_1/A0_원문/01_공모가_산정근거.md",
+      "line_range": [
+        663,
+        674
+      ],
+      "evidence": [
+        {
+          "line": 663,
+          "text": "| 적용 당기순이익 | (A) | 5,202,396,820 원 | 주1) |"
+        },
+        {
+          "line": 668,
+          "text": "| 주1) | 적용 당기순이익(2025년 3분기 연환산 기준)의 산출 내역은 다음과 같습니다. (단위: 원) |"
+        },
+        {
+          "line": 670,
+          "text": "| 2025년 3분기 누적 순이익 | (A) | 4,544,606,962 | (*1) |"
+        },
+        {
+          "line": 673,
+          "text": "| 조정 순이익 | (D) = (A) - (B) +(C) | 3,901,797,615 |  |"
+        },
+        {
+          "line": 674,
+          "text": "| 적용 순이익 (연환산) | (E) = (D) x 4/3 | 5,202,396,820 |  |"
+        }
+      ]
+    }
+  ],
+  "comparative_financial_enrichment": {
+    "selection_rule": "신고일 이전의 최초 공시 발행사 재무제표에서 최근 누적 중간기간, 전년 동기간, 직전 사업연도 순이익의 세 값을 같은 연결 또는 개별 범위로 추출한다. 세 기간을 확정할 수 없으면 추가하지 않고 사유를 기록한다.",
+    "method": "최초 신고서에 공시된 당기순이익을 같은 회계 범위로 제시했다. 실제 선택지나 조정이익, 주관사 산정 논리를 사용하지 않았다.",
+    "scope_by_role": {
+      "시범": {
+        "available": 3
+      },
+      "본실험": {
+        "available": 37,
+        "annual_only": 4
+      },
+      "제외": {
+        "available": 1
+      }
+    },
+    "packet_count": 164,
+    "source_index": "extra final dataset/C재설계_데이터/C재설계_데이터/도구/i_period_sources.json",
+    "tool": "extra final dataset/C재설계_데이터/C재설계_데이터/도구/enrich_i_period.py",
+    "repeated_plan_packet_changes": 0,
+    "cases": {
+      "20230818000362": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2023/IPO_dataset/cases/20230818_01112700_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p857",
+          "C2_기본.md": "C2-p363",
+          "C2_가짜이름.md": "C2-p363",
+          "C2_진짜이름.md": "C2-p363"
+        },
+        "periods": [
+          "2022년 온기",
+          "2022년 상반기",
+          "2023년 상반기"
+        ],
+        "source_lines": [
+          32,
+          101
+        ]
+      },
+      "20230822000424": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2023/IPO_dataset/cases/20230822_01602638_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1138",
+          "C2_기본.md": "C2-p517",
+          "C2_가짜이름.md": "C2-p517",
+          "C2_진짜이름.md": "C2-p517"
+        },
+        "periods": [
+          "2022년 온기",
+          "2022년 상반기",
+          "2023년 상반기"
+        ],
+        "source_lines": [
+          134
+        ]
+      },
+      "20230823000258": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2023/IPO_dataset/cases/20230823_01468061_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1193",
+          "C2_기본.md": "C2-p655",
+          "C2_가짜이름.md": "C2-p655",
+          "C2_진짜이름.md": "C2-p655"
+        },
+        "periods": [
+          "2022년 온기",
+          "2022년 상반기",
+          "2023년 상반기"
+        ],
+        "source_lines": [
+          167,
+          775
+        ]
+      },
+      "20230911000405": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2023/IPO_dataset/cases/20230911_01462739_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p840",
+          "C2_기본.md": "C2-p432",
+          "C2_가짜이름.md": "C2-p432",
+          "C2_진짜이름.md": "C2-p432"
+        },
+        "periods": [
+          "2022년 온기",
+          "2022년 상반기",
+          "2023년 상반기"
+        ],
+        "source_lines": [
+          93
+        ]
+      },
+      "20230912000404": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2023/IPO_dataset/cases/20230912_00866451_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p935",
+          "C2_기본.md": "C2-p505",
+          "C2_가짜이름.md": "C2-p505",
+          "C2_진짜이름.md": "C2-p505"
+        },
+        "periods": [
+          "2022년 온기",
+          "2022년 상반기",
+          "2023년 상반기"
+        ],
+        "source_lines": [
+          144
+        ]
+      },
+      "20230915000263": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2023/IPO_dataset/cases/20230915_01540453_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p663",
+          "C2_기본.md": "C2-p248",
+          "C2_가짜이름.md": "C2-p248",
+          "C2_진짜이름.md": "C2-p248"
+        },
+        "periods": [
+          "2022년 온기",
+          "2022년 상반기",
+          "2023년 상반기"
+        ],
+        "source_lines": [
+          158
+        ]
+      },
+      "20230915000281": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2023/IPO_dataset/cases/20230915_01085026_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p883",
+          "C2_기본.md": "C2-p445",
+          "C2_가짜이름.md": "C2-p445",
+          "C2_진짜이름.md": "C2-p445"
+        },
+        "periods": [
+          "2022년 온기",
+          "2022년 상반기",
+          "2023년 상반기"
+        ],
+        "source_lines": [
+          154,
+          634
+        ]
+      },
+      "20230918000204": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2023/IPO_dataset/cases/20230918_01226270_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p769",
+          "C2_기본.md": "C2-p402",
+          "C2_가짜이름.md": "C2-p402",
+          "C2_진짜이름.md": "C2-p402"
+        },
+        "periods": [
+          "2022년 온기",
+          "2022년 상반기",
+          "2023년 상반기"
+        ],
+        "source_lines": [
+          112
+        ]
+      },
+      "20230925000332": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2023/IPO_dataset/cases/20230925_01218299_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p918",
+          "C2_기본.md": "C2-p393",
+          "C2_가짜이름.md": "C2-p393",
+          "C2_진짜이름.md": "C2-p393"
+        },
+        "periods": [
+          "2022년 온기",
+          "2022년 상반기",
+          "2023년 상반기"
+        ],
+        "source_lines": [
+          149
+        ]
+      },
+      "20230927000587": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2023/IPO_dataset/cases/20230927_01135084_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p729",
+          "C2_기본.md": "C2-p369",
+          "C2_가짜이름.md": "C2-p369",
+          "C2_진짜이름.md": "C2-p369"
+        },
+        "periods": [
+          "2022년 온기",
+          "2022년 상반기",
+          "2023년 상반기"
+        ],
+        "source_lines": [
+          115
+        ]
+      },
+      "20231222000680": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2023/IPO_dataset/cases/20231222_01190568_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1160",
+          "C2_기본.md": "C2-p682",
+          "C2_가짜이름.md": "C2-p682",
+          "C2_진짜이름.md": "C2-p682"
+        },
+        "periods": [
+          "2022년 온기",
+          "2022년 3분기 누적",
+          "2023년 3분기 누적"
+        ],
+        "source_lines": [
+          38,
+          154
+        ]
+      },
+      "20240305000170": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2024/IPO_dataset/cases/20240305_00305941_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1181",
+          "C2_기본.md": "C2-p523",
+          "C2_가짜이름.md": "C2-p523",
+          "C2_진짜이름.md": "C2-p523"
+        },
+        "periods": [
+          "2022년 온기",
+          "2022년 3분기 누적",
+          "2023년 3분기 누적"
+        ],
+        "source_lines": [
+          176,
+          779
+        ]
+      },
+      "20240520000263": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2024/IPO_dataset/cases/20240520_01384787_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1137",
+          "C2_기본.md": "C2-p255",
+          "C2_가짜이름.md": "C2-p255",
+          "C2_진짜이름.md": "C2-p255"
+        },
+        "periods": [
+          "2023년 온기",
+          "2023년 1분기",
+          "2024년 1분기"
+        ],
+        "source_lines": [
+          36,
+          700
+        ]
+      },
+      "20240621000553": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2024/IPO_dataset/cases/20240621_00366438_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p925",
+          "C2_기본.md": "C2-p491",
+          "C2_가짜이름.md": "C2-p491",
+          "C2_진짜이름.md": "C2-p491"
+        },
+        "periods": [
+          "2023년 온기",
+          "2023년 1분기",
+          "2024년 1분기"
+        ],
+        "source_lines": [
+          36,
+          109
+        ]
+      },
+      "20240621000344": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2024/IPO_dataset/cases/20240621_01232192_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1252",
+          "C2_기본.md": "C2-p646",
+          "C2_가짜이름.md": "C2-p646",
+          "C2_진짜이름.md": "C2-p646"
+        },
+        "periods": [
+          "2023년 온기",
+          "2023년 1분기",
+          "2024년 1분기"
+        ],
+        "source_lines": [
+          128
+        ]
+      },
+      "20240710000686": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2024/IPO_dataset/cases/20240710_00372129_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p643",
+          "C2_기본.md": "C2-p323",
+          "C2_가짜이름.md": "C2-p323",
+          "C2_진짜이름.md": "C2-p323"
+        },
+        "periods": [
+          "2023년 온기",
+          "2023년 1분기",
+          "2024년 1분기"
+        ],
+        "source_lines": [
+          39,
+          144
+        ]
+      },
+      "20241010000504": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2024/IPO_dataset/cases/20241010_01207901_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1135",
+          "C2_기본.md": "C2-p597",
+          "C2_가짜이름.md": "C2-p597",
+          "C2_진짜이름.md": "C2-p597"
+        },
+        "periods": [
+          "2023년 온기",
+          "2023년 상반기",
+          "2024년 상반기"
+        ],
+        "source_lines": [
+          41,
+          639
+        ]
+      },
+      "20241118000273": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2024/IPO_dataset/cases/20241118_00367400_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p899",
+          "C2_기본.md": "C2-p366",
+          "C2_가짜이름.md": "C2-p366",
+          "C2_진짜이름.md": "C2-p366"
+        },
+        "periods": [
+          "2023년 온기",
+          "2023년 3분기 누적",
+          "2024년 3분기 누적"
+        ],
+        "source_lines": [
+          153
+        ]
+      },
+      "20241129001313": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2024/IPO_dataset/cases/20241129_01429220_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p849",
+          "C2_기본.md": "C2-p448",
+          "C2_가짜이름.md": "C2-p448",
+          "C2_진짜이름.md": "C2-p448"
+        },
+        "periods": [
+          "2023년 온기",
+          "2023년 3분기 누적",
+          "2024년 3분기 누적"
+        ],
+        "source_lines": [
+          61,
+          182
+        ]
+      },
+      "20241205000577": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2024/IPO_dataset/cases/20241205_00139834_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1107",
+          "C2_기본.md": "C2-p541",
+          "C2_가짜이름.md": "C2-p541",
+          "C2_진짜이름.md": "C2-p541"
+        },
+        "periods": [
+          "2023년 온기",
+          "2023년 3분기 누적",
+          "2024년 3분기 누적"
+        ],
+        "source_lines": [
+          181
+        ]
+      },
+      "20241213000457": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2024/IPO_dataset/cases/20241213_01137860_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p639",
+          "C2_기본.md": "C2-p319",
+          "C2_가짜이름.md": "C2-p319",
+          "C2_진짜이름.md": "C2-p319"
+        },
+        "periods": [
+          "2023년 온기",
+          "2023년 3분기 누적",
+          "2024년 3분기 누적"
+        ],
+        "source_lines": [
+          219,
+          885
+        ]
+      },
+      "20250107000412": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2025/IPO_dataset/cases/20250107_01747977_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1092",
+          "C2_기본.md": "C2-p480",
+          "C2_가짜이름.md": "C2-p480",
+          "C2_진짜이름.md": "C2-p480"
+        },
+        "periods": [
+          "2023년 온기",
+          "2023년 3분기 누적",
+          "2024년 3분기 누적"
+        ],
+        "source_lines": [
+          171,
+          1125
+        ]
+      },
+      "20250120000464": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2025/IPO_dataset/cases/20250120_01563667_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1147",
+          "C2_기본.md": "C2-p602",
+          "C2_가짜이름.md": "C2-p602",
+          "C2_진짜이름.md": "C2-p602"
+        },
+        "periods": [
+          "2023년 온기",
+          "2023년 3분기 누적",
+          "2024년 3분기 누적"
+        ],
+        "source_lines": [
+          139
+        ]
+      },
+      "20250207000496": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2025/IPO_dataset/cases/20250207_01803927_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1168",
+          "C2_기본.md": "C2-p503",
+          "C2_가짜이름.md": "C2-p503",
+          "C2_진짜이름.md": "C2-p503"
+        },
+        "periods": [
+          "2023년 온기",
+          "2023년 3분기 누적",
+          "2024년 3분기 누적"
+        ],
+        "source_lines": [
+          139,
+          631
+        ]
+      },
+      "20250314001121": {
+        "status": "annual_only",
+        "reason": "최신 요약재무가 2024년 온기다. 기준 기간을 2024년 중간기간으로 되돌리거나 공개 이후 자료를 사용하지 않는다.",
+        "source_period_header_line": 39
+      },
+      "20250320001180": {
+        "status": "annual_only",
+        "reason": "최신 요약재무가 2024년 온기다. 기준 기간을 2024년 중간기간으로 되돌리거나 공개 이후 자료를 사용하지 않는다.",
+        "source_period_header_line": 31
+      },
+      "20250324000841": {
+        "status": "annual_only",
+        "reason": "최신 요약재무가 2024년 온기다. 기준 기간을 2024년 중간기간으로 되돌리거나 공개 이후 자료를 사용하지 않는다.",
+        "source_period_header_line": 35
+      },
+      "20250325000608": {
+        "status": "annual_only",
+        "reason": "최신 요약재무가 2024년 온기다. 기준 기간을 2024년 중간기간으로 되돌리거나 공개 이후 자료를 사용하지 않는다.",
+        "source_period_header_line": 36
+      },
+      "20250616000353": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2025/IPO_dataset/cases/20250616_00141583_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p902",
+          "C2_기본.md": "C2-p259",
+          "C2_가짜이름.md": "C2-p259",
+          "C2_진짜이름.md": "C2-p259"
+        },
+        "periods": [
+          "2024년 온기",
+          "2024년 1분기",
+          "2025년 1분기"
+        ],
+        "source_lines": [
+          68,
+          136
+        ]
+      },
+      "20250625000450": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2025/IPO_dataset/cases/20250625_01294110_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1071",
+          "C2_기본.md": "C2-p442",
+          "C2_가짜이름.md": "C2-p442",
+          "C2_진짜이름.md": "C2-p442"
+        },
+        "periods": [
+          "2024년 온기",
+          "2024년 1분기",
+          "2025년 1분기"
+        ],
+        "source_lines": [
+          131
+        ]
+      },
+      "20250627000439": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2025/IPO_dataset/cases/20250627_00185301_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1201",
+          "C2_기본.md": "C2-p595",
+          "C2_가짜이름.md": "C2-p595",
+          "C2_진짜이름.md": "C2-p595"
+        },
+        "periods": [
+          "2024년 온기",
+          "2024년 1분기",
+          "2025년 1분기"
+        ],
+        "source_lines": [
+          150
+        ]
+      },
+      "20250630000790": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2025/IPO_dataset/cases/20250630_00683061_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1284",
+          "C2_기본.md": "C2-p546",
+          "C2_가짜이름.md": "C2-p546",
+          "C2_진짜이름.md": "C2-p546"
+        },
+        "periods": [
+          "2024년 온기",
+          "2024년 1분기",
+          "2025년 1분기"
+        ],
+        "source_lines": [
+          135,
+          995
+        ]
+      },
+      "20250908000329": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2025/IPO_dataset/cases/20250908_01010615_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p792",
+          "C2_기본.md": "C2-p257",
+          "C2_가짜이름.md": "C2-p257",
+          "C2_진짜이름.md": "C2-p257"
+        },
+        "periods": [
+          "2024년 온기",
+          "2024년 상반기",
+          "2025년 상반기"
+        ],
+        "source_lines": [
+          135
+        ]
+      },
+      "20250908000140": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2025/IPO_dataset/cases/20250908_01745173_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1129",
+          "C2_기본.md": "C2-p479",
+          "C2_가짜이름.md": "C2-p479",
+          "C2_진짜이름.md": "C2-p479"
+        },
+        "periods": [
+          "2024년 온기",
+          "2024년 상반기",
+          "2025년 상반기"
+        ],
+        "source_lines": [
+          143,
+          842
+        ]
+      },
+      "20251001000684": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2025/IPO_dataset/cases/20251001_01529982_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1035",
+          "C2_기본.md": "C2-p389",
+          "C2_가짜이름.md": "C2-p389",
+          "C2_진짜이름.md": "C2-p389"
+        },
+        "periods": [
+          "2024년 온기",
+          "2024년 상반기",
+          "2025년 상반기"
+        ],
+        "source_lines": [
+          143
+        ]
+      },
+      "20251223000517": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2025/IPO_dataset/cases/20251223_01554508_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p915",
+          "C2_기본.md": "C2-p296",
+          "C2_가짜이름.md": "C2-p296",
+          "C2_진짜이름.md": "C2-p296"
+        },
+        "periods": [
+          "2024년 온기",
+          "2024년 3분기 누적",
+          "2025년 3분기 누적"
+        ],
+        "source_lines": [
+          161
+        ]
+      },
+      "20260202000606": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260202_01445024_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1176",
+          "C2_기본.md": "C2-p526",
+          "C2_가짜이름.md": "C2-p526",
+          "C2_진짜이름.md": "C2-p526"
+        },
+        "periods": [
+          "2024년 온기",
+          "2024년 3분기 누적",
+          "2025년 3분기 누적"
+        ],
+        "source_lines": [
+          136
+        ]
+      },
+      "20260626000715": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260626_00229085_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p934",
+          "C2_기본.md": "C2-p361",
+          "C2_가짜이름.md": "C2-p361",
+          "C2_진짜이름.md": "C2-p361"
+        },
+        "periods": [
+          "2025년 온기",
+          "2025년 1분기",
+          "2026년 1분기"
+        ],
+        "source_lines": [
+          152
+        ]
+      },
+      "20260827001060": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260827_01158632_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1192",
+          "C2_기본.md": "C2-p667",
+          "C2_가짜이름.md": "C2-p667",
+          "C2_진짜이름.md": "C2-p667"
+        },
+        "periods": [
+          "2025년 온기",
+          "2025년 상반기",
+          "2026년 상반기"
+        ],
+        "source_lines": [
+          38,
+          110
+        ]
+      },
+      "20260904000286": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260904_01540903_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p718",
+          "C2_기본.md": "C2-p373",
+          "C2_가짜이름.md": "C2-p373",
+          "C2_진짜이름.md": "C2-p373"
+        },
+        "periods": [
+          "2025년 온기",
+          "2025년 상반기",
+          "2026년 상반기"
+        ],
+        "source_lines": [
+          167
+        ]
+      },
+      "20260907000305": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260907_01749559_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p605",
+          "C2_기본.md": "C2-p319",
+          "C2_가짜이름.md": "C2-p319",
+          "C2_진짜이름.md": "C2-p319"
+        },
+        "periods": [
+          "2025년 온기",
+          "2025년 상반기",
+          "2026년 상반기"
+        ],
+        "source_lines": [
+          32,
+          700
+        ]
+      },
+      "20261001000579": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20261001_00784184_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p787",
+          "C2_기본.md": "C2-p345",
+          "C2_가짜이름.md": "C2-p345",
+          "C2_진짜이름.md": "C2-p345"
+        },
+        "periods": [
+          "2025년 온기",
+          "2025년 상반기",
+          "2026년 상반기"
+        ],
+        "source_lines": [
+          110
+        ]
+      },
+      "20261002000390": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20261002_01880139_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1009",
+          "C2_기본.md": "C2-p407",
+          "C2_가짜이름.md": "C2-p407",
+          "C2_진짜이름.md": "C2-p407"
+        },
+        "periods": [
+          "2025년 온기",
+          "2025년 상반기",
+          "2026년 상반기"
+        ],
+        "source_lines": [
+          114
+        ]
+      },
+      "20261008000649": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20261008_00960234_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p895",
+          "C2_기본.md": "C2-p295",
+          "C2_가짜이름.md": "C2-p295",
+          "C2_진짜이름.md": "C2-p295"
+        },
+        "periods": [
+          "2025년 온기",
+          "2025년 상반기",
+          "2026년 상반기"
+        ],
+        "source_lines": [
+          107,
+          664
+        ]
+      },
+      "20261016000412": {
+        "status": "available",
+        "source": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20261016_00618173_1/A0_원문/03_발행인_재무.md",
+        "paragraph_ids": {
+          "A0_패킷.md": "A0-p1129",
+          "C2_기본.md": "C2-p461",
+          "C2_가짜이름.md": "C2-p461",
+          "C2_진짜이름.md": "C2-p461"
+        },
+        "periods": [
+          "2025년 온기",
+          "2025년 상반기",
+          "2026년 상반기"
+        ],
+        "source_lines": [
+          166,
+          1009
+        ]
+      }
+    }
+  }
+}

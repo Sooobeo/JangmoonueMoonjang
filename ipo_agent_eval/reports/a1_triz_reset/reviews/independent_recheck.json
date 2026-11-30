@@ -1,0 +1,94 @@
+{
+  "old_frozen_sha256": "236d44e250052d85e8b9ba34abb827140eaffb02c79051e977ffc0737c71efb7",
+  "historic_merges": 33,
+  "historic_items": 357,
+  "comparable": 84,
+  "mutual_accept": [
+    "20230912000404-09",
+    "20250320001180-01",
+    "20250325000608-01",
+    "20250328002012-01"
+  ],
+  "old_ranking_with_empty_signal": 32,
+  "pilot_both_pass": [
+    "MANYO-01"
+  ],
+  "pilot_valid_responses": 24,
+  "historical_arms_arithmetic": {
+    "fixed_k": {
+      "without": {
+        "found": 2,
+        "selected": 4
+      },
+      "with_signal": {
+        "found": 2,
+        "selected": 4
+      },
+      "rule": {
+        "found": 0,
+        "selected": 4
+      }
+    },
+    "operating": {
+      "without": {
+        "found": 2,
+        "selected": 4
+      },
+      "with_signal": {
+        "found": 2,
+        "selected": 4
+      },
+      "rule": {
+        "found": 0,
+        "selected": 4
+      }
+    }
+  },
+  "historical_trigger": {
+    "n": 4,
+    "potential_pairs": 6,
+    "opposed": [],
+    "source_sha256": "b7b0cf7d3c530568e0c0912cc893dc500a7f2904eb4d07650221cca4f09396d6"
+  },
+  "initial_week": {
+    "index_all": 1986,
+    "equity": 23,
+    "first": 0
+  },
+  "extension_source_pdfs_verified": 6,
+  "extension_roster": [
+    {
+      "receipt": "20261110000330",
+      "items": 14,
+      "candidate_slots": 8,
+      "actual_candidates": 7,
+      "private_links": 8,
+      "basis_sha256": "a1c511c49cddddbb5d6190aa2a655ce2eed37c69286094637e6d5ece93cab5b4"
+    },
+    {
+      "receipt": "20261112000748",
+      "items": 14,
+      "candidate_slots": 5,
+      "actual_candidates": 4,
+      "private_links": 5,
+      "basis_sha256": "a4c2a1f671e8c723f36b20378bc997ac996676f08956f21e46a4ba9e63fa3db6"
+    },
+    {
+      "receipt": "20261117000140",
+      "items": 9,
+      "candidate_slots": 3,
+      "actual_candidates": 2,
+      "private_links": 3,
+      "basis_sha256": "70f3a885d401d24b9361e0a1c5edaa588368ee3fc5c1033d6ecf30a6a0f23c4e"
+    },
+    {
+      "receipt": "20261117000221",
+      "items": 10,
+      "candidate_slots": 4,
+      "actual_candidates": 3,
+      "private_links": 4,
+      "basis_sha256": "8a9a726522c175ecc75d3600a752aefe3b6329b26743c085a130e460226771f9"
+    }
+  ],
+  "read_natural_selection_or_scores": false
+}

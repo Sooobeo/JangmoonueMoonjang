@@ -1,0 +1,693 @@
+{
+  "purpose": "C1 transfer baseline from successful historical C calls. Researcher-only.",
+  "scope": "Only modern P FIT/REQ items whose candidates appear in the historical C packet. No I option comparisons.",
+  "historical_masking": "The decoded historical evidence payload is unchanged. Possible already-present literal identifiers are recorded by evidence ID as a historical masking limitation.",
+  "companies": [
+    {
+      "folder": "20230818_에스엘에스바이오",
+      "receipt": "20230818000362",
+      "role": "시범",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "c5081a345a78fc4db081d62912dda46f5a5d7ca20cfa90f3cb8c60e3e0dcdcf6",
+      "packet_sha256": "6e464f068e48a118b69352f2f8c92cf52d39d91bfba08ac675085e57ca90c5db",
+      "crosswalk": {
+        "후보 B": "C3",
+        "후보 D": "C4",
+        "후보 F": "C2"
+      },
+      "matched_items": 6,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20230822_한싹",
+      "receipt": "20230822000424",
+      "role": "시범",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "7c693c52a8207b9b813380b3e8b435ea4719a567451800a84343aba9fbe32159",
+      "packet_sha256": "60266b91cbc1bed28e28ef026010d1ddc33f7704dc6f5607939ada19c6ea7cab",
+      "crosswalk": {
+        "후보 D": "C4",
+        "후보 E": "C3",
+        "후보 F": "C2"
+      },
+      "matched_items": 6,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20230823_레뷰코퍼레이션",
+      "receipt": "20230823000258",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "882bbe5595431a4e0fee5511b6a0bcb49b33a566c90b51f8c0cfdda4b6d6b8db",
+      "packet_sha256": "67999e9f9618cbc1b5d0856cf8be7db8066fc0172bedc4578da70fe38abf87af",
+      "crosswalk": {
+        "후보 A": "C3",
+        "후보 E": "C1"
+      },
+      "matched_items": 4,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20230911_비아이매트릭스",
+      "receipt": "20230911000405",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "c20b825146d9483adc369577a2b22b8695a14e522d966c53784eb13224a3a5a0",
+      "packet_sha256": "61c1fdb38d7d37d9e03fa426689675b0cc60db0e1185be9b21ce7280b49327a7",
+      "crosswalk": {
+        "후보 C": "C1",
+        "후보 D": "C3"
+      },
+      "matched_items": 4,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20230912_워트",
+      "receipt": "20230912000404",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "ed02a43799398c757415bc7add21c2b2a013c1075f8748d6df9c41da6e89b569",
+      "packet_sha256": "f9c7beff7baf91ff78068b9eccb83d2cdc312b3d911d92905b7c38dc141d71ff",
+      "crosswalk": {
+        "후보 A": "C2",
+        "후보 D": "C4",
+        "후보 E": "C1",
+        "후보 G": "C3"
+      },
+      "matched_items": 8,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20230915_에이직랜드",
+      "receipt": "20230915000263",
+      "role": "본실험",
+      "status": "no_matched_P_items",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "e937b8673ab50befc25603a4bff08c3bea57f707ff8e9a3dc24fb069e42c29b1",
+      "packet_sha256": "75b263d0e9520649e73e530d637724ee9c8455a1a528072f75febf06da9b6a92",
+      "crosswalk": {},
+      "matched_items": 0,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20230915_유진테크놀로지",
+      "receipt": "20230915000281",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "3d9f1a4bbe4817dfb05893ecf74312beaa9428e08d0816d8350eba95ed43ecda",
+      "packet_sha256": "b52e97390964c4955a2b0f98ae9ccddbdbc84f160865128d1d1acc0f8c72af66",
+      "crosswalk": {
+        "후보 A": "C3",
+        "후보 B": "C4",
+        "후보 E": "C1"
+      },
+      "matched_items": 6,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20230918_스톰테크",
+      "receipt": "20230918000204",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "54eee09a52f0267cabc6a46c5488ad0b57220a19fa1a5b1db115b577a161fb07",
+      "packet_sha256": "ae3339ff128aad011d8387cd1ca2a5ad2a86ad558f20ff87a861dee1c88f9dc3",
+      "crosswalk": {
+        "후보 B": "C4",
+        "후보 D": "C1",
+        "후보 E": "C2",
+        "후보 F": "C5"
+      },
+      "matched_items": 8,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20230925_에코아이",
+      "receipt": "20230925000332",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "30be9e852be4862b79f59f2bb11405d206701d8e0fba0a6044f1e8ae12e331e1",
+      "packet_sha256": "c3eaa70be0e0eb597d661213c466a14bd3a837b60d4a1fc247c1a75ac8a39561",
+      "crosswalk": {
+        "후보 A": "C2",
+        "후보 E": "C4"
+      },
+      "matched_items": 4,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20230927_에스와이스틸텍",
+      "receipt": "20230927000587",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "f947f36860f22a40563134c6e84f783c65b1704f32324122d8cafe4535f81a44",
+      "packet_sha256": "b08cad08e4474799f4384948a2d9db775bdddc2f567ee12470c74924f7601c6e",
+      "crosswalk": {
+        "후보 D": "C4",
+        "후보 E": "C3"
+      },
+      "matched_items": 4,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20231222_에이피알",
+      "receipt": "20231222000680",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "b850c69cb90de98c47a1178cb31699dacfed457f3d1cf8ac0d2c0c2136a044fa",
+      "packet_sha256": "3c6379cf347a8b3cbc036097ed38a9dec1cee3810cdd9116f176f555032029b9",
+      "crosswalk": {
+        "후보 A": "C4",
+        "후보 B": "C10",
+        "후보 C": "C2",
+        "후보 D": "C3",
+        "후보 E": "C5",
+        "후보 F": "C6",
+        "후보 G": "C8",
+        "후보 J": "C1"
+      },
+      "matched_items": 16,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20240305_노브랜드",
+      "receipt": "20240305000170",
+      "role": "본실험",
+      "status": "no_accepted_historical_C"
+    },
+    {
+      "folder": "20240520_시프트업",
+      "receipt": "20240520000263",
+      "role": "제외",
+      "status": "excluded"
+    },
+    {
+      "folder": "20240621_산일전기",
+      "receipt": "20240621000553",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "ea36f1bc402feb524e745d87a6454bff234321fd46a767662d3fb558cef6f997",
+      "packet_sha256": "a60e4a3ecbe7019f8812b32eebaef27f4339797523b1082c51e0f86afb756a92",
+      "crosswalk": {
+        "후보 B": "C2",
+        "후보 D": "C3"
+      },
+      "matched_items": 4,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20240621_티디에스팜",
+      "receipt": "20240621000344",
+      "role": "시범",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "322ad6033990b0f85f3e08d060ec101480dfbe8de133ec20d824547f6054b425",
+      "packet_sha256": "eff26036134f710f0b2099f14ea5dc1ef2ca2e72f1b9b81daee9820b2b09c482",
+      "crosswalk": {
+        "후보 D": "C1",
+        "후보 E": "C2",
+        "후보 F": "C4"
+      },
+      "matched_items": 6,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20240710_전진건설로봇",
+      "receipt": "20240710000686",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "b19530c28fd5f823bdcd4ce171bcbe1a3c900443f5e4180e679548e166047879",
+      "packet_sha256": "42ee3a614b9b51ea8cbe4a8d0cfabf14d9fb907670c67a8363d955ac495bb53d",
+      "crosswalk": {
+        "후보 B": "C1",
+        "후보 D": "C3"
+      },
+      "matched_items": 4,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20241010_사이냅소프트",
+      "receipt": "20241010000504",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "9fb9bca773327e99a411dec9e475ce7e486eb43597a967d91dd25f5b1807ef03",
+      "packet_sha256": "709255e3d8cb95968e4bebbebccbfd71413d5d3bfd8b6157a45dd38da7b6b7f5",
+      "crosswalk": {
+        "후보 B": "C4",
+        "후보 D": "C1"
+      },
+      "matched_items": 4,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20241118_모티브링크",
+      "receipt": "20241118000273",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "5cbe2099db26e01c0daec816f1dfbd23544b6de0b500c878b052ee0d9be6e81c",
+      "packet_sha256": "c08a4a9b503b726cc2e5c497efb293bf17aea7b2b37cf6dbe87784c8eb3c5203",
+      "crosswalk": {
+        "후보 C": "C3",
+        "후보 D": "C4",
+        "후보 F": "C2"
+      },
+      "matched_items": 6,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20241129_피아이이",
+      "receipt": "20241129001313",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "a666f9241ea58210a1a991e7141c304dbb78a1b815f5aa1914e4bb626c8a4e77",
+      "packet_sha256": "7e465d9640d9e91d1f6f8d13c66aab482074f7201115fa91028e85cf5192d08d",
+      "crosswalk": {
+        "후보 B": "C4",
+        "후보 D": "C3"
+      },
+      "matched_items": 4,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20241205_LG씨엔에스",
+      "receipt": "20241205000577",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "bb6f99a88a168b33dc108b3c1025ffd59dab2c500c2278e8e60a3eecbbe4ff0f",
+      "packet_sha256": "8de42c1120de45124b0f59b899fe09f619d9932277354902fa9975a5ebe8a165",
+      "crosswalk": {
+        "후보 A": "C1",
+        "후보 E": "C3"
+      },
+      "matched_items": 4,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20241213_위너스일렉",
+      "receipt": "20241213000457",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "31e2b61c869c3c93e2a1f3a8e9efc81e01a27a5d7bb2d6805db0904aa571c986",
+      "packet_sha256": "28089a7c253e5e011e41648132461a006ae993168e3e6421c29f940e376e6291",
+      "crosswalk": {
+        "후보 B": "C1",
+        "후보 C": "C3",
+        "후보 D": "C2"
+      },
+      "matched_items": 6,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20250107_엘케이켐",
+      "receipt": "20250107000412",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "7bacf012be36e47bdddeecfe2e9e28fd3123b33813037db319a6a3130463a0e7",
+      "packet_sha256": "860784a19730f3a44455825b6fd8cf9df3cd2c809e3925bd6760034729ff0564",
+      "crosswalk": {
+        "후보 A": "C1",
+        "후보 B": "C2",
+        "후보 C": "C4",
+        "후보 G": "C3"
+      },
+      "matched_items": 8,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20250120_더즌",
+      "receipt": "20250120000464",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "32d6e2daba990679e72e81f5fe2078bd532bebff9b3a503da6a7e4c8261961a3",
+      "packet_sha256": "c188fc3e7ca75f68a3268bd8d93be3f83d34a1adb80635ff6c4a36fa7cf77b0e",
+      "crosswalk": {
+        "후보 B": "C4",
+        "후보 D": "C3",
+        "후보 E": "C2"
+      },
+      "matched_items": 6,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20250207_에이유브랜즈",
+      "receipt": "20250207000496",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "c5d6c34003bae09cea6e3692aa287b3b7702eca1d0d5f6452fd20e60a3f8bf1c",
+      "packet_sha256": "8ecf4d1cf1450859484a91efa1b831efe7cf510703a68b3d6b4249300b27e07b",
+      "crosswalk": {
+        "후보 B": "C3",
+        "후보 D": "C1"
+      },
+      "matched_items": 4,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20250314_디엔솔루션즈",
+      "receipt": "20250314001121",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_extra/work/experiment/ledger.sqlite3",
+      "historical_wire_sha256": "77cf1f28e9867826c36b84c754bd878ae0bb76a4ebf487028823f6b557dc33e2",
+      "packet_sha256": "ca2e77deb47d2526829d447ca071fa63847f1efb302e29397fffb8d04b450f2e",
+      "crosswalk": {
+        "후보 C": "C1"
+      },
+      "matched_items": 2,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20250320_원일티엔아이",
+      "receipt": "20250320001180",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "85b390905838f7389d5b6652e125bbe03b607b83e7dcd6ef7c8d632c04699908",
+      "packet_sha256": "63396f68d7e921af75e83c049dcbcd8f586d5ab475f4da65f90dcf42c8ebb0ef",
+      "crosswalk": {
+        "후보 C": "C2",
+        "후보 E": "C1",
+        "후보 F": "C4"
+      },
+      "matched_items": 6,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20250324_바이오비쥬",
+      "receipt": "20250324000841",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "882e2a224b5f65d177100bf4bcf0d45bd68d96bbb02eec1c90b2ce6884e8e5e4",
+      "packet_sha256": "486e04d2a978f668626314b35df642db568f0ab8da6e9cbe0b175c03060e2e20",
+      "crosswalk": {
+        "후보 A": "C1",
+        "후보 B": "C6",
+        "후보 C": "C3",
+        "후보 E": "C7",
+        "후보 G": "C4",
+        "후보 I": "C2"
+      },
+      "matched_items": 12,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20250325_달바글로벌",
+      "receipt": "20250325000608",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "e194c3b45fe1d3e62c746dada7b1b2bcfa064b25f152b511009538ea9d08a849",
+      "packet_sha256": "dd4eb069c35f400e48cc93e1382fb45f6220262dc52ac9711174d815d2522b6b",
+      "crosswalk": {
+        "후보 A": "C4",
+        "후보 B": "C5",
+        "후보 C": "C3",
+        "후보 D": "C2"
+      },
+      "matched_items": 8,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20250616_삼양컴텍",
+      "receipt": "20250616000353",
+      "role": "본실험",
+      "status": "no_accepted_historical_C"
+    },
+    {
+      "folder": "20250625_에스엔시스",
+      "receipt": "20250625000450",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_extra/work/experiment/ledger.sqlite3",
+      "historical_wire_sha256": "3db32ec098e0e31e8838dba3f90cea2a907e7aa76f83758a1b51ddadaeb11e19",
+      "packet_sha256": "f38ed9b014fd0f34d72313db89366d26f1f64b71629b4464f8d57912f4b6521a",
+      "crosswalk": {
+        "후보 A": "C4",
+        "후보 D": "C3",
+        "후보 F": "C2"
+      },
+      "matched_items": 6,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20250627_제이피아이헬스케어",
+      "receipt": "20250627000439",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_extra/work/experiment/ledger.sqlite3",
+      "historical_wire_sha256": "79c993976f0c71f1f2504ad0fe276a0cefedacfa0629984c19796680a1477576",
+      "packet_sha256": "3f0b2e7bbfa7a286388087ee0db77213eace26a42f673143f15b5c23615a40ac",
+      "crosswalk": {
+        "후보 A": "C6",
+        "후보 B": "C2",
+        "후보 C": "C4",
+        "후보 E": "C5",
+        "후보 H": "C1"
+      },
+      "matched_items": 10,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20250630_한라캐스트",
+      "receipt": "20250630000790",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_extra/work/experiment/ledger.sqlite3",
+      "historical_wire_sha256": "b2cab620dbe0fd16d1467cd9bf27be9d26e22c72c8f59d34be6c06d5c2ce6ece",
+      "packet_sha256": "5c556dc838c8ad9592c1a5b5caf27ecfc38507ed86b15f97ec39f201db329f17",
+      "crosswalk": {
+        "후보 C": "C2",
+        "후보 D": "C5",
+        "후보 E": "C6",
+        "후보 F": "C1",
+        "후보 G": "C3"
+      },
+      "matched_items": 10,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20250908_세나테크놀로지",
+      "receipt": "20250908000329",
+      "role": "본실험",
+      "status": "no_matched_P_items",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "fa22012d33e2dc4eee9e8ca5593770b5214a93fd49f4ef39890119817a150ff5",
+      "packet_sha256": "e93a1d8cdf7b0d590576bd0b9eeb57ad7e35e1442c8c46e0b2b1ca363c1c8a1a",
+      "crosswalk": {},
+      "matched_items": 0,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20250908_이노테크",
+      "receipt": "20250908000140",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "0dd648602d340adfdd42f87acfe3d095b8bba731999420770c8454272094068a",
+      "packet_sha256": "26af657eef4ee10fac74e286df1bfb80ea73042c3d294475432d0d4ef8c9d23c",
+      "crosswalk": {
+        "후보 B": "C2",
+        "후보 C": "C1",
+        "후보 E": "C3",
+        "후보 G": "C4"
+      },
+      "matched_items": 8,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20251001_씨엠티엑스",
+      "receipt": "20251001000684",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "f657680f9710726d0316a0b7a023ab57c505e39eb9ce91b6dd0d583742fecfb5",
+      "packet_sha256": "62a43aaf5d98ec441a6cfe1c8db23e6c54f082adbe35664a40935f34e3640cb3",
+      "crosswalk": {
+        "후보 A": "C1",
+        "후보 C": "C2",
+        "후보 E": "C3"
+      },
+      "matched_items": 6,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20251223_액스비스",
+      "receipt": "20251223000517",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_main/v1/terra/ledger.sqlite3",
+      "historical_wire_sha256": "ea87a7129a482f51837f1b1f360ef8e4934914ac0cbe65dae505a812b6995369",
+      "packet_sha256": "282b4c5c599913b6f30731cb7470fd281d9fb2a2bb1c26aebcf449137f57a599",
+      "crosswalk": {
+        "후보 C": "C2",
+        "후보 E": "C1"
+      },
+      "matched_items": 4,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20260202_한패스",
+      "receipt": "20260202000606",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_extra/work/experiment/ledger.sqlite3",
+      "historical_wire_sha256": "5c7e92b8c24b8c2ea5f1fa3d177e90462e6ec2d2227ec517ca7d782301f1aeca",
+      "packet_sha256": "20734e98493b6ecf0fe19a7d0be3dcddca0fce9ad590fd3225013ec6d766560a",
+      "crosswalk": {
+        "후보 A": "C1",
+        "후보 B": "C3",
+        "후보 C": "C2"
+      },
+      "matched_items": 6,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20260626_기도산업",
+      "receipt": "20260626000715",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_extra/work/experiment/ledger.sqlite3",
+      "historical_wire_sha256": "419abd34a2b94fe2b8016bfbb863a2a6bbcaef0d0a24747c401593ed31c0b5a1",
+      "packet_sha256": "cd4ab244c8de1ba958bd7a3f44f74bc58b904333d81ad9de310b562f8105e0a1",
+      "crosswalk": {
+        "후보 C": "C1",
+        "후보 D": "C3",
+        "후보 F": "C4"
+      },
+      "matched_items": 6,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20260827_진코스텍",
+      "receipt": "20260827001060",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_extra/work/experiment/ledger.sqlite3",
+      "historical_wire_sha256": "d758405c8971abc33dcc626a54084a255c0f770fcc282a6397b74c96f05b2cb0",
+      "packet_sha256": "a11c0146fdeb38c37011d502c6550878d4f6c3c1f337a3aacf11712d3838659f",
+      "crosswalk": {
+        "후보 B": "C6",
+        "후보 C": "C1",
+        "후보 E": "C2",
+        "후보 F": "C4",
+        "후보 G": "C3"
+      },
+      "matched_items": 10,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20260904_크리에이츠",
+      "receipt": "20260904000286",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_extra/work/experiment/ledger.sqlite3",
+      "historical_wire_sha256": "d1790bcf9d29f1e3c9f569ec5048f59c1b04543f1bcfa5c86e41d75aca5e3564",
+      "packet_sha256": "85d7ef9c427cdaea68d712e8b28add19a2fdfba9533aff2311194bdf451992a7",
+      "crosswalk": {
+        "후보 D": "C2"
+      },
+      "matched_items": 2,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20260907_엠에스바이오",
+      "receipt": "20260907000305",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_extra/work/experiment/ledger.sqlite3",
+      "historical_wire_sha256": "27d4af4404b79da6f001f9b9bd86dffaff07e11d917bde89893c18d01abe7277",
+      "packet_sha256": "fdd69bf9e41f4e280d26df3b54b1685a20f7231abdf6bb1c3354e1c5673fc1d0",
+      "crosswalk": {
+        "후보 C": "C3",
+        "후보 E": "C1"
+      },
+      "matched_items": 4,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20261001_동원파츠",
+      "receipt": "20261001000579",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_extra/work/experiment/ledger.sqlite3",
+      "historical_wire_sha256": "2b2b42cc671c486a1ededddf9e82286e709726ef1514ef9a008131f0d25f0a80",
+      "packet_sha256": "db877e9f1663f4fc195e486064966e91852140327c7da5f7e5587d6e8d22383b",
+      "crosswalk": {
+        "후보 B": "C4",
+        "후보 C": "C2",
+        "후보 F": "C1"
+      },
+      "matched_items": 6,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20261002_케이엠에프",
+      "receipt": "20261002000390",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_extra/work/experiment/ledger.sqlite3",
+      "historical_wire_sha256": "8a7420c0659d8e3cf37eea4ed0f4ecabeb31d16ce3d7a2c0584aca6acea98a96",
+      "packet_sha256": "29a4db47df32524f9ab0203a11b10d2c4de11cde9e6c511145b733eb8abf50c9",
+      "crosswalk": {
+        "후보 B": "C1",
+        "후보 D": "C2",
+        "후보 F": "C3"
+      },
+      "matched_items": 6,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20261008_영광와이케이엠씨",
+      "receipt": "20261008000649",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_extra/work/experiment/ledger.sqlite3",
+      "historical_wire_sha256": "d84db0bd1d84a990eff0b5ee7e1502748ad4c4f3944c6aa2ff440d1309874bf4",
+      "packet_sha256": "4e71144448fe80bb32b0daddd7c8aefb98c5f3ccaa474db8a78136eba8892ac9",
+      "crosswalk": {
+        "후보 A": "C1",
+        "후보 F": "C2",
+        "후보 G": "C4"
+      },
+      "matched_items": 6,
+      "possible_inherited_literal_identity_occurrences": {}
+    },
+    {
+      "folder": "20261016_씨앤엠",
+      "receipt": "20261016000412",
+      "role": "본실험",
+      "status": "ready",
+      "source_ledger": "ipo_agent_eval/reports/a1_extra/work/experiment/ledger.sqlite3",
+      "historical_wire_sha256": "ae4d50fde1fec2d519f24d52168728d815c2d0b0dd0d0c63688c3b3a50a01b3d",
+      "packet_sha256": "fdc490c989de65cf20488d6568bf9c939e3e0852403b52d6fa88ded3e4e129b8",
+      "crosswalk": {
+        "후보 B": "C5",
+        "후보 C": "C3",
+        "후보 F": "C1",
+        "후보 G": "C2"
+      },
+      "matched_items": 8,
+      "possible_inherited_literal_identity_occurrences": {}
+    }
+  ]
+}

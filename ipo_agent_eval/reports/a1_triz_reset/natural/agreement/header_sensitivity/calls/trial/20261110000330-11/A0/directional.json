@@ -1,0 +1,22 @@
+{
+  "answer": {
+    "decision": "미확인",
+    "support": "unknown",
+    "reason": "후보 삼진제약 자료의 매출 품목으로 확인되는 것은 주사제다. 주사제 매출은 2025년 46,565백만원, 2026년 상반기 19,979백만원으로 기재되어 있으나, 이를 정제 매출의 근거로 볼 수 없다.",
+    "remaining": "제공된 자료에는 정제 형태 의약품의 매출 여부를 확인할 근거가 없다. 이는 정제 매출이 없다는 뜻은 아니다.",
+    "evidence_ids": [
+      "F0",
+      "F00",
+      "F1",
+      "F2"
+    ]
+  },
+  "id": "resp_0b7a79b41bb4d69d016b08e5e36f0c87d0a266bd17bda6465b",
+  "seconds": 4.603904399991734,
+  "attempt": 1,
+  "wire_sha256": "5da39cd45106a3b1833f950f0bbaea8139d0c8421bdd30bc011de14020ed92c7",
+  "response_sha256": "627716fcf7a44435f293caf2a317564770302dec4f30c16d2d220fd25e0501e2",
+  "key": "trial/20261110000330-11/A0/directional",
+  "expected": true,
+  "input_digest": "80c0f82a6255b87cd9281b8b7fe8c04a92258b4453deb675988b2212eccb7368"
+}

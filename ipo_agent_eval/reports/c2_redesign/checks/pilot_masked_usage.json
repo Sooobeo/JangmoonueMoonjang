@@ -1,0 +1,114 @@
+{
+  "stage": "pilot_masked",
+  "baseline": "first",
+  "expected_model": "gpt-6.1-terra",
+  "counts": {
+    "planned": 21,
+    "attempts": 15,
+    "usage_recorded": 15,
+    "input_tokens": 425656,
+    "output_tokens": 32258,
+    "cached_input_tokens": 85300,
+    "reasoning_output_tokens": 7884,
+    "accepted": 21,
+    "reused": 6
+  },
+  "by_condition": {
+    "A0": {
+      "planned": 3,
+      "reused": 3,
+      "accepted": 3
+    },
+    "C1": {
+      "planned": 3,
+      "reused": 3,
+      "accepted": 3
+    },
+    "C2_가짜이름": {
+      "planned": 3,
+      "attempts": 3,
+      "usage_recorded": 3,
+      "input_tokens": 86605,
+      "output_tokens": 7271,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 1505,
+      "accepted": 3
+    },
+    "C2_기본_1": {
+      "planned": 3,
+      "attempts": 3,
+      "usage_recorded": 3,
+      "input_tokens": 85309,
+      "output_tokens": 7064,
+      "cached_input_tokens": 85300,
+      "reasoning_output_tokens": 1407,
+      "accepted": 3
+    },
+    "C2_기본_2": {
+      "planned": 3,
+      "attempts": 3,
+      "usage_recorded": 3,
+      "input_tokens": 85309,
+      "output_tokens": 7270,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 1514,
+      "accepted": 3
+    },
+    "C2_진짜이름": {
+      "planned": 3,
+      "attempts": 3,
+      "usage_recorded": 3,
+      "input_tokens": 86733,
+      "output_tokens": 7451,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 1683,
+      "accepted": 3
+    },
+    "재식별": {
+      "planned": 3,
+      "attempts": 3,
+      "usage_recorded": 3,
+      "input_tokens": 81700,
+      "output_tokens": 3202,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 1775,
+      "accepted": 3
+    }
+  },
+  "observed_response_ids": 21,
+  "max_observed_input_tokens": 32745,
+  "max_observed_output_tokens": 2925,
+  "usage_cost_usd_at_project_standard_rates": 0.586946,
+  "first_attempt_estimate_at_full_output_limit_usd": 2.28788,
+  "rates_per_million_tokens_usd": {
+    "input": 1.0,
+    "output": 5.0
+  },
+  "pricing_note": "Project standard approximation at uncached input/output rates. Unknown usage, actual invoices, separate perturbation requests and previously booked reused requests are not included.",
+  "verified_initial_requests": {
+    "20230818_에스엘에스바이오": [
+      "재식별",
+      "C2_기본_2",
+      "C2_진짜이름",
+      "C2_가짜이름",
+      "C2_기본_1"
+    ],
+    "20230822_한싹": [
+      "재식별",
+      "C2_기본_2",
+      "C2_진짜이름",
+      "C2_기본_1",
+      "C2_가짜이름"
+    ],
+    "20240621_티디에스팜": [
+      "재식별",
+      "C2_진짜이름",
+      "C2_기본_2",
+      "C2_가짜이름",
+      "C2_기본_1"
+    ]
+  },
+  "pending_attempts": [],
+  "missing_results": [],
+  "integrity_issues": []
+}

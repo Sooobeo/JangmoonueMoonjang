@@ -1,0 +1,271 @@
+{
+  "canonical": {
+    "usage": {
+      "requests": 90,
+      "finished": 90,
+      "input_tokens": 647585,
+      "output_tokens": 128129,
+      "response_usage_records": 90
+    },
+    "rows": [
+      {
+        "receipt": "20250314001121",
+        "cohort": "calibration",
+        "scope": "canonical",
+        "a0_items": 12,
+        "c_response": true,
+        "A1-N": true,
+        "A1-S": true
+      },
+      {
+        "receipt": "20250616000353",
+        "cohort": "calibration",
+        "scope": "canonical",
+        "a0_items": 10,
+        "sealed_grade_items": 10
+      },
+      {
+        "receipt": "20250625000450",
+        "cohort": "calibration",
+        "scope": "canonical",
+        "a0_items": 13,
+        "c_response": true,
+        "A1-N": true,
+        "A1-S": true
+      },
+      {
+        "receipt": "20250627000439",
+        "cohort": "calibration",
+        "scope": "canonical",
+        "a0_items": 13,
+        "c_response": true,
+        "sealed_grade_items": 13,
+        "A1-N": true,
+        "A1-S": true
+      },
+      {
+        "receipt": "20250630000790",
+        "cohort": "calibration",
+        "scope": "canonical",
+        "a0_items": 13,
+        "c_response": true,
+        "sealed_grade_items": 13,
+        "A1-N": true,
+        "A1-S": true
+      },
+      {
+        "receipt": "20260202000606",
+        "cohort": "calibration",
+        "scope": "canonical",
+        "a0_items": 11,
+        "c_response": true,
+        "sealed_grade_items": 11,
+        "A1-N": true,
+        "A1-S": true
+      },
+      {
+        "receipt": "20260626000715",
+        "cohort": "calibration",
+        "scope": "canonical",
+        "a0_items": 11,
+        "c_response": true,
+        "sealed_grade_items": 11,
+        "A1-N": true,
+        "A1-S": true
+      },
+      {
+        "receipt": "20260827001060",
+        "cohort": "calibration",
+        "scope": "canonical",
+        "a0_items": 13,
+        "c_response": true,
+        "sealed_grade_items": 13,
+        "A1-N": true,
+        "A1-S": true
+      },
+      {
+        "receipt": "20260904000286",
+        "cohort": "confirmation",
+        "scope": "canonical",
+        "a0_items": 10,
+        "c_response": true,
+        "sealed_grade_items": 10,
+        "A1-N": true,
+        "A1-S": true
+      },
+      {
+        "receipt": "20260907000305",
+        "cohort": "confirmation",
+        "scope": "canonical",
+        "a0_items": 11,
+        "c_response": true,
+        "sealed_grade_items": 11,
+        "A1-N": true,
+        "A1-S": true
+      },
+      {
+        "receipt": "20261001000579",
+        "cohort": "confirmation",
+        "scope": "canonical",
+        "a0_items": 10,
+        "c_response": true,
+        "sealed_grade_items": 10,
+        "A1-N": true,
+        "A1-S": true
+      },
+      {
+        "receipt": "20261002000390",
+        "cohort": "confirmation",
+        "scope": "canonical",
+        "a0_items": 10,
+        "c_response": true,
+        "sealed_grade_items": 10,
+        "A1-N": true,
+        "A1-S": true
+      },
+      {
+        "receipt": "20261008000649",
+        "cohort": "confirmation",
+        "scope": "canonical",
+        "a0_items": 13,
+        "c_response": true,
+        "sealed_grade_items": 13,
+        "A1-N": true,
+        "A1-S": true
+      },
+      {
+        "receipt": "20261016000412",
+        "cohort": "confirmation",
+        "scope": "canonical",
+        "a0_items": 11,
+        "c_response": true,
+        "A1-N": true,
+        "A1-S": true
+      }
+    ]
+  },
+  "exploratory": {
+    "usage": {
+      "requests": 45,
+      "finished": 45,
+      "input_tokens": 330648,
+      "output_tokens": 64727,
+      "response_usage_records": 45
+    },
+    "rows": [
+      {
+        "receipt": "20250314001121",
+        "cohort": "calibration",
+        "scope": "exploratory",
+        "a0_items": 12,
+        "c_response": true,
+        "A1-N": true,
+        "A1-S": true
+      },
+      {
+        "receipt": "20250616000353",
+        "cohort": "calibration",
+        "scope": "exploratory"
+      },
+      {
+        "receipt": "20250625000450",
+        "cohort": "calibration",
+        "scope": "exploratory",
+        "a0_items": 13,
+        "c_response": true,
+        "A1-N": true,
+        "A1-S": true
+      },
+      {
+        "receipt": "20250627000439",
+        "cohort": "calibration",
+        "scope": "exploratory",
+        "a0_items": 13,
+        "c_response": true,
+        "sealed_grade_items": 13,
+        "A1-N": true,
+        "A1-S": true
+      },
+      {
+        "receipt": "20250630000790",
+        "cohort": "calibration",
+        "scope": "exploratory",
+        "a0_items": 13,
+        "c_response": true,
+        "sealed_grade_items": 13,
+        "A1-N": true,
+        "A1-S": true
+      },
+      {
+        "receipt": "20260202000606",
+        "cohort": "calibration",
+        "scope": "exploratory",
+        "a0_items": 11,
+        "c_response": true,
+        "sealed_grade_items": 11,
+        "A1-N": true,
+        "A1-S": true
+      },
+      {
+        "receipt": "20260626000715",
+        "cohort": "calibration",
+        "scope": "exploratory",
+        "a0_items": 11,
+        "c_response": true,
+        "sealed_grade_items": 11,
+        "A1-N": true,
+        "A1-S": true
+      },
+      {
+        "receipt": "20260827001060",
+        "cohort": "calibration",
+        "scope": "exploratory",
+        "a0_items": 13,
+        "c_response": true,
+        "sealed_grade_items": 13,
+        "A1-N": true,
+        "A1-S": true
+      },
+      {
+        "receipt": "20260904000286",
+        "cohort": "confirmation",
+        "scope": "exploratory"
+      },
+      {
+        "receipt": "20260907000305",
+        "cohort": "confirmation",
+        "scope": "exploratory"
+      },
+      {
+        "receipt": "20261001000579",
+        "cohort": "confirmation",
+        "scope": "exploratory"
+      },
+      {
+        "receipt": "20261002000390",
+        "cohort": "confirmation",
+        "scope": "exploratory",
+        "a0_items": 10,
+        "c_response": true,
+        "sealed_grade_items": 10,
+        "A1-N": true,
+        "A1-S": true
+      },
+      {
+        "receipt": "20261008000649",
+        "cohort": "confirmation",
+        "scope": "exploratory",
+        "a0_items": 13,
+        "c_response": true,
+        "sealed_grade_items": 13,
+        "A1-N": true,
+        "A1-S": true
+      },
+      {
+        "receipt": "20261016000412",
+        "cohort": "confirmation",
+        "scope": "exploratory"
+      }
+    ]
+  }
+}

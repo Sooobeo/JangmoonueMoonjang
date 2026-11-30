@@ -1,0 +1,35 @@
+{
+  "model": "gpt-6.1-terra",
+  "reasoning": "medium",
+  "arms": [
+    "A1-N",
+    "A1-S"
+  ],
+  "fixed_k": 1,
+  "lookup_pages_max": 4,
+  "allow_tools": false,
+  "roster_sha256": "a01789e3daf115b0d262ced9b1618b6e6ad6b1bbdc4709baddcdc0fe610ca2f8",
+  "runner_sha256": "74423a39f582101cc006a2688f95bf0f0034cd23a6b8ddf32405940bebe07e23",
+  "trial_runner_sha256": "8d1f6cf702e048605cb29dc594344f8c6df7cb22b3e3ae7b850778d82c1359e9",
+  "grader_model": "gpt-6.2-astra",
+  "historical_outputs_reused": false,
+  "order": "alternates by enrolled order within cohort",
+  "materiality": "same frozen rule and independent grading on original sources",
+  "trial_rule_sha256": "743b058d26fc29af8f0f241048f8c5fd52ba24d7e44dfe06e3223eba888689ed",
+  "roles": [
+    "20250314001121",
+    "20250616000353",
+    "20250625000450",
+    "20250627000439",
+    "20250630000790",
+    "20260202000606",
+    "20260626000715",
+    "20260827001060",
+    "20260904000286",
+    "20260907000305",
+    "20261001000579",
+    "20261002000390",
+    "20261008000649",
+    "20261016000412"
+  ]
+}

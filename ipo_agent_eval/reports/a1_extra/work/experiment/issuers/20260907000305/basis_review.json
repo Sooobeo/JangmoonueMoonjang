@@ -1,0 +1,112 @@
+{
+  "receipt": "20260907000305",
+  "draft_sha256": "f2345083cf2084e0c92587b1018c4742a63acec87ec9785aad4d3ba077718914",
+  "pdf_sha256": "e07b1a5970e3e9d64ac62ec6c1b1e9d9b8445a53f603b39ee378c0fda25bcec8",
+  "verified_final_peers": [
+    "녹십자웰빙",
+    "메디톡스"
+  ],
+  "verified_applied_adjustments": [
+    "RCPS 관련 이자비용",
+    "RCPS 관련 파생상품평가손실"
+  ],
+  "corrections": [],
+  "source_observations": [
+    "219·251쪽의 공모가 적용 이익은 LTM 실적이며, 262쪽 발행사 K-IFRS 개별에서 귀속을 확인했다. 별도 참고표의 미래 이익과 분리했다.",
+    "251쪽에 RCPS 이자비용 585,761,306원과 파생상품평가손실 1,943,835,606원을 가산했다.",
+    "252쪽 희석 가능 663,400주에 선택권 375,000주와 인수권 288,400주가 포함된다."
+  ],
+  "independent_checks": [
+    {
+      "name": "독립 주당 평가가액 검산",
+      "formula": "적용이익 × 적용 PER ÷ 적용 주식수",
+      "published": "9347",
+      "calculated": "9347.803770679733941480762433",
+      "bounds": [
+        "9346.290690848990079325918097",
+        "9349.316850510657233443563045"
+      ],
+      "status": "표시 정밀도에서 일치"
+    },
+    {
+      "name": "독립 적용주식수 구성 검산",
+      "page": 252,
+      "components": {
+        "기발행주식총수": 23082650,
+        "공모주식수": 4000000,
+        "상장주선인 의무인수분": 120000,
+        "희석가능주식수": 663400
+      },
+      "calculated": 27866050,
+      "published": 27866050,
+      "status": "일치"
+    },
+    {
+      "name": "독립 최종 비교기업 PER 검산",
+      "page": 250,
+      "names": [
+        "녹십자웰빙",
+        "메디톡스"
+      ],
+      "groups": [
+        {
+          "values": [
+            "29.06",
+            "32.71"
+          ],
+          "page": 250
+        }
+      ],
+      "calculated": "30.885",
+      "published": "30.89",
+      "status": "표시 정밀도에서 일치"
+    },
+    {
+      "name": "독립 할인율 역산 low",
+      "calculated": "27.24938482935701294533005242",
+      "published": "27.25",
+      "status": "표시 정밀도에서 일치"
+    },
+    {
+      "name": "독립 할인율 역산 high",
+      "calculated": "16.55076495132127955493741307",
+      "published": "16.55",
+      "status": "표시 정밀도에서 일치"
+    }
+  ],
+  "alternatives": [
+    {
+      "item": 8,
+      "page": 251,
+      "terms": [
+        "585,761,306"
+      ],
+      "income_delta": "-585761306",
+      "eligible_for_selection": false,
+      "kind": "실제 조정액 1건 제외 민감도. 비경상성 판단 별도",
+      "item_id": "20260907000305-08",
+      "applied_income": "7846947249",
+      "applied_per": "30.89",
+      "applied_shares": "27866050",
+      "alternative_price": "8698.477197938351506582382505",
+      "absolute_relative_change": "0.06938298941496185871591071948"
+    },
+    {
+      "item": 9,
+      "page": 251,
+      "terms": [
+        "1,943,835,606"
+      ],
+      "income_delta": "-1943835606",
+      "eligible_for_selection": false,
+      "kind": "실제 조정액 1건 제외 민감도. 비경상성 판단 별도",
+      "item_id": "20260907000305-09",
+      "applied_income": "6488872949",
+      "applied_per": "30.89",
+      "applied_shares": "27866050",
+      "alternative_price": "7193.028268972818178392703666",
+      "absolute_relative_change": "0.2304452477829444550772757392"
+    }
+  ],
+  "unresolved": []
+}

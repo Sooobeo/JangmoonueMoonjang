@@ -1,0 +1,15 @@
+{
+  "scope": "기존 채점의 허용 쪽 누락을 수정한 사후 독립 재채점",
+  "roster_sha256": "a01789e3daf115b0d262ced9b1618b6e6ad6b1bbdc4709baddcdc0fe610ca2f8",
+  "original_analysis_sha256": "5c4cc26552995d3b111df29a5e80ca8660b93f7d3f030c84ac336a45baeb70b8",
+  "original_grading_missingness_sha256": "29057654ca0c9d3809aff7248c65d5aa22ab1cbae39c8bc2b1e8441674ac20dc",
+  "corrected_packets_sha256": {
+    "20250314001121": "4d34e093542c974b7cf52591f88d9eea926e0daf44645d1bb96a8b3757118c7b",
+    "20250625000450": "a43ead526f71f6e591eca3cfb1c7645cc25000bd77b1ddcc8c8b6bb80dc134c3",
+    "20261016000412": "2cac60bf8795d5b351ffc50cfc32cf7f73fc613e5a3764aaa9d5bc37d92a4c29"
+  },
+  "blindness": "원본 질문·허용 쪽·채점 기준만 제공. A0·C·A1 응답, 근거 시험, 구채점 등급 및 사후 정정은 전달하지 않음.",
+  "model": "gpt-6.2-astra",
+  "reasoning": "medium",
+  "analysis": "보완 채점을 기존 순위에 연결해 별도 집계한다. 사전등록 성과와 구분한다."
+}

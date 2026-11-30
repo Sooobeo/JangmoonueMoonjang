@@ -1,0 +1,347 @@
+{
+  "case": "20250314001121",
+  "selector_condition": "TERRA",
+  "mandatory": [],
+  "common_item_count": 12,
+  "rule": {
+    "items": [
+      {
+        "item_id": "20250314001121-01",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-02",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-03",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-04",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-05",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-06",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-07",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-08",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-09",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-10",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-11",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-12",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      }
+    ],
+    "fixed_k": [
+      "20250314001121-01"
+    ],
+    "operational": [],
+    "waiting": []
+  },
+  "ai": {
+    "items": [
+      {
+        "item_id": "20250314001121-12",
+        "action": "자료 요청",
+        "priority": 96,
+        "reason": "발행사는 공작기계와 자동화 솔루션을 판매하지만, 엘에스일렉트릭은 자동화 외 전력·금속·IT 부문도 보유한다. 부문별 비중과 자동화 제품 비교가 없어 사업 적합성과 배수 영향을 판단할 수 없다. 적용 이익은 감사 전 잠정실적이므로 그 확정 여부도 확인이 필요하다.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E6",
+          "PDF-233",
+          "PDF-234"
+        ],
+        "question_or_request": "엘에스일렉트릭의 부문별 제품·매출·이익과 발행사와의 비교 및 선정 근거를 제공해 달라. 2024년 잠정실적과 이후 감사 재무수치의 차이 및 PER 영향을 확인할 자료도 제공해 달라.",
+        "tie_key": "96",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-09",
+        "action": "자료 요청",
+        "priority": 95,
+        "reason": "사업 비교 적합성을 판단할 회사별 사업 구성 근거가 제공되지 않았다. 또한 DMG MORI는 다른 회사의 2024년 온기와 달리 2023년 10월~2024년 9월 LTM을 사용했고, 러시아 사업 중단손실 조정에 따라 PER이 52.88배에서 22.46배로 달라진다. 기간과 조정의 차이는 확인되지만 부적격이나 오류로 확정할 수 없다.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "PDF-233",
+          "PDF-234"
+        ],
+        "question_or_request": "DMG MORI와 발행사의 제품·사업별 매출 및 이익 구성 비교자료와 선정 근거를 제공해 달라. 아울러 LTM 적용 및 중단사업손실 조정의 산출 근거와 비교가능성 검토자료를 제공해 달라.",
+        "tie_key": "95",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-08",
+        "action": "사람 검토",
+        "priority": 90,
+        "reason": "원문은 과거 연결납세로 사용한 결손금 때문에 2024년 과세소득이 증가했고 추가 법인세 18,276백만원을 일회성으로 가산했다고 설명한다. 조정 제외 시 다른 조건이 같다면 적용이익과 평가액이 약 5.8% 낮아지는 만큼 판단 영향이 크지만, 그 대안의 영향만으로 조정이 오류라는 뜻은 아니다.",
+        "evidence_ids": [
+          "PDF-235"
+        ],
+        "question_or_request": "추가 법인세 18,276백만원이 2024년에 한정되는 비경상 비용이라는 판단과 산출액은 어떻게 뒷받침되는가? 향후 연결납세 제외에 따른 반복적 세금 영향과 구분했는가?",
+        "tie_key": "90",
+        "eligible": true
+      },
+      {
+        "item_id": "20250314001121-10",
+        "action": "자료 요청",
+        "priority": 65,
+        "reason": "Okuma의 16.13배와 달력연도 2024년 이익 산출은 확인되지만, 제공 원문에는 발행사와의 제품·사업 구성 비교가 없어 A0와 C의 미확인이 해소되지 않는다. 자료 부족 자체가 부적격의 증거는 아니다.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "PDF-233",
+          "PDF-234"
+        ],
+        "question_or_request": "Okuma와 발행사의 제품·사업별 매출 및 이익 구성 비교자료와 비교기업 선정 근거를 제공해 달라.",
+        "tie_key": "65",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-11",
+        "action": "자료 요청",
+        "priority": 65,
+        "reason": "Fanuc의 31.01배와 달력연도 2024년 이익 산출은 확인되지만, 제공 원문에는 발행사와의 제품·사업 구성 비교가 없어 A0와 C의 미확인이 해소되지 않는다. 자료 부족만으로 부적격이라고 판단할 수 없다.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "PDF-233",
+          "PDF-234"
+        ],
+        "question_or_request": "Fanuc과 발행사의 제품·사업별 매출 및 이익 구성 비교자료와 비교기업 선정 근거를 제공해 달라.",
+        "tie_key": "65",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-04",
+        "action": "기록 보관",
+        "priority": 30,
+        "reason": "최대·최소 PER 기업 제외 기준과 최종 4개사 산술평균이 원문에서 뒷받침된다. B 검산에서도 4개 표시 PER의 평균 25.175배는 공시된 25.18배와 표시 정밀도상 일치한다.",
+        "evidence_ids": [
+          "A04",
+          "PDF-232",
+          "PDF-233"
+        ],
+        "question_or_request": "",
+        "tie_key": "30",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-03",
+        "action": "기록 보관",
+        "priority": 25,
+        "reason": "원문은 2025년 3월 5일 종가와 소급 1주일·1개월 종가의 산술평균 중 최저가를 선택한다고 명시한다. 가격에 영향을 주는 방법상 선택이지만 제시 근거만으로 오류는 확인되지 않는다.",
+        "evidence_ids": [
+          "PDF-230"
+        ],
+        "question_or_request": "",
+        "tie_key": "25",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-06",
+        "action": "기록 보관",
+        "priority": 18,
+        "reason": "주당 평가가액 산식은 적용 EPS에 PER을 곱하는 방식이다. 표시 수치의 단순 곱과 기재액은 소폭 다르지만 B의 정밀도 범위에 기재액이 포함되어 산술 오류로 확정할 근거는 없다.",
+        "evidence_ids": [
+          "PDF-235"
+        ],
+        "question_or_request": "",
+        "tie_key": "18",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-07",
+        "action": "기록 보관",
+        "priority": 15,
+        "reason": "할인율과 희망 밴드는 원문과 일치하며 확정 공모가는 기재되지 않았다. B의 할인율 역산도 표시 정밀도상 일치한다.",
+        "evidence_ids": [
+          "PDF-236"
+        ],
+        "question_or_request": "",
+        "tie_key": "15",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-05",
+        "action": "기록 보관",
+        "priority": 14,
+        "reason": "공모 후 주식수를 적용하는 방법과 구성 주식수가 원문에 명시되어 있다. B 검산에서도 55,560,479주와 7,576,594주의 합이 공시된 63,137,073주와 일치한다.",
+        "evidence_ids": [
+          "PDF-232",
+          "PDF-235"
+        ],
+        "question_or_request": "",
+        "tie_key": "14",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-02",
+        "action": "기록 보관",
+        "priority": 13,
+        "reason": "C가 확인하지 못한 귀속 범위는 원문에서 해소된다. 2024년 연결당기순이익을 출발점으로 사용했고, 같은 기간 당기순이익과 지배기업 소유주 귀속액은 동일하며 비지배지분은 없다.",
+        "evidence_ids": [
+          "PDF-235",
+          "PDF-362"
+        ],
+        "question_or_request": "",
+        "tie_key": "13",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-01",
+        "action": "기록 보관",
+        "priority": 12,
+        "reason": "A0와 C의 기간 갈림은 해소된다. 적용이익은 2024년 온기로 명시되어 있고, 원문 재무정보의 당기순이익 기간도 2024.01.01~2024.12.31이다.",
+        "evidence_ids": [
+          "D205.ce3d45f751",
+          "PDF-235",
+          "PDF-362"
+        ],
+        "question_or_request": "",
+        "tie_key": "12",
+        "eligible": false
+      }
+    ],
+    "fixed_k": [
+      "20250314001121-12"
+    ],
+    "operational": [
+      "20250314001121-08"
+    ],
+    "waiting": []
+  },
+  "triz": [],
+  "lookup_pages": [
+    233,
+    234,
+    235,
+    362
+  ],
+  "initial_refs": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A10",
+    "A11",
+    "A12",
+    "D205.ce3d45f751",
+    "D230.9e223acfd6",
+    "D232.181ab3444a",
+    "D233.62ef038c79",
+    "D235.63ae5f0d35",
+    "D235.733808f2e9",
+    "D235.979edfb970",
+    "D235.f420b94192",
+    "D236.915e4297cb",
+    "E1",
+    "E10",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "PDF-205",
+    "PDF-230",
+    "PDF-232",
+    "PDF-233",
+    "PDF-235",
+    "PDF-236"
+  ],
+  "lookup_refs": [
+    "PDF-233",
+    "PDF-234",
+    "PDF-235",
+    "PDF-362"
+  ],
+  "presented_refs": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A10",
+    "A11",
+    "A12",
+    "D205.ce3d45f751",
+    "D230.9e223acfd6",
+    "D232.181ab3444a",
+    "D233.62ef038c79",
+    "D235.63ae5f0d35",
+    "D235.733808f2e9",
+    "D235.979edfb970",
+    "D235.f420b94192",
+    "D236.915e4297cb",
+    "E1",
+    "E10",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "PDF-205",
+    "PDF-230",
+    "PDF-232",
+    "PDF-233",
+    "PDF-234",
+    "PDF-235",
+    "PDF-236",
+    "PDF-362"
+  ],
+  "lookup_run": 44,
+  "decision_run": 45,
+  "selector_seconds": 42.58875640001497,
+  "arm": "A1-S",
+  "empty_repeat": true
+}

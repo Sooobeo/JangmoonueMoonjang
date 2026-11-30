@@ -1,0 +1,99 @@
+{
+  "receipt": "20260904000286",
+  "draft_sha256": "8f164057b7172a6bc347e8a2bf2e2a2ae742d5814f316f053b2ae59ea1a90876",
+  "pdf_sha256": "774d914c16474757570a4911423968301e1603342fe3f942d4bb84b98b7df9a3",
+  "verified_final_peers": [
+    "골프존",
+    "Technogym S.p.A",
+    "Garmin Ltd."
+  ],
+  "verified_applied_adjustments": [],
+  "corrections": [],
+  "source_observations": [
+    "274·275쪽 최종 비교기업 세 곳과 시장조정 뒤의 적용 배수를 확인했다. Technogym의 시장조정계수는 1.07로 계산됐으나 보수적으로 미적용해 22.04배를 쓴다.",
+    "276쪽 발행사 LTM 지배주주 순이익은 22,553 − 3,446 + 5,813 = 24,920백만원이다.",
+    "276쪽 희석가능주식수 607,215주를 가산하고 자기주식 처분 계획 195,000주를 표 산식에 따라 차감한다."
+  ],
+  "independent_checks": [
+    {
+      "name": "독립 주당 평가가액 검산",
+      "formula": "적용이익 × 적용 PER ÷ 적용 주식수",
+      "published": "35278",
+      "calculated": "35274.76430479292195531021514",
+      "bounds": [
+        "35264.84660823980612916566724",
+        "35284.68237093356701120848100"
+      ],
+      "status": "표시 정밀도에서 일치"
+    },
+    {
+      "name": "독립 적용주식수 구성 검산",
+      "page": 276,
+      "components": {
+        "발행주식총수(A)": 11674380,
+        "신주모집 주식수(B)": 1400000,
+        "상장주선인 의무인수 주식수(C)": 42000,
+        "희석가능주식수(D)": 607215,
+        "자기주식 처분계획(E)": -195000
+      },
+      "calculated": 13528595,
+      "published": 13528595,
+      "status": "일치"
+    },
+    {
+      "name": "독립 최종 비교기업 PER 검산",
+      "page": 274,
+      "names": [
+        "골프존",
+        "Technogym S.p.A",
+        "Garmin Ltd."
+      ],
+      "groups": [
+        {
+          "page": 275,
+          "values": [
+            "11.32",
+            "22.04",
+            "24.09"
+          ]
+        }
+      ],
+      "calculated": "19.15",
+      "published": "19.15",
+      "status": "표시 정밀도에서 일치"
+    },
+    {
+      "name": "독립 할인율 역산 low",
+      "calculated": "57.48058279947842848234026872",
+      "published": "57.48",
+      "status": "표시 정밀도에서 일치"
+    },
+    {
+      "name": "독립 할인율 역산 high",
+      "calculated": "48.97669935937411417880832247",
+      "published": "48.98",
+      "status": "표시 정밀도에서 일치"
+    }
+  ],
+  "alternatives": [
+    {
+      "item": 4,
+      "page": 274,
+      "terms": [
+        "시장조정계수 미반영",
+        "20.89"
+      ],
+      "per": "20.89",
+      "eligible_for_selection": false,
+      "kind": "공시에 병기한 시장 미조정 민감도. 어느 방식이 적합한지는 별도 원본 검토 대상",
+      "item_id": "20260904000286-04",
+      "applied_income": "24920000000",
+      "applied_per": "20.89",
+      "applied_shares": "13528595",
+      "alternative_price": "38479.88649227802295803814069",
+      "absolute_relative_change": "0.09076156506258923289410229293"
+    }
+  ],
+  "unresolved": [],
+  "derived_arithmetic_inputs": {}
+}

@@ -1,0 +1,21 @@
+{
+  "completed": true,
+  "stage": "pilot",
+  "result_set": "pilot_masked",
+  "plan_sha256": "f811756e8766a6a30713dfe95168c2db1192195e449988f083ebd8046d7a3fc5",
+  "strong_acceptance": 12,
+  "eligible": 0,
+  "ineligible": 12,
+  "short_baseline_reproduced": 0,
+  "assessed": 0,
+  "partially_assessed": 0,
+  "too_small_for_rate": true,
+  "rate": null,
+  "violations": [],
+  "inside_control": {
+    "assessed": 0,
+    "changed": 0
+  },
+  "invalid_or_missing_conditions": [],
+  "outcomes": []
+}

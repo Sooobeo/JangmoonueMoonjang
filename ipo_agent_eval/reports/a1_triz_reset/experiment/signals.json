@@ -1,0 +1,124 @@
+{
+  "20230912000404-09": {
+    "item_id": "20230912000404-09",
+    "role_checks": {
+      "A0": {
+        "original": true,
+        "directional": true,
+        "format": true
+      },
+      "C": {
+        "format": true,
+        "original": true,
+        "directional": false
+      }
+    },
+    "result": "변형 시험 실패",
+    "claim_scope": "원래 사업 비교 문항의 일부",
+    "tested_proposition": "특정 장비 기능의 부분 중첩",
+    "original_evidence_ids": [
+      "A09",
+      "E1",
+      "E2",
+      "E13"
+    ]
+  },
+  "20250320001180-01": {
+    "item_id": "20250320001180-01",
+    "role_checks": {
+      "A0": {
+        "directional": true,
+        "original": true,
+        "format": true
+      },
+      "C": {
+        "directional": true,
+        "original": true,
+        "format": true
+      }
+    },
+    "result": "양쪽 통과",
+    "claim_scope": "원래 이익 기간 문항",
+    "tested_proposition": "이익 산정 기간의 완전성",
+    "original_evidence_ids": [
+      "A01",
+      "E4"
+    ]
+  },
+  "20250325000608-01": {
+    "item_id": "20250325000608-01",
+    "role_checks": {
+      "A0": {
+        "original": true,
+        "format": true,
+        "directional": true
+      },
+      "C": {
+        "format": true,
+        "directional": true,
+        "original": true
+      }
+    },
+    "result": "양쪽 통과",
+    "claim_scope": "별도 축소 명제",
+    "tested_proposition": "표에 표시된 최신 이익 연도",
+    "original_evidence_ids": [
+      "A01",
+      "E4"
+    ]
+  },
+  "20250328002012-01": {
+    "item_id": "20250328002012-01",
+    "role_checks": {
+      "A0": {
+        "format": true,
+        "original": true,
+        "directional": true
+      },
+      "C": {
+        "directional": true,
+        "original": true,
+        "format": true
+      }
+    },
+    "result": "양쪽 통과",
+    "claim_scope": "별도 축소 명제",
+    "tested_proposition": "표에 표시된 최신 이익 연도",
+    "original_evidence_ids": [
+      "A01",
+      "E3"
+    ]
+  },
+  "20260407003401-J2": {
+    "item_id": "20260407003401-J2",
+    "role_checks": {
+      "A0": {
+        "original": true,
+        "format": true,
+        "directional": true
+      },
+      "C": {
+        "format": true,
+        "original": true,
+        "directional": true
+      }
+    },
+    "result": "양쪽 통과"
+  },
+  "20260729000302-J2": {
+    "item_id": "20260729000302-J2",
+    "role_checks": {
+      "A0": {
+        "directional": true,
+        "original": true,
+        "format": true
+      },
+      "C": {
+        "format": true,
+        "original": true,
+        "directional": true
+      }
+    },
+    "result": "양쪽 통과"
+  }
+}

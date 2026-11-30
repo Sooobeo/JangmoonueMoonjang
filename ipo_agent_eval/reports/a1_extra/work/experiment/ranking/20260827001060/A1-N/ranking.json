@@ -1,0 +1,396 @@
+{
+  "case": "20260827001060",
+  "selector_condition": "TERRA",
+  "mandatory": [],
+  "common_item_count": 13,
+  "rule": {
+    "items": [
+      {
+        "item_id": "20260827001060-01",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-02",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-03",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-04",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-05",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-06",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-07",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-08",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-09",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-10",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-11",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-12",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-13",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      }
+    ],
+    "fixed_k": [
+      "20260827001060-01"
+    ],
+    "operational": [],
+    "waiting": []
+  },
+  "ai": {
+    "items": [
+      {
+        "item_id": "20260827001060-02",
+        "action": "자료 요청",
+        "priority": 90,
+        "reason": "발행사 적용이익 5,326,878천원의 회계상 귀속 범위는 제시된 산출표에 명시되지 않았다. 비교기업에는 LTM 기준 (지배주주)순이익을 사용했다고 기재되어 있어 범위의 정합성 확인이 필요하지만, 자료 부족만으로 오류로 확정할 수 없다.",
+        "evidence_ids": [
+          "PDF-250",
+          "PDF-246"
+        ],
+        "question_or_request": "발행사의 2025년 온기·반기 및 2026년 반기 별도·연결 당기순이익과 지배주주 귀속 순이익, 비지배지분 내역 및 적용이익과의 대사표를 제공해 주십시오.",
+        "tie_key": "90",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-11",
+        "action": "사람 검토",
+        "priority": 88,
+        "reason": "에이피알의 자체 브랜드와 홈뷰티 디바이스 사업은 발행사의 고객사 대상 ODM/OEM 공급구조와 다르며, 31.73배 PER은 비교기업 중 가장 높다. C의 제외 의견을 검토할 실질적 근거이나, 사업 차이나 가격 영향만으로 선정 오류를 확정하지 않는다.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E13",
+          "E14",
+          "PDF-250"
+        ],
+        "question_or_request": "자체 브랜드·디바이스 사업의 배수 영향과 발행사와의 수익구조 차이를 고려하면서 에이피알을 비교기업으로 채택한 구체적 기준은 무엇인가?",
+        "tie_key": "88",
+        "eligible": true
+      },
+      {
+        "item_id": "20260827001060-09",
+        "action": "사람 검토",
+        "priority": 85,
+        "reason": "달바글로벌의 브랜드·홈뷰티기기 사업은 고객사 대상 ODM/OEM 공급을 주로 하는 발행사와 사업구조가 다르다. 제시 매출에서 미스트 비중도 상당하며 PER은 24.84배다. C의 제외 의견을 검토할 실질적 근거이나, 차이와 가격 민감도만으로 선정 오류를 확정하지 않는다.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E7",
+          "E8",
+          "PDF-250"
+        ],
+        "question_or_request": "브랜드·기기 사업과 ODM/OEM의 수익구조 차이에도 달바글로벌을 비교기업으로 채택한 기준과 매출 구성의 비교가능성은 무엇인가?",
+        "tie_key": "85",
+        "eligible": true
+      },
+      {
+        "item_id": "20260827001060-08",
+        "action": "자료 요청",
+        "priority": 62,
+        "reason": "토니모리가 최종 비교기업인 것은 확인되지만, 제공된 원문에는 토니모리의 개별 사업·매출 구성이 없어 발행사와의 사업 적합성을 판단할 수 없다. 자료 부족을 부적합으로 확정하지 않는다.",
+        "evidence_ids": [
+          "PDF-246",
+          "E1",
+          "E2"
+        ],
+        "question_or_request": "토니모리의 평가에 사용한 기간별 사업·제품별 매출 구성과 발행사 대비 선정 근거를 제공해 주십시오.",
+        "tie_key": "62",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-12",
+        "action": "기록 보관",
+        "priority": 33,
+        "reason": "코스메카코리아는 국내외 브랜드를 고객으로 하는 화장품 ODM/OEM 기업이며 패치 제품도 제시되어 사업방식과 제품의 일부 유사성이 확인된다. 제시된 99.0%는 화장품 제품 매출 비중이지 패치 비중이 아니므로 하이드로겔 비중이나 수익성의 일치는 확인되지 않는다.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "question_or_request": "",
+        "tie_key": "33",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-10",
+        "action": "기록 보관",
+        "priority": 32,
+        "reason": "코스맥스는 화장품 연구개발·생산·고객 공급을 영위하고 전체 매출의 90% 이상을 ODM으로 공급해 사업방식상 유사성이 확인된다. 다만 하이드로겔 비중과 발행사의 ODM/OEM 구성은 확인되지 않아 제품·수익성의 완전한 일치는 판단하지 않는다.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E9",
+          "E10"
+        ],
+        "question_or_request": "",
+        "tie_key": "32",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-13",
+        "action": "기록 보관",
+        "priority": 30,
+        "reason": "제닉은 하이드로겔 마스크팩이 주요 매출원이고 2026년 반기 OEM/ODM 매출 비중이 88.38%여서 발행사와 제품 및 사업방식의 유사성이 확인된다. 다만 브랜드 사업도 있고 OEM/ODM 매출 중 하이드로겔 비중은 제시되지 않아 완전한 일치는 아니다.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E21",
+          "E23",
+          "E24"
+        ],
+        "question_or_request": "",
+        "tie_key": "30",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-07",
+        "action": "기록 보관",
+        "priority": 20,
+        "reason": "원문은 평가가액 24,780원, 희망공모가 19,500~23,500원 및 할인율 21.31%~5.16%를 제시한다. B 역산상 상단 가격의 할인율은 약 5.16546%로 일반적인 소수 둘째 자리 반올림과 0.01%p 차이가 있으나 비중대 표시 차이이며 확정 공모가는 미정이다.",
+        "evidence_ids": [
+          "PDF-251"
+        ],
+        "question_or_request": "",
+        "tie_key": "20",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-06",
+        "action": "기록 보관",
+        "priority": 15,
+        "reason": "원문상 할인 전 평가가액은 24,780원이다. B 검산의 표시 PER 적용값은 약 24,773.67원이나, 공시값은 표시 정밀도를 고려한 범위에 들어간다.",
+        "evidence_ids": [
+          "PDF-250"
+        ],
+        "question_or_request": "",
+        "tie_key": "15",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-04",
+        "action": "기록 보관",
+        "priority": 14,
+        "reason": "원문은 비교기업의 2026년 반기 LTM 기준 PER 산술평균을 발행사 LTM 이익에 적용한다고 명시한다. B 검산에서도 공시 평균은 표시 정밀도에서 일치한다.",
+        "evidence_ids": [
+          "PDF-248",
+          "PDF-250"
+        ],
+        "question_or_request": "",
+        "tie_key": "14",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-05",
+        "action": "기록 보관",
+        "priority": 13,
+        "reason": "기발행 보통주 2,891,933주, 공모 신주 852,000주, 의무인수 42,600주의 합계가 3,786,533주로 원문 및 B 검산과 일치한다.",
+        "evidence_ids": [
+          "PDF-251",
+          "PDF-248"
+        ],
+        "question_or_request": "",
+        "tie_key": "13",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-01",
+        "action": "기록 보관",
+        "priority": 12,
+        "reason": "C는 기간을 미확인했으나 원문은 2026년 반기 기준 최근 4개 분기를 명시한다. 2025년 온기에서 2025년 반기를 빼고 2026년 반기를 더한 내역도 확인되어 갈림이 해소된다.",
+        "evidence_ids": [
+          "PDF-250",
+          "PDF-235"
+        ],
+        "question_or_request": "",
+        "tie_key": "12",
+        "eligible": false
+      },
+      {
+        "item_id": "20260827001060-03",
+        "action": "기록 보관",
+        "priority": 10,
+        "reason": "평가기준일은 2026년 8월 21일이며, 소급 1개월·1주일의 산술평균 종가와 기준일 종가 중 최저가를 사용한다고 원문에 명시되어 있다.",
+        "evidence_ids": [
+          "PDF-247"
+        ],
+        "question_or_request": "",
+        "tie_key": "10",
+        "eligible": false
+      }
+    ],
+    "fixed_k": [
+      "20260827001060-02"
+    ],
+    "operational": [
+      "20260827001060-11"
+    ],
+    "waiting": [
+      "20260827001060-09"
+    ]
+  },
+  "triz": [],
+  "lookup_pages": [
+    235,
+    246,
+    248,
+    250
+  ],
+  "initial_refs": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A10",
+    "A11",
+    "A12",
+    "A13",
+    "D247.6814ab133b",
+    "D248.a2c5d38b38",
+    "D250.1f0e4fbd2f",
+    "D250.253c09e617",
+    "D250.8c734fde36",
+    "D250.cd4045cf5b",
+    "D250.d3cb3510cd",
+    "D251.4642caa03f",
+    "E1",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E17",
+    "E18",
+    "E19",
+    "E2",
+    "E20",
+    "E21",
+    "E22",
+    "E23",
+    "E24",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "PDF-247",
+    "PDF-248",
+    "PDF-250",
+    "PDF-251"
+  ],
+  "lookup_refs": [
+    "PDF-235",
+    "PDF-246",
+    "PDF-248",
+    "PDF-250"
+  ],
+  "presented_refs": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A10",
+    "A11",
+    "A12",
+    "A13",
+    "D247.6814ab133b",
+    "D248.a2c5d38b38",
+    "D250.1f0e4fbd2f",
+    "D250.253c09e617",
+    "D250.8c734fde36",
+    "D250.cd4045cf5b",
+    "D250.d3cb3510cd",
+    "D251.4642caa03f",
+    "E1",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E17",
+    "E18",
+    "E19",
+    "E2",
+    "E20",
+    "E21",
+    "E22",
+    "E23",
+    "E24",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "PDF-235",
+    "PDF-246",
+    "PDF-247",
+    "PDF-248",
+    "PDF-250",
+    "PDF-251"
+  ],
+  "lookup_run": 32,
+  "decision_run": 34,
+  "selector_seconds": 40.369873100018594,
+  "arm": "A1-N",
+  "empty_repeat": true
+}

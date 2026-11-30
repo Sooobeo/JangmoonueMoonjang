@@ -1,0 +1,183 @@
+{
+  "scope": "기업 기준표가 결측인 모든 기업의 두 독립 채점자 최초 제출만 사용했다. 문항의 인용 적격성만 확인하며, 원래 등급이나 성과 지표를 재구성하지 않는다.",
+  "cases": [
+    {
+      "issuer": "디엔솔루션즈",
+      "receipt": "20250314001121",
+      "ungraded_items": 12,
+      "both_citations_valid": 11,
+      "first_submission_hashes": [
+        "294bb9be840c0155a1232ca04feb03468bc83a9831bd0a7f78fa10db8e2f1491",
+        "406ecd79bbbead702c1556b3efb782916af93c66b20052375ae716f72fb30a3c"
+      ],
+      "invalid_citations": [
+        {
+          "item": "20250314001121-09",
+          "reader": 1,
+          "allowed_pages": [
+            233,
+            234
+          ],
+          "allowed": false,
+          "match": true,
+          "reason_present": true,
+          "claimed_page": 238
+        },
+        {
+          "item": "20250314001121-09",
+          "reader": 2,
+          "allowed_pages": [
+            233,
+            234
+          ],
+          "allowed": false,
+          "match": true,
+          "reason_present": true,
+          "claimed_page": 238
+        }
+      ]
+    },
+    {
+      "issuer": "에스엔시스",
+      "receipt": "20250625000450",
+      "ungraded_items": 13,
+      "both_citations_valid": 12,
+      "first_submission_hashes": [
+        "f985ff5f0dd32be877d2aec670af1ea68a20ff1950b42f826d345ea48be82109",
+        "47f6ac71fdbf78b25d80161c85cd58da09c2bdbf8b8633af7e9059a78e57db0a"
+      ],
+      "invalid_citations": [
+        {
+          "item": "20250625000450-12",
+          "reader": 2,
+          "allowed_pages": [
+            194,
+            189
+          ],
+          "allowed": false,
+          "match": true,
+          "reason_present": true,
+          "claimed_page": 193
+        }
+      ]
+    },
+    {
+      "issuer": "씨앤엠",
+      "receipt": "20261016000412",
+      "ungraded_items": 11,
+      "both_citations_valid": 7,
+      "first_submission_hashes": [
+        "feb6234cd73691817cc1af3aaec85dee8610511872b5afb00abe404fb5f5ad19",
+        "ab6e3992e1eb59c8365dacf16e41172ebbfcf6f8b6289c856e29c33fe129d23f"
+      ],
+      "invalid_citations": [
+        {
+          "item": "20261016000412-08",
+          "reader": 1,
+          "allowed_pages": [
+            247,
+            242,
+            246
+          ],
+          "allowed": false,
+          "match": true,
+          "reason_present": true,
+          "claimed_page": 243
+        },
+        {
+          "item": "20261016000412-08",
+          "reader": 2,
+          "allowed_pages": [
+            247,
+            242,
+            246
+          ],
+          "allowed": false,
+          "match": true,
+          "reason_present": true,
+          "claimed_page": 243
+        },
+        {
+          "item": "20261016000412-09",
+          "reader": 1,
+          "allowed_pages": [
+            247,
+            242,
+            246
+          ],
+          "allowed": false,
+          "match": true,
+          "reason_present": true,
+          "claimed_page": 243
+        },
+        {
+          "item": "20261016000412-09",
+          "reader": 2,
+          "allowed_pages": [
+            247,
+            242,
+            246
+          ],
+          "allowed": false,
+          "match": true,
+          "reason_present": true,
+          "claimed_page": 243
+        },
+        {
+          "item": "20261016000412-10",
+          "reader": 1,
+          "allowed_pages": [
+            247,
+            242,
+            246
+          ],
+          "allowed": false,
+          "match": true,
+          "reason_present": true,
+          "claimed_page": 243
+        },
+        {
+          "item": "20261016000412-10",
+          "reader": 2,
+          "allowed_pages": [
+            247,
+            242,
+            246
+          ],
+          "allowed": false,
+          "match": true,
+          "reason_present": true,
+          "claimed_page": 243
+        },
+        {
+          "item": "20261016000412-11",
+          "reader": 1,
+          "allowed_pages": [
+            247,
+            242,
+            246
+          ],
+          "allowed": false,
+          "match": true,
+          "reason_present": true,
+          "claimed_page": 243
+        },
+        {
+          "item": "20261016000412-11",
+          "reader": 2,
+          "allowed_pages": [
+            247,
+            242,
+            246
+          ],
+          "allowed": false,
+          "match": true,
+          "reason_present": true,
+          "claimed_page": 243
+        }
+      ]
+    }
+  ],
+  "ungraded_items": 36,
+  "both_citations_valid": 30
+}

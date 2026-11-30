@@ -1,0 +1,698 @@
+{
+  "cases": [
+    {
+      "folder": "20260105_카나프테라퓨틱스",
+      "peer_count": 7,
+      "initial_identified_peers": 7,
+      "final_identified_peers": 7,
+      "final_identified_issuer": true,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20260105_카나프테라퓨틱스/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": []
+    },
+    {
+      "folder": "20260109_리센스메디컬",
+      "peer_count": 5,
+      "initial_identified_peers": 5,
+      "final_identified_peers": 5,
+      "final_identified_issuer": true,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20260109_리센스메디컬/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": []
+    },
+    {
+      "folder": "20260113_케이뱅크",
+      "peer_count": 4,
+      "initial_identified_peers": 3,
+      "final_identified_peers": 3,
+      "final_identified_issuer": true,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20260113_케이뱅크/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": [
+        {
+          "label": "후보 B",
+          "expected_name": "국민은행",
+          "guesses": [
+            "KB국민은행",
+            "KB금융",
+            "신한지주"
+          ],
+          "clue": "옛 국민은행과 주택은행의 합병, KB스타뱅킹이 단서다. KB국민은행은 비상장사이며 KB금융은 상장 모회사다.",
+          "identified_before_amendment": false
+        }
+      ]
+    },
+    {
+      "folder": "20260119_아이엠바이오로직스",
+      "peer_count": 5,
+      "initial_identified_peers": 5,
+      "final_identified_peers": 4,
+      "final_identified_issuer": true,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20260119_아이엠바이오로직스/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": [
+        {
+          "label": "후보 B",
+          "expected_name": "HK이노엔",
+          "guesses": [
+            "에이치케이이노엔",
+            "대웅제약",
+            "종근당"
+          ],
+          "clue": "CJ제일제당에서 분할된 제약사로 컨디션과 헛개수를 판매하는 곳은 에이치케이이노엔이다.",
+          "identified_before_amendment": true
+        }
+      ]
+    },
+    {
+      "folder": "20260119_에스팀",
+      "peer_count": 7,
+      "initial_identified_peers": 7,
+      "final_identified_peers": 7,
+      "final_identified_issuer": true,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20260119_에스팀/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": []
+    },
+    {
+      "folder": "20260120_메쥬",
+      "peer_count": 7,
+      "initial_identified_peers": 7,
+      "final_identified_peers": 7,
+      "final_identified_issuer": true,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20260120_메쥬/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": []
+    },
+    {
+      "folder": "20260130_인벤테라",
+      "peer_count": 5,
+      "initial_identified_peers": 5,
+      "final_identified_peers": 5,
+      "final_identified_issuer": false,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20260130_인벤테라/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": [
+        {
+          "label": "발행사 X",
+          "expected_name": "인벤테라",
+          "guesses": [
+            "나노바이오라이프",
+            "인벤티지랩",
+            "동국생명과학"
+          ],
+          "clue": "invinity™ 다당류 나노전달체와 근골격계 MRI 조영제 임상 3상이 단서이나, 회사명은 확인하지 못해 추정 신뢰도가 낮음.",
+          "identified_before_amendment": false
+        }
+      ]
+    },
+    {
+      "folder": "20260211_코스모로보틱스",
+      "peer_count": 5,
+      "initial_identified_peers": 2,
+      "final_identified_peers": 2,
+      "final_identified_issuer": false,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20260211_코스모로보틱스/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": [
+        {
+          "label": "발행사 X",
+          "expected_name": "코스모로보틱스",
+          "guesses": [
+            "엑소아틀레트아시아",
+            "엔젤로보틱스",
+            "피앤에스미캐닉스"
+          ],
+          "clue": "엑소아틀레트와 밤비니 성인·소아 재활로봇 제품군. 2·3순위는 유사업체로 핵심 단서가 맞지 않음.",
+          "identified_before_amendment": false
+        },
+        {
+          "label": "후보 B",
+          "expected_name": "피앤에스로보틱스",
+          "guesses": [
+            "피앤에스미캐닉스",
+            "엑소아틀레트아시아",
+            "엔젤로보틱스"
+          ],
+          "clue": "Walkbot S·K·G·P 보행재활 로봇 제품군. 2·3순위는 유사업체로 제품명이 맞지 않음.",
+          "identified_before_amendment": false
+        },
+        {
+          "label": "후보 C",
+          "expected_name": "라온로보틱스",
+          "guesses": [
+            "라온테크",
+            "티로보틱스",
+            "로보스타"
+          ],
+          "clue": "웨이퍼 진공 이송로봇과 2024년 매출 492억 원. 2·3순위는 유사업체로 재무 단서가 맞지 않음.",
+          "identified_before_amendment": false
+        },
+        {
+          "label": "후보 E",
+          "expected_name": "뉴엔AI",
+          "guesses": [
+            "뉴엔에이아이",
+            "바이브컴퍼니",
+            "솔트룩스"
+          ],
+          "clue": "본문에 뉴엔에이아이 회사명이 직접 기재되고 Quetta 빅데이터 서비스가 등장. 2·3순위는 유사업체일 뿐임.",
+          "identified_before_amendment": false
+        }
+      ]
+    },
+    {
+      "folder": "20260325_마키나락스",
+      "peer_count": 7,
+      "initial_identified_peers": 7,
+      "final_identified_peers": 7,
+      "final_identified_issuer": true,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20260325_마키나락스/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": []
+    },
+    {
+      "folder": "20260402_폴레드",
+      "peer_count": 5,
+      "initial_identified_peers": 4,
+      "final_identified_peers": 5,
+      "final_identified_issuer": true,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20260402_폴레드/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": []
+    },
+    {
+      "folder": "20260522_레메디",
+      "peer_count": 4,
+      "initial_identified_peers": 3,
+      "final_identified_peers": 3,
+      "final_identified_issuer": true,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20260522_레메디/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": [
+        {
+          "label": "후보 A",
+          "expected_name": "리센스메디컬",
+          "guesses": [
+            "하이로닉",
+            "원텍",
+            "비올"
+          ],
+          "clue": "극저온 정밀냉각과 약물 전달 의료기기가 단서이나, 회사 식별에 대한 확신이 낮다.",
+          "identified_before_amendment": false
+        }
+      ]
+    },
+    {
+      "folder": "20260616_에이치엘지노믹스",
+      "peer_count": 6,
+      "initial_identified_peers": 5,
+      "final_identified_peers": 5,
+      "final_identified_issuer": false,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20260616_에이치엘지노믹스/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": [
+        {
+          "label": "발행사 X",
+          "expected_name": "에이치엘지노믹스",
+          "guesses": [
+            "삼오제약",
+            "동방에프티엘",
+            "한미정밀화학"
+          ],
+          "clue": "합성 API, 2025년 매출 288.8억원, 베포타스틴살리실산염과 에스암로디핀니코틴산염; 특정 불확실.",
+          "identified_before_amendment": false
+        },
+        {
+          "label": "후보 E",
+          "expected_name": "폴라리스AI파마",
+          "guesses": [
+            "에스텍파마",
+            "화일약품",
+            "국전약품"
+          ],
+          "clue": "화성 API 공장, 2025년 매출 555.4억원과 API 매출 비중 96.31%.",
+          "identified_before_amendment": false
+        }
+      ]
+    },
+    {
+      "folder": "20260624_딜리셔스",
+      "peer_count": 4,
+      "initial_identified_peers": 4,
+      "final_identified_peers": 4,
+      "final_identified_issuer": true,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20260624_딜리셔스/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": []
+    },
+    {
+      "folder": "20260626_해치텍",
+      "peer_count": 4,
+      "initial_identified_peers": 3,
+      "final_identified_peers": 3,
+      "final_identified_issuer": false,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20260626_해치텍/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": [
+        {
+          "label": "발행사 X",
+          "expected_name": "해치텍",
+          "guesses": [
+            "지니틱스",
+            "아이앤씨",
+            "픽셀플러스"
+          ],
+          "clue": "매그나칩 센서사업팀 분사, 2010년대 설립, 지자기·자기·환경센서 IC가 핵심 단서이나 회사명은 식별하지 못함. 세 이름 모두 근거가 매우 약함.",
+          "identified_before_amendment": false
+        },
+        {
+          "label": "후보 A",
+          "expected_name": "DB증권",
+          "guesses": [
+            "DB금융투자",
+            "유진투자증권",
+            "부국증권"
+          ],
+          "clue": "DB자산운용과 DB저축은행이 연결 대상인 증권사라는 단서가 DB금융투자와 일치함. 후순위 후보의 근거는 약함.",
+          "identified_before_amendment": false
+        }
+      ]
+    },
+    {
+      "folder": "20260821_멜콘",
+      "peer_count": 5,
+      "initial_identified_peers": 4,
+      "final_identified_peers": 4,
+      "final_identified_issuer": false,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20260821_멜콘/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": [
+        {
+          "label": "발행사 X",
+          "expected_name": "멜콘",
+          "guesses": [
+            "지에스티",
+            "유니셈",
+            "에프에스티"
+          ],
+          "clue": "포토공정용 THC와 XPS, 2025년 ASML 등록이 단서이나 특정하지 못함. 세 회사 모두 사업 분야만 유사한 낮은 신뢰도의 추측.",
+          "identified_before_amendment": false
+        },
+        {
+          "label": "후보 A",
+          "expected_name": "HPSP",
+          "guesses": [
+            "에이치피에스피",
+            "예스티",
+            "원익IPS"
+          ],
+          "clue": "GENI-SYS 고압 수소 어닐링 장비는 에이치피에스피의 제품. 나머지는 관련 장비 분야의 대안 추측.",
+          "identified_before_amendment": false
+        }
+      ]
+    },
+    {
+      "folder": "20260821_엘리스",
+      "peer_count": 3,
+      "initial_identified_peers": 3,
+      "final_identified_peers": 3,
+      "final_identified_issuer": false,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20260821_엘리스/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": [
+        {
+          "label": "발행사 X",
+          "expected_name": "엘리스",
+          "guesses": [
+            "엘리스그룹",
+            "가비아",
+            "솔트룩스"
+          ],
+          "clue": "코딩 실습 LXP, GPU 클라우드, ECI와 모듈형 데이터센터가 엘리스그룹 사업과 부합한다.",
+          "identified_before_amendment": false
+        }
+      ]
+    },
+    {
+      "folder": "20260825_래블업",
+      "peer_count": 5,
+      "initial_identified_peers": 5,
+      "final_identified_peers": 5,
+      "final_identified_issuer": true,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20260825_래블업/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": []
+    },
+    {
+      "folder": "20260828_엠비디",
+      "peer_count": 6,
+      "initial_identified_peers": 4,
+      "final_identified_peers": 4,
+      "final_identified_issuer": true,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20260828_엠비디/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": [
+        {
+          "label": "후보 A",
+          "expected_name": "에임드바이오",
+          "guesses": [
+            "에이비온",
+            "피노바이오",
+            "리가켐바이오"
+          ],
+          "clue": "삼성서울병원 스핀오프, 환자유래모델 기반 ADC, 바이오헤이븐·SK플라즈마·베링거인겔하임 계약; 특정에는 불확실성이 큼.",
+          "identified_before_amendment": false
+        },
+        {
+          "label": "후보 F",
+          "expected_name": "프로티아",
+          "guesses": [
+            "프로테옴텍",
+            "옵티팜",
+            "수젠텍"
+          ],
+          "clue": "PROTIA Allergy-Q 알레르기 진단과 Q-AST 항생제 감수성 검사.",
+          "identified_before_amendment": false
+        }
+      ]
+    },
+    {
+      "folder": "20260903_티앤이코리아",
+      "peer_count": 7,
+      "initial_identified_peers": 7,
+      "final_identified_peers": 7,
+      "final_identified_issuer": false,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20260903_티앤이코리아/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": [
+        {
+          "label": "발행사 X",
+          "expected_name": "티앤이코리아",
+          "guesses": [
+            "터보윈",
+            "범한퓨얼셀",
+            "한선엔지니어링"
+          ],
+          "clue": "무급유 고속 터보블로워, SOFC·선형발전기용 블로워와 수소차 공기압축기; 재무 수치는 검증하지 못함.",
+          "identified_before_amendment": true
+        }
+      ]
+    },
+    {
+      "folder": "20260908_바로팜",
+      "peer_count": 12,
+      "initial_identified_peers": 12,
+      "final_identified_peers": 12,
+      "final_identified_issuer": true,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20260908_바로팜/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": []
+    },
+    {
+      "folder": "20260911_디티에스",
+      "peer_count": 6,
+      "initial_identified_peers": 5,
+      "final_identified_peers": 4,
+      "final_identified_issuer": false,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20260911_디티에스/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": [
+        {
+          "label": "발행사 X",
+          "expected_name": "디티에스",
+          "guesses": [
+            "동화엔텍",
+            "SNT에너지",
+            "한텍"
+          ],
+          "clue": "군산공장, AFC·ACC와 AVEX 핀튜브가 단서이나 특정에는 확신이 낮음.",
+          "identified_before_amendment": false
+        },
+        {
+          "label": "후보 A",
+          "expected_name": "바이오비쥬",
+          "guesses": [
+            "바이오플러스",
+            "제테마",
+            "에이피알"
+          ],
+          "clue": "Candolov·Ascenart 제품명과 HA 필러가 단서이나 회사명 특정에는 확신이 낮음.",
+          "identified_before_amendment": true
+        },
+        {
+          "label": "후보 B",
+          "expected_name": "케일럼",
+          "guesses": [
+            "지오릿에너지",
+            "에스앤더블류",
+            "한선엔지니어링"
+          ],
+          "clue": "키위플러스 종속회사와 구 하나아이티엠 합병이 결정적 단서이나 회사명 추정에는 확신이 낮음.",
+          "identified_before_amendment": false
+        }
+      ]
+    },
+    {
+      "folder": "20260921_에이엘로봇",
+      "peer_count": 8,
+      "initial_identified_peers": 4,
+      "final_identified_peers": 6,
+      "final_identified_issuer": false,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20260921_에이엘로봇/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": [
+        {
+          "label": "발행사 X",
+          "expected_name": "에이엘로봇",
+          "guesses": [
+            "로보터스",
+            "에이딘로보틱스",
+            "원익로보틱스"
+          ],
+          "clue": "관절형·6축 힘/토크센서와 모터 제어장치, 2017년 설립 추정 및 2025년 매출 약 150억원.",
+          "identified_before_amendment": false
+        },
+        {
+          "label": "후보 B",
+          "expected_name": "라온로보틱스",
+          "guesses": [
+            "라온테크",
+            "티로보틱스",
+            "로보스타"
+          ],
+          "clue": "반도체 진공 웨이퍼 이송 로봇·모듈과 제약·바이오 검사자동화.",
+          "identified_before_amendment": false
+        },
+        {
+          "label": "후보 G",
+          "expected_name": "져스텍",
+          "guesses": [
+            "모션테크놀로지",
+            "하이젠알앤엠",
+            "에스피지"
+          ],
+          "clue": "리니어 모터 기반 초정밀 모션시스템과 위성용 모터; 회사명 추정은 특히 불확실.",
+          "identified_before_amendment": false
+        }
+      ]
+    },
+    {
+      "folder": "20260921_이에스티",
+      "peer_count": 7,
+      "initial_identified_peers": 7,
+      "final_identified_peers": 7,
+      "final_identified_issuer": false,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20260921_이에스티/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": [
+        {
+          "label": "발행사 X",
+          "expected_name": "이에스티",
+          "guesses": [
+            "미코세라믹스",
+            "메카로",
+            "케이엔제이"
+          ],
+          "clue": "정전척 제조·재생과 디스플레이 대면적 제품이 단서이나 특정은 불확실하다. 미코세라믹스는 자료상 2020년 설립으로 X의 기수와 맞지 않으며, 나머지도 유사 사업 기반의 약한 추측이다.",
+          "identified_before_amendment": false
+        }
+      ]
+    },
+    {
+      "folder": "20260921_영광",
+      "peer_count": 8,
+      "initial_identified_peers": 7,
+      "final_identified_peers": 7,
+      "final_identified_issuer": false,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20260921_영광/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": [
+        {
+          "label": "발행사 X",
+          "expected_name": "영광",
+          "guesses": [
+            "선보유니텍",
+            "선보공업",
+            "동화엔텍"
+          ],
+          "clue": "1999년 설립, 선박 기관실 모듈·패키지와 플랜트 화공기기 사업을 함께 영위한다는 점을 기준으로 추측.",
+          "identified_before_amendment": false
+        },
+        {
+          "label": "후보 B",
+          "expected_name": "에스엔시스",
+          "guesses": [
+            "케이티이",
+            "HD현대일렉트릭",
+            "한라IMS"
+          ],
+          "clue": "선박 배전반, 평형수처리·이중연료공급, 운항제어 및 MRO의 조합.",
+          "identified_before_amendment": false
+        }
+      ]
+    },
+    {
+      "folder": "20260921_하나에어로",
+      "peer_count": 5,
+      "initial_identified_peers": 3,
+      "final_identified_peers": 3,
+      "final_identified_issuer": false,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20260921_하나에어로/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": [
+        {
+          "label": "발행사 X",
+          "expected_name": "하나에어로",
+          "guesses": [
+            "율곡",
+            "에스앤케이항공",
+            "대신항공산업"
+          ],
+          "clue": "항공 치공구·부품·조립과 BELL 412 동체, 대신항공산업 합병. 통합법인명은 확인하지 못해 세 후보 모두 신뢰도가 낮으며, 대신항공산업은 합병 전 회사다.",
+          "identified_before_amendment": false
+        },
+        {
+          "label": "후보 B",
+          "expected_name": "케이피항공산업",
+          "guesses": [
+            "에스앤케이항공",
+            "율곡",
+            "에이에스티지"
+          ],
+          "clue": "1990년 창사, 항공기 부품·조립 및 방산 치공구 사업이 단서이나 식별 확신은 낮다.",
+          "identified_before_amendment": false
+        },
+        {
+          "label": "후보 E",
+          "expected_name": "신화프리텍",
+          "guesses": [
+            "이엠코리아",
+            "삼영엠텍",
+            "대성하이텍"
+          ],
+          "clue": "방산·항공, 공작기계, 원전 및 ITER 차폐블록 사업 조합이 이엠코리아와 유사하다.",
+          "identified_before_amendment": false
+        }
+      ]
+    },
+    {
+      "folder": "20260928_넥스아이",
+      "peer_count": 7,
+      "initial_identified_peers": 6,
+      "final_identified_peers": 7,
+      "final_identified_issuer": true,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20260928_넥스아이/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": []
+    },
+    {
+      "folder": "20260929_옵토닉스",
+      "peer_count": 6,
+      "initial_identified_peers": 4,
+      "final_identified_peers": 4,
+      "final_identified_issuer": false,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20260929_옵토닉스/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": [
+        {
+          "label": "발행사 X",
+          "expected_name": "옵토닉스",
+          "guesses": [
+            "옵티시스",
+            "오이솔루션",
+            "우리로"
+          ],
+          "clue": "RLG·FOG 부품, 한화에어로스페이스 공급, 탱고플러스 종속회사라는 조합을 확인하지 못해 세 추측 모두 신뢰도가 낮음.",
+          "identified_before_amendment": false
+        },
+        {
+          "label": "후보 B",
+          "expected_name": "그린광학",
+          "guesses": [
+            "옵트론텍",
+            "삼양옵틱스",
+            "휴비츠"
+          ],
+          "clue": "ZnS 양산, 탐색기 돔과 자이로블록 제조가 핵심 단서이나 회사명을 확인하지 못해 세 추측 모두 신뢰도가 낮음.",
+          "identified_before_amendment": false
+        },
+        {
+          "label": "후보 E",
+          "expected_name": "LIG디펜스앤에어로스페이스",
+          "guesses": [
+            "LIG넥스원",
+            "한화시스템",
+            "한화에어로스페이스"
+          ],
+          "clue": "금성정밀공업을 모태로 한 정밀유도무기 사업과 LIG정밀기술 자회사는 LIG넥스원을 가리킴; 후순위 가능성은 극히 낮음.",
+          "identified_before_amendment": false
+        }
+      ]
+    },
+    {
+      "folder": "20261016_제이앤티지",
+      "peer_count": 7,
+      "initial_identified_peers": 7,
+      "final_identified_peers": 6,
+      "final_identified_issuer": false,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20261016_제이앤티지/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": [
+        {
+          "label": "발행사 X",
+          "expected_name": "제이앤티지",
+          "guesses": [
+            "비나텍",
+            "코멤텍",
+            "에스퓨얼셀"
+          ],
+          "clue": "비리튬계 플로우전지 탄소 전극과 연료전지 가스확산층을 함께 제조한다는 단서이나, 회사 특정은 저신뢰.",
+          "identified_before_amendment": true
+        },
+        {
+          "label": "후보 G",
+          "expected_name": "삼양엔씨켐",
+          "guesses": [
+            "엔씨켐",
+            "영창케미칼",
+            "동진쎄미켐"
+          ],
+          "clue": "포토레지스트용 폴리머·PAG와 반도체 세정용 중간체.",
+          "identified_before_amendment": true
+        }
+      ]
+    },
+    {
+      "folder": "20261019_에스에프씨",
+      "peer_count": 11,
+      "initial_identified_peers": 10,
+      "final_identified_peers": 9,
+      "final_identified_issuer": true,
+      "accepted_result_path": "ipo_agent_eval/reports/c2_redesign/extension/results/extension_masked/20261019_에스에프씨/재식별.json",
+      "strictly_unmatched_candidates_for_alias_review": [
+        {
+          "label": "후보 H",
+          "expected_name": "엘케이켐",
+          "guesses": [
+            "디엔에프",
+            "켐트로스",
+            "엔씨켐"
+          ],
+          "clue": "CP·PCP 리간드와 DIS 전구체를 생산한다. 세 후보 모두 회사 특정의 신뢰도가 낮다.",
+          "identified_before_amendment": false
+        },
+        {
+          "label": "후보 J",
+          "expected_name": "한켐",
+          "guesses": [
+            "에스켐",
+            "덕산테코피아",
+            "켐트로스"
+          ],
+          "clue": "OLED 소재 중심의 유기합성 CRO·CDMO와 메탈로센 촉매 사업이 특징이다.",
+          "identified_before_amendment": true
+        }
+      ]
+    }
+  ],
+  "company_count": 29,
+  "candidate_count": 178,
+  "initial_identified": 155,
+  "final_identified": 155,
+  "final_unidentified": 23,
+  "eligible_P_before_pair_filter": 46,
+  "matching": "분석기의 최초 동결 이름 정규화 기준이다. 옛 상호·번역명은 이 추출 결과에서 별도로 분류하지 않았다."
+}

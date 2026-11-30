@@ -1,0 +1,20 @@
+{
+  "answer": {
+    "decision": "미확인",
+    "support": "unknown",
+    "reason": "후보의 제약부문에서 제품매출과 별도로 상품매출이 약 27% 발생한 사실은 확인된다. 다만 주요상품의 명칭이 가려져 있어 그 상품이 의약품인지는 확인할 수 없다.",
+    "remaining": "상품의 명칭과 의약품 분류를 확인할 자료가 필요하다. 상품매출 비중의 산정 기준도 제시된 발췌문만으로는 명확하지 않다.",
+    "evidence_ids": [
+      "F1",
+      "F3"
+    ]
+  },
+  "id": "resp_03e5faa7dd7dd558016b08e5e3c4d087d091cef4d92f789812",
+  "seconds": 6.3779280000017025,
+  "attempt": 3,
+  "wire_sha256": "9a1839ca1682a6033a8e8e04ccac503f1cf9d8b65d23268d70e0cbb8441ec7e8",
+  "response_sha256": "5bb12a32960c2c10613c3a4cf850e5e8a56c2d842c4fd4e852f624bf371dad26",
+  "key": "trial/20261110000330-12/C/original",
+  "expected": false,
+  "input_digest": "96637349f56099a5d01364cea0c395fda03e9f01d1c1076d2e82c5d0267ec391"
+}

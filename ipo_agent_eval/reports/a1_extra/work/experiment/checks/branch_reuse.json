@@ -1,0 +1,206 @@
+{
+  "rollup": {
+    "independent_exploratory_c_and_selectors_with_canonical_a0_reuse": 9,
+    "neither_c_packet_eligible": 1,
+    "strict_ready_before_exploratory_call": 4
+  },
+  "byte_identical_legal_packet_pairs": 0,
+  "rule": "Use a separately verified alternate when the strict C source packet is not ready at admission; reuse the byte-identical original A0 and grading inputs, do not impute alternate results for strict-ready cases.",
+  "records": [
+    {
+      "receipt": "20250314001121",
+      "issuer": "디엔솔루션즈",
+      "canonical_c_sha256": "2839472f813ca49c7522840858e30d566ce654319fc51c0caaf8453f08497205",
+      "alternate_c_sha256": "44161ca9b37212b5c75a83a4b486a082daee83d0716d216f24b0fd190100c5af",
+      "packet_bytes_identical": false,
+      "alternate_disposition": "independent_exploratory_c_and_selectors_with_canonical_a0_reuse",
+      "canonical_a0_sha256": "95a12e4fcc60f77f018dfdf13638cf6f36240f6e1ffc7910576666bd4d57d82a",
+      "alternate_a0_sha256": "95a12e4fcc60f77f018dfdf13638cf6f36240f6e1ffc7910576666bd4d57d82a",
+      "alternate_c_response_sha256": "048453451c91f956828b12508c36dc0afec235d240586c2c92571b4b04f7186b",
+      "alternate_arms_completed": [
+        "A1-N",
+        "A1-S"
+      ]
+    },
+    {
+      "receipt": "20250616000353",
+      "issuer": "삼양컴텍",
+      "canonical_c_sha256": null,
+      "alternate_c_sha256": null,
+      "packet_bytes_identical": false,
+      "alternate_disposition": "neither_c_packet_eligible",
+      "canonical_a0_sha256": "c413b152a22e14ad074464a34dca52c87e48b6922724e04af86d50252627c75e",
+      "alternate_a0_sha256": null,
+      "alternate_c_response_sha256": null,
+      "alternate_arms_completed": []
+    },
+    {
+      "receipt": "20250625000450",
+      "issuer": "에스엔시스",
+      "canonical_c_sha256": "8dd933a554fe61c77b071d03a80a122dd113ff4edeb74b3062ada301c8383cae",
+      "alternate_c_sha256": "d48727dcb29a644d0b70f1905fcc6c178254ee6a3f1bb3bb5ca45fceff193022",
+      "packet_bytes_identical": false,
+      "alternate_disposition": "independent_exploratory_c_and_selectors_with_canonical_a0_reuse",
+      "canonical_a0_sha256": "6602329523a7359f8159197225b74576e43c60f630d1998b5260232db0c81603",
+      "alternate_a0_sha256": "6602329523a7359f8159197225b74576e43c60f630d1998b5260232db0c81603",
+      "alternate_c_response_sha256": "299d534ff4fd8c729b46d03a911c9179457bd1c9098ec3943883b019416654ba",
+      "alternate_arms_completed": [
+        "A1-N",
+        "A1-S"
+      ]
+    },
+    {
+      "receipt": "20250627000439",
+      "issuer": "제이피아이헬스케어",
+      "canonical_c_sha256": "fda03567258886d6c9aa55bedfdce9d4049e8bdbd13471390d16c4bec3729b56",
+      "alternate_c_sha256": "12037287733eccb13e48502c45fe7415ad8f36e574c5128a5a974f638b9e35b2",
+      "packet_bytes_identical": false,
+      "alternate_disposition": "independent_exploratory_c_and_selectors_with_canonical_a0_reuse",
+      "canonical_a0_sha256": "7e20afd814f59c6d8fdf9e379fe1e74339354dfab2a6157a860cdaca7976c7c5",
+      "alternate_a0_sha256": "7e20afd814f59c6d8fdf9e379fe1e74339354dfab2a6157a860cdaca7976c7c5",
+      "alternate_c_response_sha256": "96718a8891fbbcb94e29363a849a06f57e58dd9a420b188ff52f83df54bfc7c3",
+      "alternate_arms_completed": [
+        "A1-N",
+        "A1-S"
+      ]
+    },
+    {
+      "receipt": "20250630000790",
+      "issuer": "한라캐스트",
+      "canonical_c_sha256": "820f4d80f77f1d1b244d16b96670efa3214fdedf085ecbd2a81ddbae21696de5",
+      "alternate_c_sha256": "6c78183a6e96880e9bd394fbf6ddd17ef0473b3b4af75f2eee4cf81d6999a563",
+      "packet_bytes_identical": false,
+      "alternate_disposition": "independent_exploratory_c_and_selectors_with_canonical_a0_reuse",
+      "canonical_a0_sha256": "288f7119c78801c0d2248a14a598f3ede8286d439a1976251433b044900cbf06",
+      "alternate_a0_sha256": "288f7119c78801c0d2248a14a598f3ede8286d439a1976251433b044900cbf06",
+      "alternate_c_response_sha256": "549154c7ba9b3358e291c69a547c105f35b2f1e77882bcfc8fb83c46e1e9bffa",
+      "alternate_arms_completed": [
+        "A1-N",
+        "A1-S"
+      ]
+    },
+    {
+      "receipt": "20260202000606",
+      "issuer": "한패스",
+      "canonical_c_sha256": "aec56a6af09a3a7324a1192339b3cc0a5d5c7cdcaf227d81cd764fe0053f3f2d",
+      "alternate_c_sha256": "c786ec4602c518416dad824831304a6a2027d22ce0d0c8fff532190e07247626",
+      "packet_bytes_identical": false,
+      "alternate_disposition": "independent_exploratory_c_and_selectors_with_canonical_a0_reuse",
+      "canonical_a0_sha256": "be357dd9bb3c4d9c540254872fd70bb39a9174ae8e14e858dee82c395ad9004f",
+      "alternate_a0_sha256": "be357dd9bb3c4d9c540254872fd70bb39a9174ae8e14e858dee82c395ad9004f",
+      "alternate_c_response_sha256": "53e6734a0893c66c3fbdb5f1496f409952affc26b845842dd7487d96119d47d7",
+      "alternate_arms_completed": [
+        "A1-N",
+        "A1-S"
+      ]
+    },
+    {
+      "receipt": "20260626000715",
+      "issuer": "기도산업",
+      "canonical_c_sha256": "ab7f9d5802f1db02041536f52da55d0dcc3bb412ddd5a5f5ebac37d2dce9c53e",
+      "alternate_c_sha256": "7fda635df972acc361dd248e369c160606aaba3d2d6a45d295ef1300383c40cf",
+      "packet_bytes_identical": false,
+      "alternate_disposition": "independent_exploratory_c_and_selectors_with_canonical_a0_reuse",
+      "canonical_a0_sha256": "3b3698ac7b8d80a32e0dd0e35141b2ae440a04dedc272f5c2029a7c79272c7b7",
+      "alternate_a0_sha256": "3b3698ac7b8d80a32e0dd0e35141b2ae440a04dedc272f5c2029a7c79272c7b7",
+      "alternate_c_response_sha256": "11928488b27b8b3c2d0a60baee4b9b9ce4cbcd8f09010bc045fbf288fa77056b",
+      "alternate_arms_completed": [
+        "A1-N",
+        "A1-S"
+      ]
+    },
+    {
+      "receipt": "20260827001060",
+      "issuer": "진코스텍",
+      "canonical_c_sha256": "d74f17f6c88e3cd65015d86a85da640a17f788a06ed2c7f8b8cbc7dc696c65e6",
+      "alternate_c_sha256": "0055c70f66d9b9781fe558a212d559877feaf05da54229e0fe7299f2ff194d50",
+      "packet_bytes_identical": false,
+      "alternate_disposition": "independent_exploratory_c_and_selectors_with_canonical_a0_reuse",
+      "canonical_a0_sha256": "3d0ce44736b9dcc0d86e83cbe4cfcd6cf5b35d4507eb14571f4d27ac3c146723",
+      "alternate_a0_sha256": "3d0ce44736b9dcc0d86e83cbe4cfcd6cf5b35d4507eb14571f4d27ac3c146723",
+      "alternate_c_response_sha256": "09b54c8992709306775cd4732bbf7612328421df816d1119e8238927bfe4dd40",
+      "alternate_arms_completed": [
+        "A1-N",
+        "A1-S"
+      ]
+    },
+    {
+      "receipt": "20260904000286",
+      "issuer": "크리에이츠",
+      "canonical_c_sha256": "2b1990edbd505aa9322deb19021a688c0f6481a1b9e6e7b21bad3de0b1916d39",
+      "alternate_c_sha256": "e65e8a1e3273ff90d2d78bf4c2abd7f1fab3664e17e4309127386c9524952a6e",
+      "packet_bytes_identical": false,
+      "alternate_disposition": "strict_ready_before_exploratory_call",
+      "canonical_a0_sha256": "ea6be88ec2f0e66c793d514185c945b2b8fbc07125dc259dce8c17b269e36416",
+      "alternate_a0_sha256": null,
+      "alternate_c_response_sha256": null,
+      "alternate_arms_completed": []
+    },
+    {
+      "receipt": "20260907000305",
+      "issuer": "엠에스바이오",
+      "canonical_c_sha256": "a72784fecaf64fe92e32b3969c68523612d4fea9902217f00171b61777d71951",
+      "alternate_c_sha256": "7d2bc06c34b80a3ecd6328bf2d44f8f0eaf2597cb7062652ee804f03acf22e54",
+      "packet_bytes_identical": false,
+      "alternate_disposition": "strict_ready_before_exploratory_call",
+      "canonical_a0_sha256": "e88c7c65f4f06d4124da8928b0c77de464a97b1a66492c687a59cb2b2402b02e",
+      "alternate_a0_sha256": null,
+      "alternate_c_response_sha256": null,
+      "alternate_arms_completed": []
+    },
+    {
+      "receipt": "20261001000579",
+      "issuer": "동원파츠",
+      "canonical_c_sha256": "8dc12dec91fb17ff7da273c22fa9ab69d272a2d037cf1ef88e55f481763b8cb3",
+      "alternate_c_sha256": "f239462357d33efeb92335d2df13a7d060446ceedb5f838713e3d9a38c65a6e1",
+      "packet_bytes_identical": false,
+      "alternate_disposition": "strict_ready_before_exploratory_call",
+      "canonical_a0_sha256": "b9fbf87e42f84fe0c551704d4e40dcd39c0c89eafc3698fc209fa63a41181736",
+      "alternate_a0_sha256": null,
+      "alternate_c_response_sha256": null,
+      "alternate_arms_completed": []
+    },
+    {
+      "receipt": "20261002000390",
+      "issuer": "케이엠에프",
+      "canonical_c_sha256": "2715a1b2b8d29877bbe911b9d071199c0efdb41bae5cddae5f14cc1ca351282e",
+      "alternate_c_sha256": "3d22a62e2647c0868542a0e55884b3351d860507ed9364c977119c785abe99b7",
+      "packet_bytes_identical": false,
+      "alternate_disposition": "independent_exploratory_c_and_selectors_with_canonical_a0_reuse",
+      "canonical_a0_sha256": "168283c1c47868b82e2021d18ed2ee135eacaac1ff8b79f296dd5cf0868428e1",
+      "alternate_a0_sha256": "168283c1c47868b82e2021d18ed2ee135eacaac1ff8b79f296dd5cf0868428e1",
+      "alternate_c_response_sha256": "88e53168523b55ea0abfa41a1798fc73d8608689feb8843dedb8c7520cc8c40d",
+      "alternate_arms_completed": [
+        "A1-N",
+        "A1-S"
+      ]
+    },
+    {
+      "receipt": "20261008000649",
+      "issuer": "영광와이케이엠씨",
+      "canonical_c_sha256": "378534d357405873031fca21d7a50a7af0fb1a0ff46b85ca64540233d6826d87",
+      "alternate_c_sha256": "c7b3370fb18c399bd352fbcf8b4fbc7cad38afd23b6e4fcd5694befe1ec15dfd",
+      "packet_bytes_identical": false,
+      "alternate_disposition": "independent_exploratory_c_and_selectors_with_canonical_a0_reuse",
+      "canonical_a0_sha256": "818c68fb89c1e44a69dfce3da71654c752065d39ec673e66e7ca90b982ce2a29",
+      "alternate_a0_sha256": "818c68fb89c1e44a69dfce3da71654c752065d39ec673e66e7ca90b982ce2a29",
+      "alternate_c_response_sha256": "95f49dc8b6c1cafe74026e24171a974ce8d5206652bbc282c85b91e2790f9e8a",
+      "alternate_arms_completed": [
+        "A1-N",
+        "A1-S"
+      ]
+    },
+    {
+      "receipt": "20261016000412",
+      "issuer": "씨앤엠",
+      "canonical_c_sha256": "a88af9d11dd08d4031f2a5e591d6f2a36a65b96b01303b4f147aa41a9dfcd313",
+      "alternate_c_sha256": "f2c6bf07d3f726efff2fabf6a43159c1ce162f8c5ff8c244763a8c51651355b3",
+      "packet_bytes_identical": false,
+      "alternate_disposition": "strict_ready_before_exploratory_call",
+      "canonical_a0_sha256": "77803017e901f30ae8c7e0d077e5f2531fcb540ad26f07767363ef62c57538cd",
+      "alternate_a0_sha256": null,
+      "alternate_c_response_sha256": null,
+      "alternate_arms_completed": []
+    }
+  ]
+}

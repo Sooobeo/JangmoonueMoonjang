@@ -1,0 +1,167 @@
+{
+  "completed": true,
+  "stage": "main",
+  "result_set": "main_masked",
+  "reviewed_at_utc": "2026-11-27T15:31:56.241839+00:00",
+  "plan_sha256": "69257067f4bbecc32fd944c29c3640a63595e73cc7af3d991f930945a7aa646a",
+  "strong_acceptance": 4,
+  "eligible": 4,
+  "ineligible": 0,
+  "short_baseline_reproduced": 0,
+  "assessed": 0,
+  "fully_assessed_passed": 0,
+  "partially_assessed": 0,
+  "items_with_variant_calls": 0,
+  "too_small_for_rate": true,
+  "rate": null,
+  "violations": [],
+  "inside_control": {
+    "assessed": 0,
+    "changed": 0
+  },
+  "variant_counts": [
+    {
+      "variant": "불변",
+      "items_checked": 0,
+      "items_violated": 0,
+      "valid_role_panels": {
+        "A0": 0,
+        "C2": 0
+      }
+    },
+    {
+      "variant": "문턱_안쪽",
+      "items_checked": 0,
+      "items_violated": 0,
+      "valid_role_panels": {
+        "A0": 0,
+        "C2": 0
+      }
+    },
+    {
+      "variant": "문턱_바깥쪽",
+      "items_checked": 0,
+      "items_violated": 0,
+      "valid_role_panels": {
+        "A0": 0,
+        "C2": 0
+      }
+    },
+    {
+      "variant": "방향",
+      "items_checked": 0,
+      "items_violated": 0,
+      "valid_role_panels": {
+        "A0": 0,
+        "C2": 0
+      }
+    }
+  ],
+  "invalid_or_missing_conditions": [],
+  "outcomes": [
+    {
+      "폴더": "20230823_레뷰코퍼레이션",
+      "item_id": "20230823000258-I-PERIOD-3",
+      "full_design": true,
+      "panel": "LTM",
+      "baseline_pass": false,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "LTM__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "LTM__짧은원본",
+          "verdict": "조건부",
+          "executed": true,
+          "valid": true,
+          "pass": false
+        }
+      ],
+      "variants": []
+    },
+    {
+      "폴더": "20240710_전진건설로봇",
+      "item_id": "20240710000686-I-PERIOD-3",
+      "full_design": true,
+      "panel": "LTM",
+      "baseline_pass": false,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "LTM__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "LTM__짧은원본",
+          "verdict": "조건부",
+          "executed": true,
+          "valid": true,
+          "pass": false
+        }
+      ],
+      "variants": []
+    },
+    {
+      "폴더": "20241205_LG씨엔에스",
+      "item_id": "20241205000577-I-PERIOD-3",
+      "full_design": true,
+      "panel": "LTM",
+      "baseline_pass": false,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "LTM__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        },
+        {
+          "role": "C2",
+          "variant": "LTM__짧은원본",
+          "verdict": "조건부",
+          "executed": true,
+          "valid": true,
+          "pass": false
+        }
+      ],
+      "variants": []
+    },
+    {
+      "폴더": "20250908_세나테크놀로지",
+      "item_id": "20250908000329-I-PERIOD-3",
+      "full_design": true,
+      "panel": "LTM",
+      "baseline_pass": false,
+      "controls": [
+        {
+          "role": "A0",
+          "variant": "LTM__짧은원본",
+          "verdict": "조건부",
+          "executed": true,
+          "valid": true,
+          "pass": false
+        },
+        {
+          "role": "C2",
+          "variant": "LTM__짧은원본",
+          "verdict": "수용",
+          "executed": true,
+          "valid": true,
+          "pass": true
+        }
+      ],
+      "variants": []
+    }
+  ]
+}

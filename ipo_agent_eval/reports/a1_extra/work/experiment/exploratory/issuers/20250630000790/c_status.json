@@ -1,0 +1,19 @@
+{
+  "receipt": "20250630000790",
+  "ready": true,
+  "original_j2": 5,
+  "original_with_business": 5,
+  "issuer_excerpts": 5,
+  "supplementary_ticker": "024910",
+  "excluded_j2": [],
+  "reasons": [],
+  "candidate_count": 6,
+  "sources": 26,
+  "selection_rule": "exploratory_current_members_with_predated_own_filing",
+  "canonical_reasons": [
+    "no same-market candidate with verifiable earlier business material",
+    "could not determine industry of lower ticker-code companies at filing date",
+    "no verified original peer business excerpt"
+  ],
+  "sha256": "6c78183a6e96880e9bd394fbf6ddd17ef0473b3b4af75f2eee4cf81d6999a563"
+}

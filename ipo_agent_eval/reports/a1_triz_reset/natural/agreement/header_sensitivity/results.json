@@ -1,0 +1,287 @@
+{
+  "arms": {
+    "corrected_three": {
+      "concordance": {
+        "score": 1.0,
+        "pairs": 13,
+        "weighted_correct": 13
+      },
+      "rank_order": [
+        "20261110000330-09",
+        "20261110000330-14",
+        "20261110000330-05",
+        "20261110000330-08",
+        "20261110000330-01",
+        "20261110000330-10",
+        "20261110000330-02",
+        "20261110000330-12",
+        "20261110000330-13",
+        "20261110000330-11",
+        "20261110000330-03",
+        "20261110000330-04",
+        "20261110000330-06",
+        "20261110000330-07"
+      ],
+      "operating": [
+        "20261110000330-14"
+      ],
+      "fixed_k": [
+        "20261110000330-09"
+      ],
+      "waiting": [
+        "20261110000330-05",
+        "20261110000330-08"
+      ],
+      "operating_outcome": {
+        "count": 1,
+        "material_found": [],
+        "material_missed": [
+          "20261110000330-09"
+        ],
+        "pending_outside": [],
+        "recall": 0.0,
+        "miss_count_bounds": [
+          1,
+          1
+        ]
+      },
+      "fixed_outcome": {
+        "count": 1,
+        "material_found": [
+          "20261110000330-09"
+        ],
+        "material_missed": [],
+        "pending_outside": [],
+        "recall": 1.0,
+        "miss_count_bounds": [
+          0,
+          0
+        ]
+      }
+    },
+    "strict_two": {
+      "concordance": {
+        "score": 1.0,
+        "pairs": 13,
+        "weighted_correct": 13
+      },
+      "rank_order": [
+        "20261110000330-09",
+        "20261110000330-05",
+        "20261110000330-08",
+        "20261110000330-14",
+        "20261110000330-10",
+        "20261110000330-01",
+        "20261110000330-12",
+        "20261110000330-11",
+        "20261110000330-03",
+        "20261110000330-13",
+        "20261110000330-04",
+        "20261110000330-02",
+        "20261110000330-06",
+        "20261110000330-07"
+      ],
+      "operating": [
+        "20261110000330-05"
+      ],
+      "fixed_k": [
+        "20261110000330-09"
+      ],
+      "waiting": [
+        "20261110000330-08"
+      ],
+      "operating_outcome": {
+        "count": 1,
+        "material_found": [],
+        "material_missed": [
+          "20261110000330-09"
+        ],
+        "pending_outside": [],
+        "recall": 0.0,
+        "miss_count_bounds": [
+          1,
+          1
+        ]
+      },
+      "fixed_outcome": {
+        "count": 1,
+        "material_found": [
+          "20261110000330-09"
+        ],
+        "material_missed": [],
+        "pending_outside": [],
+        "recall": 1.0,
+        "miss_count_bounds": [
+          0,
+          0
+        ]
+      }
+    },
+    "without_three": {
+      "concordance": {
+        "score": 1.0,
+        "pairs": 13,
+        "weighted_correct": 13
+      },
+      "rank_order": [
+        "20261110000330-09",
+        "20261110000330-05",
+        "20261110000330-08",
+        "20261110000330-14",
+        "20261110000330-10",
+        "20261110000330-01",
+        "20261110000330-11",
+        "20261110000330-12",
+        "20261110000330-13",
+        "20261110000330-02",
+        "20261110000330-03",
+        "20261110000330-04",
+        "20261110000330-06",
+        "20261110000330-07"
+      ],
+      "operating": [
+        "20261110000330-09"
+      ],
+      "fixed_k": [
+        "20261110000330-09"
+      ],
+      "waiting": [
+        "20261110000330-05",
+        "20261110000330-08",
+        "20261110000330-14"
+      ],
+      "operating_outcome": {
+        "count": 1,
+        "material_found": [
+          "20261110000330-09"
+        ],
+        "material_missed": [],
+        "pending_outside": [],
+        "recall": 1.0,
+        "miss_count_bounds": [
+          0,
+          0
+        ]
+      },
+      "fixed_outcome": {
+        "count": 1,
+        "material_found": [
+          "20261110000330-09"
+        ],
+        "material_missed": [],
+        "pending_outside": [],
+        "recall": 1.0,
+        "miss_count_bounds": [
+          0,
+          0
+        ]
+      }
+    },
+    "without_two": {
+      "concordance": {
+        "score": 1.0,
+        "pairs": 13,
+        "weighted_correct": 13
+      },
+      "rank_order": [
+        "20261110000330-09",
+        "20261110000330-05",
+        "20261110000330-14",
+        "20261110000330-08",
+        "20261110000330-10",
+        "20261110000330-11",
+        "20261110000330-12",
+        "20261110000330-13",
+        "20261110000330-01",
+        "20261110000330-06",
+        "20261110000330-04",
+        "20261110000330-03",
+        "20261110000330-02",
+        "20261110000330-07"
+      ],
+      "operating": [
+        "20261110000330-09"
+      ],
+      "fixed_k": [
+        "20261110000330-09"
+      ],
+      "waiting": [
+        "20261110000330-05",
+        "20261110000330-14",
+        "20261110000330-08"
+      ],
+      "operating_outcome": {
+        "count": 1,
+        "material_found": [
+          "20261110000330-09"
+        ],
+        "material_missed": [],
+        "pending_outside": [],
+        "recall": 1.0,
+        "miss_count_bounds": [
+          0,
+          0
+        ]
+      },
+      "fixed_outcome": {
+        "count": 1,
+        "material_found": [
+          "20261110000330-09"
+        ],
+        "material_missed": [],
+        "pending_outside": [],
+        "recall": 1.0,
+        "miss_count_bounds": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "usage": {
+    "attempts": 20,
+    "known_usage": 20,
+    "unknown_or_pending": 0,
+    "known_standard_usd": 0.191942,
+    "accounted_ceiling_usd": 0.21974875
+  },
+  "groups": {
+    "trials": {
+      "requests": 12,
+      "input_tokens": 5150,
+      "output_tokens": 2751,
+      "cumulative_service_seconds": 56.589946200023405,
+      "standard_uncached_estimated_usd": 0.018905
+    },
+    "corrected_three": {
+      "requests": 2,
+      "input_tokens": 26725,
+      "output_tokens": 3554,
+      "cumulative_service_seconds": 51.342801400023745,
+      "standard_uncached_estimated_usd": 0.044495
+    },
+    "strict_two": {
+      "requests": 2,
+      "input_tokens": 26910,
+      "output_tokens": 3018,
+      "cumulative_service_seconds": 42.78977309999755,
+      "standard_uncached_estimated_usd": 0.042
+    },
+    "without_three": {
+      "requests": 2,
+      "input_tokens": 26129,
+      "output_tokens": 3320,
+      "cumulative_service_seconds": 46.31557400000747,
+      "standard_uncached_estimated_usd": 0.042729
+    },
+    "without_two": {
+      "requests": 2,
+      "input_tokens": 26313,
+      "output_tokens": 3500,
+      "cumulative_service_seconds": 51.47314170000027,
+      "standard_uncached_estimated_usd": 0.043813
+    }
+  },
+  "all_wire_digests_checked": 20,
+  "distinct_ids": 20
+}

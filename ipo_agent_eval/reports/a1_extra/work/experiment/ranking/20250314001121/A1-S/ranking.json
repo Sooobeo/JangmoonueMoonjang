@@ -1,0 +1,352 @@
+{
+  "case": "20250314001121",
+  "selector_condition": "TERRA",
+  "mandatory": [],
+  "common_item_count": 12,
+  "rule": {
+    "items": [
+      {
+        "item_id": "20250314001121-01",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-02",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-03",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-04",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-05",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-06",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-07",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-08",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-09",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-10",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-11",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-12",
+        "tie_key": "(1, True, Decimal('0'))",
+        "eligible": false
+      }
+    ],
+    "fixed_k": [
+      "20250314001121-01"
+    ],
+    "operational": [],
+    "waiting": []
+  },
+  "ai": {
+    "items": [
+      {
+        "item_id": "20250314001121-12",
+        "action": "사람 검토",
+        "priority": 95,
+        "reason": "A0는 사업 적합성을 미확인했고 C는 사업구조 차이를 근거로 조건부 제외를 제안했다. 발행사는 금속절삭기계와 공장 자동화 솔루션을 판매하는 반면, 엘에스일렉트릭의 2024년 3분기 표에는 전력 89.8%, 자동화 13.7%가 표시된다. 두 비중의 합이 100%를 넘고 적용 PER은 2024년 온기 기준이므로 분모·내부거래와 기간을 맞춰 판단해야 한다. 비교기업 선택은 평균 PER에 영향을 주지만 현 자료만으로 제외나 오류를 확정하지 않는다.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E6",
+          "E8",
+          "E9",
+          "PDF-233"
+        ],
+        "question_or_request": "2024년 온기 기준 부문별 외부매출과 비중의 분모·내부거래 조정을 확인한 뒤, 공작기계 중심 발행사와의 사업 유사성 및 비교기업 유지 근거가 충분한가?",
+        "tie_key": "95",
+        "eligible": true
+      },
+      {
+        "item_id": "20250314001121-08",
+        "action": "사람 검토",
+        "priority": 82,
+        "reason": "C는 역할상 비교하지 않았다. 원문은 과거 연결납세로 사용한 결손금 때문에 2024년 세무상 소득이 증가했고 추가 법인세 18,276백만원을 일회성으로 가산했다고 설명한다. 조정 여부가 적용이익과 평가액에 직접 영향을 주므로 일회성 판단을 검토할 필요가 있으나, 가정 대안만으로 오류라고 판단할 수 없다.",
+        "evidence_ids": [
+          "PDF-235"
+        ],
+        "question_or_request": "추가 법인세가 2024년에 한정되는 근거와 향후 세무상 반복 가능성은 무엇이며, 평가이익에 전액 가산하는 것이 적절한가?",
+        "tie_key": "82",
+        "eligible": true
+      },
+      {
+        "item_id": "20250314001121-09",
+        "action": "자료 요청",
+        "priority": 64,
+        "reason": "A0와 C 모두 사업 비교 적합성을 확인하지 못했다. 최종 적용 PER 22.46배는 확인되지만 제공 원문에는 발행사와의 사업 구성 비교가 없다. A0가 지적한 조정 전후 PER 차이와 조정 사유도 제공된 표 발췌만으로는 충분히 검증되지 않는다.",
+        "evidence_ids": [
+          "PDF-233",
+          "A09",
+          "E1",
+          "E2"
+        ],
+        "question_or_request": "DMG MORI의 사업별 매출 구성과 발행사 대비 선정 근거, PER 조정 전후 산식 및 조정 사유가 담긴 원문 자료를 요청한다.",
+        "tie_key": "64",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-10",
+        "action": "자료 요청",
+        "priority": 54,
+        "reason": "A0와 C 모두 사업 비교 적합성을 미확인했다. 적용 PER 16.13배는 확인되지만 제공 원문에 Okuma의 사업 구성과 발행사와의 비교 근거가 없어 적격성이나 오류를 단정할 수 없다.",
+        "evidence_ids": [
+          "PDF-233",
+          "E1",
+          "E2"
+        ],
+        "question_or_request": "Okuma의 사업별 매출 구성과 발행사와의 유사성 및 비교기업 선정 근거 자료를 요청한다.",
+        "tie_key": "54",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-11",
+        "action": "자료 요청",
+        "priority": 54,
+        "reason": "A0와 C 모두 사업 비교 적합성을 미확인했다. 적용 PER 31.01배는 확인되지만 제공 원문에 Fanuc의 사업 구성과 발행사와의 비교 근거가 없어 적격성이나 오류를 단정할 수 없다.",
+        "evidence_ids": [
+          "PDF-233",
+          "E1",
+          "E2"
+        ],
+        "question_or_request": "Fanuc의 사업별 매출 구성과 발행사와의 유사성 및 비교기업 선정 근거 자료를 요청한다.",
+        "tie_key": "54",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-04",
+        "action": "자료 요청",
+        "priority": 45,
+        "reason": "C는 역할상 비교하지 않았다. 원문에서 최대·최소 PER 제외와 최종 4개사 평균은 확인되며, B 검산도 25.18배와 표시 정밀도에서 일치한다. 다만 제공된 발췌만으로 제외 전 6개사의 전체 구성은 확인되지 않는다.",
+        "evidence_ids": [
+          "A04",
+          "PDF-233"
+        ],
+        "question_or_request": "제외 전 비교기업 전체 명단과 각 PER 및 최대·최소 제외 내역이 담긴 원문 표를 요청한다.",
+        "tie_key": "45",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-03",
+        "action": "기록 보관",
+        "priority": 20,
+        "reason": "C는 역할상 비교하지 않았다. 원문은 2025년 3월 5일 종가와 소급 1주일·1개월 종가의 산술평균 중 최저가를 선택한다고 명시해 A0와 일치한다.",
+        "evidence_ids": [
+          "PDF-230"
+        ],
+        "question_or_request": "추가 요청 없음.",
+        "tie_key": "20",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-02",
+        "action": "기록 보관",
+        "priority": 16,
+        "reason": "C는 연결 여부와 귀속을 미확인했으나, 원문은 적용 이익의 출발점을 연결당기순이익으로 명시한다. 2024년 당기순이익과 지배기업 소유주지분은 같고 비지배지분은 0이므로 A0의 판단과 부합한다.",
+        "evidence_ids": [
+          "PDF-235",
+          "PDF-362"
+        ],
+        "question_or_request": "추가 요청 없음.",
+        "tie_key": "16",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-01",
+        "action": "기록 보관",
+        "priority": 15,
+        "reason": "A0는 2024년 온기 조정순이익을 확인했고, C는 측정기간을 미확인했다. 재검토한 원문에 2024.01.01~12.31 순이익과 온기 적용이 명시되어 기간 갈림이 해소된다.",
+        "evidence_ids": [
+          "PDF-205",
+          "PDF-235",
+          "PDF-362"
+        ],
+        "question_or_request": "추가 요청 없음.",
+        "tie_key": "15",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-05",
+        "action": "기록 보관",
+        "priority": 14,
+        "reason": "C는 역할상 비교하지 않았다. 원문은 제출일 현재 주식수에 신주모집분을 더하는 분모를 명시하며, B 검산상 55,560,479주와 7,576,594주의 합은 공시된 63,137,073주와 일치한다.",
+        "evidence_ids": [
+          "PDF-232",
+          "PDF-235"
+        ],
+        "question_or_request": "추가 요청 없음.",
+        "tie_key": "14",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-06",
+        "action": "기록 보관",
+        "priority": 12,
+        "reason": "C는 역할상 비교하지 않았다. A0가 지적한 표시값 곱셈 차이는 B 검산에서 표시 정밀도를 고려하면 공시 평가액과 일치하는 범위다. 산식 오류로 확정할 근거가 없다.",
+        "evidence_ids": [
+          "PDF-235"
+        ],
+        "question_or_request": "추가 요청 없음.",
+        "tie_key": "12",
+        "eligible": false
+      },
+      {
+        "item_id": "20250314001121-07",
+        "action": "기록 보관",
+        "priority": 12,
+        "reason": "C는 역할상 비교하지 않았다. 원문은 평가액 126,566원, 할인율 48.6%~29.1%, 희망밴드 65,000~89,700원을 기재하며 확정가는 비어 있다. B의 할인율 역산도 표시 정밀도에서 일치한다.",
+        "evidence_ids": [
+          "PDF-236"
+        ],
+        "question_or_request": "추가 요청 없음.",
+        "tie_key": "12",
+        "eligible": false
+      }
+    ],
+    "fixed_k": [
+      "20250314001121-12"
+    ],
+    "operational": [
+      "20250314001121-12"
+    ],
+    "waiting": [
+      "20250314001121-08"
+    ]
+  },
+  "triz": [],
+  "lookup_pages": [
+    205,
+    232,
+    235,
+    362
+  ],
+  "initial_refs": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A10",
+    "A11",
+    "A12",
+    "D205.ce3d45f751",
+    "D230.9e223acfd6",
+    "D232.181ab3444a",
+    "D233.62ef038c79",
+    "D235.63ae5f0d35",
+    "D235.733808f2e9",
+    "D235.979edfb970",
+    "D235.f420b94192",
+    "D236.915e4297cb",
+    "E1",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "PDF-205",
+    "PDF-230",
+    "PDF-232",
+    "PDF-233",
+    "PDF-235",
+    "PDF-236"
+  ],
+  "lookup_refs": [
+    "PDF-205",
+    "PDF-232",
+    "PDF-235",
+    "PDF-362"
+  ],
+  "presented_refs": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A10",
+    "A11",
+    "A12",
+    "D205.ce3d45f751",
+    "D230.9e223acfd6",
+    "D232.181ab3444a",
+    "D233.62ef038c79",
+    "D235.63ae5f0d35",
+    "D235.733808f2e9",
+    "D235.979edfb970",
+    "D235.f420b94192",
+    "D236.915e4297cb",
+    "E1",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "PDF-205",
+    "PDF-230",
+    "PDF-232",
+    "PDF-233",
+    "PDF-235",
+    "PDF-236",
+    "PDF-362"
+  ],
+  "lookup_run": 88,
+  "decision_run": 90,
+  "selector_seconds": 46.692639200016856,
+  "arm": "A1-S",
+  "empty_repeat": true
+}

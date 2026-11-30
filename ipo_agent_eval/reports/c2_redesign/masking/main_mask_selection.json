@@ -1,0 +1,281 @@
+{
+  "decision_date": "2026-11-28",
+  "fallback_folders": [
+    "20230915_유진테크놀로지",
+    "20230927_에스와이스틸텍",
+    "20231222_에이피알",
+    "20260202_한패스",
+    "20260827_진코스텍",
+    "20260907_엠에스바이오",
+    "20261002_케이엠에프",
+    "20261016_씨앤엠"
+  ],
+  "amended_folders": [
+    "20230823_레뷰코퍼레이션",
+    "20230911_비아이매트릭스",
+    "20230912_워트",
+    "20230915_에이직랜드",
+    "20230918_스톰테크",
+    "20230925_에코아이",
+    "20240305_노브랜드",
+    "20240621_산일전기",
+    "20240710_전진건설로봇",
+    "20241010_사이냅소프트",
+    "20241118_모티브링크",
+    "20241129_피아이이",
+    "20241205_LG씨엔에스",
+    "20241213_위너스일렉",
+    "20250107_엘케이켐",
+    "20250120_더즌",
+    "20250207_에이유브랜즈",
+    "20250314_디엔솔루션즈",
+    "20250320_원일티엔아이",
+    "20250324_바이오비쥬",
+    "20250325_달바글로벌",
+    "20250616_삼양컴텍",
+    "20250625_에스엔시스",
+    "20250627_제이피아이헬스케어",
+    "20250630_한라캐스트",
+    "20250908_세나테크놀로지",
+    "20250908_이노테크",
+    "20251001_씨엠티엑스",
+    "20251223_액스비스",
+    "20260626_기도산업",
+    "20260904_크리에이츠",
+    "20261001_동원파츠",
+    "20261008_영광와이케이엠씨"
+  ],
+  "reason_by_folder": {
+    "20230915_유진테크놀로지": [
+      {
+        "literal": "삼성SDI",
+        "used": "대형 이차전지 고객사",
+        "source_paragraphs": [
+          "C2-p009",
+          "C2-p008"
+        ],
+        "source_evidence": "발행사 매출처로도 나오지만 후보 D 원문은 삼성SDI와 대용량 믹서를 공동개발하였다고 기술한다.",
+        "impact": "발행사 고객과 후보 공동개발 상대의 역할을 고객사 하나로 좁힌다.",
+        "affected_paragraphs": [
+          "C2-p008",
+          "C2-p009",
+          "C2-p014",
+          "C2-p376"
+        ],
+        "source_packet_sha256": "4c9bcf439e976a0c3029a6522bef246e610e90d67179a3a30a584a78e7faa589",
+        "amended_packet_sha256": "6b1e0bcf6c0eac598c172c89b9d083d86672abf62875555073f04822bc907290"
+      }
+    ],
+    "20230927_에스와이스틸텍": [
+      {
+        "literal": "NRC 공법",
+        "used": "비철거형 합성거푸집 공법",
+        "source_paragraphs": [
+          "C2-p295",
+          "C2-p296",
+          "C2-p335",
+          "C2-p284"
+        ],
+        "source_evidence": "기둥과 보를 공장에서 제작해 현장에 설치하는 공법으로 기재한다.",
+        "impact": "원래 공개된 공법 설명에 없는 거푸집·비철거형 기술을 덧붙인다.",
+        "affected_paragraphs": [
+          "C2-p284",
+          "C2-p295",
+          "C2-p298",
+          "C2-p335"
+        ],
+        "source_packet_sha256": "91f8c6ad75a6f50d292ae6ffcc69546f2ae6008738b8d8778b58cd3eec2b84bb",
+        "amended_packet_sha256": "5046eceb4a827e6bfd8b2e791316e90d73f79feccb116b08da7ff4d9d2f02046"
+      }
+    ],
+    "20231222_에이피알": [
+      {
+        "literal": "스케덤",
+        "used": "스킨케어 브랜드",
+        "source_paragraphs": [
+          "C2-p389",
+          "C2-p403",
+          "C2-p411"
+        ],
+        "source_evidence": "개인용 미용기기 및 화장품 사업으로 분류하며 기기 제품의 작동 방식도 기재한다.",
+        "impact": "화장품만 남기는 분류가 미용기기 사업 범위를 좁힌다.",
+        "affected_paragraphs": [
+          "C2-p389",
+          "C2-p403",
+          "C2-p411"
+        ],
+        "source_packet_sha256": "a94b752d1c2dcb2ae98e6c0239ffcbf9de0096286522e1e89a2cc045fbb8a79a",
+        "amended_packet_sha256": "145c7de547c86cfad851bec2dce05988d7506c4bf602037fc46e1cc7980dc320"
+      }
+    ],
+    "20260202_한패스": [
+      {
+        "literal": "오케스트라",
+        "used": "금융 솔루션 제품 A",
+        "source_evidence": "여러 채널용 플랫폼을 구축하는 개발 도구다.",
+        "impact": "구축·개발 도구를 일반 금융 솔루션으로 바꾼다.",
+        "affected_paragraphs": [
+          "C2-p177"
+        ],
+        "source_paragraphs": [
+          "C2-p177"
+        ],
+        "source_packet_sha256": "b1836640c61fef2a61d533856665ca7666dfc636b319daf7810b986d1b884c7d",
+        "amended_packet_sha256": "c5ebcbb499ba853d6bc30e0446cbe7808785a5b08daae477921a38b8727ee632"
+      },
+      {
+        "literal": "파로스",
+        "used": "금융 솔루션 제품 C",
+        "source_evidence": "클라우드 기반 중소기업용 ERP로 기재한다.",
+        "impact": "ERP 제품군을 일반 금융 제품군으로 바꾼다.",
+        "affected_paragraphs": [
+          "C2-p178"
+        ],
+        "source_paragraphs": [
+          "C2-p178"
+        ],
+        "source_packet_sha256": "b1836640c61fef2a61d533856665ca7666dfc636b319daf7810b986d1b884c7d",
+        "amended_packet_sha256": "c5ebcbb499ba853d6bc30e0446cbe7808785a5b08daae477921a38b8727ee632"
+      },
+      {
+        "literal": "프라임케어",
+        "used": "보안·관리 서비스",
+        "source_paragraphs": [
+          "C2-p264",
+          "C2-p289"
+        ],
+        "source_evidence": "EAI 시스템 원격 유지보수·튜닝 서비스다.",
+        "impact": "유지보수의 구체적 유형을 일반 보안·관리로 바꾼다.",
+        "affected_paragraphs": [
+          "C2-p264",
+          "C2-p288",
+          "C2-p289",
+          "C2-p290",
+          "C2-p291",
+          "C2-p292",
+          "C2-p293",
+          "C2-p295",
+          "C2-p296",
+          "C2-p297"
+        ],
+        "source_packet_sha256": "b1836640c61fef2a61d533856665ca7666dfc636b319daf7810b986d1b884c7d",
+        "amended_packet_sha256": "c5ebcbb499ba853d6bc30e0446cbe7808785a5b08daae477921a38b8727ee632"
+      }
+    ],
+    "20260827_진코스텍": [
+      {
+        "literal": "OGM",
+        "used": "화장품 맞춤 제조 방식",
+        "source_paragraphs": [
+          "C2-p318"
+        ],
+        "source_evidence": "판매 국가의 트렌드, 유통구조, 법적 규제를 고려한 글로벌 토탈 서비스라고 한다.",
+        "impact": "생산뿐 아니라 유통·규제 대응까지 포함하는 사업 범위를 제조로 좁힌다.",
+        "affected_paragraphs": [
+          "C2-p318"
+        ],
+        "source_packet_sha256": "1e6793009d55baae31ff492080d1e5f99df032c3870a7b106dc5e623d1286097",
+        "amended_packet_sha256": "8184c4dd693746eaa46ecd5d0fc0a568a3eeaf63d7e14a0b40c5585ab7ff2bca"
+      }
+    ],
+    "20260907_엠에스바이오": [
+      {
+        "literal": "마이젠",
+        "used": "인체조직·콜라겐 제품",
+        "source_paragraphs": [
+          "C2-p018",
+          "C2-p019"
+        ],
+        "source_evidence": "돼지 피부 유래 콜라겐을 사용하여 인대·건·근육 등 연부조직을 재건하는 제품이다.",
+        "impact": "동물 유래 소재에 인체조직 분류를 도입한다.",
+        "affected_paragraphs": [
+          "C2-p018",
+          "C2-p019"
+        ],
+        "source_packet_sha256": "2013c768222000aaed77ae0f7fcf2bcc84ca70df99cf1c52fba91724aaacacc8",
+        "amended_packet_sha256": "786529c9c5cc0e2d15981e0e10d9e0173da64bcdc94165ba6097e373abae7ace"
+      }
+    ],
+    "20261002_케이엠에프": [
+      {
+        "literal": "K-NUTRA",
+        "used": "건강기능식품 관계사",
+        "source_evidence": "동일 회사의 브랜드 사업으로 기재하며 관계사로 표시하지 않는다.",
+        "impact": "상품 브랜드를 다른 회사로 바꿔 주체가 달라진다.",
+        "affected_paragraphs": [
+          "C2-p135"
+        ],
+        "source_paragraphs": [
+          "C2-p135"
+        ],
+        "source_packet_sha256": "0b305c40c41f35e81232e687ef56e18b3341b445f2d2720c2779ea7b11423fde",
+        "amended_packet_sha256": "62944102f049c36c0332d929846ced720003be0c2eea01f13fe6b865a4d50ba1"
+      }
+    ],
+    "20261016_씨앤엠": [
+      {
+        "literal": "삼성전기",
+        "used": "전자부품 제조 공급사",
+        "source_paragraphs": [
+          "C2-p184",
+          "C2-p295",
+          "C2-p298",
+          "C2-p331"
+        ],
+        "source_evidence": "후보 C 표에서는 고객이며 후보 E는 공식 파트너이자 과거 사업부 양도 상대라고 설명한다.",
+        "impact": "문단마다 다른 관계를 공급사 하나로 바꾼다.",
+        "affected_paragraphs": [
+          "C2-p184",
+          "C2-p295",
+          "C2-p298",
+          "C2-p331"
+        ],
+        "source_packet_sha256": "ab8db0b62eb0047aacca3043a2333869a8705467554dc2ddb112fd6c33c17ba2",
+        "amended_packet_sha256": "5225c2a573fac2eb55fcaf78fe36ba0e0f126fc18100a663b9c84cb6e5163f2b"
+      }
+    ]
+  },
+  "pilot_status": {
+    "20230818_에스엘에스바이오": {
+      "status": "base",
+      "reason": "레디큐의 원래 C2-p306/p328은 건강기능식품·컨슈머헬스 범주만 제시한다. 원자료 비교후보-02 사업의내용에서 숙취 언급이 없으며, 보정은 숙취 용도를 추가했다.",
+      "source_paragraphs": [
+        "C2-p301",
+        "C2-p306",
+        "C2-p328"
+      ],
+      "literal": "레디큐",
+      "used": "숙취 관련 컨슈머헬스 제품"
+    },
+    "20230822_한싹": {
+      "status": "base",
+      "reason": "eWalker 계열에는 인터넷 접속관리뿐 아니라 정보 유출 방지, 웹 방어, VPN 제품이 있다. 일괄적인 접속관리 제품군 치환이 독립된 제품 기능을 좁힌다.",
+      "source_paragraphs": [
+        "C2-p370",
+        "C2-p395",
+        "C2-p396",
+        "C2-p397",
+        "C2-p398"
+      ],
+      "literal": "eWalker",
+      "used": "인터넷 접속관리 제품군"
+    },
+    "20240621_티디에스팜": {
+      "status": "masked",
+      "reason": "상표와 제품 유형 치환의 약효·제형이 원내용과 일치한다. 유한화학의 원료의약품 제조 관계는 같은 날짜의 비교후보-04 사업자료 123행에서 확인된다. 위너프의 3챔버는 보정 전 C2-p391에 명시된다.",
+      "source_paragraphs": [
+        "C2-p391",
+        "C2-p493"
+      ]
+    }
+  },
+  "pilot_fallback_folders": [
+    "20230818_에스엘에스바이오",
+    "20230822_한싹"
+  ],
+  "policy": "회사 단위로 최초 정제본 또는 한 번 보정한 입력을 선택한다. 선택한 입력과 일치하는 재식별 결과 및 세 C2 조건만 해당 회사 분석에 연결한다. 보정에서 판단 근거의 사업 범위, 제품 소재 또는 기업 간 관계가 변한 회사는 최초 정제본을 사용한다.",
+  "evidence_used": "최초 정제본, 보정본, 그리고 필요한 경우 최초 공시 원자료만 비교했다. 모델의 문항 판정이나 재검사 성패는 열지 않았다.",
+  "mask_manifest": "ipo_agent_eval/reports/c2_redesign/masking/main_overlay_manifest.json",
+  "mask_manifest_sha256": "e191244fa6ce5d47432ac1b84bc03b42ce4c0c73f2f26c139ebd19080f220f1a",
+  "normalized_pilot_condition_equality_checks": 12
+}

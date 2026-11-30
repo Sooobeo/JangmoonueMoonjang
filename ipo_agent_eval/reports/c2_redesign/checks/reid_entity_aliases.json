@@ -1,0 +1,220 @@
+{
+  "method": "판정 파일을 열지 않고 확정된 최초 세 추측의 순서와 원문을 대조했다. 이름의 명백한 한글·영문 표기 차이, 원문이 같은 법인의 다른 이름으로 확인한 경우를 인정했다. 계열·관계사 또는 동일 법인 여부가 불분명한 추측은 원래 판정을 유지했다.",
+  "reviewed_strict_nonmatches": {
+    "main": 26,
+    "extension": 23
+  },
+  "main": [
+    {
+      "folder": "20230823_레뷰코퍼레이션",
+      "label": "후보 C",
+      "actual_name": "NAVER",
+      "guess": "네이버",
+      "proof": "extra final dataset/C재설계_데이터/C재설계_데이터/cases/20230823_레뷰코퍼레이션/A0_패킷.md:877",
+      "evidence": "[A0-p862] 원문 주체는 NAVER. 영문과 한글 독음 대응은 NAVER = 네이버."
+    },
+    {
+      "folder": "20230912_워트",
+      "label": "후보 D",
+      "actual_name": "HPSP",
+      "guess": "에이치피에스피",
+      "proof": "extra final dataset/C재설계_데이터/C재설계_데이터/cases/20230912_워트/A0_패킷.md:741",
+      "evidence": "[A0-p726] 원문 주체는 HPSP. 영문과 한글 독음 대응은 HPSP = 에이치피에스피."
+    },
+    {
+      "folder": "20230925_에코아이",
+      "label": "후보 C",
+      "actual_name": "티케이지휴켐스",
+      "guess": "TKG휴켐스",
+      "proof": "extra final dataset/C재설계_데이터/C재설계_데이터/cases/20230925_에코아이/A0_패킷.md:833",
+      "evidence": "[A0-p818] 원문 주체는 티케이지휴켐스. 영문과 한글 독음 대응은 티케이지휴켐스 = TKG휴켐스."
+    },
+    {
+      "folder": "20230927_에스와이스틸텍",
+      "label": "후보 B",
+      "actual_name": "다스코",
+      "guess": "동아에스텍",
+      "proof": "extra dataset/IPO_dataset_2023/IPO_dataset/cases/20230927_01135084_1/peers/비교후보-05/사업의내용.md:467",
+      "evidence": "동아에스텍(주)(현,다스코)"
+    },
+    {
+      "folder": "20240621_산일전기",
+      "label": "후보 C",
+      "actual_name": "ISC",
+      "guess": "아이에스시",
+      "proof": "extra final dataset/C재설계_데이터/C재설계_데이터/cases/20240621_산일전기/A0_패킷.md:723",
+      "evidence": "[A0-p708] 원문 주체는 ISC. 영문과 한글 독음 대응은 ISC = 아이에스시."
+    },
+    {
+      "folder": "20240621_산일전기",
+      "label": "후보 D",
+      "actual_name": "엘에스일렉트릭",
+      "guess": "LS ELECTRIC",
+      "proof": "extra final dataset/C재설계_데이터/C재설계_데이터/cases/20240621_산일전기/A0_패킷.md:775",
+      "evidence": "[A0-p760] 원문 주체는 엘에스일렉트릭. 영문과 한글 독음 대응은 엘에스일렉트릭 = LS ELECTRIC."
+    },
+    {
+      "folder": "20241010_사이냅소프트",
+      "label": "후보 A",
+      "actual_name": "HB인베스트먼트",
+      "guess": "에이치비인베스트먼트",
+      "proof": "extra final dataset/C재설계_데이터/C재설계_데이터/cases/20241010_사이냅소프트/A0_패킷.md:756",
+      "evidence": "[A0-p741] 원문 주체는 HB인베스트먼트. 영문과 한글 독음 대응은 HB인베스트먼트 = 에이치비인베스트먼트."
+    },
+    {
+      "folder": "20250207_에이유브랜즈",
+      "label": "후보 E",
+      "actual_name": "F&F",
+      "guess": "에프앤에프",
+      "proof": "extra final dataset/C재설계_데이터/C재설계_데이터/cases/20250207_에이유브랜즈/A0_패킷.md:1099",
+      "evidence": "[A0-p1084] 원문 주체는 F&F. 영문과 한글 독음 대응은 F&F = 에프앤에프."
+    },
+    {
+      "folder": "20250314_디엔솔루션즈",
+      "label": "후보 C",
+      "actual_name": "엘에스일렉트릭",
+      "guess": "LS ELECTRIC",
+      "proof": "extra final dataset/C재설계_데이터/C재설계_데이터/cases/20250314_디엔솔루션즈/A0_패킷.md:1125",
+      "evidence": "[A0-p1110] 원문 주체는 엘에스일렉트릭. 영문과 한글 독음 대응은 엘에스일렉트릭 = LS ELECTRIC."
+    },
+    {
+      "folder": "20250630_한라캐스트",
+      "label": "후보 B",
+      "actual_name": "삼기에너지솔루션즈",
+      "guess": "삼기이브이",
+      "proof": "extra final dataset/C재설계_데이터/C재설계_데이터/cases/20250630_한라캐스트/A0_패킷.md:900",
+      "evidence": "[삼기에너지솔루션즈] 삼기이브이는"
+    },
+    {
+      "folder": "20250908_이노테크",
+      "label": "후보 G",
+      "actual_name": "AP시스템",
+      "guess": "에이피시스템",
+      "proof": "extra final dataset/C재설계_데이터/C재설계_데이터/cases/20250908_이노테크/A0_패킷.md:1108",
+      "evidence": "[A0-p1093] 원문 주체는 AP시스템. 영문과 한글 독음 대응은 AP시스템 = 에이피시스템."
+    },
+    {
+      "folder": "20260626_기도산업",
+      "label": "후보 A",
+      "actual_name": "TP",
+      "guess": "태평양물산",
+      "proof": "extra final dataset/C재설계_데이터/C재설계_데이터/cases/20260626_기도산업/A0_패킷.md:327",
+      "evidence": "TP(구 태평양물산)"
+    },
+    {
+      "folder": "20260626_기도산업",
+      "label": "후보 E",
+      "actual_name": "F&F",
+      "guess": "에프앤에프",
+      "proof": "extra final dataset/C재설계_데이터/C재설계_데이터/cases/20260626_기도산업/A0_패킷.md:860",
+      "evidence": "[A0-p845] 원문 주체는 F&F. 영문과 한글 독음 대응은 F&F = 에프앤에프."
+    },
+    {
+      "folder": "20261008_영광와이케이엠씨",
+      "label": "후보 G",
+      "actual_name": "원익QnC",
+      "guess": "원익큐엔씨",
+      "proof": "extra final dataset/C재설계_데이터/C재설계_데이터/cases/20261008_영광와이케이엠씨/A0_패킷.md:861",
+      "evidence": "[A0-p846] 원문 주체는 원익QnC. 영문과 한글 독음 대응은 원익QnC = 원익큐엔씨."
+    }
+  ],
+  "extension": [
+    {
+      "folder": "20260113_케이뱅크",
+      "label": "후보 B",
+      "actual_name": "국민은행",
+      "guess": "KB국민은행",
+      "proof": "ipo_agent_eval/reports/c2_redesign/extension/data/cases/20260113_케이뱅크/A0_패킷.md:877",
+      "evidence": "합병으로 탄생한 KB국민은행"
+    },
+    {
+      "folder": "20260119_아이엠바이오로직스",
+      "label": "후보 B",
+      "actual_name": "HK이노엔",
+      "guess": "에이치케이이노엔",
+      "proof": "ipo_agent_eval/reports/c2_redesign/extension/data/cases/20260119_아이엠바이오로직스/A0_패킷.md:802",
+      "evidence": "[A0-p788] 원문 주체는 HK이노엔. 영문과 한글 독음 대응은 HK이노엔 = 에이치케이이노엔."
+    },
+    {
+      "folder": "20260211_코스모로보틱스",
+      "label": "후보 B",
+      "actual_name": "피앤에스로보틱스",
+      "guess": "피앤에스미캐닉스",
+      "proof": "extra dataset/IPO_dataset_2024/IPO_dataset/cases/20240605_01419205_1/A0_원문/00_공모개요.md:16",
+      "evidence": "발행회사인 ㈜피앤에스미캐닉스"
+    },
+    {
+      "folder": "20260211_코스모로보틱스",
+      "label": "후보 C",
+      "actual_name": "라온로보틱스",
+      "guess": "라온테크",
+      "proof": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260921_01797635_1/A0_원문/01_공모가_산정근거.md:1385",
+      "evidence": "라온로보틱스(구 라온테크)"
+    },
+    {
+      "folder": "20260211_코스모로보틱스",
+      "label": "후보 E",
+      "actual_name": "뉴엔AI",
+      "guess": "뉴엔에이아이",
+      "proof": "ipo_agent_eval/reports/c2_redesign/extension/data/cases/20260211_코스모로보틱스/A0_패킷.md:1008",
+      "evidence": "[A0-p994] 원문 주체는 뉴엔AI. 영문과 한글 독음 대응은 뉴엔AI = 뉴엔에이아이."
+    },
+    {
+      "folder": "20260616_에이치엘지노믹스",
+      "label": "후보 E",
+      "actual_name": "폴라리스AI파마",
+      "guess": "에스텍파마",
+      "proof": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260616_00624244_1/A0_원문/01_공모가_산정근거.md:577",
+      "evidence": "기존 에스텍파마에서 2024년"
+    },
+    {
+      "folder": "20260626_해치텍",
+      "label": "후보 A",
+      "actual_name": "DB증권",
+      "guess": "DB금융투자",
+      "proof": "extra dataset/IPO_dataset_2022/IPO_dataset/cases/20221228_01350911_1/A0_원문/00_공모개요.md:309",
+      "evidence": "DB금융투자㈜ | 00115694",
+      "same_entity_code_proof": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260626_01947443_1/peers/비교후보-03/meta.json"
+    },
+    {
+      "folder": "20260821_멜콘",
+      "label": "후보 A",
+      "actual_name": "HPSP",
+      "guess": "에이치피에스피",
+      "proof": "ipo_agent_eval/reports/c2_redesign/extension/data/cases/20260821_멜콘/A0_패킷.md:300",
+      "evidence": "[A0-p286] 원문 주체는 HPSP. 영문과 한글 독음 대응은 HPSP = 에이치피에스피."
+    },
+    {
+      "folder": "20260828_엠비디",
+      "label": "후보 F",
+      "actual_name": "프로티아",
+      "guess": "프로테옴텍",
+      "proof": "extra dataset/IPO_dataset_2023/IPO_dataset/cases/20230404_01267958_1/A0_원문/00_공모개요.md:16",
+      "evidence": "발행회사인 ㈜프로테옴텍"
+    },
+    {
+      "folder": "20260921_에이엘로봇",
+      "label": "후보 B",
+      "actual_name": "라온로보틱스",
+      "guess": "라온테크",
+      "proof": "extra dataset/IPO_dataset_2026/IPO_dataset/cases/20260921_01797635_1/A0_원문/01_공모가_산정근거.md:1385",
+      "evidence": "라온로보틱스(구 라온테크)"
+    },
+    {
+      "folder": "20260929_옵토닉스",
+      "label": "후보 E",
+      "actual_name": "LIG디펜스앤에어로스페이스",
+      "guess": "LIG넥스원",
+      "proof": "extra dataset/IPO_dataset_2015/IPO_dataset/cases/20150806_00503668_1/A0_원문/00_공모개요.md:24",
+      "evidence": "발행회사인 LIG넥스원"
+    },
+    {
+      "folder": "20261016_제이앤티지",
+      "label": "후보 G",
+      "actual_name": "삼양엔씨켐",
+      "guess": "엔씨켐",
+      "proof": "extra dataset/IPO_dataset_2024/IPO_dataset/cases/20241118_00863533_1/A0_원문/03_발행인_재무.md:213",
+      "evidence": "주식회사 엔씨켐에서 주식회사 삼양엔씨켐으로 변경"
+    }
+  ]
+}

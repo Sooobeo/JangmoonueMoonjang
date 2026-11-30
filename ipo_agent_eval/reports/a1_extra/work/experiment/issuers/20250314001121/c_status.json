@@ -1,0 +1,31 @@
+{
+  "receipt": "20250314001121",
+  "ready": true,
+  "original_j2": 4,
+  "original_with_business": 1,
+  "issuer_excerpts": 5,
+  "supplementary_ticker": "000490",
+  "excluded_j2": [
+    {
+      "item_id": "20250314001121-09",
+      "name": "DMG MORI Aktiengesellschaft",
+      "reason": "unique domestic ticker unavailable"
+    },
+    {
+      "item_id": "20250314001121-10",
+      "name": "Okuma Corporation",
+      "reason": "unique domestic ticker unavailable"
+    },
+    {
+      "item_id": "20250314001121-11",
+      "name": "Fanuc Corporation",
+      "reason": "unique domestic ticker unavailable"
+    }
+  ],
+  "reasons": [],
+  "candidate_count": 2,
+  "sources": 13,
+  "selection_rule": "canonical_historical_order",
+  "canonical_reasons": [],
+  "sha256": "2839472f813ca49c7522840858e30d566ce654319fc51c0caaf8453f08497205"
+}

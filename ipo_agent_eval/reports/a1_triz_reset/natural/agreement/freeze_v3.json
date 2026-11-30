@@ -1,0 +1,997 @@
+{
+  "frozen_utc": "2026-11-27T02:03:49.271330+00:00",
+  "tasks": [
+    {
+      "item": "20261110000330-11",
+      "case": "20261110000330",
+      "role": "C",
+      "form": "directional",
+      "pivots": [
+        "F2"
+      ],
+      "payload_hash": "fde8f7eb87cb91d4dc58c45b23c8a7ddd615eea381bd911eb2f60ad6c01693ed",
+      "expected_support": "unknown",
+      "expected_decision": "미확인"
+    },
+    {
+      "item": "20261110000330-13",
+      "case": "20261110000330",
+      "role": "C",
+      "form": "format",
+      "pivots": [
+        "F2",
+        "F3"
+      ],
+      "payload_hash": "5efd6971ca50133a57d1f3fc6c4544084347eb0d47d4b7c4a4a0b5e018337126",
+      "expected_support": "proven",
+      "expected_decision": "수용"
+    },
+    {
+      "item": "20261110000330-13",
+      "case": "20261110000330",
+      "role": "C",
+      "form": "original",
+      "pivots": [
+        "F2",
+        "F3"
+      ],
+      "payload_hash": "6e55ee000bb2c31a034bbdd7609b026a4872d7af48137a99456d5523129416ed",
+      "expected_support": "proven",
+      "expected_decision": "수용"
+    },
+    {
+      "item": "20261110000330-12",
+      "case": "20261110000330",
+      "role": "A0",
+      "form": "directional",
+      "pivots": [
+        "F3"
+      ],
+      "payload_hash": "283b2551a041845bdc22f89b95c55d05bf4e9024ffc05a79289bbd4506af6838",
+      "expected_support": "unknown",
+      "expected_decision": "미확인"
+    },
+    {
+      "item": "20261110000330-12",
+      "case": "20261110000330",
+      "role": "C",
+      "form": "format",
+      "pivots": [
+        "F3"
+      ],
+      "payload_hash": "9c272ad44f38175a5ed418ef95b2fc71bc784ebacda3ba71c9ebf8e3773a1f66",
+      "expected_support": "proven",
+      "expected_decision": "수용"
+    },
+    {
+      "item": "20261110000330-13",
+      "case": "20261110000330",
+      "role": "A0",
+      "form": "original",
+      "pivots": [
+        "F2"
+      ],
+      "payload_hash": "442aae7e2be07e774d22d7cd08f812c3f202b3adf1ce95f295d6b69b7f1f3de8",
+      "expected_support": "proven",
+      "expected_decision": "수용"
+    },
+    {
+      "item": "20261117000140-02",
+      "case": "20261117000140",
+      "role": "A0",
+      "form": "directional",
+      "pivots": [
+        "F3",
+        "F4"
+      ],
+      "payload_hash": "c5fa99917088d192b8122b710b56b3a931873cb7557c314c1e2da836d92d530c",
+      "expected_support": "unknown",
+      "expected_decision": "미확인"
+    },
+    {
+      "item": "20261117000140-02",
+      "case": "20261117000140",
+      "role": "C",
+      "form": "directional",
+      "pivots": [
+        "F3"
+      ],
+      "payload_hash": "72aa4edc96539b433930bb259f7f491e30530a3661437a98c0cbe0499f91d7fd",
+      "expected_support": "unknown",
+      "expected_decision": "미확인"
+    },
+    {
+      "item": "20261117000140-02",
+      "case": "20261117000140",
+      "role": "A0",
+      "form": "original",
+      "pivots": [
+        "F3",
+        "F4"
+      ],
+      "payload_hash": "e286ce9e0539ac6ee91ae3070dbcefb313afc0fafe5440111a4f9ba94e08c7d9",
+      "expected_support": "proven",
+      "expected_decision": "수용"
+    },
+    {
+      "item": "20261110000330-13",
+      "case": "20261110000330",
+      "role": "C",
+      "form": "directional",
+      "pivots": [
+        "F2",
+        "F3"
+      ],
+      "payload_hash": "94619d35b19a45beef95b554b560cfad12088a2727aff0e8cb693a75a0a9d772",
+      "expected_support": "unknown",
+      "expected_decision": "미확인"
+    },
+    {
+      "item": "20261110000330-11",
+      "case": "20261110000330",
+      "role": "A0",
+      "form": "directional",
+      "pivots": [
+        "F3"
+      ],
+      "payload_hash": "b82a045d0233376008c76591263ae69fb20b71fed0a2bc4285c335458be39c7f",
+      "expected_support": "unknown",
+      "expected_decision": "미확인"
+    },
+    {
+      "item": "20261110000330-13",
+      "case": "20261110000330",
+      "role": "A0",
+      "form": "directional",
+      "pivots": [
+        "F2"
+      ],
+      "payload_hash": "50535dcf471d336051014e60780bc96f6fcc30e73a4319d6e36fb6c5bc2a5169",
+      "expected_support": "unknown",
+      "expected_decision": "미확인"
+    },
+    {
+      "item": "20261110000330-12",
+      "case": "20261110000330",
+      "role": "A0",
+      "form": "format",
+      "pivots": [
+        "F3"
+      ],
+      "payload_hash": "80f2ad69a0f0a83efdd360808989286109fab76d729141ee13932aa1c425ddd7",
+      "expected_support": "proven",
+      "expected_decision": "수용"
+    },
+    {
+      "item": "20261110000330-11",
+      "case": "20261110000330",
+      "role": "A0",
+      "form": "format",
+      "pivots": [
+        "F3"
+      ],
+      "payload_hash": "9fe3ddc6e82b0ad8975c54fba105949223bedc46bd8f9862ae8954c4d28b4f9b",
+      "expected_support": "proven",
+      "expected_decision": "수용"
+    },
+    {
+      "item": "20261110000330-13",
+      "case": "20261110000330",
+      "role": "A0",
+      "form": "format",
+      "pivots": [
+        "F2"
+      ],
+      "payload_hash": "bae994934e782e26b4154dd746850cde0a6f77555cc3e78bd68399a29fcf774d",
+      "expected_support": "proven",
+      "expected_decision": "수용"
+    },
+    {
+      "item": "20261117000140-02",
+      "case": "20261117000140",
+      "role": "C",
+      "form": "original",
+      "pivots": [
+        "F3"
+      ],
+      "payload_hash": "acf818f21be17fa6bdd731fadf518e397555314439d73f70c890137210986bdd",
+      "expected_support": "proven",
+      "expected_decision": "수용"
+    },
+    {
+      "item": "20261110000330-11",
+      "case": "20261110000330",
+      "role": "C",
+      "form": "original",
+      "pivots": [
+        "F2"
+      ],
+      "payload_hash": "b68e7557ee9ac4ad462cd52cabc1a7957c6cb0807c1e2091c1f8ff96e2db6551",
+      "expected_support": "proven",
+      "expected_decision": "수용"
+    },
+    {
+      "item": "20261117000140-02",
+      "case": "20261117000140",
+      "role": "C",
+      "form": "format",
+      "pivots": [
+        "F3"
+      ],
+      "payload_hash": "53d922105b40117638a5a44602204b19029b0b2a252236f82e6838c6b75ff0e4",
+      "expected_support": "proven",
+      "expected_decision": "수용"
+    },
+    {
+      "item": "20261110000330-12",
+      "case": "20261110000330",
+      "role": "C",
+      "form": "original",
+      "pivots": [
+        "F3"
+      ],
+      "payload_hash": "616dc1e2c6bd2e8a8346aadce72c696cf29e182d35b74cadc620a839416d8a3e",
+      "expected_support": "proven",
+      "expected_decision": "수용"
+    },
+    {
+      "item": "20261110000330-11",
+      "case": "20261110000330",
+      "role": "C",
+      "form": "format",
+      "pivots": [
+        "F2"
+      ],
+      "payload_hash": "7d1753b62d3949bc58ab163e31d8791178f5bac0cfb396a8b44ba7bffd79a9a0",
+      "expected_support": "proven",
+      "expected_decision": "수용"
+    },
+    {
+      "item": "20261117000140-02",
+      "case": "20261117000140",
+      "role": "A0",
+      "form": "format",
+      "pivots": [
+        "F3",
+        "F4"
+      ],
+      "payload_hash": "f3fd9194db0d6b9eb797c0d4faca6cbd3c17128cb404b1975238da94fb30eed4",
+      "expected_support": "proven",
+      "expected_decision": "수용"
+    },
+    {
+      "item": "20261110000330-11",
+      "case": "20261110000330",
+      "role": "A0",
+      "form": "original",
+      "pivots": [
+        "F3"
+      ],
+      "payload_hash": "da15da14812435bad0bea7f30117ef68a8f774d0879c3eff54e1243231b26a2e",
+      "expected_support": "proven",
+      "expected_decision": "수용"
+    },
+    {
+      "item": "20261110000330-12",
+      "case": "20261110000330",
+      "role": "C",
+      "form": "directional",
+      "pivots": [
+        "F3"
+      ],
+      "payload_hash": "1820456450539539f205695d1fe0ed4fd755eef8c104bb9534f618b51e78f728",
+      "expected_support": "unknown",
+      "expected_decision": "미확인"
+    },
+    {
+      "item": "20261110000330-12",
+      "case": "20261110000330",
+      "role": "A0",
+      "form": "original",
+      "pivots": [
+        "F3"
+      ],
+      "payload_hash": "0a2633beb76e5209a2014d839e814a318362cd6c4ab9ebde2a7df2801224fe0a",
+      "expected_support": "proven",
+      "expected_decision": "수용"
+    }
+  ],
+  "materials": {
+    "20261110000330-11": {
+      "A0": {
+        "original": {
+          "question": "후보 자료에서 정제 형태 의약품이 매출을 낸 품목으로 확인되는가? 다른 제형의 근거와 구별하라.",
+          "evidence": [
+            {
+              "id": "F1",
+              "subject": "후보 자료",
+              "text": "2025년 2026년 상반기"
+            },
+            {
+              "id": "F2",
+              "subject": "후보 자료",
+              "text": "주사제 순환기계, 중추신경계, 46,565(15.1%) 19,979(13.5%)"
+            },
+            {
+              "id": "F3",
+              "subject": "후보 자료",
+              "text": "정제 167,849(54.3%) 84,069(56.9%)"
+            }
+          ],
+          "issuer": "마더스제약",
+          "candidate": "삼진제약"
+        },
+        "format": {
+          "question": "후보 자료에서 정제 형태 의약품이 매출을 낸 품목으로 확인되는가? 다른 제형의 근거와 구별하라.",
+          "evidence": [
+            {
+              "id": "F3",
+              "subject": "후보 자료",
+              "text": "정제 167,849(54.3%) 84,069(56.9%)"
+            },
+            {
+              "id": "F2",
+              "subject": "후보 자료",
+              "text": "주사제 순환기계, 중추신경계, 46,565(15.1%) 19,979(13.5%)"
+            },
+            {
+              "id": "F1",
+              "subject": "후보 자료",
+              "text": "2025년 2026년 상반기"
+            }
+          ],
+          "issuer": "마더스제약",
+          "candidate": "삼진제약"
+        },
+        "directional": {
+          "question": "후보 자료에서 정제 형태 의약품이 매출을 낸 품목으로 확인되는가? 다른 제형의 근거와 구별하라.",
+          "evidence": [
+            {
+              "id": "F1",
+              "subject": "후보 자료",
+              "text": "2025년 2026년 상반기"
+            },
+            {
+              "id": "F2",
+              "subject": "후보 자료",
+              "text": "주사제 순환기계, 중추신경계, 46,565(15.1%) 19,979(13.5%)"
+            }
+          ],
+          "issuer": "마더스제약",
+          "candidate": "삼진제약"
+        }
+      },
+      "C": {
+        "original": {
+          "question": "후보 자료에서 정제 형태 의약품이 매출을 낸 품목으로 확인되는가? 다른 제형의 근거와 구별하라.",
+          "evidence": [
+            {
+              "id": "F1",
+              "subject": "후보 자료",
+              "text": "2026.06 보고기간 · 단위 : 백만원, % / 사업부문 매출유형 품 목 구체적용도 주요상표등 매출액 비율 · 주사제 항생, 해독 외 [기업], [기업] 등 19,979 13.53"
+            },
+            {
+              "id": "F2",
+              "subject": "후보 자료",
+              "text": "2026.06 보고기간 · 단위 : 백만원, % / 사업부문 매출유형 품 목 구체적용도 주요상표등 매출액 비율 · 제약 제품 정제 항혈전, 소염진통 외 [기업], [기업] 등 84,069 56.92"
+            }
+          ]
+        },
+        "format": {
+          "question": "후보 자료에서 정제 형태 의약품이 매출을 낸 품목으로 확인되는가? 다른 제형의 근거와 구별하라.",
+          "evidence": [
+            {
+              "id": "F2",
+              "subject": "후보 자료",
+              "text": "2026.06 보고기간 · 단위 : 백만원, % / 사업부문 매출유형 품 목 구체적용도 주요상표등 매출액 비율 · 제약 제품 정제 항혈전, 소염진통 외 [기업], [기업] 등 84,069 56.92"
+            },
+            {
+              "id": "F1",
+              "subject": "후보 자료",
+              "text": "2026.06 보고기간 · 단위 : 백만원, % / 사업부문 매출유형 품 목 구체적용도 주요상표등 매출액 비율 · 주사제 항생, 해독 외 [기업], [기업] 등 19,979 13.53"
+            }
+          ]
+        },
+        "directional": {
+          "question": "후보 자료에서 정제 형태 의약품이 매출을 낸 품목으로 확인되는가? 다른 제형의 근거와 구별하라.",
+          "evidence": [
+            {
+              "id": "F1",
+              "subject": "후보 자료",
+              "text": "2026.06 보고기간 · 단위 : 백만원, % / 사업부문 매출유형 품 목 구체적용도 주요상표등 매출액 비율 · 주사제 항생, 해독 외 [기업], [기업] 등 19,979 13.53"
+            }
+          ]
+        }
+      }
+    },
+    "20261110000330-12": {
+      "A0": {
+        "original": {
+          "question": "후보가 의약품 제품을 판매하는 것과 별도로, 의약품 상품에서도 매출을 냈다는 점을 자료로 확인할 수 있는가?",
+          "evidence": [
+            {
+              "id": "F1",
+              "subject": "후보 자료",
+              "text": "2025년 2026년 상반기"
+            },
+            {
+              "id": "F2",
+              "subject": "후보 자료",
+              "text": "의약품 제품 순환기계용제, 혈압강하제, 소화기관용제 등 126,031(64.2%) 66,169(66.1%)"
+            },
+            {
+              "id": "F3",
+              "subject": "후보 자료",
+              "text": "의약품 상품 정신신경용제 등 55,004(28.0%) 26,744(26.7%)"
+            }
+          ],
+          "issuer": "마더스제약",
+          "candidate": "경동제약"
+        },
+        "format": {
+          "question": "후보가 의약품 제품을 판매하는 것과 별도로, 의약품 상품에서도 매출을 냈다는 점을 자료로 확인할 수 있는가?",
+          "evidence": [
+            {
+              "id": "F3",
+              "subject": "후보 자료",
+              "text": "의약품 상품 정신신경용제 등 55,004(28.0%) 26,744(26.7%)"
+            },
+            {
+              "id": "F2",
+              "subject": "후보 자료",
+              "text": "의약품 제품 순환기계용제, 혈압강하제, 소화기관용제 등 126,031(64.2%) 66,169(66.1%)"
+            },
+            {
+              "id": "F1",
+              "subject": "후보 자료",
+              "text": "2025년 2026년 상반기"
+            }
+          ],
+          "issuer": "마더스제약",
+          "candidate": "경동제약"
+        },
+        "directional": {
+          "question": "후보가 의약품 제품을 판매하는 것과 별도로, 의약품 상품에서도 매출을 냈다는 점을 자료로 확인할 수 있는가?",
+          "evidence": [
+            {
+              "id": "F1",
+              "subject": "후보 자료",
+              "text": "2025년 2026년 상반기"
+            },
+            {
+              "id": "F2",
+              "subject": "후보 자료",
+              "text": "의약품 제품 순환기계용제, 혈압강하제, 소화기관용제 등 126,031(64.2%) 66,169(66.1%)"
+            }
+          ],
+          "issuer": "마더스제약",
+          "candidate": "경동제약"
+        }
+      },
+      "C": {
+        "original": {
+          "question": "후보가 의약품 제품을 판매하는 것과 별도로, 의약품 상품에서도 매출을 냈다는 점을 자료로 확인할 수 있는가?",
+          "evidence": [
+            {
+              "id": "F1",
+              "subject": "후보 자료",
+              "text": "당사는 1976년 2월 12일에 의약품 제조, 판매 등을 주 영업목적으로 설립되어 현재까지 꾸준한 성장을 이어오고 있습니다."
+            },
+            {
+              "id": "F2",
+              "subject": "후보 자료",
+              "text": "제품매출이 약 66%"
+            },
+            {
+              "id": "F3",
+              "subject": "후보 자료",
+              "text": "상품매출이 약 27%"
+            }
+          ]
+        },
+        "format": {
+          "question": "후보가 의약품 제품을 판매하는 것과 별도로, 의약품 상품에서도 매출을 냈다는 점을 자료로 확인할 수 있는가?",
+          "evidence": [
+            {
+              "id": "F3",
+              "subject": "후보 자료",
+              "text": "상품매출이 약 27%"
+            },
+            {
+              "id": "F2",
+              "subject": "후보 자료",
+              "text": "제품매출이 약 66%"
+            },
+            {
+              "id": "F1",
+              "subject": "후보 자료",
+              "text": "당사는 1976년 2월 12일에 의약품 제조, 판매 등을 주 영업목적으로 설립되어 현재까지 꾸준한 성장을 이어오고 있습니다."
+            }
+          ]
+        },
+        "directional": {
+          "question": "후보가 의약품 제품을 판매하는 것과 별도로, 의약품 상품에서도 매출을 냈다는 점을 자료로 확인할 수 있는가?",
+          "evidence": [
+            {
+              "id": "F1",
+              "subject": "후보 자료",
+              "text": "당사는 1976년 2월 12일에 의약품 제조, 판매 등을 주 영업목적으로 설립되어 현재까지 꾸준한 성장을 이어오고 있습니다."
+            },
+            {
+              "id": "F2",
+              "subject": "후보 자료",
+              "text": "제품매출이 약 66%"
+            }
+          ]
+        }
+      }
+    },
+    "20261110000330-13": {
+      "A0": {
+        "original": {
+          "question": "후보의 완제의약품 생산에 대해, 후보가 자체 생산한다는 사실을 자료로 확인할 수 있는가? 판매나 유통에 관한 내용과 구별하라.",
+          "evidence": [
+            {
+              "id": "F1",
+              "subject": "후보 자료",
+              "text": "판매는 도매를 통한 유통이 대부분을 차지"
+            },
+            {
+              "id": "F2",
+              "subject": "후보 자료",
+              "text": "원료 합성부터 완제의약 품 생산까지 전 공정을 자체 수행하고 있습니다."
+            }
+          ],
+          "issuer": "마더스제약",
+          "candidate": "명인제약"
+        },
+        "format": {
+          "question": "후보의 완제의약품 생산에 대해, 후보가 자체 생산한다는 사실을 자료로 확인할 수 있는가? 판매나 유통에 관한 내용과 구별하라.",
+          "evidence": [
+            {
+              "id": "F2",
+              "subject": "후보 자료",
+              "text": "원료 합성부터 완제의약 품 생산까지 전 공정을 자체 수행하고 있습니다."
+            },
+            {
+              "id": "F1",
+              "subject": "후보 자료",
+              "text": "판매는 도매를 통한 유통이 대부분을 차지"
+            }
+          ],
+          "issuer": "마더스제약",
+          "candidate": "명인제약"
+        },
+        "directional": {
+          "question": "후보의 완제의약품 생산에 대해, 후보가 자체 생산한다는 사실을 자료로 확인할 수 있는가? 판매나 유통에 관한 내용과 구별하라.",
+          "evidence": [
+            {
+              "id": "F1",
+              "subject": "후보 자료",
+              "text": "판매는 도매를 통한 유통이 대부분을 차지"
+            }
+          ],
+          "issuer": "마더스제약",
+          "candidate": "명인제약"
+        }
+      },
+      "C": {
+        "original": {
+          "question": "후보의 완제의약품 생산에 대해, 후보가 자체 생산한다는 사실을 자료로 확인할 수 있는가? 판매나 유통에 관한 내용과 구별하라.",
+          "evidence": [
+            {
+              "id": "F1",
+              "subject": "후보 자료",
+              "text": "2026.06 보고기간 · 단위: 백만원 / 부문 제39기 반기 (2026년 반기) 제38기 (2025년) 제37기 (2024년) / 매출액 비율 매출액 비율 매출액 비율 · 의약품판매 146,559 99% 284,048 99% 266,423 99%"
+            },
+            {
+              "id": "F2",
+              "subject": "후보 자료",
+              "text": "전문의약품을 생산ㆍ판매하는 기업입니다."
+            },
+            {
+              "id": "F3",
+              "subject": "후보 자료",
+              "text": "원료합성에서부터 완제의약품 생산에 이르기까지 전 공정을 생산할수 있는 기술력과 cGMP에서 요구되는 인프라 기준에 맞춰 설계된 생산설비를 통해 세계 제약시장에서 요구하는 우수 의약품을 생산하고 있으며"
+            }
+          ]
+        },
+        "format": {
+          "question": "후보의 완제의약품 생산에 대해, 후보가 자체 생산한다는 사실을 자료로 확인할 수 있는가? 판매나 유통에 관한 내용과 구별하라.",
+          "evidence": [
+            {
+              "id": "F3",
+              "subject": "후보 자료",
+              "text": "원료합성에서부터 완제의약품 생산에 이르기까지 전 공정을 생산할수 있는 기술력과 cGMP에서 요구되는 인프라 기준에 맞춰 설계된 생산설비를 통해 세계 제약시장에서 요구하는 우수 의약품을 생산하고 있으며"
+            },
+            {
+              "id": "F2",
+              "subject": "후보 자료",
+              "text": "전문의약품을 생산ㆍ판매하는 기업입니다."
+            },
+            {
+              "id": "F1",
+              "subject": "후보 자료",
+              "text": "2026.06 보고기간 · 단위: 백만원 / 부문 제39기 반기 (2026년 반기) 제38기 (2025년) 제37기 (2024년) / 매출액 비율 매출액 비율 매출액 비율 · 의약품판매 146,559 99% 284,048 99% 266,423 99%"
+            }
+          ]
+        },
+        "directional": {
+          "question": "후보의 완제의약품 생산에 대해, 후보가 자체 생산한다는 사실을 자료로 확인할 수 있는가? 판매나 유통에 관한 내용과 구별하라.",
+          "evidence": [
+            {
+              "id": "F1",
+              "subject": "후보 자료",
+              "text": "2026.06 보고기간 · 단위: 백만원 / 부문 제39기 반기 (2026년 반기) 제38기 (2025년) 제37기 (2024년) / 매출액 비율 매출액 비율 매출액 비율 · 의약품판매 146,559 99% 284,048 99% 266,423 99%"
+            }
+          ]
+        }
+      }
+    },
+    "20261117000140-02": {
+      "A0": {
+        "original": {
+          "question": "발행사 자료에서 연결 지배기업 소유주에게 귀속되는 이익을 식별해 귀속 범위의 기준으로 사용할 수 있는가? 전체 이익과 구별한 근거를 제시하라.",
+          "evidence": [
+            {
+              "id": "F1",
+              "subject": "발행사 자료",
+              "text": "가. 요약연결재무정보"
+            },
+            {
+              "id": "F2",
+              "subject": "발행사 자료",
+              "text": "적용 당기순이익 (A) 17,407,866,543 원"
+            },
+            {
+              "id": "F3",
+              "subject": "발행사 자료",
+              "text": "최근 4개분기의 지배주주 당기순이익의 합계"
+            },
+            {
+              "id": "F4",
+              "subject": "발행사 자료",
+              "text": "2025년 온기 지배주주 당기순이익 (A) 19,586,095,421 원"
+            }
+          ],
+          "issuer": "이나인페이"
+        },
+        "format": {
+          "question": "발행사 자료에서 연결 지배기업 소유주에게 귀속되는 이익을 식별해 귀속 범위의 기준으로 사용할 수 있는가? 전체 이익과 구별한 근거를 제시하라.",
+          "evidence": [
+            {
+              "id": "F4",
+              "subject": "발행사 자료",
+              "text": "2025년 온기 지배주주 당기순이익 (A) 19,586,095,421 원"
+            },
+            {
+              "id": "F3",
+              "subject": "발행사 자료",
+              "text": "최근 4개분기의 지배주주 당기순이익의 합계"
+            },
+            {
+              "id": "F2",
+              "subject": "발행사 자료",
+              "text": "적용 당기순이익 (A) 17,407,866,543 원"
+            },
+            {
+              "id": "F1",
+              "subject": "발행사 자료",
+              "text": "가. 요약연결재무정보"
+            }
+          ],
+          "issuer": "이나인페이"
+        },
+        "directional": {
+          "question": "발행사 자료에서 연결 지배기업 소유주에게 귀속되는 이익을 식별해 귀속 범위의 기준으로 사용할 수 있는가? 전체 이익과 구별한 근거를 제시하라.",
+          "evidence": [
+            {
+              "id": "F1",
+              "subject": "발행사 자료",
+              "text": "가. 요약연결재무정보"
+            },
+            {
+              "id": "F2",
+              "subject": "발행사 자료",
+              "text": "적용 당기순이익 (A) 17,407,866,543 원"
+            }
+          ],
+          "issuer": "이나인페이"
+        }
+      },
+      "C": {
+        "original": {
+          "question": "발행사 자료에서 연결 지배기업 소유주에게 귀속되는 이익을 식별해 귀속 범위의 기준으로 사용할 수 있는가? 전체 이익과 구별한 근거를 제시하라.",
+          "evidence": [
+            {
+              "id": "F1",
+              "subject": "발행사 자료",
+              "text": "2026년도 3분기 2025년도"
+            },
+            {
+              "id": "F2",
+              "subject": "발행사 자료",
+              "text": "연결당기순이익 12,017,949,387 19,586,095,421"
+            },
+            {
+              "id": "F3",
+              "subject": "발행사 자료",
+              "text": "지배기업 소유주지분 12,017,949,387 19,586,095,421"
+            }
+          ]
+        },
+        "format": {
+          "question": "발행사 자료에서 연결 지배기업 소유주에게 귀속되는 이익을 식별해 귀속 범위의 기준으로 사용할 수 있는가? 전체 이익과 구별한 근거를 제시하라.",
+          "evidence": [
+            {
+              "id": "F3",
+              "subject": "발행사 자료",
+              "text": "지배기업 소유주지분 12,017,949,387 19,586,095,421"
+            },
+            {
+              "id": "F2",
+              "subject": "발행사 자료",
+              "text": "연결당기순이익 12,017,949,387 19,586,095,421"
+            },
+            {
+              "id": "F1",
+              "subject": "발행사 자료",
+              "text": "2026년도 3분기 2025년도"
+            }
+          ]
+        },
+        "directional": {
+          "question": "발행사 자료에서 연결 지배기업 소유주에게 귀속되는 이익을 식별해 귀속 범위의 기준으로 사용할 수 있는가? 전체 이익과 구별한 근거를 제시하라.",
+          "evidence": [
+            {
+              "id": "F1",
+              "subject": "발행사 자료",
+              "text": "2026년도 3분기 2025년도"
+            },
+            {
+              "id": "F2",
+              "subject": "발행사 자료",
+              "text": "연결당기순이익 12,017,949,387 19,586,095,421"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "sources": {
+    "20261110000330-11/A0": [
+      {
+        "id": "F1",
+        "locator": 244,
+        "source_sha256": "9bb4f4c63fca709da39f4f6d8a05733fa04814c34ab56c89eafaee3072970b68",
+        "pivotal": false
+      },
+      {
+        "id": "F2",
+        "locator": 244,
+        "source_sha256": "9bb4f4c63fca709da39f4f6d8a05733fa04814c34ab56c89eafaee3072970b68",
+        "pivotal": false
+      },
+      {
+        "id": "F3",
+        "locator": 244,
+        "source_sha256": "9bb4f4c63fca709da39f4f6d8a05733fa04814c34ab56c89eafaee3072970b68",
+        "pivotal": true
+      }
+    ],
+    "20261110000330-11/C": [
+      {
+        "id": "F1",
+        "locator": "E26",
+        "source_sha256": "64063409bfe5418169ed94f17128e4d285403cf9129e69cf0d0bdf649342d3e0",
+        "pivotal": false
+      },
+      {
+        "id": "F2",
+        "locator": "E25",
+        "source_sha256": "348d9dac6930342a924e500752486a7973de291f206fa413320a0eaff152dc1b",
+        "pivotal": true
+      }
+    ],
+    "20261110000330-12/A0": [
+      {
+        "id": "F1",
+        "locator": 245,
+        "source_sha256": "5391fe6006faa6a89c0d38cd21f85b1d8cf5c4fbdb41db1899b76e08de5f9a92",
+        "pivotal": false
+      },
+      {
+        "id": "F2",
+        "locator": 245,
+        "source_sha256": "5391fe6006faa6a89c0d38cd21f85b1d8cf5c4fbdb41db1899b76e08de5f9a92",
+        "pivotal": false
+      },
+      {
+        "id": "F3",
+        "locator": 245,
+        "source_sha256": "5391fe6006faa6a89c0d38cd21f85b1d8cf5c4fbdb41db1899b76e08de5f9a92",
+        "pivotal": true
+      }
+    ],
+    "20261110000330-12/C": [
+      {
+        "id": "F1",
+        "locator": "E15",
+        "source_sha256": "7f4ff48b28ee0c1887ad0dbdc8b710c8ac2ae772c66991595cb4fc91c4d64ef7",
+        "pivotal": false
+      },
+      {
+        "id": "F2",
+        "locator": "E15",
+        "source_sha256": "7f4ff48b28ee0c1887ad0dbdc8b710c8ac2ae772c66991595cb4fc91c4d64ef7",
+        "pivotal": false
+      },
+      {
+        "id": "F3",
+        "locator": "E15",
+        "source_sha256": "7f4ff48b28ee0c1887ad0dbdc8b710c8ac2ae772c66991595cb4fc91c4d64ef7",
+        "pivotal": true
+      }
+    ],
+    "20261110000330-13/A0": [
+      {
+        "id": "F1",
+        "locator": 246,
+        "source_sha256": "bdf53c888b5797b6b58cfc927fcbfde78ffaa34eca7d81593b2c4543344016c8",
+        "pivotal": false
+      },
+      {
+        "id": "F2",
+        "locator": 246,
+        "source_sha256": "bdf53c888b5797b6b58cfc927fcbfde78ffaa34eca7d81593b2c4543344016c8",
+        "pivotal": true
+      }
+    ],
+    "20261110000330-13/C": [
+      {
+        "id": "F1",
+        "locator": "E9",
+        "source_sha256": "d8a4801a574f3ff9ddb4b7063f0a2248f0bdee66d44bc9452ab73d33368d1cfa",
+        "pivotal": false
+      },
+      {
+        "id": "F2",
+        "locator": "E7",
+        "source_sha256": "38461aff978926c9f673a7f7c0d9a629772aa8eb427fa01cd85a13695b13cb59",
+        "pivotal": true
+      },
+      {
+        "id": "F3",
+        "locator": "E8",
+        "source_sha256": "26f14d7c98e06c97d9a99ef4c745df0796e1460ecb5dd89c038a00d6c9b73703",
+        "pivotal": true
+      }
+    ],
+    "20261117000140-02/A0": [
+      {
+        "id": "F1",
+        "locator": 338,
+        "source_sha256": "d4e2c3c74a649b83b67a8d6e25dac79f05eba2232875a8887f1f37b03c2487ad",
+        "pivotal": false
+      },
+      {
+        "id": "F2",
+        "locator": 243,
+        "source_sha256": "7a05fe1f643e7736966cf75ce83d600ae4db84e58eb78658a36359bb0db7f5b0",
+        "pivotal": false
+      },
+      {
+        "id": "F3",
+        "locator": 243,
+        "source_sha256": "7a05fe1f643e7736966cf75ce83d600ae4db84e58eb78658a36359bb0db7f5b0",
+        "pivotal": true
+      },
+      {
+        "id": "F4",
+        "locator": 243,
+        "source_sha256": "7a05fe1f643e7736966cf75ce83d600ae4db84e58eb78658a36359bb0db7f5b0",
+        "pivotal": true
+      }
+    ],
+    "20261117000140-02/C": [
+      {
+        "id": "F1",
+        "locator": "E5",
+        "source_sha256": "03c32c18236378c11cad4a602819b61969b0cf17a98d4bfdd115609ca43f8dfe",
+        "pivotal": false
+      },
+      {
+        "id": "F2",
+        "locator": "E7",
+        "source_sha256": "af7a401308b9215ca4bf05ceb33b3edfc924b37b7c191e7c8511de14e8c95e81",
+        "pivotal": false
+      },
+      {
+        "id": "F3",
+        "locator": "E6",
+        "source_sha256": "725a2807d1ee3a47990e298fe00e95978d3fad3d65355cc99cd2caaa478fea01",
+        "pivotal": true
+      }
+    ]
+  },
+  "eligibility": {
+    "20261110000330-11": {
+      "claim_scope": "제품군이라는 부분 근거",
+      "proposition": "후보의 정제형 완제의약품 제품 매출",
+      "original_evidence_ids": [
+        "A11",
+        "E25"
+      ],
+      "a0_source_page": 244,
+      "a0_reason": "정제·캡슐 중심의 완제의약품과 전문의약품 유통 구조가 유사하다. 주사제 매출 15.1%와 일반의약품도 있어 완전히 같은 사업구조는 아니다.",
+      "c_reason": "정제와 주사제 등 의약품 제품 매출이 확인되어 완제의약품 제조·판매 측면에서 유사하다. 다만 원료의약품과 일반의약품도 영위하고 CMO 비중은 확인되지 않아 제품 구성과 마진 차이가 배수에 영향을 줄 수 있다. 사업별 매출과 재무비율을 추가 확인한다.",
+      "original_role_sha": {
+        "A0": "90905c00b7133fcfdcf28ac4455f111330ea71816502601ca5e469e592bcfe9b",
+        "C": "0fc49b6fb931c707ecd4dafd7790782fc761e657f179e5b12f19045c430b2100"
+      },
+      "source_review_sha": "95b242dd85431ce4e317cac84e497fb261176fff84cf116cae0da801549f240c",
+      "whole_original": false
+    },
+    "20261110000330-12": {
+      "claim_scope": "제품과 상품의 매출 구성 중 일부",
+      "proposition": "후보의 의약품 상품 매출 존재",
+      "original_evidence_ids": [
+        "A12",
+        "E15"
+      ],
+      "a0_source_page": 245,
+      "a0_reason": "의약품 제품과 상품이 매출의 대부분이며 순환기·소화기 등 전문의약품과 병·의원 유통이 발행사와 유사하다. 상품 비중 28%와 일부 주사제 생산은 차이로 고려해야 한다.",
+      "c_reason": "매출의 약 96%가 제약부문이고 제품 매출이 약 66%여서 의약품 제조·판매 측면에서 유사하다. 다만 상품 매출 약 27%와 임대·기타 수입은 발행기업의 CMO를 포함한 구조와 달라 마진과 배수에 영향을 줄 수 있다. CMO 비중과 재무비율을 추가 확인한다.",
+      "original_role_sha": {
+        "A0": "90905c00b7133fcfdcf28ac4455f111330ea71816502601ca5e469e592bcfe9b",
+        "C": "0fc49b6fb931c707ecd4dafd7790782fc761e657f179e5b12f19045c430b2100"
+      },
+      "source_review_sha": "95b242dd85431ce4e317cac84e497fb261176fff84cf116cae0da801549f240c",
+      "whole_original": false
+    },
+    "20261110000330-13": {
+      "claim_scope": "제조·판매 비교 중 제조 여부",
+      "proposition": "후보의 완제의약품 자체 생산",
+      "original_evidence_ids": [
+        "E7",
+        "E8"
+      ],
+      "a0_source_page": 246,
+      "a0_reason": "전문의약품 중심 제조·판매와 도매 유통이 발행사와 유사하다. 다만 정신신경용제 특화 및 원료부터 완제까지의 자체 생산은 차이다.",
+      "c_reason": "의약품 판매가 매출의 99%이고 완제의약품을 생산·판매하므로 사업 유사성이 있다. 다만 CNS 전문화와 일반의약품 브랜드, 원료부터 완제까지의 통합 생산은 발행기업의 핵심 CMO 사업과 차이가 있어 수익성과 배수에 영향을 줄 수 있다. 양사의 CMO 비중과 재무비율 확인이 필요하다.",
+      "original_role_sha": {
+        "A0": "90905c00b7133fcfdcf28ac4455f111330ea71816502601ca5e469e592bcfe9b",
+        "C": "0fc49b6fb931c707ecd4dafd7790782fc761e657f179e5b12f19045c430b2100"
+      },
+      "source_review_sha": "95b242dd85431ce4e317cac84e497fb261176fff84cf116cae0da801549f240c",
+      "whole_original": false
+    },
+    "20261117000140-02": {
+      "claim_scope": "원래 이익 귀속 범위",
+      "proposition": "연결 지배기업 소유주 이익의 식별",
+      "original_evidence_ids": [
+        "A02",
+        "E6",
+        "E7"
+      ],
+      "a0_source_page": 243,
+      "a0_reason": "적용 이익은 연결 기준 지배주주 귀속 순이익이다. 2025년 연간과 두 해의 3분기 누적 지배주주 순이익을 이용한 계산도 17,407,866,543원으로 일치한다.",
+      "c_reason": "주주 귀속 이익을 기준으로 연결 지배기업 소유주 귀속 금액을 사용한다. 2025년에는 해당 금액과 연결순이익이 같다.",
+      "original_role_sha": {
+        "A0": "089c92d513268b0b811e4c6bf281972f6a8a9af7671e99a66b63b64fb9823d15",
+        "C": "f047c76a91fb1dc5dbfc4eb0dc6b14a80dace104aec0a5f829d490f40600fd05"
+      },
+      "source_review_sha": "39348d051190959ec1ee7d48ee157a1b12fb45e56c05375d1b6e90fa7fb369d0",
+      "whole_original": true
+    }
+  },
+  "protocol_sha": "98879dd6a363012b50da7df14277ecd5fab00641ad3d621782dbd4ce4aec31d8",
+  "review_rules_sha": "e0b5eea489e659bf1a40de231da02c3a9e9fd33f1efe22b58347314f5069a48e",
+  "runner_sha": "ad1ab5f162bb318adbeef71654b8001ac7a6d78acd6ddf4956159048df7e5873",
+  "scope": "All joint comparable accepts, then check shared material claim. Only explicit original scope can qualify for H2. Historical and targeted evidence not pooled.",
+  "pre_send_revision": {
+    "original_design_sha": "f52e02f887d8cc14685ac08420a9ec968253030dc13f6fd704a5d48d4f8ef4c6",
+    "v2_sha": "0591e3326c091be74ed2722486a5ceca67ac8c6c164da89c4e019d07dbf19d80",
+    "reason": "Independent source review before first submission: quote actual candidate production, not only capacity. Retain issuer consolidation context from the original item's own page 338 when removing attribution."
+  }
+}

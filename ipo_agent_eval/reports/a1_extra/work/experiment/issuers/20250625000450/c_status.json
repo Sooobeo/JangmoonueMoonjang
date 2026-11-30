@@ -1,0 +1,21 @@
+{
+  "receipt": "20250625000450",
+  "ready": true,
+  "original_j2": 4,
+  "original_with_business": 3,
+  "issuer_excerpts": 2,
+  "supplementary_ticker": "024810",
+  "excluded_j2": [
+    {
+      "item_id": "20250625000450-11",
+      "name": "한라아이엠에스",
+      "reason": "unique domestic ticker unavailable"
+    }
+  ],
+  "reasons": [],
+  "candidate_count": 4,
+  "sources": 18,
+  "selection_rule": "canonical_historical_order",
+  "canonical_reasons": [],
+  "sha256": "8dd933a554fe61c77b071d03a80a122dd113ff4edeb74b3062ada301c8383cae"
+}

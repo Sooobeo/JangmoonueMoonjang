@@ -1,0 +1,40 @@
+{
+  "records": {
+    "20260626000715-01": {
+      "common_fact": null,
+      "item_id": "20260626000715-01",
+      "reason": "E4·E5는 제47기 1분기와 제46기 연간 연결당기순이익을 제시한다. 제46기가 표의 최신 완료 사업연도인 점은 확인되지만, A0가 인용한 평가표의 ‘(A-B+C)’는 2025년 연간 실적에서 2025년 1분기를 빼고 2026년 1분기를 더한 LTM을 적용했음을 보여준다.",
+      "status": "citation_mismatch",
+      "unresolved_counterevidence": true
+    },
+    "20260626000715-02": {
+      "common_fact": null,
+      "item_id": "20260626000715-02",
+      "reason": "E5에는 연결당기순이익 총액만 있어 이 인용만으로는 평가에 사용한 이익의 귀속 범위를 확정하기 어렵다. A0가 인용한 평가표 주석은 ‘지배기업 지분 당기순이익’이라고 범위를 명시하므로 C의 미확정 판단을 해소할 직접 근거가 있다.",
+      "status": "insufficient",
+      "unresolved_counterevidence": true
+    },
+    "20260626000715-09": {
+      "common_fact": null,
+      "item_id": "20260626000715-09",
+      "reason": "E1·E2와 E15·E16은 양사가 의류 OEM을 영위하고 호전실업의 2025년 의류 OEM 매출 비중이 99.97%임을 뒷받침한다. 이 근거는 사업방식의 유사성을 지지한다. 발행사의 제품별 매출 구성이 제시되지 않아 호전실업의 스포츠웨어·기능성 아웃웨어 중심 구성까지 유사한지는 미확인이다.",
+      "status": "conditional",
+      "unresolved_counterevidence": false
+    },
+    "20260626000715-10": {
+      "common_fact": null,
+      "item_id": "20260626000715-10",
+      "reason": "E1·E2와 E11~E13은 양사가 브랜드 고객에게 의류를 공급하고 노브랜드의 2025년 니트 매출 비중이 67%임을 뒷받침한다. E11은 노브랜드가 디자인까지 담당하는 ODM임을 명시한다. C는 이 차이를 인정했으나 수익성과 PER의 비교 가능성에 미치는 영향은 확인하지 못했다.",
+      "status": "conditional",
+      "unresolved_counterevidence": true
+    },
+    "20260626000715-11": {
+      "common_fact": null,
+      "item_id": "20260626000715-11",
+      "reason": "E1·E2와 E6·E7은 양사의 의류 OEM 사업이 겹친다는 판단을 지지한다. 영원무역의 68%는 신발·배낭·원단까지 포함한 제조 OEM 부문의 비중이다. E6에 제시된 SCOTT 및 기타 브랜드 유통사업까지 포함한 전사 PER을 발행사와 비교할 때 사업 구성 차이가 미치는 영향은 미확인이다.",
+      "status": "conditional",
+      "unresolved_counterevidence": true
+    }
+  },
+  "roles_sha256": "8d1f81ce067dcf7694565727e3a96a9c7ee4379b6261c1daf08dc948176f984d"
+}

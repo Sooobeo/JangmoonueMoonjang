@@ -1,0 +1,20 @@
+{
+  "answer": {
+    "decision": "수용",
+    "support": "proven",
+    "reason": "후보 자료의 2026.06 보고기간 매출 내역에 정제가 제약 제품 품목으로 기재되어 있으며, 매출액은 84,069백만원, 비율은 56.92%다(F2). 주사제의 매출 19,979백만원은 다른 제형의 근거다(F1).",
+    "remaining": "정제는 품목군으로 제시되어 있어 개별 의약품별 매출은 확인할 수 없다.",
+    "evidence_ids": [
+      "F2",
+      "F1"
+    ]
+  },
+  "id": "resp_06c47749a102dc90016b08e5e95f1c87d092f6de4f80401c98",
+  "seconds": 3.527730800007703,
+  "attempt": 7,
+  "wire_sha256": "68a741d0e44ce3bb981285eb1966b42ecfb40c17185f259bf72fe1c40bbb8b8e",
+  "response_sha256": "4c55e4ee3ff5c856f521038f8c86cacbf60cd7bbba6dd31ac473742b04543f26",
+  "key": "trial/20261110000330-11/C/format",
+  "expected": true,
+  "input_digest": "7d1753b62d3949bc58ab163e31d8791178f5bac0cfb396a8b44ba7bffd79a9a0"
+}

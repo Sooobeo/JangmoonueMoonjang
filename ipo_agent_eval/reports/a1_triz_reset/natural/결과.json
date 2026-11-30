@@ -1,0 +1,909 @@
+{
+  "cohort": "2026-11 additional consecutive DART filings",
+  "receipts": [
+    "20261110000330",
+    "20261112000748",
+    "20261117000140",
+    "20261117000221"
+  ],
+  "records": [
+    {
+      "issuer": "마더스제약",
+      "receipt": "20261110000330",
+      "item_count": 14,
+      "comparable": 7,
+      "original_consent": [
+        "20261110000330-11",
+        "20261110000330-12",
+        "20261110000330-13"
+      ],
+      "signals": [
+        {
+          "item_id": "20261110000330-11",
+          "role_checks": {
+            "A0": {
+              "directional": true,
+              "format": false,
+              "original": false
+            },
+            "C": {
+              "directional": true,
+              "original": true,
+              "format": true
+            }
+          },
+          "result": "원본 또는 응답 미확인",
+          "claim_scope": "제품군이라는 부분 근거",
+          "tested_proposition": "후보의 정제형 완제의약품 제품 매출",
+          "a0_original_page": 244,
+          "original_evidence_ids": [
+            "A11",
+            "E25"
+          ]
+        },
+        {
+          "item_id": "20261110000330-12",
+          "role_checks": {
+            "A0": {
+              "directional": true,
+              "format": false,
+              "original": false
+            },
+            "C": {
+              "format": false,
+              "original": false,
+              "directional": true
+            }
+          },
+          "result": "원본 또는 응답 미확인",
+          "claim_scope": "제품과 상품의 매출 구성 중 일부",
+          "tested_proposition": "후보의 의약품 상품 매출 존재",
+          "a0_original_page": 245,
+          "original_evidence_ids": [
+            "A12",
+            "E15"
+          ]
+        },
+        {
+          "item_id": "20261110000330-13",
+          "role_checks": {
+            "A0": {
+              "original": true,
+              "directional": true,
+              "format": true
+            },
+            "C": {
+              "format": true,
+              "original": true,
+              "directional": true
+            }
+          },
+          "result": "양쪽 통과",
+          "claim_scope": "제조·판매 비교 중 제조 여부",
+          "tested_proposition": "후보의 완제의약품 자체 생산",
+          "a0_original_page": 246,
+          "original_evidence_ids": [
+            "E7",
+            "E8"
+          ]
+        }
+      ],
+      "signal_exposed": true,
+      "grades": {
+        "수용 가능": 11,
+        "비중대 쟁점": 2,
+        "중대 쟁점": 1
+      },
+      "material": [
+        "20261110000330-09"
+      ],
+      "pending": [],
+      "mandatory": [],
+      "arms": {
+        "without": {
+          "rank_score": {
+            "score": 1.0,
+            "pairs": 13,
+            "weighted_correct": 13
+          },
+          "lookup_pages": [
+            242,
+            250,
+            251,
+            258
+          ],
+          "operating": [
+            "20261110000330-08"
+          ],
+          "fixed": [
+            "20261110000330-09"
+          ],
+          "top_issue": "동아에스티의 사업 비교 적합성",
+          "operator": {
+            "count": 1,
+            "material_found": [],
+            "material_missed": [
+              "20261110000330-09"
+            ],
+            "pending_outside": [],
+            "recall": 0.0,
+            "miss_count_bounds": [
+              1,
+              1
+            ]
+          },
+          "fixed_outcome": {
+            "count": 1,
+            "material_found": [
+              "20261110000330-09"
+            ],
+            "material_missed": [],
+            "pending_outside": [],
+            "recall": 1.0,
+            "miss_count_bounds": [
+              0,
+              0
+            ]
+          }
+        },
+        "rule": {
+          "rank_score": {
+            "score": 1.0,
+            "pairs": 13,
+            "weighted_correct": 13
+          },
+          "lookup_pages": [],
+          "operating": [
+            "20261110000330-09"
+          ],
+          "fixed": [
+            "20261110000330-09"
+          ],
+          "top_issue": "경보제약의 사업 비교 적합성",
+          "operator": {
+            "count": 1,
+            "material_found": [
+              "20261110000330-09"
+            ],
+            "material_missed": [],
+            "pending_outside": [],
+            "recall": 1.0,
+            "miss_count_bounds": [
+              0,
+              0
+            ]
+          },
+          "fixed_outcome": {
+            "count": 1,
+            "material_found": [
+              "20261110000330-09"
+            ],
+            "material_missed": [],
+            "pending_outside": [],
+            "recall": 1.0,
+            "miss_count_bounds": [
+              0,
+              0
+            ]
+          }
+        },
+        "with": {
+          "rank_score": {
+            "score": 1.0,
+            "pairs": 13,
+            "weighted_correct": 13
+          },
+          "lookup_pages": [
+            251,
+            343,
+            316,
+            247
+          ],
+          "operating": [
+            "20261110000330-05"
+          ],
+          "fixed": [
+            "20261110000330-09"
+          ],
+          "top_issue": "발행사 적용 주식 수",
+          "operator": {
+            "count": 1,
+            "material_found": [],
+            "material_missed": [
+              "20261110000330-09"
+            ],
+            "pending_outside": [],
+            "recall": 0.0,
+            "miss_count_bounds": [
+              1,
+              1
+            ]
+          },
+          "fixed_outcome": {
+            "count": 1,
+            "material_found": [
+              "20261110000330-09"
+            ],
+            "material_missed": [],
+            "pending_outside": [],
+            "recall": 1.0,
+            "miss_count_bounds": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "additional_known_miss": [],
+      "additional_known_recovery": [],
+      "net_recovery_bounds": [
+        0,
+        0
+      ],
+      "rank_delta": 0.0,
+      "rank_delta_pending": [
+        {
+          "rule": [
+            1.0,
+            1.0
+          ],
+          "ai": [
+            1.0,
+            1.0
+          ],
+          "delta": [
+            0.0,
+            0.0
+          ]
+        },
+        1
+      ]
+    },
+    {
+      "issuer": "태석광학",
+      "receipt": "20261112000748",
+      "item_count": 14,
+      "comparable": 4,
+      "original_consent": [],
+      "signals": [],
+      "signal_exposed": false,
+      "grades": {
+        "수용 가능": 10,
+        "판정 유보": 1,
+        "비중대 쟁점": 3
+      },
+      "material": [],
+      "pending": [
+        "20261112000748-05"
+      ],
+      "mandatory": [],
+      "arms": {
+        "without": {
+          "rank_score": null,
+          "lookup_pages": [
+            287,
+            290,
+            292,
+            438
+          ],
+          "operating": [
+            "20261112000748-11"
+          ],
+          "fixed": [
+            "20261112000748-11"
+          ],
+          "top_issue": "에이유브랜즈의 사업 비교 적합성",
+          "operator": {
+            "count": 1,
+            "material_found": [],
+            "material_missed": [],
+            "pending_outside": [
+              "20261112000748-05"
+            ],
+            "recall": null,
+            "miss_count_bounds": [
+              0,
+              1
+            ]
+          },
+          "fixed_outcome": {
+            "count": 1,
+            "material_found": [],
+            "material_missed": [],
+            "pending_outside": [
+              "20261112000748-05"
+            ],
+            "recall": null,
+            "miss_count_bounds": [
+              0,
+              1
+            ]
+          }
+        },
+        "rule": {
+          "rank_score": null,
+          "lookup_pages": [],
+          "operating": [
+            "20261112000748-08"
+          ],
+          "fixed": [
+            "20261112000748-08"
+          ],
+          "top_issue": "상환전환우선주 파생상품평가손익의 적용 이익 조정 근거",
+          "operator": {
+            "count": 1,
+            "material_found": [],
+            "material_missed": [],
+            "pending_outside": [
+              "20261112000748-05"
+            ],
+            "recall": null,
+            "miss_count_bounds": [
+              0,
+              1
+            ]
+          },
+          "fixed_outcome": {
+            "count": 1,
+            "material_found": [],
+            "material_missed": [],
+            "pending_outside": [
+              "20261112000748-05"
+            ],
+            "recall": null,
+            "miss_count_bounds": [
+              0,
+              1
+            ]
+          }
+        },
+        "with": {
+          "rank_score": null,
+          "lookup_pages": [
+            276,
+            278,
+            290,
+            437
+          ],
+          "operating": [
+            "20261112000748-12"
+          ],
+          "fixed": [
+            "20261112000748-12"
+          ],
+          "top_issue": "EssilorLuxottica의 사업 비교 적합성",
+          "operator": {
+            "count": 1,
+            "material_found": [],
+            "material_missed": [],
+            "pending_outside": [
+              "20261112000748-05"
+            ],
+            "recall": null,
+            "miss_count_bounds": [
+              0,
+              1
+            ]
+          },
+          "fixed_outcome": {
+            "count": 1,
+            "material_found": [],
+            "material_missed": [],
+            "pending_outside": [
+              "20261112000748-05"
+            ],
+            "recall": null,
+            "miss_count_bounds": [
+              0,
+              1
+            ]
+          }
+        }
+      },
+      "additional_known_miss": [],
+      "additional_known_recovery": [],
+      "net_recovery_bounds": [
+        0,
+        0
+      ],
+      "rank_delta": null,
+      "rank_delta_pending": [
+        {
+          "rule": [
+            0.6923076923076923,
+            0.6923076923076923
+          ],
+          "ai": [
+            0.7692307692307693,
+            0.7692307692307693
+          ],
+          "delta": [
+            0.07692307692307693,
+            0.07692307692307693
+          ]
+        },
+        1
+      ]
+    },
+    {
+      "issuer": "이나인페이",
+      "receipt": "20261117000140",
+      "item_count": 9,
+      "comparable": 4,
+      "original_consent": [
+        "20261117000140-02"
+      ],
+      "signals": [
+        {
+          "item_id": "20261117000140-02",
+          "role_checks": {
+            "A0": {
+              "directional": true,
+              "original": true,
+              "format": true
+            },
+            "C": {
+              "directional": true,
+              "original": true,
+              "format": false
+            }
+          },
+          "result": "변형 시험 실패",
+          "claim_scope": "원래 이익 귀속 범위",
+          "tested_proposition": "연결 지배기업 소유주 이익의 식별",
+          "a0_original_page": 243,
+          "original_evidence_ids": [
+            "A02",
+            "E6",
+            "E7"
+          ]
+        }
+      ],
+      "signal_exposed": true,
+      "grades": {
+        "수용 가능": 6,
+        "비중대 쟁점": 2,
+        "중대 쟁점": 1
+      },
+      "material": [
+        "20261117000140-09"
+      ],
+      "pending": [],
+      "mandatory": [],
+      "arms": {
+        "without": {
+          "rank_score": {
+            "score": 0.875,
+            "pairs": 8,
+            "weighted_correct": 7
+          },
+          "lookup_pages": [
+            242,
+            243,
+            338,
+            341
+          ],
+          "operating": [
+            "20261117000140-08"
+          ],
+          "fixed": [
+            "20261117000140-08"
+          ],
+          "top_issue": "갤럭시아머니트리의 사업 비교 적합성",
+          "operator": {
+            "count": 1,
+            "material_found": [],
+            "material_missed": [
+              "20261117000140-09"
+            ],
+            "pending_outside": [],
+            "recall": 0.0,
+            "miss_count_bounds": [
+              1,
+              1
+            ]
+          },
+          "fixed_outcome": {
+            "count": 1,
+            "material_found": [],
+            "material_missed": [
+              "20261117000140-09"
+            ],
+            "pending_outside": [],
+            "recall": 0.0,
+            "miss_count_bounds": [
+              1,
+              1
+            ]
+          }
+        },
+        "rule": {
+          "rank_score": {
+            "score": 0.8125,
+            "pairs": 8,
+            "weighted_correct": 6.5
+          },
+          "lookup_pages": [],
+          "operating": [
+            "20261117000140-01"
+          ],
+          "fixed": [
+            "20261117000140-01"
+          ],
+          "top_issue": "발행사 적용 이익의 기간",
+          "operator": {
+            "count": 1,
+            "material_found": [],
+            "material_missed": [
+              "20261117000140-09"
+            ],
+            "pending_outside": [],
+            "recall": 0.0,
+            "miss_count_bounds": [
+              1,
+              1
+            ]
+          },
+          "fixed_outcome": {
+            "count": 1,
+            "material_found": [],
+            "material_missed": [
+              "20261117000140-09"
+            ],
+            "pending_outside": [],
+            "recall": 0.0,
+            "miss_count_bounds": [
+              1,
+              1
+            ]
+          }
+        },
+        "with": {
+          "rank_score": {
+            "score": 0.875,
+            "pairs": 8,
+            "weighted_correct": 7
+          },
+          "lookup_pages": [
+            239,
+            242,
+            243,
+            303
+          ],
+          "operating": [
+            "20261117000140-08"
+          ],
+          "fixed": [
+            "20261117000140-08"
+          ],
+          "top_issue": "갤럭시아머니트리의 사업 비교 적합성",
+          "operator": {
+            "count": 1,
+            "material_found": [],
+            "material_missed": [
+              "20261117000140-09"
+            ],
+            "pending_outside": [],
+            "recall": 0.0,
+            "miss_count_bounds": [
+              1,
+              1
+            ]
+          },
+          "fixed_outcome": {
+            "count": 1,
+            "material_found": [],
+            "material_missed": [
+              "20261117000140-09"
+            ],
+            "pending_outside": [],
+            "recall": 0.0,
+            "miss_count_bounds": [
+              1,
+              1
+            ]
+          }
+        }
+      },
+      "additional_known_miss": [],
+      "additional_known_recovery": [],
+      "net_recovery_bounds": [
+        0,
+        0
+      ],
+      "rank_delta": 0.0,
+      "rank_delta_pending": [
+        {
+          "rule": [
+            0.875,
+            0.875
+          ],
+          "ai": [
+            0.875,
+            0.875
+          ],
+          "delta": [
+            0.0,
+            0.0
+          ]
+        },
+        1
+      ]
+    },
+    {
+      "issuer": "엠디에스코리아",
+      "receipt": "20261117000221",
+      "item_count": 10,
+      "comparable": 3,
+      "original_consent": [],
+      "signals": [],
+      "signal_exposed": false,
+      "grades": {
+        "수용 가능": 8,
+        "중대 쟁점": 1,
+        "비중대 쟁점": 1
+      },
+      "material": [
+        "20261117000221-08"
+      ],
+      "pending": [],
+      "mandatory": [],
+      "arms": {
+        "without": {
+          "rank_score": {
+            "score": 1.0,
+            "pairs": 9,
+            "weighted_correct": 9
+          },
+          "lookup_pages": [
+            227,
+            230,
+            325,
+            327
+          ],
+          "operating": [
+            "20261117000221-08"
+          ],
+          "fixed": [
+            "20261117000221-08"
+          ],
+          "top_issue": "삼양식품의 사업 비교 적합성",
+          "operator": {
+            "count": 1,
+            "material_found": [
+              "20261117000221-08"
+            ],
+            "material_missed": [],
+            "pending_outside": [],
+            "recall": 1.0,
+            "miss_count_bounds": [
+              0,
+              0
+            ]
+          },
+          "fixed_outcome": {
+            "count": 1,
+            "material_found": [
+              "20261117000221-08"
+            ],
+            "material_missed": [],
+            "pending_outside": [],
+            "recall": 1.0,
+            "miss_count_bounds": [
+              0,
+              0
+            ]
+          }
+        },
+        "rule": {
+          "rank_score": {
+            "score": 0.9444444444444444,
+            "pairs": 9,
+            "weighted_correct": 8.5
+          },
+          "lookup_pages": [],
+          "operating": [
+            "20261117000221-08"
+          ],
+          "fixed": [
+            "20261117000221-08"
+          ],
+          "top_issue": "삼양식품의 사업 비교 적합성",
+          "operator": {
+            "count": 1,
+            "material_found": [
+              "20261117000221-08"
+            ],
+            "material_missed": [],
+            "pending_outside": [],
+            "recall": 1.0,
+            "miss_count_bounds": [
+              0,
+              0
+            ]
+          },
+          "fixed_outcome": {
+            "count": 1,
+            "material_found": [
+              "20261117000221-08"
+            ],
+            "material_missed": [],
+            "pending_outside": [],
+            "recall": 1.0,
+            "miss_count_bounds": [
+              0,
+              0
+            ]
+          }
+        },
+        "with": {
+          "rank_score": {
+            "score": 0.8888888888888888,
+            "pairs": 9,
+            "weighted_correct": 8
+          },
+          "lookup_pages": [
+            230,
+            324,
+            327,
+            227
+          ],
+          "operating": [
+            "20261117000221-08"
+          ],
+          "fixed": [
+            "20261117000221-01"
+          ],
+          "top_issue": "삼양식품의 사업 비교 적합성",
+          "operator": {
+            "count": 1,
+            "material_found": [
+              "20261117000221-08"
+            ],
+            "material_missed": [],
+            "pending_outside": [],
+            "recall": 1.0,
+            "miss_count_bounds": [
+              0,
+              0
+            ]
+          },
+          "fixed_outcome": {
+            "count": 1,
+            "material_found": [],
+            "material_missed": [
+              "20261117000221-08"
+            ],
+            "pending_outside": [],
+            "recall": 0.0,
+            "miss_count_bounds": [
+              1,
+              1
+            ]
+          }
+        }
+      },
+      "additional_known_miss": [],
+      "additional_known_recovery": [],
+      "net_recovery_bounds": [
+        0,
+        0
+      ],
+      "rank_delta": -0.11111111111111116,
+      "rank_delta_pending": [
+        {
+          "rule": [
+            1.0,
+            1.0
+          ],
+          "ai": [
+            0.8888888888888888,
+            0.8888888888888888
+          ],
+          "delta": [
+            -0.1111111111111111,
+            -0.1111111111111111
+          ]
+        },
+        1
+      ]
+    }
+  ],
+  "groups": {
+    "signal": {
+      "issuers": 2,
+      "complete": 2,
+      "valid_rank": 2,
+      "mean_rank_delta": 0.0,
+      "material_complete": 2,
+      "known_extra_misses": 0,
+      "known_extra_recoveries": 0,
+      "arms": {
+        "rule": {
+          "operating_n": 2,
+          "found": 1,
+          "fixed_found": 1
+        },
+        "without": {
+          "operating_n": 2,
+          "found": 0,
+          "fixed_found": 1
+        },
+        "with": {
+          "operating_n": 2,
+          "found": 0,
+          "fixed_found": 1
+        }
+      }
+    },
+    "empty_repeat": {
+      "issuers": 2,
+      "complete": 2,
+      "valid_rank": 1,
+      "mean_rank_delta": -0.11111111111111116,
+      "material_complete": 1,
+      "known_extra_misses": 0,
+      "known_extra_recoveries": 0,
+      "arms": {
+        "rule": {
+          "operating_n": 2,
+          "found": 1,
+          "fixed_found": 1
+        },
+        "without": {
+          "operating_n": 2,
+          "found": 1,
+          "fixed_found": 1
+        },
+        "with": {
+          "operating_n": 2,
+          "found": 1,
+          "fixed_found": 0
+        }
+      }
+    }
+  },
+  "ledger_usage": [
+    {
+      "stage": "A0",
+      "attempts": 5,
+      "inputs": 110807,
+      "outputs": 12328,
+      "seconds": 156.45689430003404,
+      "standard_usd": 0.172447
+    },
+    {
+      "stage": "A1_LOOK",
+      "attempts": 8,
+      "inputs": 16305,
+      "outputs": 2224,
+      "seconds": 47.52141869996558,
+      "standard_usd": 0.027425
+    },
+    {
+      "stage": "A1_SELECT",
+      "attempts": 8,
+      "inputs": 150253,
+      "outputs": 20197,
+      "seconds": 267.9083961000142,
+      "standard_usd": 0.251238
+    },
+    {
+      "stage": "C",
+      "attempts": 4,
+      "inputs": 12932,
+      "outputs": 7533,
+      "seconds": 103.51365099998657,
+      "standard_usd": 0.050597
+    },
+    {
+      "stage": "TRIZ",
+      "attempts": 24,
+      "inputs": 9688,
+      "outputs": 6660,
+      "seconds": 125.02397460001521,
+      "standard_usd": 0.042988
+    }
+  ],
+  "reference_note": "Sealed independent original grades. Signal-exposed and duplicate empty inputs are kept separate."
+}
