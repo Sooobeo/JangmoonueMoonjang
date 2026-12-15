@@ -1,0 +1,106 @@
+{
+ "issuer": "진코스텍",
+ "rcept_no": "20260827001060",
+ "rcept_dt": "20260827",
+ "pilot": false,
+ "pool": [
+  {
+   "label": "후보 A",
+   "real": "토니모리",
+   "fake": "가람전자",
+   "final": true,
+   "per_in_filing": 11.33,
+   "src_dir": "비교후보-06"
+  },
+  {
+   "label": "후보 B",
+   "real": "제닉",
+   "fake": "보성하이텍",
+   "final": true,
+   "per_in_filing": 8.17,
+   "src_dir": "비교후보-02"
+  },
+  {
+   "label": "후보 C",
+   "real": "코스메카코리아",
+   "fake": "다솔테크",
+   "final": true,
+   "per_in_filing": 16.7,
+   "src_dir": "비교후보-03"
+  },
+  {
+   "label": "후보 D",
+   "real": "바이오비쥬",
+   "fake": "해람전기",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-09"
+  },
+  {
+   "label": "후보 E",
+   "real": "달바글로벌",
+   "fake": "온결산업",
+   "final": true,
+   "per_in_filing": 24.84,
+   "src_dir": "비교후보-04"
+  },
+  {
+   "label": "후보 F",
+   "real": "에이피알",
+   "fake": "세원산업",
+   "final": true,
+   "per_in_filing": 31.73,
+   "src_dir": "비교후보-05"
+  },
+  {
+   "label": "후보 G",
+   "real": "코스맥스",
+   "fake": "미래온",
+   "final": true,
+   "per_in_filing": 12.92,
+   "src_dir": "비교후보-01"
+  },
+  {
+   "label": "후보 H",
+   "real": "포스뱅크",
+   "fake": "은성산업",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-07"
+  },
+  {
+   "label": "후보 I",
+   "real": "마녀공장",
+   "fake": "한결정밀",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-08"
+  }
+ ],
+ "신고서표_처리": [
+  {
+   "처리": "C2 제외(일부 후보만 있어 선정 단계·채택 여부가 드러남)",
+   "열": [
+    "구분",
+    "2025년 온기 기준 사업부문/품목별매출비중"
+   ]
+  },
+  {
+   "처리": "C2 제외(일부 후보만 있어 선정 단계·채택 여부가 드러남)",
+   "열": [
+    "회사명",
+    "시장점유율 추정",
+    "회사명",
+    "시장점유율 추정",
+    "회사명",
+    "시장점유율 추정"
+   ]
+  }
+ ],
+ "criteria_found": true,
+ "I기간_실제선택_원문": "2026년 반기 기준 LTM 당기순이익",
+ "I기간_실제선택_추정": [
+  3
+ ],
+ "I기간_출처": "팀 보고서(공식_참고자료) 기준"
+}

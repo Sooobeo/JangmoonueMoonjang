@@ -1,0 +1,47 @@
+{
+ "issuer": "디엔솔루션즈",
+ "rcept_no": "20250314001121",
+ "rcept_dt": "20250314",
+ "pilot": false,
+ "pool": [
+  {
+   "label": "후보 A",
+   "real": "삼성증권",
+   "fake": "누리정공",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-03"
+  },
+  {
+   "label": "후보 B",
+   "real": "미래에셋증권",
+   "fake": "가람전자",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-02"
+  },
+  {
+   "label": "후보 C",
+   "real": "엘에스일렉트릭",
+   "fake": "보성하이텍",
+   "final": true,
+   "per_in_filing": 31.1,
+   "src_dir": "비교후보-01"
+  },
+  {
+   "label": "후보 D",
+   "real": "스맥",
+   "fake": "온결산업",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-04"
+  }
+ ],
+ "신고서표_처리": [],
+ "criteria_found": true,
+ "I기간_실제선택_원문": "2024년 온기 조정순이익",
+ "I기간_실제선택_추정": [
+  1
+ ],
+ "I기간_출처": "팀 보고서(공식_참고자료) 기준"
+}

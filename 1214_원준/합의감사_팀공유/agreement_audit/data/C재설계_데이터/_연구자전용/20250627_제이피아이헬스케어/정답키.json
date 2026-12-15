@@ -1,0 +1,98 @@
+{
+ "issuer": "제이피아이헬스케어",
+ "rcept_no": "20250627000439",
+ "rcept_dt": "20250627",
+ "pilot": false,
+ "pool": [
+  {
+   "label": "후보 A",
+   "real": "나노엔텍",
+   "fake": "미래온",
+   "final": true,
+   "per_in_filing": 33.8,
+   "src_dir": "비교후보-01"
+  },
+  {
+   "label": "후보 B",
+   "real": "메디아나",
+   "fake": "다솔테크",
+   "final": true,
+   "per_in_filing": 22.81,
+   "src_dir": "비교후보-03"
+  },
+  {
+   "label": "후보 C",
+   "real": "휴비츠",
+   "fake": "세원산업",
+   "final": true,
+   "per_in_filing": 12.62,
+   "src_dir": "비교후보-05"
+  },
+  {
+   "label": "후보 D",
+   "real": "디알젬",
+   "fake": "은성산업",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-07"
+  },
+  {
+   "label": "후보 E",
+   "real": "리메드",
+   "fake": "해람전기",
+   "final": true,
+   "per_in_filing": 14.44,
+   "src_dir": "비교후보-02"
+  },
+  {
+   "label": "후보 F",
+   "real": "셀바스헬스케어",
+   "fake": "대명테크",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-08"
+  },
+  {
+   "label": "후보 G",
+   "real": "바텍",
+   "fake": "청운솔루션",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-06"
+  },
+  {
+   "label": "후보 H",
+   "real": "뷰웍스",
+   "fake": "가람전자",
+   "final": true,
+   "per_in_filing": 13.58,
+   "src_dir": "비교후보-04"
+  }
+ ],
+ "신고서표_처리": [
+  {
+   "처리": "C2 포함(전 후보)",
+   "열": [
+    "기업명",
+    "주요 매출 비중",
+    "진단, 치료 목적의 의료기기 또는 관련 부품 제조 및 판매 기업 (단, 이미용, 치과용 보철, 인체 삽입 의료기기 제외)",
+    "해외 수출비중50% 초과"
+   ]
+  },
+  {
+   "처리": "C2 제외(일부 후보만 있어 선정 단계·채택 여부가 드러남)",
+   "열": [
+    "회사명",
+    "국가",
+    "설립연도",
+    "주요 사항"
+   ]
+  }
+ ],
+ "criteria_found": true,
+ "I기간_실제선택_원문": "2025년 1분기 기준 LTM 순이익",
+ "I기간_실제선택_추정": [
+  3
+ ],
+ "I기간_출처": "팀 보고서(공식_참고자료) 기준"
+}

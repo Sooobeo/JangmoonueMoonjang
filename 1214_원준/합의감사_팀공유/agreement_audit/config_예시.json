@@ -1,0 +1,16 @@
+{
+ "data_dir": "../data/C재설계_데이터",
+ "cases": "pilot",
+ "models": [
+  {"name": "M1", "provider": "anthropic", "model": "여기에 Claude 모델 ID", "effort": "high", "max_tokens": 64000},
+  {"name": "M2", "provider": "openai", "model": "다른 회사 모델 이름", "base_url": null, "api_key_env": "OPENAI_API_KEY"}
+ ],
+ "baseline_models": [],
+ "resamples": 4,
+ "twin_realizations": 1,
+ "max_planted_per_case": 2,
+ "require_twin_rule": true,
+ "skip_cases_without_plant": true,
+ "seed": 20261130,
+ "bootstrap": 2000
+}

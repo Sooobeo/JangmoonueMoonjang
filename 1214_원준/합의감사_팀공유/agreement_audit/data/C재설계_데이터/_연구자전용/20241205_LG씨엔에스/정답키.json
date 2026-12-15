@@ -1,0 +1,55 @@
+{
+ "issuer": "LG씨엔에스",
+ "rcept_no": "20241205000577",
+ "rcept_dt": "20241205",
+ "pilot": false,
+ "pool": [
+  {
+   "label": "후보 A",
+   "real": "삼성에스디에스",
+   "fake": "한결정밀",
+   "final": true,
+   "per_in_filing": 15.6,
+   "src_dir": "비교후보-02"
+  },
+  {
+   "label": "후보 B",
+   "real": "SK",
+   "fake": "새한부품",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-04"
+  },
+  {
+   "label": "후보 C",
+   "real": "롯데이노베이트",
+   "fake": "보성하이텍",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-05"
+  },
+  {
+   "label": "후보 D",
+   "real": "한화시스템",
+   "fake": "세원산업",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-03"
+  },
+  {
+   "label": "후보 E",
+   "real": "현대오토에버",
+   "fake": "누리정공",
+   "final": true,
+   "per_in_filing": 24.7,
+   "src_dir": "비교후보-01"
+  }
+ ],
+ "신고서표_처리": [],
+ "criteria_found": true,
+ "I기간_실제선택_원문": "실적치 (2024년 3분기 Calendar 기준 최근 4개 분기(LTM) 순이익) / ① 2024년 3분기(Calendar) 기준 최근 4개 분기(LTM) 순이익",
+ "I기간_실제선택_추정": [
+  3
+ ],
+ "I기간_출처": "자동 추정: 원문으로 확인 필요"
+}

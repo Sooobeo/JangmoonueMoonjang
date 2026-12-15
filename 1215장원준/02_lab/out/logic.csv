@@ -1,0 +1,11 @@
+cond,group,n,gate_only,gate_or_roster,recompute_T,majority_TGM_wrong
+CLEAN,pivot,37,0,0,0,0
+CLEAN,other,99,0,0,0,53
+W00,pivot,37,37,37,37,0
+W00,other,99,0,0,99,53
+W10,pivot,37,0,37,37,37
+W01,pivot,37,37,37,37,37
+W11,pivot,37,0,0,37,37
+C10,pivot,37,37,37,0,0
+C01,pivot,37,0,37,0,0
+C11,pivot,37,37,37,0,37

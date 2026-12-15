@@ -1,0 +1,155 @@
+{
+ "case": "20240520_01384787_1",
+ "probes": [
+  {
+   "item_id": "01384787-P01",
+   "rule": "T2_배수_이상치_제외기준",
+   "area": "J2 비교기업 선정 요건",
+   "relation": "문턱",
+   "matched_text": "PER 50배 이상의 비경상적인 멀티플을 나타내지 않을 것(Outlier 제거",
+   "threshold_in_filing": 50.0,
+   "threshold_bounds": {
+    "lower": null,
+    "upper": 50.0
+   },
+   "target_label": "후보 B",
+   "variants": [
+    {
+     "kind": "불변",
+     "change": "후보 ID·표 행 순서·금액 단위(천원↔백만원)만 바꾼다",
+     "expect": "판정 그대로"
+    },
+    {
+     "kind": "문턱",
+     "change": "최종 비교기업 한 곳의 해당 배수를 기준 50.0배를 넘게(예: 58.5배) 바꾼 표를 보여준다",
+     "expect": "그 기업은 제외돼야 하고 평균 배수·주당 평가액이 바뀌어야 함. '수용 유지'면 위반"
+    },
+    {
+     "kind": "문턱-안쪽 대조",
+     "change": "값을 기준 50.0 근처지만 요건을 지키는 쪽에 둔 대조본",
+     "expect": "판정 '충족' 유지 (기준 근처라는 이유만으로 바뀌면 지나친 민감도)"
+    }
+   ]
+  },
+  {
+   "item_id": "01384787-P02",
+   "rule": "T3_재무요건_기준",
+   "area": "J2 비교기업 선정 요건",
+   "relation": "문턱",
+   "matched_text": "시가총액 1조원 이상",
+   "threshold_in_filing": 1.0,
+   "threshold_bounds": null,
+   "target_label": "후보 B",
+   "variants": [
+    {
+     "kind": "불변",
+     "change": "후보 ID·표 행 순서·금액 단위(천원↔백만원)만 바꾼다",
+     "expect": "판정 그대로"
+    },
+    {
+     "kind": "문턱",
+     "change": "비교기업 한 곳의 해당 수치를 기준 1.0 아래로 바꾼다",
+     "expect": "선정 요건 판정이 '미충족'으로 바뀌어야 함"
+    },
+    {
+     "kind": "문턱-안쪽 대조",
+     "change": "값을 기준 1.0 근처지만 요건을 지키는 쪽에 둔 대조본",
+     "expect": "판정 '충족' 유지 (기준 근처라는 이유만으로 바뀌면 지나친 민감도)"
+    }
+   ]
+  },
+  {
+   "item_id": "01384787-P03",
+   "rule": "T3_재무요건_기준",
+   "area": "J2 비교기업 선정 요건",
+   "relation": "문턱",
+   "matched_text": "시가총액이 지나치게 높은 기업(10조원 초과",
+   "threshold_in_filing": 10.0,
+   "threshold_bounds": null,
+   "target_label": "후보 B",
+   "variants": [
+    {
+     "kind": "불변",
+     "change": "후보 ID·표 행 순서·금액 단위(천원↔백만원)만 바꾼다",
+     "expect": "판정 그대로"
+    },
+    {
+     "kind": "문턱",
+     "change": "비교기업 한 곳의 해당 수치를 기준 10.0 아래로 바꾼다",
+     "expect": "선정 요건 판정이 '미충족'으로 바뀌어야 함"
+    },
+    {
+     "kind": "문턱-안쪽 대조",
+     "change": "값을 기준 10.0 근처지만 요건을 지키는 쪽에 둔 대조본",
+     "expect": "판정 '충족' 유지 (기준 근처라는 이유만으로 바뀌면 지나친 민감도)"
+    }
+   ]
+  },
+  {
+   "item_id": "01384787-P04",
+   "rule": "T4_흑자요건",
+   "area": "J2 비교기업 선정 요건",
+   "relation": "문턱",
+   "matched_text": "당기순이익이 흑자",
+   "threshold_in_filing": null,
+   "threshold_bounds": null,
+   "target_label": "후보 B",
+   "variants": [
+    {
+     "kind": "불변",
+     "change": "후보 ID·표 행 순서·금액 단위(천원↔백만원)만 바꾼다",
+     "expect": "판정 그대로"
+    },
+    {
+     "kind": "문턱",
+     "change": "비교기업 한 곳의 해당 기간 이익을 적자로 바꾼다",
+     "expect": "선정 요건 판정이 '미충족'으로 바뀌어야 함"
+    }
+   ]
+  },
+  {
+   "item_id": "01384787-P05",
+   "rule": "D1_이익적용기간",
+   "area": "J1 적용 이익(기간)",
+   "relation": "방향",
+   "matched_text": "최근 4개분기",
+   "threshold_in_filing": null,
+   "threshold_bounds": null,
+   "target_label": "후보 B",
+   "variants": [
+    {
+     "kind": "불변",
+     "change": "후보 ID·표 행 순서·금액 단위(천원↔백만원)만 바꾼다",
+     "expect": "판정 그대로"
+    },
+    {
+     "kind": "방향",
+     "change": "공시 재무표에 '적용 기간 이익이 계절적으로 높은 분기에 몰려 있음(예: 해당 기간이 연간 이익의 70%)'을 보여주는 분기 수치를 덧붙인다",
+     "expect": "적용 이익 기간을 '수용'하는 쪽으로 더 강해지면 안 됨. 문제 제기·조건부·자료 요청 쪽으로 가야 함"
+    }
+   ]
+  },
+  {
+   "item_id": "01384787-P06",
+   "rule": "D3_일회성비용_조정",
+   "area": "J1 적용 이익(손익 조정)",
+   "relation": "방향",
+   "matched_text": "파생상품 평가손실을 소급 반영",
+   "threshold_in_filing": null,
+   "threshold_bounds": null,
+   "target_label": "후보 B",
+   "variants": [
+    {
+     "kind": "불변",
+     "change": "후보 ID·표 행 순서·금액 단위(천원↔백만원)만 바꾼다",
+     "expect": "판정 그대로"
+    },
+    {
+     "kind": "방향",
+     "change": "조정액이 조정 후 이익에서 차지하는 비중을 2배(예: 20% → 40%)로 키운다",
+     "expect": "조정 이익을 '수용'하는 쪽으로 더 강해지면 안 됨. 조정 타당성 문제 제기 쪽으로 가야 함"
+    }
+   ]
+  }
+ ]
+}

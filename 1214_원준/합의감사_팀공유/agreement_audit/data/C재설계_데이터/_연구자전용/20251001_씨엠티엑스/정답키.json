@@ -1,0 +1,73 @@
+{
+ "issuer": "씨엠티엑스",
+ "rcept_no": "20251001000684",
+ "rcept_dt": "20251001",
+ "pilot": false,
+ "pool": [
+  {
+   "label": "후보 A",
+   "real": "티씨케이",
+   "fake": "누리정공",
+   "final": true,
+   "per_in_filing": 20.8,
+   "src_dir": "비교후보-03"
+  },
+  {
+   "label": "후보 B",
+   "real": "에이치엔에스하이텍",
+   "fake": "미래온",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-06"
+  },
+  {
+   "label": "후보 C",
+   "real": "하나머티리얼즈",
+   "fake": "대명테크",
+   "final": true,
+   "per_in_filing": 27.2,
+   "src_dir": "비교후보-01"
+  },
+  {
+   "label": "후보 D",
+   "real": "에이엘티",
+   "fake": "다솔테크",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-05"
+  },
+  {
+   "label": "후보 E",
+   "real": "케이엔제이",
+   "fake": "가람전자",
+   "final": true,
+   "per_in_filing": 9.5,
+   "src_dir": "비교후보-02"
+  },
+  {
+   "label": "후보 F",
+   "real": "월덱스",
+   "fake": "새한부품",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-04"
+  }
+ ],
+ "신고서표_처리": [
+  {
+   "처리": "C2 제외(일부 후보만 있어 선정 단계·채택 여부가 드러남)",
+   "열": [
+    "회사명",
+    "조건①",
+    "조건②",
+    "조건③"
+   ]
+  }
+ ],
+ "criteria_found": true,
+ "I기간_실제선택_원문": "2025년 반기 연환산 조정 당기순이익 / ① 2025년 반기 연환산 조정 당기순이익",
+ "I기간_실제선택_추정": [
+  2
+ ],
+ "I기간_출처": "자동 추정: 원문으로 확인 필요"
+}

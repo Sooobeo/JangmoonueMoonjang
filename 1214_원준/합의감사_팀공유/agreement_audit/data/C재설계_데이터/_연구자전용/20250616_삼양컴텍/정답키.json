@@ -1,0 +1,55 @@
+{
+ "issuer": "삼양컴텍",
+ "rcept_no": "20250616000353",
+ "rcept_dt": "20250616",
+ "pilot": false,
+ "pool": [
+  {
+   "label": "후보 A",
+   "real": "한화에어로스페이스",
+   "fake": "세원산업",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-03"
+  },
+  {
+   "label": "후보 B",
+   "real": "현대로템",
+   "fake": "누리정공",
+   "final": true,
+   "per_in_filing": null,
+   "src_dir": "비교후보-02"
+  },
+  {
+   "label": "후보 C",
+   "real": "퍼스텍",
+   "fake": "온결산업",
+   "final": true,
+   "per_in_filing": null,
+   "src_dir": "비교후보-01"
+  },
+  {
+   "label": "후보 D",
+   "real": "한국항공우주",
+   "fake": "새한부품",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-05"
+  },
+  {
+   "label": "후보 E",
+   "real": "엠앤씨솔루션",
+   "fake": "가람전자",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-04"
+  }
+ ],
+ "신고서표_처리": [],
+ "criteria_found": true,
+ "I기간_실제선택_원문": "2024년 온기 당기순이익과 2025년 1분기 연환산 당기순이익의 평균",
+ "I기간_실제선택_추정": [
+  4
+ ],
+ "I기간_출처": "팀 보고서(공식_참고자료) 기준"
+}

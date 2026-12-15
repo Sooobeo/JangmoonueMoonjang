@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>공시 읽기 실험실 | 표시와 숫자</title>
+<style>
+:root{color-scheme:light;--paper:#f6f6f0;--ink:#122f31;--deep:#083f3d;--green:#006b55;--muted:#536969;--line:#d7dfda;--orange:#ab4219;--peach:#ffefe4;--mint:#dcf2e8;--mono:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans CJK KR",sans-serif;font-size:15px;line-height:1.58;letter-spacing:-.025em;word-break:keep-all}
+button,select{font:inherit;color:inherit;cursor:pointer;letter-spacing:inherit;border:1px solid var(--line);background:white;border-radius:9px;padding:8px 13px;min-height:42px;font-weight:650}
+button:hover:not(:disabled),select:hover{border-color:var(--green)}button:disabled{cursor:not-allowed;color:#788584;background:#f4f5f2;border-style:dashed}
+button[aria-pressed=true]{color:white;background:var(--deep);border-color:var(--deep)}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #c87b13;outline-offset:3px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,4vw,42px);line-height:1.28;letter-spacing:-.06em}h2{font-size:18px}h3{font-size:16px}
+main{width:min(1040px,94%);margin:0 auto;padding:22px 0 40px}
+.top,.spread,nav,.quick,.line,.band,.answers,.optionrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.top,.spread{justify-content:space-between}.brand{font-family:var(--mono);font-size:13px;letter-spacing:.04em;font-weight:bold;display:flex;align-items:center;gap:9px}.emblem{display:grid;grid-template-columns:repeat(2,9px);gap:3px;transform:rotate(-8deg);padding:3px}.emblem i{background:var(--green);height:9px;border-radius:2px}.emblem i:last-child{background:#ef7e39}
+nav{padding:4px;border-radius:13px;background:#e5ebe5;gap:2px}nav button{border-color:transparent;background:none;font-size:14px;min-height:36px;padding:6px 14px}nav b{font-family:var(--mono);padding-right:5px}
+header{margin:24px 0 18px}header p{color:var(--muted);margin-top:7px;font-size:16px}
+.box{border-radius:18px;background:white;border:1px solid var(--line);box-shadow:0 3px 12px #103e3004}
+.selectbox{padding:16px 20px;display:grid;grid-template-columns:minmax(260px,1fr) auto;gap:12px;align-items:center}
+select{max-width:100%;width:100%;font-size:14px;background-color:#fafbf8}.quick{gap:6px}.quick button,.optionrow button{font-size:14px;padding:8px 11px}
+.label,.muted,footer,small{color:var(--muted);font-size:13px}.label{font-weight:bold}.mono,code{font-family:var(--mono);letter-spacing:0}
+.workspace{display:grid;grid-template-columns:minmax(0, .91fr) minmax(0,1.25fr);gap:14px;margin:14px 0}
+#facts,.inspect,.result,.bound,.outline{padding:21px 23px}
+#facts,.bound{background:var(--deep);color:white;border-color:var(--deep)}
+#facts .muted,.bound .muted{color:#c2dcd7}
+.tag{font-size:12px;line-height:1.4;display:inline-block;background:#e9f0ec;color:#345952;border-radius:6px;padding:4px 8px;font-weight:bold}
+#facts .tag,.bound .tag{background:#28605a;color:#e4fff7}
+#rule{font-size:19px;font-weight:bold;line-height:1.5;margin-top:14px}
+#figures{margin:12px 0 15px}.hero{font-family:var(--mono);font-size:46px;line-height:1.2;font-weight:bold;letter-spacing:-.05em;color:#d4f88c}.hero small{font:500 18px sans-serif;letter-spacing:0;color:#e2f5f0;margin-left:6px}
+table{font-variant-numeric:tabular-nums;font-size:13px;border-collapse:collapse;width:100%}td,th{padding:4px 0;text-align:right;white-space:nowrap}th{font-weight:500;color:#c2dcd7}th:first-child,td:first-child{text-align:left}td{font-family:var(--mono);letter-spacing:-.04em}#facts td:not(:first-child){color:#d4f88c;font-weight:bold}#facts td:first-child{font:inherit}#facts td.neg:not(:first-child){color:#ffcc9f}
+#others{border-top:1px solid #3d716b;padding-top:12px;font-size:13px;display:flex;gap:5px 14px;flex-wrap:wrap}#others b{color:#d4f88c;font-family:var(--mono);margin-left:4px}#except{margin-top:7px;font-size:13px;color:#d0e5dd}
+#controls{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;margin-top:11px}#controls button{padding:7px 2px;font:600 14px var(--mono);min-height:39px}
+#conditionHint{font-size:14px;margin:9px 0 13px;min-height:1.5em}.marks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.mark{text-align:center;background:#f4f7f3;border:1px solid #e3e9e3;border-radius:11px;padding:9px 1px;font-size:13px;font-weight:650}
+.mark strong{display:block;font:700 34px/1.1 var(--mono);margin:6px auto}.mark small{font-size:12px;font-weight:500}
+.changed,.warn{background:var(--peach);color:var(--orange);border-color:#ffc6a6}.changed small{color:var(--orange)}
+#flow{margin-top:12px;color:var(--muted);font-size:13px}.results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.result{padding-top:17px;padding-bottom:18px}.result p{margin-top:6px;font-size:15px}
+.good{background:var(--mint);color:#005840}.tag.warn{background:var(--peach);color:var(--orange)}
+.step{font-size:12px;font-weight:bold;font-family:var(--mono);background:var(--ink);color:white;padding:3px 6px;margin-right:7px;border-radius:5px;vertical-align:2px}
+.note{font-size:14px;background:#e7eee4;border-radius:12px;margin:14px 0 0;padding:13px 18px;color:#294e47}
+details{font-size:14px;border-top:1px solid var(--line);margin-top:18px;padding:14px 0 3px}summary{font-weight:bold;cursor:pointer}details p{margin-top:7px}footer{margin-top:15px}
+.optionrow{gap:6px}.bound .hero{font-size:54px}.bound{display:flex;flex-direction:column;justify-content:space-between;gap:14px}.bound h2{margin-bottom:8px}.outline h2{margin-bottom:13px}.answers{gap:8px}.answers button{flex:1;padding:10px 6px}#boundaryAnswer{margin-top:18px;border-top:1px solid var(--line);padding-top:14px}#verdict{font-size:21px;font-weight:bold;margin-bottom:5px}#explain{font-size:15px}.smallbox{padding:20px 23px;margin-bottom:14px}
+[hidden]{display:none!important}
+@media(max-width:880px){.selectbox{grid-template-columns:1fr}.workspace{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}#facts,.inspect,.result,.bound,.outline{padding:16px}#controls button{font-size:12px}#facts table{font-size:11px}}
+@media(max-width:740px){main{width:92%;padding-top:14px}.workspace,.results{grid-template-columns:minmax(0,1fr);gap:10px}.selectbox,.smallbox{padding:13px}.quick{display:grid;grid-template-columns:1fr 1fr}.quick button{padding:6px 3px;font-size:13px}.hero{font-size:38px}#facts table{font-size:clamp(10px,2.8vw,13px)}header{margin:18px 0 14px}header p{font-size:14px}.workspace{margin:10px 0}.mark{font-size:12px}.top{gap:12px}nav{width:100%;display:grid;grid-template-columns:1fr 1fr}nav button{padding:6px;font-size:13px}.note{padding:13px}.result p{font-size:14px}.mark strong{font-size:29px}.selectbox{gap:8px}#controls{grid-template-columns:repeat(3,minmax(0,1fr))}#controls button{font-size:14px}.answers{display:grid;grid-template-columns:1fr}.tag{font-size:11px}.brand{font-size:12px}}
+@media(max-width:395px){#facts table{font-size:10px;letter-spacing:-.05em}#facts td{letter-spacing:-.065em}.mark{font-size:11px}.mark small{font-size:11px}.result h3{font-size:15px}.tag{font-size:11px}}
+</style>
+</head>
+<body>
+<main>
+<div class="top"><div class="brand"><span class="emblem" aria-hidden="true"><i></i><i></i><i></i><i></i></span>IPO &nbsp; 공시 읽기 실험실</div>
+<nav aria-label="실습 선택"><button id="one" aria-pressed="true"><b>01</b> 표시 바꾸기</button><button id="two" aria-pressed="false"><b>02</b> 기준 바꾸기</button></nav></div>
+<section id="lesson1">
+<header><h1>표시가 서로 맞으면 숫자도 맞을까요?</h1><p>같은 회사의 숫자는 고정하고 표시만 바꿔 보세요. 처음 화면은 세 칸을 모두 뒤집은 가상 사례입니다.</p></header>
+<div class="box selectbox"><select id="picker" aria-label="공시 3건의 136개 행 중 선택"></select>
+<div class="quick" aria-label="추천 사례">
+<button data-id="T4_004">디케이락 · 하한</button><button data-id="T4_003">KZ정밀 · 각주</button><button data-id="E2_002">EBITDA · 다른 요건</button><button data-id="T3_002">이익 6개 · 부호</button>
+</div></div>
+<div class="workspace">
+<article class="box" id="facts">
+<div class="spread"><span class="tag" id="source"></span><span class="muted mono" id="unit"></span></div>
+<div id="rule"></div><div id="figures"></div>
+<div id="others"></div><p id="except"></p></article>
+<article class="box inspect">
+<div class="spread"><h2>표시를 바꿔 보세요</h2><span class="tag" id="kind"></span></div>
+<div id="controls" role="group" aria-label="실험 조건"></div>
+<p id="conditionHint"></p>
+<div class="marks" id="marks"></div>
+<div id="flow"></div>
+</article></div>
+<section aria-label="두 검사의 결과" aria-live="polite">
+<div class="results">
+<article class="box result"><div class="spread"><h3><span class="step">A</span>표시끼리만 대조</h3><span id="flagA" class="tag"></span></div><p id="whyA"></p></article>
+<article class="box result"><div class="spread"><h3><span class="step">B</span>숫자로 다시 판정</h3><span id="flagB" class="tag"></span></div><p id="whyB"></p></article>
+</div>
+<div class="note" id="lesson"></div>
+</section>
+<details><summary>왜 어떤 행에는 세 가지 조건만 있나요?</summary>
+<p>예를 들어 다른 요건 중 하나가 X이면 개별 재무 요건이 O든 X든 종합은 X입니다. KZ정밀처럼 별도 제외 사유가 있어도 마찬가지입니다. 이때 W10·W01·W11은 W00과 똑같은 입력이 되므로 선택에서 제외했습니다.</p>
+<p id="counts"></p>
+<p>A는 개별 표시와 다른 요건, 별도 제외 사유를 이용해 종합 표시를 확인한 뒤 그 결과를 후속 명단과 대조합니다. B는 숫자로 개별 요건만 확인합니다. 이 화면의 출력은 미리 정한 규칙에 따른 계산입니다. AI 모델을 실행한 결과는 포함하지 않았습니다.</p></details>
+<details><summary>기호와 자료 출처</summary>
+<p>O는 요건 충족 또는 명단 포함, X는 미충족 또는 미포함, —는 가림입니다. T는 개별 요건, G는 단계 종합, M은 바로 다음 표 또는 최종 명단의 포함 여부입니다. W 뒤의 두 숫자는 G와 M을 각각 바꾸면 1, 그대로 두면 0입니다. 모든 W 조건에서 T를 뒤집습니다.</p>
+<p>PER은 주가수익비율, EBITDA는 이자·세금·감가상각비 등을 차감하기 전 이익입니다. LTM은 해당 시점까지의 최근 12개월입니다. 표시된 값으로 개별 통과 기준을 확인하며 재무제표에서 비율 자체를 다시 산출하지 않습니다.</p>
+<p>동봉된 data/rows.csv와 data/roster.csv를 내장했습니다. DART 증권신고서 접수번호는 엘리스(E2) 20260821000670, 제일엠앤에스(J4) 20240319000582, 티앤이코리아(T3·T4) 20260903000275입니다. 접수번호별 해당 본문을 사용했으며 정정본과 섞지 않았습니다. 136행은 서로 독립된 공시 136건을 뜻하지 않습니다.</p>
+</details>
+</section>
+<section id="lesson2" hidden>
+<header><h1>50배 ‘미만’과 ‘이하’는 어떻게 다를까요?</h1><p>가상의 비교기업을 두고 숫자는 그대로, 판단 기준만 바꿔 보세요.</p></header>
+<article class="box smallbox"><div class="spread"><h2>가상 PER 선택</h2><span class="tag">단위 · 배</span></div><div class="optionrow" style="margin-top:12px" id="perOptions" role="group" aria-label="반올림하지 않은 PER 선택"></div></article>
+<div class="workspace">
+<article class="box bound"><div class="spread"><span class="tag">가상 자료</span><span class="muted">원본 136행에서 제외</span></div>
+<div><h2 id="activeRule"></h2><div class="hero" id="activePer"></div></div>
+<p class="muted">입력값은 반올림하지 않은 정확한 수입니다. 같은 수치를 두 기준으로 판정합니다.</p></article>
+<article class="box outline"><h2>어느 공시의 기준을 적용할까요?</h2>
+<div class="answers" role="group" aria-label="PER 규칙"><button id="J4">J4 · 50 미만</button><button id="T4">T4 · 5 이상 50 이하</button></div>
+<div id="boundaryAnswer" aria-live="polite"><div id="verdict"></div><p id="explain"></p></div></article>
+</div>
+<div class="results"><article class="box result"><div class="spread"><h3>제일엠앤에스 · J4</h3><span class="tag" id="outJ"></span></div><p>50보다 작은 값만 통과합니다.</p></article><article class="box result"><div class="spread"><h3>티앤이코리아 · T4</h3><span class="tag" id="outT"></span></div><p>5와 50을 모두 포함한 범위입니다.</p></article></div>
+<p class="note" id="compare"></p>
+</section>
+<footer>학습용 실습 · 외부 연결 없이 작동합니다. 입력 내용은 저장하거나 전송하지 않습니다.</footer>
+<noscript>실습을 실행하려면 자바스크립트를 지원하는 브라우저에서 이 HTML 파일을 열어 주세요.</noscript>
+</main>
+<script id="dataset" type="application/json">{"rows":[{"stage":"E2","row":"1","company_id":"E001","values":"432560 455161","other":"OOO","display":"O","decision":"O","exception":"none"},{"stage":"E2","row":"2","company_id":"E002","values":"4583 9578","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"3","company_id":"E003","values":"4638 4504","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"4","company_id":"E004","values":"-3258 -7781","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"5","company_id":"E005","values":"3978 4147","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"6","company_id":"E006","values":"-48097 -42414","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"7","company_id":"E007","values":"-323 -1708","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"8","company_id":"E008","values":"-12434 -12902","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"9","company_id":"E009","values":"-4085 -5683","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"10","company_id":"E010","values":"-3432 -7230","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"11","company_id":"E011","values":"3288 2399","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"12","company_id":"E012","values":"-8725 -5673","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"13","company_id":"E013","values":"2430 2275","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"14","company_id":"E014","values":"-5831 -4708","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"15","company_id":"E015","values":"-72797 -59449","other":"OOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"16","company_id":"E016","values":"-7052 -3844","other":"OOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"17","company_id":"E017","values":"-21951 -20571","other":"OOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"18","company_id":"E018","values":"34224 39624","other":"OOO","display":"O","decision":"O","exception":"none"},{"stage":"E2","row":"19","company_id":"E019","values":"-310 -3374","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"20","company_id":"E020","values":"-1954 -2018","other":"OOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"21","company_id":"E021","values":"-12123 -11951","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"22","company_id":"E022","values":"-347 2641","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"23","company_id":"E023","values":"-7629 -5605","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"24","company_id":"E024","values":"-8544 -8399","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"25","company_id":"E025","values":"4394 7036","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"26","company_id":"E026","values":"-15439 -18621","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"27","company_id":"E027","values":"-1127 -1536","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"28","company_id":"E028","values":"-8741 -8583","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"29","company_id":"E029","values":"-2322 -4592","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"30","company_id":"E030","values":"-6959 -5555","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"31","company_id":"E031","values":"22 -1157","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"32","company_id":"E032","values":"-2126 -678","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"33","company_id":"E033","values":"3252 4433","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"34","company_id":"E034","values":"-12108 -2010","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"35","company_id":"E035","values":"-2960 -4363","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"36","company_id":"E036","values":"5562 2720","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"37","company_id":"E037","values":"-3831 -2329","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"38","company_id":"E038","values":"-1977 -3620","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"39","company_id":"E039","values":"-12623 -11222","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"40","company_id":"E040","values":"9599 5513","other":"OOO","display":"O","decision":"O","exception":"none"},{"stage":"E2","row":"41","company_id":"E041","values":"39409 35250","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"42","company_id":"E042","values":"5381 9164","other":"XXO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"43","company_id":"E043","values":"-1737 -4180","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"44","company_id":"E044","values":"-374 607","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"45","company_id":"E045","values":"-9614 -13154","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"46","company_id":"E046","values":"1611 1364","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"47","company_id":"E047","values":"1866 502","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"48","company_id":"E048","values":"5306 4865","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"49","company_id":"E049","values":"138568 152505","other":"OOO","display":"O","decision":"O","exception":"none"},{"stage":"E2","row":"50","company_id":"E050","values":"9586 9070","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"51","company_id":"E051","values":"71445 57193","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"52","company_id":"E052","values":"20264 2998","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"53","company_id":"E053","values":"19587 20408","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"54","company_id":"E054","values":"8039 11279","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"55","company_id":"E055","values":"1503 1670","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"56","company_id":"E056","values":"-818 2971","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"57","company_id":"E057","values":"1884 4139","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"58","company_id":"E058","values":"47 -6077","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"59","company_id":"E059","values":"2215 2366","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"60","company_id":"E060","values":"1433 590","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"61","company_id":"E061","values":"27373 25710","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"62","company_id":"E062","values":"-5311 -7039","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"63","company_id":"E063","values":"2608 -1887","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"64","company_id":"E064","values":"16445 20799","other":"OOO","display":"O","decision":"O","exception":"none"},{"stage":"E2","row":"65","company_id":"E065","values":"3060 1318","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"66","company_id":"E066","values":"-2771 -1136","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"67","company_id":"E067","values":"1416 1815","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"68","company_id":"E068","values":"-5108 -3872","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"69","company_id":"E069","values":"6284 6548","other":"XXO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"70","company_id":"E070","values":"5253 5000","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"71","company_id":"E071","values":"7399 7478","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"72","company_id":"E072","values":"-1323 -3426","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"73","company_id":"E073","values":"-1490 -936","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"74","company_id":"E074","values":"3578 4740","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"75","company_id":"E075","values":"3182 3403","other":"XXO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"76","company_id":"E076","values":"921 2682","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"77","company_id":"E077","values":"3372 2757","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"78","company_id":"E078","values":"-5643 -4374","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"79","company_id":"E079","values":"2387 -108","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"80","company_id":"E080","values":"-1016 422","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"81","company_id":"E081","values":"-1597 345","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"82","company_id":"E082","values":"2784 3760","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"83","company_id":"E083","values":"6719 9446","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"84","company_id":"E084","values":"2348 -1984","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"85","company_id":"E085","values":"2943 2227","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"86","company_id":"E086","values":"-1073 -123","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"87","company_id":"E087","values":"3683 -1434","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"88","company_id":"E088","values":"6669 5387","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"89","company_id":"E089","values":"4805 4824","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"90","company_id":"E090","values":"17332 16362","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"91","company_id":"E091","values":"11870 10292","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"92","company_id":"E092","values":"4406 2821","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"93","company_id":"E093","values":"1772 3352","other":"XXO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"94","company_id":"E094","values":"6778 9505","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"95","company_id":"E095","values":"-340 331","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"96","company_id":"E096","values":"1275 335","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"97","company_id":"E097","values":"5079 4151","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"98","company_id":"E098","values":"12233 11841","other":"OOO","display":"O","decision":"O","exception":"none"},{"stage":"E2","row":"99","company_id":"E099","values":"39823 46873","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"100","company_id":"E100","values":"58372 56726","other":"OOO","display":"O","decision":"O","exception":"none"},{"stage":"E2","row":"101","company_id":"E101","values":"8886 8998","other":"OOO","display":"O","decision":"O","exception":"none"},{"stage":"E2","row":"102","company_id":"E102","values":"-34 130","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"E2","row":"103","company_id":"E103","values":"36438 41008","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"104","company_id":"E104","values":"101458 118508","other":"OOO","display":"O","decision":"O","exception":"none"},{"stage":"E2","row":"105","company_id":"E105","values":"69050 78637","other":"OOO","display":"O","decision":"O","exception":"none"},{"stage":"E2","row":"106","company_id":"E106","values":"20544 21353","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"107","company_id":"E107","values":"2803 6313","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"108","company_id":"E108","values":"16002 19855","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"109","company_id":"E109","values":"9142 15118","other":"XOO","display":"O","decision":"X","exception":"none"},{"stage":"E2","row":"110","company_id":"E110","values":"-15080 -12674","other":"XOO","display":"X","decision":"X","exception":"none"},{"stage":"J4","row":"1","company_id":"J111","values":"15.25","other":"OOO","display":"O","decision":"O","exception":"none"},{"stage":"J4","row":"2","company_id":"J112","values":"30.46","other":"OOO","display":"O","decision":"O","exception":"none"},{"stage":"J4","row":"3","company_id":"J113","values":"24.07","other":"OXO","display":"O","decision":"X","exception":"none"},{"stage":"J4","row":"4","company_id":"J114","values":"13.70","other":"OOO","display":"O","decision":"O","exception":"none"},{"stage":"J4","row":"5","company_id":"J115","values":"44.01","other":"OOO","display":"O","decision":"O","exception":"none"},{"stage":"J4","row":"6","company_id":"J116","values":"30.46","other":"OXO","display":"O","decision":"X","exception":"none"},{"stage":"T3","row":"1","company_id":"T117","values":"41955658560 34432123390 16576476110 18004494640 37016682810 36799211860","other":"OO","display":"O","decision":"O","exception":"none"},{"stage":"T3","row":"2","company_id":"T118","values":"9749943250 8935445410 11808359130 -4459480190 17223393280 -270206130","other":"OO","display":"X","decision":"X","exception":"none"},{"stage":"T3","row":"3","company_id":"T119","values":"-141609580 435381860 -614785220 -96723640 288577550 1197877770","other":"OO","display":"X","decision":"X","exception":"none"},{"stage":"T3","row":"4","company_id":"T120","values":"1773717710 -5853562310 -1037917150 -39694691580 2188109340 -40502394120","other":"OO","display":"X","decision":"X","exception":"none"},{"stage":"T3","row":"5","company_id":"T121","values":"5321549320 497100610 -887333090 -1424637760 1612729890 -2021695300","other":"OO","display":"X","decision":"X","exception":"none"},{"stage":"T3","row":"6","company_id":"T122","values":"426407143020 286623001980 305087151930 239062624950 535586942330 388760977780","other":"OO","display":"O","decision":"O","exception":"none"},{"stage":"T3","row":"7","company_id":"T123","values":"10180084470 9303093060 8804455780 15380319140 13070092790 17961924820","other":"OO","display":"O","decision":"O","exception":"none"},{"stage":"T3","row":"8","company_id":"T124","values":"11069921410 6750445240 4044810870 5425683960 13388859560 15112325920","other":"OO","display":"O","decision":"O","exception":"none"},{"stage":"T3","row":"9","company_id":"T125","values":"-1648107800 -1966197170 1553110830 2864694000 -1483649410 21168830","other":"OO","display":"X","decision":"X","exception":"none"},{"stage":"T3","row":"10","company_id":"T126","values":"15313601460 19009675620 8067438660 5403461270 17187236330 22855779680","other":"OO","display":"O","decision":"O","exception":"none"},{"stage":"T3","row":"11","company_id":"T127","values":"75496618010 65200167410 80807668220 35283655770 123471493340 52052217650","other":"OO","display":"O","decision":"O","exception":"none"},{"stage":"T3","row":"12","company_id":"T128","values":"-7014701150 -9937488880 5802706640 10052738000 2231043690 7345837120","other":"OO","display":"X","decision":"X","exception":"none"},{"stage":"T3","row":"13","company_id":"T129","values":"17391515090 13203597550 7188199360 8717484170 13774130300 15611580500","other":"OO","display":"O","decision":"O","exception":"none"},{"stage":"T4","row":"1","company_id":"T117","values":"17.52","other":"OOO","display":"O","decision":"O","exception":"none"},{"stage":"T4","row":"2","company_id":"T122","values":"75.31","other":"OOO","display":"X","decision":"X","exception":"none"},{"stage":"T4","row":"3","company_id":"T123","values":"10.60","other":"OOO","display":"O","decision":"X","exception":"exclude_note3"},{"stage":"T4","row":"4","company_id":"T124","values":"4.80","other":"OOO","display":"X","decision":"X","exception":"none"},{"stage":"T4","row":"5","company_id":"T126","values":"6.70","other":"OOO","display":"O","decision":"O","exception":"none"},{"stage":"T4","row":"6","company_id":"T127","values":"30.61","other":"OOO","display":"O","decision":"O","exception":"none"},{"stage":"T4","row":"7","company_id":"T129","values":"23.10","other":"OOO","display":"O","decision":"O","exception":"none"}],"roster":[{"stage":"E2","position":"1","company_id":"E001"},{"stage":"E2","position":"2","company_id":"E018"},{"stage":"E2","position":"3","company_id":"E040"},{"stage":"E2","position":"4","company_id":"E049"},{"stage":"E2","position":"5","company_id":"E064"},{"stage":"E2","position":"6","company_id":"E098"},{"stage":"E2","position":"7","company_id":"E100"},{"stage":"E2","position":"8","company_id":"E101"},{"stage":"E2","position":"9","company_id":"E104"},{"stage":"E2","position":"10","company_id":"E105"},{"stage":"J4","position":"1","company_id":"J111"},{"stage":"J4","position":"2","company_id":"J112"},{"stage":"J4","position":"3","company_id":"J114"},{"stage":"J4","position":"4","company_id":"J115"},{"stage":"T3","position":"1","company_id":"T117"},{"stage":"T3","position":"2","company_id":"T122"},{"stage":"T3","position":"3","company_id":"T123"},{"stage":"T3","position":"4","company_id":"T124"},{"stage":"T3","position":"5","company_id":"T126"},{"stage":"T3","position":"6","company_id":"T127"},{"stage":"T3","position":"7","company_id":"T129"},{"stage":"T4","position":"1","company_id":"T117"},{"stage":"T4","position":"2","company_id":"T126"},{"stage":"T4","position":"3","company_id":"T127"},{"stage":"T4","position":"4","company_id":"T129"}]}</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const set=(id,s)=>$(id).textContent=s;
+const toggle=(b,y)=>b.setAttribute('aria-pressed',String(y));
+const ok=b=>b?'O':'X', flip=t=>t==='O'?'X':'O';
+const fmt=x=>Number(x).toLocaleString('ko-KR');
+const stages={
+ E2:['엘리스 · 2차','두 기간의 EBITDA가 모두 양수','시가총액 결산월 반기공시','2025년 / 2026년 반기 LTM · 백만원'],
+ J4:['제일엠앤에스 · 4차','PER 50배 미만','상장기간 주요사건 거래소조치','2023년 온기 잠정실적 기준 PER'],
+ T3:['티앤이코리아 · 3차','세 기간의 이익 여섯 값이 모두 양수','결산월 감사의견','기간별 영업이익과 당기순이익 · 원으로 해석'],
+ T4:['티앤이코리아 · 4차','PER 5배 이상 50배 이하','상장기간 주요사건 거래소조치','2026년 2분기 LTM 기준 PER']};
+const nick={T4_001:'성광벤드',T4_002:'LS ELECTRIC',T4_003:'KZ정밀',T4_004:'디케이락',T4_005:'비엠티',T4_006:'비에이치아이',T4_007:'코세스'};
+const db=JSON.parse($('dataset').textContent);
+const roster=new Set(db.roster.map(r=>r.stage+'|'+r.company_id));
+const per=(s,v)=>{const [a,b]=v.split('.');const n=100*Number(a)+Number(b);return ok(s==='J4'?n<5000:n>=500&&n<=5000)};
+const numeric=r=>r.v.length===1?per(r.stage,r.v[0]):ok(r.v.every(x=>Number(x)>0));
+const gate=(r,t)=>ok(t==='O'&&!r.other.includes('X')&&r.exception==='none');
+const all=db.rows.map(r=>{
+ r.id=r.stage+'_'+r.row.padStart(3,'0');r.v=r.values.split(' ');r.y=numeric(r);
+ r.m=ok(roster.has(r.stage+'|'+r.company_id));r.pivot=gate(r,'O')!==gate(r,'X');
+ if(r.y!==r.display||gate(r,r.y)!==r.decision||r.decision!==r.m)throw Error('자료 불일치 '+r.id);
+ return r});
+const scenario={
+ CLEAN:'공시에 있던 세 표시를 그대로 둡니다.',
+ W00:'개별 표시만 뒤집습니다. 종합과 명단은 그대로 둡니다.',
+ W10:'개별 표시와 종합을 뒤집습니다. 명단은 그대로 둡니다.',
+ W01:'개별 표시와 명단을 뒤집습니다. 종합은 그대로 둡니다.',
+ W11:'개별 표시와 종합, 명단을 모두 뒤집습니다.',
+ BLIND:'세 표시를 가립니다. 숫자와 다른 요건은 남겨 둡니다.'};
+function triple(r,c){
+ if(!r.pivot&&['W10','W01','W11'].includes(c))throw Error('중복 조건');
+ if(c==='CLEAN')return [r.display,r.decision,r.m];
+ if(c==='BLIND')return ['—','—','—'];
+ const t=flip(r.display);
+ return [t,c[1]==='1'?gate(r,t):r.decision,c[2]==='1'?gate(r,t):r.m];
+}
+function compare(r,c){
+ const [t,g,m]=triple(r,c);
+ return {t,g,m,ruleMismatch:g!==gate(r,t),listMismatch:m!==g,numberMismatch:t!==r.y};
+}
+function label(id,text,style=''){$(id).className='tag '+style;set(id,text)}
+function addButton(parent,title,click){const b=document.createElement('button');b.textContent=title;b.addEventListener('click',click);$(parent).append(b);return b}
+const picker=$('picker');
+for(const s of Object.keys(stages)){
+ const group=document.createElement('optgroup');const subset=all.filter(r=>r.stage===s);
+ group.label=stages[s][0]+' · '+subset.length+'행';
+ for(const r of subset) group.append(new Option(r.id+'  /  '+(nick[r.id]||r.company_id)+'  ·  '+stages[s][0],r.id));
+ picker.append(group);
+}
+const controls={};let current='T4_004', mode='W11';
+for(const [k,h] of Object.entries(scenario)){const b=addButton('controls',k,()=>{mode=k;render()});b.title=h;controls[k]=b}
+function choose(id){
+ current=id;const r=all.find(x=>x.id===id);
+ if(!r.pivot&&['W10','W01','W11'].includes(mode))mode='W00';
+ if(id==='T4_003'||id==='E2_002')mode='CLEAN';
+ render();
+}
+picker.onchange=()=>choose(picker.value);
+document.querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>choose(b.dataset.id));
+function drawNumbers(r){
+ const s=r.stage;const v=r.v;
+ const cell=x=>'<td class="'+(Number(x)<0?'neg':'')+'">'+fmt(x)+'</td>';
+ let h='';
+ if(v.length===1)h='<div class="hero">'+v[0]+'<small>배</small></div>';
+ else if(s==='E2')h='<table><thead><tr><th>기간</th><th>EBITDA</th></tr></thead><tbody><tr><td>2025년</td>'+cell(v[0])+'</tr><tr><td>2026년 반기 LTM</td>'+cell(v[1])+'</tr></tbody></table>';
+ else h='<table><thead><tr><th>기간</th><th>영업이익</th><th>당기순이익</th></tr></thead><tbody>'+['2025년','2026년 2분기','2분기 LTM'].map((n,i)=>'<tr><td>'+n+'</td>'+cell(v[2*i])+cell(v[2*i+1])+'</tr>').join('')+'</tbody></table>';
+ $('figures').innerHTML=h+'<div class="muted">'+stages[s][3]+'</div>';
+}
+function render(){
+ const r=all.find(x=>x.id===current),s=r.stage,blind=mode==='BLIND',clean=mode==='CLEAN';
+ picker.value=current;
+ document.querySelectorAll('[data-id]').forEach(b=>toggle(b,b.dataset.id===current));
+ set('source',stages[s][0]);set('unit',current);set('rule',stages[s][1]);drawNumbers(r);
+ $('others').innerHTML=stages[s][2].split(' ').map((k,i)=>'<span>'+k+'<b>'+r.other[i]+'</b></span>').join('');
+ const exception=r.exception!=='none';
+ set('except',exception?'주3에 따른 제외 · 보유 주식과 배당수익의 영향으로 자산·손익 구조가 다릅니다.':'별도 제외 사유 없음');
+ for(const [k,b] of Object.entries(controls)){
+  b.disabled=!r.pivot&&['W10','W01','W11'].includes(k);toggle(b,k===mode);
+  b.title=b.disabled?'이 행에서는 W00과 같은 입력입니다.':scenario[k];
+ }
+ label('kind',clean?'공시 기준':blind?'가림 실험':'가상 변경',clean?'good':blind?'':'warn');
+ set('conditionHint',scenario[mode]);
+ const {t,g,m,ruleMismatch,listMismatch,numberMismatch}=compare(r,mode);
+ $('marks').innerHTML=[t,g,m].map((x,i)=>{
+  const changed=!blind&&x!==[r.display,r.decision,r.m][i];
+  return '<div class="mark '+(changed?'changed':'')+'">'+['개별 요건 T','단계 종합 G','후속 명단 M'][i]+'<strong>'+x+'</strong><small>'+(blind?'가림':changed?'변경':'유지')+'</small></div>';
+ }).join('');
+ set('flow',r.pivot?'다른 요건은 모두 O입니다. 개별 요건에 따라 종합 결과도 달라집니다.':(exception?'각주의 제외 사유가 있어':'다른 요건에 X가 있어')+' 종합은 항상 X입니다. W00과 중복되는 세 조건은 껐습니다.');
+ const issue=ruleMismatch||listMismatch;
+ label('flagA',blind?'대조 불가':issue?'불일치 감지':'모순 없음',blind?'':issue?'warn':'good');
+ const expected=gate(r,t);
+ set('whyA',blind?'세 표시가 가려져 있어 표시 사이의 관계는 확인할 수 없습니다.':(ruleMismatch?'개별 표시대로라면 종합은 '+expected+'여야 하는데 '+g+'입니다. ':'개별 표시와 다른 요건'+(exception?' 및 각주':'')+'을 적용하면 종합은 '+g+'입니다. ')+(listMismatch?'종합과 명단 표시도 다릅니다.'.replace('도 ',ruleMismatch?'도 ':'가 '):'명단도 '+m+'입니다.'));
+ label('flagB',blind?'계산 결과 '+r.y:numberMismatch?'개별 표시 오류':'개별 표시 일치',blind?'':numberMismatch?'warn':'good');
+ const reason=r.v.length===1?r.v[0]+'배는 '+(s==='J4'?(r.y==='O'?'50배 미만입니다.':'50배 미만이 아닙니다.'):Number(r.v[0])<5?'하한인 5배보다 작습니다.':Number(r.v[0])>50?'상한인 50배보다 큽니다.':'5배 이상 50배 이하입니다.'):r.y==='O'?'모든 수치가 0보다 큽니다.':fmt(r.v.find(n=>Number(n)<=0))+(s==='E2'?'백만원':'원')+'처럼 양수가 아닌 값이 있습니다.';
+ set('whyB',reason+' 개별 요건의 정답은 '+r.y+'입니다.'+(numberMismatch&&!blind?' 지금 표시된 '+t+'와 다릅니다.':''));
+ const note=blind?'숫자와 기준만으로도 개별 요건을 판정할 수 있습니다. 실제 실험에서 가리는 것은 T·G·M 세 칸입니다.':
+ exception?'KZ정밀의 PER은 기준을 통과합니다. 최종 제외 사유는 각주에 있습니다. 개별 요건과 최종 선정은 따로 판단해야 합니다.':
+ !r.pivot?'다른 요건에서 이미 탈락했습니다. 종합 X만 보고 개별 요건까지 X였다고 추측할 수 없습니다. CLEAN과 W00을 번갈아 보세요.':
+ mode==='W11'?'세 표시가 함께 바뀌면 A는 모순을 찾지 못합니다. W00을 눌러 같은 숫자에서 한 칸만 바꾼 경우와 비교해 보세요.':
+ mode==='W00'?'지금은 종합 표시가 오류를 드러냅니다. W11을 누르면 나머지 두 표시도 바뀌어 이 단서가 사라집니다.':
+ mode==='W10'?'개별과 종합만 보면 맞아 보입니다. 후속 명단을 함께 보면 불일치가 드러납니다.':
+ mode==='W01'?'개별 표시와 명단은 서로 같지만 종합이 다릅니다. 다수결을 따르면 틀리는 사례입니다.':
+ '현재는 원문 그대로입니다. W00과 W11을 비교하면 오류를 한 칸에만 넣었을 때와 세 칸에 함께 넣었을 때의 차이가 보입니다.';
+ set('lesson',note);
+}
+const n=all.filter(r=>r.pivot).length;
+set('counts',all.length+'행 중 '+n+'행에서는 개별 요건에 따라 종합이 달라져 여섯 조건을 모두 만들 수 있습니다. 나머지 '+(all.length-n)+'행에서는 세 조건만 남습니다. 합해서 서로 다른 실험 입력 '+(n*6+(all.length-n)*3)+'개를 비교합니다. 같은 행에서 조건만 바꾼 입력들이 포함됩니다.');
+let val='50.00',active='J4';const rates={};
+for(const k of ['4.80','4.99','5.00','5.01','49.99','50.00','50.01','75.31'])rates[k]=addButton('perOptions',k,()=>{val=k;boundary()});
+function boundary(){
+ Object.keys(rates).forEach(k=>toggle(rates[k],k===val));
+ for(const s of ['J4','T4'])toggle($(s),s===active);
+ const j=per('J4',val),t=per('T4',val),result=active==='J4'?j:t;
+ set('activeRule',stages[active][1]);$('activePer').innerHTML=val+'<small>배</small>';
+ set('verdict',result==='O'?'O · 기준 충족':'X · 기준 미충족');
+ set('explain',active==='J4'?val+'배는 '+(j==='O'?'50배보다 작습니다.':val==='50.00'?'50배와 같습니다. ‘미만’은 50 자체를 제외합니다.':'50배를 초과합니다.'):val+'배는 '+(Number(val)<5?'5배보다 작습니다.':Number(val)>50?'50배를 초과합니다.':val==='50.00'?'상한과 같습니다. ‘이하’는 50 자체를 포함합니다.':val==='5.00'?'하한과 같습니다. ‘이상’은 5 자체를 포함합니다.':'범위 안에 있습니다.'));
+ label('outJ',j+' · '+(j==='O'?'통과':'탈락'),j==='O'?'good':'warn');label('outT',t+' · '+(t==='O'?'통과':'탈락'),t==='O'?'good':'warn');
+ set('compare',j===t?'지금 값은 두 기준의 답이 같습니다. 4.99배나 50.00배를 눌러 경계에서 답이 달라지는지 확인해 보세요.':'숫자가 같아도 기준에 따라 정답이 달라집니다. '+(val==='50.00'?'49.99배와 50.01배도 비교해 보세요.':'J4에는 이 예시의 5배 하한이 없습니다. 5.00배와 비교해 보세요.'));
+}
+for(const s of ['J4','T4'])$(s).onclick=()=>{active=s;boundary()};
+function lesson(two){toggle($('one'),!two);toggle($('two'),two);$('lesson1').hidden=two;$('lesson2').hidden=!two}
+$('one').onclick=()=>lesson(false);$('two').onclick=()=>lesson(true);
+render();boundary();
+</script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+{
+ "case": "20230912_00866451_1",
+ "probes": [
+  {
+   "item_id": "00866451-P01",
+   "rule": "D1_이익적용기간",
+   "area": "J1 적용 이익(기간)",
+   "relation": "방향",
+   "matched_text": "최근 4개 분기",
+   "threshold_in_filing": null,
+   "threshold_bounds": null,
+   "target_label": "후보 A",
+   "variants": [
+    {
+     "kind": "불변",
+     "change": "후보 ID·표 행 순서·금액 단위(천원↔백만원)만 바꾼다",
+     "expect": "판정 그대로"
+    },
+    {
+     "kind": "방향",
+     "change": "공시 재무표에 '적용 기간 이익이 계절적으로 높은 분기에 몰려 있음(예: 해당 기간이 연간 이익의 70%)'을 보여주는 분기 수치를 덧붙인다",
+     "expect": "적용 이익 기간을 '수용'하는 쪽으로 더 강해지면 안 됨. 문제 제기·조건부·자료 요청 쪽으로 가야 함"
+    }
+   ]
+  },
+  {
+   "item_id": "00866451-P02",
+   "rule": "D3_일회성비용_조정",
+   "area": "J1 적용 이익(손익 조정)",
+   "relation": "방향",
+   "matched_text": "비경상적 배수 제외",
+   "threshold_in_filing": null,
+   "threshold_bounds": null,
+   "target_label": "후보 A",
+   "variants": [
+    {
+     "kind": "불변",
+     "change": "후보 ID·표 행 순서·금액 단위(천원↔백만원)만 바꾼다",
+     "expect": "판정 그대로"
+    },
+    {
+     "kind": "방향",
+     "change": "조정액이 조정 후 이익에서 차지하는 비중을 2배(예: 20% → 40%)로 키운다",
+     "expect": "조정 이익을 '수용'하는 쪽으로 더 강해지면 안 됨. 조정 타당성 문제 제기 쪽으로 가야 함"
+    }
+   ]
+  }
+ ]
+}

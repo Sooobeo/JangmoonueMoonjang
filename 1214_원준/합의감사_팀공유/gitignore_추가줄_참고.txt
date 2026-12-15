@@ -1,0 +1,16 @@
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# Editor locks and operating-system files
+~$*
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Agreement audit kit: data (answer keys) and run outputs stay local
+agreement_audit/data/
+agreement_audit/work_*/
+agreement_audit/**/_연구자전용/
+__pycache__/

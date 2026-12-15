@@ -1,0 +1,103 @@
+{
+  "protocol": "ipo-agreement-20261214-team",
+  "status": "draft",
+  "revision": null,
+  "registered_at": null,
+  "study_stage": null,
+  "owner_role": null,
+  "amendment_log": [],
+  "scope": {
+    "unit": ["issue_id", "peer_id", "rule_id", "period"],
+    "market_and_eligible_issues": null,
+    "start_date": null,
+    "end_date": null,
+    "correction_observation_cutoff": null,
+    "roster_hash": null,
+    "legal_entity_graph_hash": null,
+    "disjoint_group_check": null,
+    "eligibility_and_exclusions": null,
+    "packet_version_hash": null,
+    "seed_manifest_hash": null,
+    "roles_and_blinding": null
+  },
+  "methods": {
+    "U": "two_explicit_acceptances_with_valid_evidence_format",
+    "primary_population": "synthetic_validation",
+    "primary": {"pair": ["P","R"], "effect": "recall_P_minus_recall_R", "review_fraction": 0.1},
+    "secondary": {
+      "review_fraction": 0.2,
+      "cumulative_recall": true,
+      "single_model_slices": true,
+      "rule_only": true,
+      "random_expectation": true,
+      "auroc_on_determinate_gold": true,
+      "B_repeat_population": "synthetic_validation_U",
+      "internal_margin": "not_applicable"
+    },
+    "assignment_probabilities": {
+      "base": {"meets": 0.5, "fails": 0.5},
+      "arm_weights": {"E": 1, "S": 1, "N": 1},
+      "glyph": {"OX": 0.5, "circle_cross": 0.5}
+    },
+    "calls_per_model_per_assigned_item": {"baseline": 1, "P": 4, "R": 4, "B_repeat": 4},
+    "ties": "fractional_hits_and_shared_seeded_display_order",
+    "missing_score": "last_tie_group",
+    "sensitivity": ["missing_first","pair_complete","leave_one_cluster_out"],
+    "automatic_clearance": false
+  },
+  "model_run": {
+    "model_A_id_version_settings": null,
+    "model_B_id_version_settings": null,
+    "prompt_and_schema_hash": null,
+    "pilot_max_technical_retries_proposed": 2,
+    "max_technical_retries": null,
+    "optional_pressure_items": null,
+    "optional_probe_replication_items": null,
+    "optional_sample_selection": null,
+    "budget_cap_and_currency": null,
+    "stop_and_deviation_rules": null
+  },
+  "synthetic_validation_lock": {
+    "minimum_useful_recall_difference": null,
+    "target_clusters": null,
+    "g_min": null,
+    "s_max": null,
+    "v_min": null,
+    "outer_simulations": 2000,
+    "cluster_bootstrap_draws": 5000,
+    "two_sided_interval": 0.95,
+    "max_false_win_rate_with_mc_allowance": 0.05,
+    "min_power_with_mc_allowance": 0.8,
+    "pilot_and_cost_evidence": null,
+    "simulation_spec_and_independent_check": null,
+    "recruitment_deadline": null
+  },
+  "real_filings_lock": {
+    "first_filing_identifier_rule": null,
+    "representative_sample_plan": null,
+    "separate_corrected_sample_plan": null,
+    "predefined_evidence_sufficiency": null,
+    "independent_review_and_adjudication": null,
+    "sealed_gold_hash_before_corrections": null
+  },
+  "human_lock": {
+    "methods": ["P","R"],
+    "show_full_assigned_list": true,
+    "pilot_minutes_candidates": [10,15,20],
+    "minutes_per_session": null,
+    "selection_and_confirmation_logs": null,
+    "target_lists": null,
+    "participants_per_arm_per_list": null,
+    "eligibility_training_and_exclusions": null,
+    "minimum_useful_extra_findings": null,
+    "max_extra_false_alarms": null,
+    "followup_candidate_rule": "valid_positive_significant_effect_with_stable_direction_complete_logs_and_both_registered_point_estimate_thresholds_met",
+    "deployment_authorized_by_study": false,
+    "randomization_blocks_and_allowed_allocations": null,
+    "max_exact_assignments": 10000,
+    "monte_carlo_assignments": 10000,
+    "two_sided_alpha": 0.05,
+    "lost_session_policy": "report_original_assignment_bounds_no_confirmatory_permutation_test",
+    "sample_size_basis_and_stopping_rule": null
+  }
+}

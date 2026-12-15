@@ -1,0 +1,39 @@
+{
+ "issuer": "세나테크놀로지",
+ "rcept_no": "20250908000329",
+ "rcept_dt": "20250908",
+ "pilot": false,
+ "pool": [
+  {
+   "label": "후보 A",
+   "real": "백금T&A",
+   "fake": "세원산업",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-03"
+  },
+  {
+   "label": "후보 B",
+   "real": "기산텔레콤",
+   "fake": "보성하이텍",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-01"
+  },
+  {
+   "label": "후보 C",
+   "real": "AP위성",
+   "fake": "청운솔루션",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-02"
+  }
+ ],
+ "신고서표_처리": [],
+ "criteria_found": true,
+ "I기간_실제선택_원문": "실적치 / ① 2025년 반기 LTM 기준매출 컷오프 효과 반영당기순이익",
+ "I기간_실제선택_추정": [
+  3
+ ],
+ "I기간_출처": "자동 추정: 원문으로 확인 필요"
+}

@@ -1,0 +1,102 @@
+﻿한국 IPO 비교기업 선정표 연구  |  팀원용 통합본  |  2026.12.14
+───────────────────────────────────────────────────
+같은 오표시가 종합 결과와 다음 표까지 이어질 때 두 AI가 함께 틀릴까?
+
+1  처음 3분  ·  설치 없이 실험하기
+
+① ZIP 전체를 한 번 풀고 IPO_TEAM 폴더 안 00_START.html을 브라우저로 연다.
+   ZIP 안에서 바로 열면 자료 링크가 작동하지 않을 수 있다.
+② ‘01 시작 실습’에서 ‘불러오기’를 누르고 01_practice/demo_mini_rules.csv를 고른다.
+   ‘채점’을 누르면 두 단순 규칙이 함께 틀린 문항이 2개다.
+   A는 종합 판정, B는 후속 명단을 베끼고, 가려진 두 문항은 각각 보류했다.
+③ ‘02 새 공시의 기간 비교’로 바꾸고 01_practice/demo_period_rules.csv를 불러온다.
+   A는 늘 연간 실적만, B는 늘 최근 네 분기만 읽는다. 둘 다 30/32를 맞히는데
+   정답이 바뀌는 두 기업의 두 질문을 모두 맞힌 경우는 각각 0/2다.
+   정답률만 높다고 질문에 맞는 기간을 읽었다고 결론 내릴 수 없는 이유다.
+④ 화면 상단 ‘표시를 바꿔 보며 이해하기’에서 디케이락의 W00과 W11,
+   KZ정밀의 각주, 가상 PER 50.00배의 기준 차이를 차례로 확인한다.
+
+두 demo CSV는 규칙식으로 생성한 연습 자료다. 실제 AI 결과는 아직 없다.
+HTML에는 채점용 답이 포함된다. 평가받을 모델에는 질문 본문만 전달한다.
+브라우저에서 HTML이 차단되면 압축을 푼 후 파일을 Chrome 또는 Edge로 직접 연다.
+
+2  실제로 답을 받아 보려면
+
+• 예제 확인 후 다른 기록은 CSV로 저장하고 시작 화면을 새로 연다.
+• 서로 다른 모델을 A와 B에 배정한다. 사람 둘의 실습도 가능하지만 별도로 표시한다.
+• A의 질문을 하나씩 복사해 매번 새 대화에서 실행하고 O, X, ?, NA, ERR 중 하나를
+  기록한다. O는 영어 대문자다. 문항별로 다음을 누른다. B는 다른 순서로 나온다.
+• 중간에도 ‘CSV 저장’을 누른다. 브라우저 창을 닫으면 저장하지 않은 답은 사라진다.
+  다시 열 때 같은 실험을 선택하고 저장한 CSV를 ‘불러오기’로 복원한다.
+• 완료한 CSV와 모델의 이름, 버전, 설정, 실패 이유를 함께 보관한다. 기록 양식은
+  02_lab/run_log.csv다. 모델의 설명문이나 원본 CSV를 임의로 정답으로 바꾸지 않는다.
+• 응답 파일은 별도 폴더에 보관한다. 02_lab/out의 *_blank.csv는 원본으로 남긴다.
+  Excel로 열 때 id는 텍스트로 불러온다. 긴 코드나 앞의 0이 사라지면 채점할 수 없다.
+
+3  데이터 규모와 차이
+
+01_practice/mini.jsonl       시작용 12문항. 기본 519문항의 일부다.
+01_practice/period.jsonl     새 공시 16개사 × 기간 2개 = 32문항. 별도 실습이다.
+02_lab/out/primary.jsonl     기존 세 신고서의 136행에서 만든 519문항
+02_lab/out/extra.jsonl       결정 행을 대상으로 추가한 111문항
+02_lab/out/rule.jsonl        가상 PER 8개와 기준·표시 조건을 조합한 48문항
+
+기존 실험은 678문항이다. 새 32문항을 더하면 710문항이고 두 모델이면 1,420회다.
+12문항을 별도로 합산하지 않는다. 실습에 사용한 자료를 새 검증 표본으로 세지 않는다.
+각 jsonl 한 줄에는 문항 id와 prompt만 있다. *_private.csv는 채점자 전용이다.
+구형 키트는 문항·채점 규격이 다르므로 새 실험과 합치지 않는다.
+
+4  Python으로 재현  ·  인터넷과 API 키 불필요
+
+Python 3.12에서 확인했다. Windows는 IPO_TEAM 폴더 안에서 터미널을 열고
+아래 명령을 사용한다. python이 없으면 py로, macOS에서는 python3로 시도한다.
+
+  python -B -X utf8 run.py
+
+이 명령은 파일 무결성, 수치, 문항 생성과 채점을 검사한다. 실제 모델은 실행하지 않는다.
+모든 검사를 통과하면 마지막에 ‘검증 완료’가 출력된다. 실험 파일을 편집하려면
+원본을 보관하고 사본에서 진행한다. 손상 검사는 배포한 파일이 바뀌어도 중단된다.
+
+두 예제 답을 Python에서 직접 채점하려면
+
+  python -B -X utf8 run.py mini 01_practice/demo_mini_rules.csv
+  python -B -X utf8 run.py period 01_practice/demo_period_rules.csv
+
+실제 응답 파일을 이 폴더에 복사한 후 예시 파일명을 실제 이름에 맞춰 채점하려면
+
+  python -B -X utf8 run.py mini mini_answers.csv --out mini_score.json
+  python -B -X utf8 run.py period period_answers.csv --out period_score.json
+  python -B -X utf8 run.py primary primary_answers.csv --out primary_score.json
+  python -B -X utf8 run.py primary primary_answers.csv --extra extra_answers.csv --rule rule_answers.csv --out full_score.json
+
+--out 뒤 파일이 이미 있으면 덮어쓰지 않는다. 새 파일명을 쓴다.
+추가·기준 실험만 채점할 때는 00_START.html에서 해당 실험을 선택해 CSV를 불러온다.
+전체 실험의 지표 설명은 02_lab/README.md에서 확인한다.
+
+5  두 로컬 AI가 설치된 경우  ·  선택 사항
+
+03_local_models/README.md에 있는 설정 및 명령을 참고한다.
+가중치가 이미 있는 로컬 Ollama 모델 두 개를 위한 도구다. 아래 예행연습은 통신하지 않는다.
+
+  python -B -X utf8 03_local_models/run_local.py --input 01_practice/mini.jsonl --output trial.csv --model-a modela:latest --model-b modelb:latest
+
+실제 모델을 돌릴 때만 클라우드를 끈 서버, 설치된 모델 이름 두 개를 확인하고
+명령 끝에 --run을 붙인다. 32문항용 파일은 01_practice/period.jsonl이다.
+기본·추가·기준 실험은 위 3절의 해당 파일을 넣는다. 응답 원문은 로컬에 기록된다.
+실제 모델, API 키, 유료 서비스, 설치 프로그램은 ZIP에 포함되지 않는다.
+
+6  폴더 안내
+
+01_practice      연습과 새 기간 실험의 문항, 채점 키, 빈 응답지와 규칙 예제
+02_lab           최신 핵심 실험 시스템. 별도 압축 해제 없이 실행한다.
+                 data는 136행과 명단, transfer는 이노테크 132행, precision은
+                 제일엠앤에스 PER 재계산, ranking/path.md는 상위 10% 후속 실험이다.
+03_local_models  두 로컬 모델 자동 실행과 모의 응답 테스트
+04_new_data      엠에스바이오 정정 공시의 3차 16행, 4차 4행, 최종 명단과 검산 코드
+05_research      최신 논문 초안, 실험 해설, 조작형 예제, 시스템 구조와 팀 분담
+06_original      팀의 원본 ZIP, 동일한 문서를 풀어 둔 폴더, AI 협업 가이드 원본
+07_archive       이전 검토 보고서·원고·키트, 직전 배포 ZIP의 원본 보관용 사본
+
+학회 투고 전에는 05_research의 원고와 02_lab/protocol.md를 함께 검토한다.
+공식 DART 원문 대조, 두 검토자의 독립 판정, 새 발행사 본실험과 실제 모델 응답 수집은 남아 있다.
+이 묶음은 교내 팀 연구와 재현 실습용이다. 외부 공개 전 원자료별 이용조건을 확인한다.

@@ -1,0 +1,2020 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한국어 IPO 공시 연구 설계 | 2027 HCLT · ASK</title>
+<style>
+*{box-sizing:border-box}
+:root{--deep:#162e43;--sea:#006d63;--mint:#e4f5ee;--line:#d4e1e1;--text:#264053;--page:#f6f9f8}
+html{scroll-padding-top:20px} body{margin:0;background:var(--page);color:var(--text);font:16px/1.82 "Pretendard","Malgun Gothic","Apple SD Gothic Neo",sans-serif;word-break:keep-all;overflow-wrap:anywhere;letter-spacing:-.023em}
+a{color:var(--sea);text-underline-offset:4px}a:hover{color:#8d442d}button,input{font:inherit;letter-spacing:inherit}button{cursor:pointer}strong,b,h1,h2,h3{color:var(--deep)}p{margin:12px 0 19px}ul,ol{padding-left:1.6em}li{margin:8px 0}li::marker{color:var(--sea);font-weight:bold}
+.layout{max-width:1440px;margin:auto;display:grid;grid-template-columns:287px minmax(0,1fr);align-items:start}
+aside{height:100vh;position:sticky;top:0;padding:33px 19px 38px;overflow:auto;scrollbar-width:thin}
+.brand{font-size:13px;font-weight:800;letter-spacing:.08em;color:var(--sea);padding:0 10px}.brand div{color:var(--deep);font-size:20px;letter-spacing:-.8px;margin:5px 0 16px}#q{width:100%;font-size:14px;padding:9px 13px;border:1px solid #bacfce;border-radius:7px;background:white;outline-color:var(--sea)}
+#links{margin-top:15px}.major,.sub a,#hits a{display:block;text-decoration:none;line-height:1.55}.major{color:var(--deep);padding:11px 8px;font-size:15px;font-weight:700;border-radius:6px}.major b{color:#588185;font-size:12px;margin-right:11px;letter-spacing:.05em}.major.sel{background:#deeeea;color:#005c54}.sub{display:none;margin:3px 4px 8px 17px;border-left:1px solid #c3dad4}.sel+.sub{display:block}.sub a{padding:6px 0 6px 12px;color:#506d7c;font-size:13px}.sub a:hover{color:#824514}#hits{font-size:14px}#hits a{padding:12px 3px;border-bottom:1px solid var(--line)}#hits small{display:block;color:#597281}.foot{font-size:12px;color:#516e75;margin:20px 10px}#print{background:white;border:1px solid #becfce;border-radius:6px;color:#324e60;padding:6px 14px;font-size:13px}#navbtn{display:none}
+main{min-width:0;background:white;box-shadow:0 0 0 1px #e4ecec}article{padding:54px clamp(25px,4vw,72px) 62px;border-bottom:9px solid var(--page)}.kicker{font-weight:bold;color:var(--sea);font-size:14px;letter-spacing:.04em}
+h1{font-size:clamp(29px,2.4vw,37px);letter-spacing:-.055em;margin:8px 0 24px;line-height:1.42}h2{font-size:24px;line-height:1.48;border-top:1px solid #abc7c8;margin:43px 0 18px;padding-top:24px;letter-spacing:-.045em}h3{font-size:19px;line-height:1.5;color:var(--sea);margin:31px 0 10px}h2:target,h3:target{color:#00695c}
+.table{margin:20px 0 26px;overflow:auto;border:1px solid var(--line);border-radius:7px}
+table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.68;min-width:610px;text-align:left}th{background:#203f53;color:white;padding:11px 14px;font-size:14px;font-weight:600}td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}tr:last-child td{border-bottom:none}tr:nth-child(even) td{background:#f4f8f8}td:first-child{min-width:94px;font-weight:600;color:#15445a}#ch6 td:first-child{min-width:61px}th:first-child{min-width:60px}code{font: .9em/1.65 Consolas,"Malgun Gothic",monospace;color:#005c57;padding:.1em .24em;border-radius:3px;background:#edf6f4;overflow-wrap:anywhere}pre{padding:16px 20px;border-left:3px solid #298679;background:#f1f7f6;overflow:auto}pre code{white-space:pre-wrap;background:none}
+.figure{margin:26px 0 38px;border-radius:11px;overflow:hidden;border:1px solid #c8dfda}.ft{display:flex;align-items:center;justify-content:space-between;font-size:14px;background:#173d4b;color:#fff;padding:12px 22px}.ft b{color:#a6e8d5}.sim{padding:22px;background:#f4faf8}.switch{display:flex;gap:7px}.switch button{padding:8px 14px;background:white;border-radius:6px;border:1px solid #bdd7d2;color:#2b5a62;font-size:14px;font-weight:bold}.switch button[aria-pressed=true]{background:#006d63;color:#fff;border-color:#006d63}.flow{display:flex;gap:12px;align-items:center;margin:18px 0}.flow div{flex:1;display:flex;align-items:center;justify-content:space-between;background:#fff;padding:12px 18px;border:1px solid #d3e5e1;font-size:15px;border-radius:6px}.flow i{font-style:normal;color:#338579}.flow strong{font:bold 26px/1.5 Arial;color:#006756}.flow .wrong{color:#b7462e}.sim p{margin:0;font-size:15px;color:#244956}
+summary{cursor:pointer;color:var(--sea);margin-top:12px;font-size:14px;font-weight:bold}.path{text-align:center;padding:20px;background:#edf6f3;border-radius:9px}.path>div{display:flex;gap:10px;margin-top:14px}.path a{flex:1;text-decoration:none;font-size:14px;padding:12px 3px;border:1px solid #bed9d3;border-radius:8px;background:white}.path em{display:block;font-weight:bold;font-style:normal;color:#24435a}
+@media(max-width:1020px){.layout{grid-template-columns:233px minmax(0,1fr)}aside{padding:22px 12px}.flow div{flex-direction:column;padding:10px 5px}.flow{gap:6px}.path>div{display:grid;grid-template-columns:1fr}}
+@media(max-width:760px){html{scroll-padding-top:65px}.layout{display:block}aside{display:none;position:fixed;top:51px;z-index:3;background:#f6faf9;height:calc(100dvh - 51px);width:min(100%,340px);box-shadow:5px 20px 30px #00293544}.open aside{display:block}#navbtn{display:flex;position:sticky;top:0;width:100%;background:#173d4b;border:0;color:white;font-size:15px;padding:12px 18px;align-items:center;justify-content:space-between;font-weight:bold;z-index:4}article{padding:34px 18px}body{font-size:15px}h1{font-size:26px}h2{font-size:21px}.ft{font-size:12px;padding:10px}.sim{padding:12px}.flow div{font-size:12px}.switch button{font-size:12px;padding:6px 9px}.sim p{font-size:13px}.table{border-radius:4px}table{font-size:13px;min-width:555px}}
+@media print{aside,#navbtn,.switch{display:none!important}.layout,main{display:block;background:white;box-shadow:none}*{print-color-adjust:exact}article{padding:0;break-before:page;border:0}article:first-child{break-before:auto}body,table,th{font-size:9pt;line-height:1.55}td,th{padding:6px}td:first-child{min-width:50px}h2,h3{break-after:avoid}h2{font-size:15pt;margin:20px 0 12px}h1{font-size:20pt}h3{font-size:12pt}table{min-width:0}.table{overflow:visible;border:none}tr,.figure{break-inside:avoid}a{text-decoration:none}pre{overflow:visible}}
+</style></head><body>
+<button id="navbtn" aria-expanded="false"><span>☰　목차와 검색</span><span>IPO 연구 설계</span></button>
+<div class="layout"><aside><div class="brand">IPO　/　2027<div>한국어 공시 연구 설계</div></div>
+<input type="search" aria-label="설계서 전체 검색" placeholder="항목과 본문 검색" id="q">
+<nav id="links"><a class="major" href="#ch0"><b>00</b>먼저 읽기</a><div class="sub"><a href="#ch0s0">이번 개정에서 달라진 결정</a><a href="#ch0s1">시간을 나눠 읽는 방법</a><a href="#ch0s2">지금 확인된 자료와 검산</a><a href="#ch0s3">첫 작업 네 가지</a></div><a class="major" href="#ch1"><b>01</b>표본과 원문 검증</a><div class="sub"><a href="#ch1s0">함께 쓰는 키와 장부</a><a href="#ch1s2">A01  모집 범위와 분할, 시범에서 본실험으로 갈 조건</a><a href="#ch1s7">A02  최초본을 고정하고 두 사람이 근거를 따로 판정한다</a><a href="#ch1s12">A03  회사와 표, 기간·단위·각주를 연결하는 절차</a><a href="#ch1s17">인계 전 마지막 대조</a></div><a class="major" href="#ch2"><b>02</b>한국어와 모델 실험</a><div class="sub"><a href="#ch2s0">공통 장부와 실험 경계</a><a href="#ch2s2">B01  표시 오류가 뒤의 두 단서에 이어지는 조건</a><a href="#ch2s7">B02  한국어에서 무엇을 물었는지 구별하는 대조 실험</a><a href="#ch2s13">B03  두 모델의 독립 실행과 기준선</a><a href="#ch2s20">다음 담당자가 받을 자료</a></div><a class="major" href="#ch3"><b>03</b>통계와 재검토</a><div class="sub"><a href="#ch3s0">C01  발행 건별 공동 오답률과 표본 설계</a><a href="#ch3s6">C02  공동 수용 목록의 상위 10% 재검토</a><a href="#ch3s9">C03  사람이 실제로 찾은 오류와 오경보</a></div><a class="major" href="#ch4"><b>04</b>학술대회별 논문설계</a><div class="sub"><a href="#ch4s0">D01  선행연구와 겹치는 주장 제거</a><a href="#ch4s2">D02  HCLT 논문 한 편의 설계</a><a href="#ch4s4">D03  ASK 논문 한 편의 설계</a><a href="#ch4s7">D04  제출 경로와 기록 보존</a></div><a class="major" href="#ch5"><b>05</b>통합설계와 실행순서</a><div class="sub"><a href="#ch5s0">1. 구성 요소와 경계</a><a href="#ch5s1">2. 공통 자료 규격</a><a href="#ch5s3">3. 두 사람이 운영할 때의 인계</a><a href="#ch5s4">4. 예산을 검산하는 예</a><a href="#ch5s5">5. 한 행의 추적 예시</a><a href="#ch5s6">6. 점검 실행과 실제 연구의 경계</a></div><a class="major" href="#ch6"><b>06</b>반복평가와 변경 기록</a><div class="sub"><a href="#ch6s0">1차  항목별 평가와 수정</a><a href="#ch6s1">2차  전체를 연결하자 드러난 충돌</a><a href="#ch6s2">3차  수정안 자체를 다시 공격한 결과</a><a href="#ch6s3">4차  실행 파일과 설계가 서로 맞는지 다시 확인</a><a href="#ch6s4">다시 열 조건과 현재 종료선</a></div></nav><div id="hits" role="status"></div><div class="foot"><button id="print">전체 인쇄</button><p>팀 검토용  /  2026. 12. 15.<br>미사용 표본 평가 전</p></div></aside><main><article id="ch0"><div class="kicker">00　/　먼저 읽기</div><h1>한국어 IPO 공시에서 두 모델이 함께 틀리는 조건</h1>
+<p><strong>2027 HCLT·ASK를 위한 연구 설계 개정안</strong>  ·  팀 검토용  ·  2026년 12월 15일</p><div class="figure"><div class="ft"><b>가상 사례</b><span>PER 4.80배  /  허용 범위 5~50배</span></div><div class="sim"><div class="switch"><button aria-pressed="true" data-mode="0">개별 표시만 오류</button><button aria-pressed="false" data-mode="1">세 표시 모두 오류</button></div><div class="flow"><div>개별 요건<strong class="wrong">O</strong></div><i>→</i><div>종합 선정<strong id="sg">X</strong></div><i>→</i><div>다음 명단<strong id="sm">X</strong></div></div><p id="note" aria-live="polite">W00　수치상 정답은 X다. 뒤의 두 표시는 개별 표시와 어긋난다.</p></div></div>
+<p>표 한 칸에 잘못 적힌 O가 종합 결과와 다음 명단에도 반복되면 두 언어모델이 함께 틀리는 빈도는 얼마나 달라질까. <strong>HCLT를 우선 검토</strong>하고, 원문에서 근거를 직접 찾는 프로그램의 검증이 먼저 가능하면 ASK를 선택하는 안을 제안한다. 두 실험의 표본과 주 지표를 구분했다. 학회 선택과 사전등록은 아직 확정하지 않았다.</p>
+<h2 id="ch0s0">이번 개정에서 달라진 결정</h2>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>쟁점</th>
+<th>결정한 설계</th>
+<th>남은 증거</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>연구 질문</td>
+<td>HCLT 경로의 주 결과는 W11−W00이다. 12월 14일의 상위 10% 순위와 사람 검토는 후속으로 보존한다.</td>
+<td>팀의 경로 선택과 연구 범위 동결</td>
+</tr>
+<tr>
+<td>표본</td>
+<td>발행 건에 같은 비중을 주고 같은 법인으로 이어진 공시를 통째로 분리한다.</td>
+<td>공식 최초본과 발행사·후보 전체의 연결 대장</td>
+</tr>
+<tr>
+<td>한국어 평가</td>
+<td>기간·비교어·단위·각주 한 곳만 바꾼 대조와 무관한 기호를 복사하는지 보는 대조를 둔다.</td>
+<td>두 사람이 독립 확인한 원문 사례와 고정한 모델 한 쌍</td>
+</tr>
+<tr>
+<td>통계</td>
+<td>응답이 비어도 주 분모에 남기고 가능한 범위를 공개한다. 완전응답 성적은 병기한다.</td>
+<td>새 시범의 누락·전이·비용과 표본 규모 모의</td>
+</tr>
+<tr>
+<td>ASK 경로</td>
+<td>같은 최초본에서 회사·기간·단위·각주 근거 전체를 제대로 골랐는지 비교한다.</td>
+<td>추출·연결 구현, 독립 정답 위치, 두 방법의 실제 실행 기록</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="ch0s1">시간을 나눠 읽는 방법</h2>
+<ul>
+<li><strong>첫 회의</strong> <a href="#ch5">통합설계와 실행순서</a>에서 연구 경계와 역할을 보고, <a href="#ch4">학술대회별 논문설계</a>에서 주 질문을 고른다.</li>
+<li><strong>자료 담당</strong> <a href="#ch1">표본과 원문 검증</a>에서 발행 건, 법인, 판본, 시점과 정답을 확인한다.</li>
+<li><strong>실험 담당</strong> <a href="#ch2">한국어 문항과 모델 실험</a>에서 기호 조작, 의미 대조, 실행 설정과 실패 처리를 확인한다.</li>
+<li><strong>분석 담당</strong> <a href="#ch3">통계와 재검토</a>에서 분모, 결측, 검출력, 상위 10%와 사람 검토의 범위를 확인한다.</li>
+<li><strong>교차 검토</strong> <a href="#ch6">반복평가와 변경 기록</a>의 R01~R22에서 기존 반론을 찾아 새 결과에 같은 문제가 있는지 확인한다.</li>
+</ul>
+<h2 id="ch0s2">지금 확인된 자료와 검산</h2>
+<ul>
+<li>전달본의 공시 3건 136행 중 주 비교 대상은 37행이다. 접수번호와 회사 키로 세면 31개 조합이며 19행이 한 신고서에서 왔다. 독립 법인 수를 나타내지는 않는다.</li>
+<li>양수인지 확인하는 규칙만으로 134/136행을 맞힌다. 질문과 무관하게 한 기간만 고르는 규칙도 30/32문항을 맞히지만 기간별 답이 뒤집히는 두 회사에서 두 답을 모두 맞힌 경우는 없다.</li>
+<li><a href="검증/한국어_최소쌍_예시.csv">새로 만든 한국어 대조 예시</a>는 네 유형에 O→X, X→O, O→O, X→X를 고르게 담은 <strong>가상 16쌍</strong>이다. 기존 710문항과 분리한다. 정답과 계산 근거가 들어 있는 검토자용 파일이다.</li>
+<li><a href="검증/개발자료_감사결과.json">개발 자료 재계산</a>과 <a href="검증/실행기록.txt">검사 실행 기록</a>은 구현과 계산 규칙을 확인한 자료다. 이 설계로 모델을 호출하거나 사람을 모집하지 않았다.</li>
+</ul>
+<h2 id="ch0s3">첫 작업 네 가지</h2>
+<ol>
+<li>12월 14일 자료와 이미 읽은 공시의 발행사·후보 법인을 먼저 연결한다. 새로운 공시가 개발 자료와 얼마나 겹치는지 본다.</li>
+<li>두 사람이 M08·M11의 기간, KZ정밀의 종합 제외 각주, 디케이락의 4.80배를 각각 확인한다. 이 사례들은 절차를 맞추는 연습에만 사용한다.</li>
+<li>모델 두 개와 실행 상한을 정한다. 미니 12개와 기간 32개를 두 모델에서 처리하는 88회는 연동 확인용이다. 별도 시범에 쓸 새 발행 건을 확보한다.</li>
+<li>시범의 결측·비용·유형별 확보율을 보고 <a href="양식/사전등록_초안.json">사전등록 초안</a>에서 실제로 선택한 경로를 채운다. 미사용 결과를 열기 전에 주 분석, 중단 규칙과 자료 변경 이력을 잠근다.</li>
+</ol>
+<p><strong>공유 방법</strong>  ZIP을 새 위치에 전체 해제한 뒤 설계보완1215의 00_통합설계.html을 연다. 본문은 오프라인에서도 열리며, 첨부 링크와 감사 스크립트는 폴더 구조를 사용한다. ZIP의 설계조정1214와 1215장원준은 인용·재계산용으로 선별한 사본이다. 기존 폴더에 덮어쓰지 않는다. 원래 전체 패키지의 모델 실행 환경, 가중치와 공식 DART 원본은 이 공유본에 들어 있지 않다.</p>
+</article><article id="ch1"><div class="kicker">01　/　표본과 원문 검증</div><h1>어떤 공시를 모으고 어떤 근거를 정답으로 쓸까</h1>
+<p><strong>설계 상태</strong>  2026년 12월 15일 제안본이다. 아래에서 ‘재계산’은 <code>1215장원준</code>에 저장된 CSV의 비교를 뜻한다. 공식 DART 원문, 개별 기업의 실적, 공시의 실제 오류 여부를 이번 작업에서 확인하지 않았다. 아래 장부와 검색기는 구현 명세다. 새 표본을 모집하거나 모델 실험을 실행한 기록과 구별한다.</p>
+<p>주 연구에서는 같은 숫자와 기준을 제시하고 개별 표시만 잘못된 조건(W00)과 종합 결과 및 다음 명단까지 같은 방향으로 잘못된 조건(W11)을 비교한다. 이 차이를 해석하려면 어느 회사의 어떤 요건이 종합 결과를 결정하는지 먼저 입증해야 한다. <strong>주 실험은 원자료에서 근거가 분명하고 원래 표시가 맞는 행에 연구자가 오류를 넣는다.</strong> 최초본에서 실제로 발견한 충돌은 별도 장부에 보전한다.</p>
+<h2 id="ch1s0">함께 쓰는 키와 장부</h2>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>단위</th>
+<th>필수 열과 작성 규칙</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>발행 건</td>
+<td><code>issue_id</code>는 한 공모 절차의 내부 키다. <code>issuer_id</code>는 발행 법인 키다. 같은 법인의 다른 공모는 건을 나누되 같은 묶음에 둔다. <code>receipt</code>는 앞자리 0을 보존하는 접수번호 문자열이다. 한 건에 최초본과 여러 정정본이 연결될 수 있다.</td>
+</tr>
+<tr>
+<td>비교 대상</td>
+<td><code>candidate_id</code>는 발행 건을 넘어 같은 법인을 알아볼 수 있는 키다. <code>stage</code>는 해당 공시에서 실제 사용한 선정 단계, <code>rule_id</code>는 그 단계의 한 선정 요건, <code>period</code>는 적용 기간 또는 순서를 고정한 기간 집합이다. 여러 기간을 한꺼번에 검사하는 요건을 임의로 나누지 않는다.</td>
+</tr>
+<tr>
+<td>원문 문항</td>
+<td><code>item_id</code>는 <code>(issue_id, candidate_id, stage, rule_id, period)</code>당 하나다. 복사본 위치는 여러 개일 수 있다. 판본별 근거는 <code>(item_id, receipt)</code>에 연결한다. 정정에서 기준이나 기간 자체가 달라지면 새 문항에 이전 문항과의 관계를 기록한다.</td>
+</tr>
+<tr>
+<td>표본과 실험</td>
+<td><code>cluster_id</code>는 동일 법인으로 연결된 모든 발행 건을 가리킨다. <code>split</code>은 개발 <code>dev</code>, 새 시범 <code>pilot</code>, 미사용 평가 <code>test</code>다. <code>study</code>는 통제 실험 <code>controlled</code>, 최초본 재검토 <code>natural</code>, 근거 검색·연결 <code>retrieval</code> 중 하나다. 주 실험의 <code>trial_id</code>는 <code>H1</code>이다.</td>
+</tr>
+<tr>
+<td>근거와 표시</td>
+<td><code>y</code>는 수치·기준에서 구한 개별 요건의 답, <code>T</code>는 공시의 개별 표시, <code>G</code>는 단계 종합 결과, <code>M</code>은 <strong>바로 다음 검토 명단</strong>의 포함 여부다. 모두 <code>O/X/?</code>를 쓴다. <code>?</code>에 사유를 붙인다. <code>NA/ERR</code>는 실행 실패·응답 형식 오류에만 사용한다.</td>
+</tr>
+<tr>
+<td>입력 변형</td>
+<td><code>(item_id, receipt, study, trial_id, cond)</code>로 실험 조건을 찾는다. <code>shown_T, shown_G, shown_M</code>과 필요한 경우 <code>y_variant</code>를 원본과 구분한다. H1은 모든 조건에서 <code>y</code>가 같다. 가림 기호는 모델 입력에만 둔다.</td>
+</tr>
+</tbody>
+</table></div>
+<p>식별자 생성 규칙과 원래 키 대조표를 함께 저장한다. 기존 <code>company_id</code>는 발행 건 내부의 임시 키다. 기존 <code>out/primary_private.csv</code>의 <code>item</code>은 원문 문항 대조용, <code>id</code>는 변형별 질문 대조용이다. 이 두 값을 합쳐 독립 표본을 세지 않는다.</p>
+<h3 id="ch1s1">연구별 자료의 경계</h3>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>용도</th>
+<th>배정과 재사용 범위</th>
+<th>무엇을 잠그나</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>controlled / H1</code></td>
+<td>원문 판정이 확정된 결정 행의 W11−W00이 주 비교다. 같은 자료에서 만든 B02의 한국어 쌍은 별도 시험 번호를 부여한 보조 결과다.</td>
+<td>판본·근거·개별 정답, 동일 모델 한 쌍, 발행 건 동일 가중, 연결 묶음 단위 재표집</td>
+</tr>
+<tr>
+<td><code>controlled / RANK_SYN</code></td>
+<td>C02의 인공 순위 실험은 H1과 겹치지 않는 묶음을 사용한다. H1에서 만든 W11을 그대로 재사용하지 않는다.</td>
+<td>12개 제작 경로 점검표, 실제 배정한 한 경로, 원래 평가본의 표시와 심의 결과</td>
+</tr>
+<tr>
+<td><code>natural / RANK</code></td>
+<td>미사용 최초본을 따로 뽑는다. 정정 여부를 보지 않고 뽑은 대표 표본과 정정 관찰 사례를 다른 묶음에 둔다.</td>
+<td>최초본 전체 정답, 기본 검토 후 명시적 공동 수용 목록 U, 정답 공개 전 방법별 순위</td>
+</tr>
+<tr>
+<td><code>natural / HUMAN</code></td>
+<td>RANK에서 잠근 U의 동일한 전체 목록을 C03의 두 순서로 제시한다. 참가자에게 목록의 일부만 보인 결과와 섞지 않는다.</td>
+<td>원본 U와 순위 해시, 목록별 참여자 배정과 검토 시각. 기존 발행 건을 새 독립 표본으로 더하지 않는다.</td>
+</tr>
+<tr>
+<td><code>retrieval / LINK</code></td>
+<td>A03의 원문 검색·연결 전용 묶음이다. H1 성공 여부나 U 포함 여부에 따라 골라내지 않는다.</td>
+<td>질의별 허용 근거, 최초본 파일, 두 방식의 첫 선택, 발행 건별 근거 전체 일치율 차이</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="ch1s2">A01  모집 범위와 분할, 시범에서 본실험으로 갈 조건</h2>
+<h3 id="ch1s3">A01.1  모집 장부를 먼저 닫는다</h3>
+<ol>
+<li><strong>범위를 정한다.</strong> 기본 후보는 모집 기간에 최초 접수된 국내 신규 상장 목적의 지분증권 신고서다. 상장 완료 여부로 선별하지 않는다. 시장 범위, 최초 접수일의 시작·끝과 시간대, 특수목적회사·이전상장·재공모의 포함 규칙, 검색일, 판본 추적 종료일을 <code>frame_id</code>별로 적는다. 날짜와 예산은 팀이 정해 등록할 값이다. 기간 밖 정정본만 발견하면 최초본으로 거슬러 올라가 모집 기간을 판단한다.</li>
+<li><strong>후보를 전수 기록한다.</strong> 공모기업 목록과 공시 검색 목록을 대조한다. 각 검색의 조건·페이지별 건수·응답 파일 해시·실패를 저장한다. 한쪽에서만 나온 건은 사유 확인 전 <code>pending</code>으로 둔다. <code>frame.csv</code>에 <code>frame_id, issue_id, issuer_id, market, first_receipt, first_date, listing_type, underwriter, template_group, source_list, withdrawn, status, reason</code>을 둔다. 철회 여부와 정정 여부는 흐름도에 남긴다. 누락된 문서나 표를 탈락 회사로 바꾸지 않는다.</li>
+<li><strong>후보 법인 전체를 등록한다.</strong> 최종 선정사만 모으면 중간 탈락과 반대 방향 오류가 사라진다. 각 단계의 후보 전체와 발행사를 <code>entities.csv</code>에 기록한 뒤 연결한다. 미확정 법인이나 후보 누락이 있으면 추정 가능한 연결 범위를 기록한다. 확인되지 않은 건으로 만든 독립 묶음은 확증에 쓰지 않는다.</li>
+<li><strong>장부의 분모를 분리한다.</strong> 발행 건은 검색 → 중복 제거 → 신규 공모 해당 → 최초본 확보 → 비교표 존재 → 판정 가능 → 결정 행 보유 순으로 센다. 별도로 각 단계의 법인 수, 원문 문항 수, 결정 행 수와 연결 묶음 수를 센다. 단계별로 진입 수 = 다음 단계 진입 수 + 제외 수 + 미결 수가 성립해야 한다. 제외 사유가 여러 개면 첫 실패를 대표 사유로 정하고 나머지는 보조 사유로 남긴다.</li>
+</ol>
+<h3 id="ch1s4">A01.2  같은 법인이 시범과 평가에 걸치지 않게 한다</h3>
+<p>발행 건과 법인을 양쪽에 둔 그래프를 만든다. 발행사 또는 후보로 등장하면 연결한다. 발행사와 후보의 역할이 바뀌어도 같은 법인을 쓴다. 정정본과 철회 후 사실상 같은 공모로 확인된 재접수는 연결 관계를 보존한다. 아래 순서는 문항 선별보다 앞선다.</p>
+<pre><code class="language-text">각 issue_id를 그 issuer_id와 연결한다
+모든 단계에서 확인된 candidate_id를 해당 issue_id와 연결한다
+연결이 이어지는 발행 건 전체에 같은 cluster_id를 준다
+기존 개발 자료와 하나라도 겹친 묶음은 dev로 둔다
+나머지 묶음은 사전에 정한 순서와 난수 시드로 중복 없이 배정한다
+배정표와 포함 확률, 코드 버전, 사용한 법인 대조표의 해시를 고정한다
+</code></pre>
+<ul>
+<li><strong>기존 노출</strong>  12/14의 기존 45개사 자료, 12/15의 세 신고서, 이노테크·엠에스바이오 및 그 정정 이력, 답을 보고 설계를 바꾼 자료를 개발 장부에 합친다. 중복이 있을 수 있으므로 숫자를 더해 회사 수를 발표하지 않는다. 기존 자료에서 발행 건 간 법인 대응이 안 되면 원문을 다시 대조하고 미해결 범위를 공개한다.</li>
+<li><strong>사전 타당성 검사</strong>  전사·모델 실행에 앞서 식별자만으로 발행사와 모든 단계 후보를 연결한다. 전체 및 개발과 연결된 묶음 수, 잔여 묶음 수, 잔여 발행 건 수, 한 묶음의 최대 점유율을 공개한다. 잔여량이 시범과 잠재 검증분을 동시에 지탱하지 못하면 검색 기간을 사전에 재설정하거나 연구 범위를 탐색으로 축소한다. 같은 법인 간선을 임의로 끊어 평가량을 늘리지 않는다.</li>
+<li><strong>배정</strong>  모집 가능량을 모르는 단계에는 사전 지정한 시범 수만큼 연결 묶음을 균등 비복원 추출한다. 나머지는 접근을 제한한다. 시범을 마치고 규모를 고정한 뒤 남은 묶음에서 미사용 평가분을 같은 방식으로 추출한다. 뽑힌 묶음의 적격 발행 건과 행은 모두 포함한다. 추출 전에 주 실험과 후속 연구에 쓸 묶음의 할당 순서를 정한다. 독립 성과를 주장할 <code>natural</code>과 <code>retrieval</code>에는 별도 묶음을 배정한다. 자원이 부족해 H1 자료를 다시 분석하면 같은 표본의 부가 분석으로 밝힌다.</li>
+<li><strong>누수 점검</strong>  법인·발행 건·원문 해시·정정 이력별로 서로 다른 분할에 동시에 등장하는 수를 낸다. 유사 양식과 동일 주관사는 별도로 표시하고 해당 양식 또는 주관사를 하나씩 제외한 결과도 준비한다. 이미 열어 본 시범과 평가를 잇는 법인이 뒤늦게 발견되면 해당 묶음을 격리한다. 결과를 본 뒤 유리한 대체 표본을 고르지 않는다.</li>
+<li><strong>거대 묶음</strong>  여러 공모에 반복되는 후보가 모두를 이어 놓으면 가장 큰 묶음의 발행 건·결정 행 비중을 기록한다. 미리 정한 보조 분석에서만 반복 후보가 있는 행을 제거하고 연결을 다시 계산한다. 이 결과는 대상 모집단이 달라진다. 주 분석의 독립성이 부족하면 범위를 재설계하거나 탐색으로 남긴다.</li>
+</ul>
+<h3 id="ch1s5">A01.3  규모를 정하기 위해 시범에서 모을 것</h3>
+<p><code>pilot_summary.csv</code>의 한 행은 한 발행 건이다. 결정 행이 하나도 없는 건도 0으로 남긴다. C01에서 발행 건별 값을 계산할 수 있도록 문항별 원기록도 보관한다.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>시범 측정값</th>
+<th>어떻게 기록하고 사용할까</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>확보율과 쏠림</td>
+<td>연결 묶음별 발행 건 수, 건별 후보·판정 가능·결정 행 수, 결정 행 중 <code>y=O/X</code> 수, 같은 후보의 단계 반복 수, 가장 큰 묶음의 비중을 기록한다.</td>
+</tr>
+<tr>
+<td>한국어 조건 구분</td>
+<td>‘모두 양수면 O’가 틀리는 행, 상한·하한 포함 여부, 기간 지정, 각주 적용, 같은 수치에 기준이 바뀌는 경우의 방향별 수를 기록한다. 부족한 유형을 별도 진단용으로 보충하면 주 표본 빈도와 분리한다.</td>
+</tr>
+<tr>
+<td>짝 응답</td>
+<td>모델 한 쌍을 고정하고 각 결정 행에서 W00·W11의 네 응답을 보존한다. C01의 공동 오답 지표 J를 기준으로 두 조건 모두 공동 오답, W11에서만 공동 오답, W00에서만 공동 오답, 양쪽 모두 공동 오답 없음, 한 조건 이상 J 미확정의 다섯 수를 합하면 결정 행 수와 같아야 한다. 한 모델이 맞으면 다른 모델이 보류해도 J=0이다. 네 응답의 완전율과 누락 원인·위치는 따로 낸다.</td>
+</tr>
+<tr>
+<td>비용과 시간</td>
+<td>원문 확보, 법인 연결, 독립 판정·재심의 인시, 입력·출력 토큰, 첫 요청·재시도 수, 실패율, 비용과 지연을 분리한다. 두 조건만 비교하는 최소 호출량은 결정 행당 4회다. 나머지 조건은 B의 실제 문항표에서 더한다.</td>
+</tr>
+<tr>
+<td>규모 판단</td>
+<td>C01에 묶음별 원자료를 넘겨 최소 관심 차이·쏠림·결측에 따른 후보 규모를 비교한다. 예산 안에서 가능한 묶음 수, 모집 목표와 마감일, 채택할 모의 결과 및 중단 규칙을 평가 자료 개봉 전에 기록한다. 12/14의 공동 수용률 기반 모집식은 후속 순위에만 적용한다.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>모집 중단을 판단하는 예시</strong>  가상으로 남은 묶음이 18개이고 이 중 5개를 시범에 썼다고 하자. 시범 이후 C01에서 산출한 필요 평가 규모가 16개 묶음이라면 현재 확보할 수 있는 13개로는 부족하다. 이때 시범 5개를 평가에 합치지 않는다. 평가분을 열기 전에 기간 확장과 비용을 다시 등록하거나 13개에 대한 탐색 분석으로 범위를 정한다. 실제 표본 목표는 시범 결과로 정한다.</p>
+<p><strong>인수 기준</strong>  분할 교차가 없고 단계별 분모가 일치해야 한다. 별도 담당자가 동일 장부·시드로 같은 배정표를 만들어야 한다. 묶음 정보가 없거나 최소 규모·예산을 충족하지 못하면 본실험 확정 표시를 보류한다. 시범에서 오류가 적게 나와도 조건을 반복해 독립 표본을 늘렸다고 계산하지 않는다.</p>
+<h3 id="ch1s6">A01.4  연구 평가와 수정 기록</h3>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>초안</th>
+<th>연구 평가에서 제기한 반례</th>
+<th>수정</th>
+<th>수정 후 재평가</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>519문항을 표본 수로 쓴다.</td>
+<td>같은 신고서에서 조건을 바꾼 입력이 반복된다. 개발 장부를 재계산하면 핵심 37행의 기존 회사 키가 31개이고, 19행이 티앤이코리아 한 건에 속한다.</td>
+<td>발행 건마다 같은 비중을 두고 연결 묶음 단위로 불확실성을 평가한다.</td>
+<td>31개도 발행 건 내부 키로 센 값이다. 공시 간 동일 법인 확인 전까지 독립 법인 수를 확정할 수 없다.</td>
+</tr>
+<tr>
+<td>신규 발행사만 가져오면 독립적이다.</td>
+<td>개발 공모 A와 시범 B가 후보 X를 공유하고 B와 평가 C가 후보 Y를 공유하면 A·C에 직접 중복이 없어도 한 묶음이다.</td>
+<td>전 단계 후보와 발행사까지 연결한 후 분할한다.</td>
+<td>이 예에서는 세 건이 모두 개발용으로 남는다. 확보율이 낮으면 시범 기간과 비용을 다시 정한다.</td>
+</tr>
+<tr>
+<td>전체 정확도로 기준 독해를 평가한다.</td>
+<td>부호만 보는 규칙도 결정 행 37개 중 35개를 맞힌다. 두 실패는 T4의 75.31배와 4.80배다.</td>
+<td>부호로 해결되지 않는 유형과 양방향 전환을 별도 집계한다.</td>
+<td>전체 분포를 유지하면서 어려운 층의 실패를 확인할 수 있다. 해당 층을 충분히 못 모으면 한국어 조건 일반화 주장은 제한한다.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>두 번째 점검</strong>  모집 기간을 늘리면 앞서 분리된 두 묶음을 새 후보가 이을 수 있다. 확장할 때마다 새 건과 기존 건을 합쳐 연결을 다시 확인한다. 시범과 연결된 새 건을 평가에 넣지 않고, 새로 독립적으로 남는 묶음 수와 예산을 다시 계산한다. 기존 평가 결과를 본 뒤 확장한 연구에는 별도 등록 번호를 준다.</p>
+<h2 id="ch1s7">A02  최초본을 고정하고 두 사람이 근거를 따로 판정한다</h2>
+<h3 id="ch1s8">A02.1  원문과 정정 이력을 분리한다</h3>
+<p>자료 담당자는 <a href="https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&amp;apiId=2019001" rel="noopener noreferrer" target="_blank">공시 검색</a>과 <a href="https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&amp;apiId=2019003" rel="noopener noreferrer" target="_blank">공시서류 원본파일</a>을 원문 확인의 출발점으로 삼는다. 재게시 자료의 줄 번호는 위치를 찾는 보조 정보로 보관한다. 공식 원문 확인 전에는 <code>source_status=mirror_only</code>로 둔다.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>장부</th>
+<th>최소 기록</th>
+<th>점검 방법</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>versions.csv</code></td>
+<td><code>issue_id, receipt, filed_at, version_kind, previous_receipt, source_url, fetched_at, source_status, source_sha256, member_path, member_sha256</code></td>
+<td>최초 제출분과 이력의 순서를 확인한다. 압축 파일과 실제 읽은 본문을 구별한다. 시각을 모르면 알려진 날짜와 정밀도만 적는다. 동일 접수번호의 원문 해시가 달라지면 두 사본을 모두 보관하고 원인을 확인한다.</td>
+</tr>
+<tr>
+<td><code>anchors.csv</code></td>
+<td><code>anchor_id, receipt, member_sha256, section_path, table_title, table_index, row_path, col_path, note_id, text_start, text_end, quote_hash, parser_version</code></td>
+<td>본문·정정 전후 대비표·첨부 구역을 구분한다. 원문 요소 경로와 문자 범위, 제목·행명·열명 또는 주석 문구로 같은 곳이 다시 열리는지 확인한다. 문자 위치는 정규화 방식과 함께 저장한다.</td>
+</tr>
+<tr>
+<td><code>evidence.csv</code></td>
+<td><code>item_id, receipt, role, anchor_id, occurrence_id, valid_from, use_scope</code></td>
+<td>기준, 회사, 기간, 단위, 숫자, 각주, T, G, M, 복사본을 별도 행으로 둔다. 각 근거가 선정 전 사용 가능한지 사후 검산 전용인지 명시한다.</td>
+</tr>
+</tbody>
+</table></div>
+<p>원문과 정정 자료의 접근 경로를 나눈다. 정정 여부·정정 시간·변경점은 자료 담당자가 관리하고, 최초본 판정 묶음에는 해당 최초본만 넣는다. 정정에서 새로 생긴 수치나 설명이 없으면 판단할 수 없는 최초본 문항은 당시 기준으로 보류한다. 정정 심의는 최초본 정답을 잠근 뒤에 시작하며 변경 유형을 오류 수정 후보·설명 추가·정상 갱신·불명으로 나눈다.</p>
+<h3 id="ch1s9">A02.2  독립 판정 두 번과 재심</h3>
+<ol>
+<li><strong>수치와 기준을 먼저 읽는다.</strong> 판정자 두 명이 각각 다른 파일에서 같은 최초본을 검토한다. 1차 화면은 T·G·M 및 이를 반복하는 요약·총계·후속 명단을 가린다. 회사·단계·기간·단위·비교식과 필요한 각주가 남았는지 점검한다. 가리는 과정에서 근거까지 사라지면 <code>mask_failure</code>로 기록한다. 판정자는 수식, 사용값과 위치, <code>y</code> 및 사유를 저장한다. 저장 전 서로의 답과 기존 전사 정답을 볼 수 없게 한다.</li>
+<li><strong>표시를 따로 읽는다.</strong> 1차 파일을 잠근 후 같은 최초본의 가림을 해제한다. T, G, M, 다른 요건과 예외의 적용 대상을 기록한다. 명단이 전수인지, 다음 단계에서 다시 통과한 회사만 보이는지 확인한다. 후속 자료를 보고 1차 계산을 바꾸려면 원래 값과 수정 근거를 모두 재심 기록에 남긴다.</li>
+<li><strong>의견을 대조한다.</strong> 기존 <code>02_lab/adjudication.csv</code>의 <code>company_id, calculated_T, recorded_T, stage_G, roster_M</code>을 새 키 대조표를 통해 <code>candidate_id, y, T, G, M</code>에 연결한다. 새 장부에는 <code>reviewer_id, pass_no, answer, reason, anchor_ids, formula, saved_at, file_sha256</code>도 둔다. 두 사람이 같은 O를 냈더라도 다른 기간이나 타사 수치를 사용하면 불일치다.</li>
+<li><strong>재심한다.</strong> 판정자별 원기록을 보존하고, 근거와 계산을 다시 열어 이견을 조정한다. 독립 재심자가 있으면 원자료와 쟁점을 넘긴다. 두 명만 참여하고 근거로 해결할 수 없으면 <code>?</code>로 둔다. 정정 내용이나 모델 답을 이미 본 사람이 맡았다면 노출 범위를 남기고 독립 평가 대상에서 격리한다.</li>
+<li><strong>봉인한다.</strong> <code>gold.csv</code>에 <code>item_id, receipt, y, T, G, M, roster_complete, pivot, disposition, reason, evidence_ids, decision_version</code>을 저장한다. 원판정 두 파일과 최종 파일의 해시, 보관자, 잠금 시각을 기록한다. 실행 담당자에게는 허용한 입력과 외부 관리용 ID만 전달한다. 후속 순위 연구는 U와 방법별 순서가 확정될 때까지 최초본 정답을 열지 않는다. 해시만으로 사전 열람 여부를 증명할 수 없어 인계 시각과 접근 이력도 남긴다.</li>
+</ol>
+<p><strong>일치도 보고</strong>  전체 배정 수, 양쪽 기록이 있는 수, <code>O/X/?</code> 3×3 교차표, 둘 다 확정한 수, 그중 일치 수, 근거 위치·기간·단위의 일치 수와 재심 전후 보류 수를 각각 낸다. 미제출은 보류와 분리한다. 분모가 0이면 산출 불가다. 합의 후 일치도를 독립 일치도로 쓰지 않는다.</p>
+<p><strong>두 명이 진행할 때</strong>  두 사람이 손으로 정답 칸을 지운 뒤 같은 문항을 독립적으로 판정했다고 쓰면 준비 과정의 노출이 숨는다. 개발 자료로 가림 절차를 먼저 검증하고, 새 자료에는 정답 칸을 수동으로 확인할 필요 없이 실행되는 방식을 적용한다. 각 판정자는 1차 파일을 잠글 때까지 가린 자료만 연다. 별도 준비자가 필요한 경우에는 해당 묶음만 제3자에게 맡긴다. 준비자가 정답을 본 뒤 다시 판정에 참여했거나 반복 문구에 답이 남은 경우, 독립 판정 수와 구분해 시범의 노출 기록에 넣는다.</p>
+<h3 id="ch1s10">A02.3  어떤 행을 어디로 보낼까</h3>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>상태</th>
+<th>처리</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>독립 근거로 <code>y=T</code> 확인, 다른 조건·예외까지 고려한 종합 결과와 G·M이 일치</td>
+<td>A03에서 종합 판단이 개별 조건과 같은 방향으로 바뀌는 결정 행만 W00·W11 주 비교에 보낸다. 나머지는 사전 지정한 대조 진단용이다.</td>
+</tr>
+<tr>
+<td>최초본의 명확한 <code>y≠T</code> 또는 G·M 충돌 후보</td>
+<td>조작 대상으로 쓰지 않는다. 충돌 위치와 종류를 보전한다. 이미 노출된 사례는 개발용이다. 자연 검증은 충돌 여부를 보지 않고 별도로 뽑은 최초본 전체에서 진행한다.</td>
+</tr>
+<tr>
+<td>단위 불명, 반올림 경계, 후보 동명이인, 명단 누락, 적용 범위가 불분명한 각주</td>
+<td>해당 필드만 <code>?</code>로 남기고 사유를 붙인다. 예를 들어 M만 불명이어도 수치 판정 자체는 보전한다. H1에서 빠진 사유와 수를 보고한다.</td>
+</tr>
+<tr>
+<td>자료 다운로드 실패, 표 추출 실패, 후보 회수 실패</td>
+<td>원문 자체 미확보와 알고리즘 실패를 나누어 기록한다. 사람이 원문으로 정답을 확정한 뒤 검색기가 실패한 건은 A03 전체 성적의 분모에 남긴다.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>대상별 정답 생성</strong>  자연 순위에서 <code>target=T</code>인 표시는 y와 T가 모두 확정되고 다르면 <code>conflict</code>, 둘이 같으면 <code>match</code>, 그 외에는 <code>unknown</code>이다. T가 맞으면서 G나 M만 틀린 경우 T의 모순으로 세지 않는다. B02의 <code>target=G</code>는 해당 쪽의 수치와 요건으로 개별 판정을 구한 뒤 다른 요건·종합 예외를 적용한 값을 <code>y_variant</code>에 넣는다. 각주가 이번 단계의 종합만 강제로 제외한다면 개별 O와 종합 X는 함께 옳을 수 있다. 인공 순위는 실제 배정한 평가본의 수치와 표시를 따로 판정한다.</p>
+<p><strong>인수 기준</strong>  H1에 넘길 모든 문항은 판본별 원문 해시 대조, 독립 판정 두 건, 재심 결과 또는 일치 확인, 근거 재열람, 수식 재계산을 통과해야 한다. 확정 행에 미해결 근거가 남으면 반송한다. 원자료 교체가 필요하면 파일을 새 버전으로 저장하고 영향받은 문항과 기존 분석을 추적한다.</p>
+<h3 id="ch1s11">A02.4  연구 평가와 수정 기록</h3>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>초안</th>
+<th>연구 평가에서 제기한 반례</th>
+<th>수정</th>
+<th>수정 후 재평가</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>최종 정정본으로 최초본의 숫자를 바로잡는다.</td>
+<td>개발용 <code>data/versions.csv</code>에서 티앤이코리아 최초본의 본문 언급은 9, 3차 통과와 4차 표는 각 7이다. 정정본은 각각 8이다.</td>
+<td>두 판본과 도입부 수·실제 명단을 따로 저장한다.</td>
+<td>저장 자료에서 9·7·7과 8·8·8을 다시 셌다. 어떤 기업의 개별 판정이 틀렸는지, 정정 이유가 무엇인지는 이 수로 알 수 없다.</td>
+</tr>
+<tr>
+<td>두 사람이 O에 동의하면 확정한다.</td>
+<td>같은 30.46배를 가진 다른 회사의 숫자를 읽어도 O가 나온다.</td>
+<td>법인·기간·위치·단위·각주 일치를 재심 조건으로 추가한다.</td>
+<td>답이 같아도 근거 불일치를 잡을 수 있다. 두 사람이 같은 전사 오류를 복제할 위험이 남아 공식 원문 재열람을 인수 조건에 넣었다.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>두 번째 점검</strong>  정답 칸을 가렸더라도 ‘선정 4개사 산정표’에 회사가 등장하면 결과를 짐작할 수 있다. 한 발행 건에서 가린 화면과 원본을 대조해 명단·제목·요약·각주에 남은 단서를 모두 기록한다. 해당 표가 필수 근거이면서 결과도 노출할 때는 선정 전 평가에서 제외하고 사후 검산으로 옮긴다. 근거 자체를 지워 문제가 쉬워지거나 답할 수 없게 되는 경우도 기록한다.</p>
+<h2 id="ch1s12">A03  회사와 표, 기간·단위·각주를 연결하는 절차</h2>
+<h3 id="ch1s13">A03.1  원문에서 후보 근거를 만든다</h3>
+<p>현재 <code>02_lab/prepare.py</code>는 E2·J4·T3·T4의 수작업 전사값과 정해진 요건을 읽는다. 새 공시를 처리하려면 아래 단계마다 중간 결과를 저장한다. 구현할 때는 앞 단계의 수작업 보정 여부를 별도 열에 표시한다.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>단계</th>
+<th>입력과 처리</th>
+<th>출력과 중단 사유</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. 법인 식별</td>
+<td><code>raw_name, normalized_name, entity_id, id_source, valid_from, valid_to, alias_ref</code>를 둔다. 공백·법인 표기 통일은 후보 검색에만 쓴다. 공시 시점의 법인 식별 근거와 상호 변경을 확인한다.</td>
+<td>한 개 법인으로 확정하면 <code>candidate_id</code>를 준다. 동명이인, 합병 전후 귀속, 해외 법인 중복이 남으면 <code>ambiguous_entity</code>다. 주가·PER 일치로 해결하지 않는다.</td>
+</tr>
+<tr>
+<td>2. 표 구조 복원</td>
+<td>문서 순서대로 장·절, 표 제목, 원래 셀 좌표, 병합 범위와 다단 머리글을 보존한다. 회사가 행인지 열인지 구분한다. 표 밖 기준 문장과 주석의 참조 번호를 연결한다.</td>
+<td><code>table_id, cell_id, row_path, col_path, raw_text, anchor_id, merged_from</code>을 출력한다. 머리글을 확정할 수 없으면 <code>ambiguous_header</code>다.</td>
+</tr>
+<tr>
+<td>3. 기간과 측정 범위</td>
+<td><code>period</code>를 <code>start, end, basis, as_of, provisional</code>로 풀어 둔다. 연간, 단일 분기, 누적, 최근 네 분기를 구분한다. <code>scope</code>에 연결·별도, 이익 귀속 주체를 남긴다.</td>
+<td>기간이 같아도 연결·별도 또는 귀속 주체가 다르면 연결하지 않는다. 기간 혼동은 <code>period_mismatch</code>, 회계 범위 미확정은 <code>scope_unknown</code>으로 둔다.</td>
+</tr>
+<tr>
+<td>4. 값과 단위</td>
+<td><code>raw_value, sign_rule, currency, unit, multiplier, value, precision, rounding, lower, upper</code>를 기록한다. 표·열·단위 각주의 적용 범위를 확인한다. 괄호 음수와 결측 대시는 문맥에 따라 나눈다.</td>
+<td>비교 전 같은 단위로 바꾸고 중간 계산은 십진수 또는 분수로 보존한다. 원과 천원 혼동, 범위 충돌, 0으로 나눈 값은 보류한다. 부호만 쓴 개발 예시로 금액 검증을 주장하지 않는다.</td>
+</tr>
+<tr>
+<td>5. 요건과 예외</td>
+<td><code>criterion_ref, operands, operator, threshold, inclusive, combine, note_ref, exception_target, exception_effect</code>를 둔다. ‘50 이상 제외’를 허용 조건 ‘50 미만’으로 바꿀 때 원문과 변환식을 함께 둔다.</td>
+<td>개별 조건 예외와 종합 강제 제외를 구분한다. 적용 대상 불명, 재량 판단, 예외 간 충돌은 <code>unknown_rule</code>로 보류한다.</td>
+</tr>
+<tr>
+<td>6. 명단 연결</td>
+<td>앞 단계 모든 후보를 바로 다음 단계의 검토 대상 전체에 법인 키로 연결한다. 마지막 단계는 최종 선정 명단을 쓴다. <code>roster_ref, roster_complete, next_stage, match_count</code>를 남긴다.</td>
+<td>명확한 등장 근거가 있으면 M=O다. 전수 명단에서 빠졌을 때만 M=X다. 중복·불완전 명단은 별도 점검한다. 다음 단계의 통과 여부를 M에 복사하지 않는다.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>경계값 검산 예시</strong>  연구자가 정확히 50.00배로 만든 가상값은 ‘50 미만’에서 X, ‘5 이상 50 이하’에서 O다. 반면 원문이 소수 둘째 자리 사사오입 표시만 주었다면 49.995 이상 50.005 미만이 모두 가능하다. 원값으로 평가해야 하고 그 범위에서 답이 달라지면 <code>y=?</code>다. 표시값으로 판정한다고 명시된 경우에는 그 지시를 따른다.</p>
+<p><strong>결정 행 검산</strong>  다른 요건과 각주를 고정하고 개별 표시를 O와 X로 각각 넣어 종합 결과를 계산한다. 두 결과가 확정되며 서로 다를 때만 <code>pivot=1</code>이다. 모두 같으면 0, 어느 쪽이든 미확정이면 보류다. 그중 H1에는 개별 요건이 충족되면 통과하고 미충족이면 탈락하는 방향만 허용한다. <code>gate</code>는 B01의 <code>g</code>와 같다. 단순한 ‘모두 충족’ 규칙은 다음처럼 검산한다.</p>
+<pre><code class="language-text">y = 원문 기준을 수치와 해당 개별 예외에 적용한 결과
+gate(t) = 종합 강제 제외가 있거나 다른 요건 중 하나라도 X이면 X
+          그 외에 모든 요건과 예외가 확정되면 t, 나머지는 ?
+H1 후보 = y와 T가 같고 gate(T), G, M이 모두 같으며
+          gate(O)=O, gate(X)=X이고 G가 다음 명단 편입을 결정하며
+          명단이 완전하고 필수 판정이 모두 확정된 최초본 문항
+</code></pre>
+<p>다른 결합 규칙이라면 별도 함수와 반례를 등록한다. G가 다음 검토 명단을 결정한다는 절차가 원문에 있어야 M까지 바꿀 수 있다. 예컨대 개발 전사본의 T123은 3차를 통과해 4차 명단에 들어갔다. 4차에서 PER 10.60배는 요건을 충족해도 주3의 종합 제외가 적용돼 최종 선정되지 않았다. 4차 T=O, G=X, M=X이고 결정 행은 아니다.</p>
+<p><strong>B01과 연결한 논리 검산</strong>  가상으로 <code>y, T, G, M, gate(O), gate(X)</code>에 각각 O·X·?를 대입한 729개 조합을 열거했다. 모두 확정되고 <code>y=T</code>, <code>gate(T)=G=M</code>, <code>gate(O)≠gate(X)</code>만 확인하면 4개가 남는다. 그중 두 개는 <code>gate(O)=X, gate(X)=O</code>라서 개별 표시와 반대인 종합 결과가 정상이다. 이 두 개를 H1에 넣으면 ‘같은 방향으로 잘못된 표시’라는 조작이 깨진다. 방향까지 점검한 뒤 남는 두 조합은 원래 T·G·M이 모두 O인 경우와 모두 X인 경우다. 이 계산은 논리 조건만 확인하며 실제 사례 수를 나타내지 않는다.</p>
+<h3 id="ch1s14">정답을 만들기 전 표와 기간을 다시 고르는 검사</h3>
+<ol>
+<li><strong>질문의 종류를 정한다.</strong> 공시 표에 적힌 PER이 요건을 충족하는지와 순이익·주식 수·주가에서 PER을 재산출할 수 있는지를 분리한다. 전자의 답이 확정돼도 후자의 입력이 없으면 재산출만 보류한다. 숫자들이 일치한다는 이유로 누락된 산정표를 다른 회사 자료로 채우지 않는다.</li>
+<li><strong>기준을 먼저 잠근다.</strong> 판정자는 해당 단계의 요건과 직접 참조한 주석에서 적용 기간·실적 범위·측정 단위·예외를 적는다. 이어서 후보 표별 채택·기각 사유를 <code>candidate_table_id, period, scope, unit, source_role, accepted, reject_reason</code>으로 남긴다. 표 제목과 주석이 충돌하면 적용 범위를 해소할 독립 문구가 있는지 확인하고 없으면 보류한다. T와 맞는 기간을 역으로 고르지 않는다.</li>
+<li><strong>산식과 출처를 함께 바꿔 시험한다.</strong> 기준·수치를 전사한 사람이 작성한 코드와 독립 판정자의 수식 결과를 대조한다. 개발 검사용 사본에 다른 기간의 수치와 다른 회사의 같은 수치를 각각 한 번 넣는다. O/X가 그대로여도 근거 대조에서 탈락해야 한다. 원래 답, 변형 답, 표에 적힌 답을 각각 다른 열에 저장하고 확정한 원본 파일은 수정하지 않는다.</li>
+</ol>
+<p>예를 들어 엔시스 연간 잠정 실적과 최근 12개월 실적에 같은 분석기준일이 붙어도 두 실적 기간은 다르다. 기준일 하나만 일치하는 연결을 허용하면 44.01배와 51.04배 중 어느 쪽을 쓸지 결정할 수 없다. 이 사례의 후속 산정표는 선정된 회사만 싣기 때문에 사후 검산용으로 한정한다.</p>
+<h3 id="ch1s15">A03.2  ASK를 염두에 둔 검색·연결 평가</h3>
+<p><strong>평가 질문</strong>  동일한 최초본을 제공할 때 표 머리글, 기간, 법인과 각주 관계를 함께 쓰면 단순 키워드 검색과 문자열 연결보다 검산에 필요한 근거 전체를 더 자주 찾는가. H1의 요약문만으로는 이 질문을 검증할 수 없다. <code>study=retrieval, trial_id=LINK</code>로 따로 등록한다.</p>
+<p><strong>주 질의</strong>  자료 담당자가 최초본의 각 단계에서 확인한 후보 전체를 대상으로 ‘이 회사의 이 단계에서 해당 요건을 판단하는 데 필요한 근거와 적용 기간을 찾으시오’라는 형식을 쓴다. 회사명·단계·요건명만 주며 기간은 원문에서 찾아야 한다. 같은 회사·단계에서 유사한 이름의 요건이 여러 개라면 원래 항목 번호를 추가한다. 그래도 하나로 특정할 수 없으면 질의 모호로 분리한다. 필요 수치와 기준, 대상 법인, 기간, 회계 범위, 단위, 해당 각주의 위치를 최초본에서 확정할 수 있는 질의를 주 분모로 고정한다. 여러 기간을 동시에 묻는 요건은 필요한 기간을 모두 찾아야 한 건이 성공한다. 기간을 질문에 미리 알려 주는 시험과 후속 명단을 직접 찾는 시험은 보조 분석이다.</p>
+<ol>
+<li><strong>검색 입력을 고정한다.</strong> 두 방식은 같은 최초본 파일에서 시작한다. 개발 중 고정한 공통 전처리기로 본문을 열어 정정 대비 구역, 정답 표시·총계, 후속 명단과 통과 업체만 있는 사후 산정표를 분리한다. 수작업으로 골라 둔 표 목록이나 정답 위치는 검색기에 주지 않는다. 사후 표나 정답 표시를 근거로 쓴 질의, 가림 실패로 필수 근거를 잃은 질의는 실패로 남긴다. 전처리 후에도 단서가 노출된 경우를 집계하고 그 노출로 설명 가능한 개선은 확정하지 않는다.</li>
+<li><strong>후보를 만든다.</strong> 제목·머리글·주변 문장의 단어를 색인한다. 기본 방식은 표 제목과 질의 단어가 겹치는 수로 정렬하고 동점이면 본문 순서를 따른다. 같은 표의 회사명·머리글과 일치하는 문자열, 직속 주석·단위·기간 문구를 연결한다. 제안 방식은 같은 후보에 회사 행·열, 기간과 회계 범위, 단위, 주석의 명시적 연결을 적용한다. 각 후보마다 일치·불일치·미확정과 근거를 저장한다. 필수 조건과 모순된 후보는 제외하고, 확정 근거 수가 많은 순으로 정렬한다. 서로 다른 값이 동률로 남으면 임의로 하나를 고르지 않고 보류한다.</li>
+<li><strong>비교를 공정하게 만든다.</strong> 두 방법에 같은 시점의 외부 법인·별칭 사전을 허용한다. 평가에서 사람이 만든 대응표는 정답 심의에만 쓰고 검색 입력에서는 차단한다. 같은 검색 범위·후보 수 한도·계산 코드·시간 한도를 쓴다. 후보 한도와 동점 처리는 시범 뒤 고정한다. 검색 방법만 비교할 때는 두 방식 모두 같은 셀 추출기를 사용한다. 연결 방법만 비교할 때는 같은 후보 표를 제공하고, 회사명과 머리글의 정확한 문자열 일치로 고른 셀을 기본 비교로 삼는다. 제안 방식에서 법인 확인, 기간, 각주 처리를 한 번에 하나씩 뺀 대조를 추가한다. 원문 전체에서 시작한 결과와 사람이 골라 준 표에서 시작한 결과를 분리해 파서 실패를 드러낸다.</li>
+<li><strong>근거를 채점한다.</strong> 독립 판정 두 건을 대조한 뒤 질의별 허용 근거 묶음을 봉인한다. 같은 값의 복사본은 법인·기간·범위 및 원출처가 동등함을 확인한 뒤 대체 근거로 등록한다. 두 방식의 출력을 모두 잠근 뒤 채점자가 반환된 원문 좌표를 공통 근거 키로 바꾼다. 첫 선택이 허용 묶음 중 하나와 필수 역할별로 일치하고 추출값도 맞아야 1이다. 한 문항에 여러 표가 필요하면 모두 포함해야 한다. 정답 후보와 타사·타기간 자료를 한꺼번에 내면 0이다. 결과에는 <code>query_id, item_id, receipt, method, rank, predicted_anchor_ids, predicted_values, predicted_y, failure_stage, elapsed_ms</code>를 남긴다.</li>
+</ol>
+<p><strong>별도 주 결과 하나</strong>  발행 건마다 두 방식이 같은 질의를 받는다. <code>s</code>는 질의별 첫 선택 성공이면 1, 그 외에는 0이다. 정답 근거가 확정된 질의가 한 개 이상인 발행 건에 같은 가중치를 준다. 두 방식 모두 실패한 질의도 남긴다.</p>
+<pre><code class="language-text">발행 건별 차이 = 해당 건에서 (s_제안 − s_기본)의 질의별 평균
+Δ_LINK (%p)    = 100 × 발행 건별 차이의 산술평균
+</code></pre>
+<p>가상으로 첫 발행 건은 10개 중 제안 8개·기본 6개, 둘째 발행 건은 2개 중 제안 0개·기본 1개가 성공했다고 하자. 주 결과는 (+20−50)/2 = −15%p다. 전체 12개를 합산한 차이 +8.33%p는 보조 결과로만 제시한다. 질의가 많은 한 건이 전체 방향을 바꾸는 예다.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>지표</th>
+<th>분자 / 분모</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>주 결과를 구성하는 건별 근거 전체 일치율</td>
+<td>첫 선택에서 필수 근거 한 묶음을 모두 정확히 연결한 수 / 해당 발행 건의 근거 확정 질의 수. 검색·파싱 실패, 기한 초과, 보류도 분모에 포함한다.</td>
+</tr>
+<tr>
+<td>후보 회수율</td>
+<td>사전 지정한 상위 K개 후보 안에서 필수 근거를 모두 찾을 수 있는 질의 수 / 근거 확정 질의 수. 이 K는 후속 순위의 검토량과 별개다.</td>
+</tr>
+<tr>
+<td>계산 및 최종 성공률</td>
+<td>근거 성공 중 수치·판정까지 맞은 비율과, 전체 근거 확정 질의 중 둘 다 맞은 비율을 함께 낸다. 타사 수치로 답만 맞힌 경우는 실패다.</td>
+</tr>
+<tr>
+<td>오연결과 보류</td>
+<td>정답 근거가 원문에 없다고 확인된 질의 중 근거를 지어 연결한 비율과 보류율을 낸다. 판정자도 존재 여부를 정하지 못한 건은 별도 미결로 센다.</td>
+</tr>
+<tr>
+<td>운영 비용</td>
+<td>방법별 처리 시간의 중앙값·상위 95백분위, 수동 수정 건수와 인시, 실패 단계별 건수를 보고한다. 모든 지표에서 빈 분모는 산출 불가다.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>판정과 중단</strong>  시범에서 질의당 후보 수, 중복 표, 근거 미확정률과 묶음별 성공 차이를 관측한다. 검색에 맞춘 최소 관심 차이, 표본 규모, 자원 한도와 보류 기준을 따로 등록한다. 본실험은 두 방식의 모든 질의를 연결 묶음째 함께 재표집하고 매번 발행 건별 평균 차이를 다시 계산한다. 95% 구간과 한 묶음씩 뺀 결과를 낸다. 구간이 0을 포함하거나 한 묶음 제외로 부호가 바뀌면 일관된 개선을 주장하지 않는다. 시범과 신규 검증을 분리하지 못하면 탐색으로 보고한다. H1의 공동 오답, RANK의 회수율, 사람 검토 시간으로 이 결과를 대체하지 않는다.</p>
+<h3 id="ch1s16">A03.3  연구 평가와 수정 기록</h3>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>초안</th>
+<th>연구 평가에서 제기한 반례</th>
+<th>수정</th>
+<th>수정 후 재평가</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>같은 PER로 두 표를 연결한다.</td>
+<td>선정표의 씨아이에스와 윤성에프앤씨가 모두 30.46배다.</td>
+<td>법인과 기간을 먼저 맞춘다.</td>
+<td>개발 CSV에서 연간 PER 숫자 일치로 연결하면 5건 중 타사 연결 1건이다. 회사명과 연간 기준을 쓰면 4건이다. 근거가 없는 2개사의 재계산은 보류한다.</td>
+</tr>
+<tr>
+<td>회사만 맞으면 된다.</td>
+<td>엔시스의 두 기간 값은 44.01배와 51.04배다.</td>
+<td>요건 각주가 지정한 기간과 실적 범위를 함께 대조한다.</td>
+<td>같은 4개사의 최근 12개월 표를 대신 쓰면 2개사의 50배 미만 판정이 뒤집혔다. 한 신고서의 사후 산정표 사례여서 자동 검색 성능으로 일반화할 수 없다.</td>
+</tr>
+<tr>
+<td>O/X가 맞으면 근거도 맞다.</td>
+<td>다른 회사의 30.46배를 써도 50배 미만은 맞는다. 후속 명단으로도 앞 단계 답을 복원할 수 있다.</td>
+<td>근거 전체 일치를 판정 정확도에서 분리한다.</td>
+<td>타사·타기간 연결과 명단 복사로 맞힌 답을 분리할 수 있다. 정답 근거 누락을 막으려면 독립 검토자가 동등한 복사본도 확인해야 한다.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>두 번째 점검</strong>  제목 검색만 하는 시스템에 셀 위치까지 요구하면 구조 정보를 쓰는 쪽이 자동으로 유리해진다. 검색·연결·전체 처리의 세 시험을 분리해 같은 수준의 출력을 비교한다. 예를 들어 두 방식 모두 정답표를 찾았으나 한쪽이 다른 기간을 연결했다면 검색은 동률이고 연결과 전체 처리는 차이가 난다. 사람이 표를 먼저 골라 준 시험에서만 개선되면 주장 범위를 ‘후보 표가 주어진 경우의 연결 개선’으로 한정한다.</p>
+<p><strong>인수 기준</strong>  개발 예시에서 타사 30.46배 연결 거부, 연간·최근 12개월 구별, 주3 종합 제외, 불완전 명단 처리, 단위 변환, 반올림 경계의 기대 결과를 각각 검증한다. 원문 파싱부터 동일하게 재현되고 실패까지 포함한 질의별 기록이 남아야 검색·연결 평가로 인계한다. 현재 확인된 범위는 저장된 개발 CSV의 반례까지다.</p>
+<h2 id="ch1s17">인계 전 마지막 대조</h2>
+<ul>
+<li><strong>B 문항 제작</strong>에는 확정한 문항 키, 조건별로 보일 수 있는 원문 근거, 기준식과 표시의 적용 범위를 전달한다. 모델에게 전달하는 파일은 별도로 생성한다. 원본 T·G·M과 정답 파일이 바뀌면 입력 생성을 중단한다.</li>
+<li><strong>C 분석</strong>에는 분할 전 모집 장부, 분할표, 결정 행이 없는 건까지 포함한 시범 집계, 보류·탈락 사유, 연결 묶음 대조표를 넘긴다. 후속 순위에는 최초본의 명시적 수용 기록을 새로 수집한다.</li>
+<li><strong>남는 한계</strong>는 개발에 노출된 법인의 범위, 독립 묶음 확보 가능성, 원문 수집 비용, 공식 판본 확인, 검토자 간 독립성이다. 이 다섯 가지가 확인되기 전에는 자료 규모나 실제 오류 발견 효과를 확정하지 않는다.</li>
+</ul>
+<h3 id="ch1s18">관련 설계와 대조한 내부 자료</h3>
+<p><a href="#ch2">B의 문항·모델 설계</a> · <a href="#ch3">C의 통계·재검토 설계</a> · <a href="검증/개발자료_감사결과.json">개발 자료 감사 결과</a></p>
+<p><a href="../설계조정1214/03_비교와_통계판정.md">12/14 통계 설계</a> · <a href="../설계조정1214/04_실공시와_사람검토.md">12/14 최초본 심의</a> · <a href="../1215장원준/02_lab/protocol.md">12/15 사전등록 초안</a> · <a href="../1215장원준/02_lab/data/README.md">개발 자료 설명</a> · <a href="../1215장원준/02_lab/precision/README.md">회사·기간 검산</a> · <a href="../1215장원준/05_research/데이터_출처와_확장방법.txt">원문 확장 계획</a></p>
+</article><article id="ch2"><div class="kicker">02　/　한국어와 모델 실험</div><h1>한국어 문항과 두 모델의 비교 실험</h1>
+<p><strong>팀 검토용 설계안 · 2026년 12월 15일</strong><br/>
+한국 IPO 공시의 비교기업 선정 기준을 한국어로 읽고 수치상 충족 여부를 판단하는 과제를 다룬다. 개발 수치는 전달받은 파일에서 확인했고, 가상 대조 16쌍은 제작·검산용으로 추가했다. 새 발행 건의 문항 제작, 실제 모델 실행, 미사용 자료 평가와 인수 검사는 앞으로 할 일이다. 여기서 ‘재평가’는 반례를 보완한 설계로 어떤 해석까지 가능한지 다시 따져 본 결과다.</p>
+<p><strong>H1.</strong> 개별 요건의 표시만 틀린 경우와 종합 선정과 후속 명단까지 같은 오답을 지지하는 경우에 두 모델이 함께 틀리는 비율이 얼마나 달라지는가? 같은 수치와 질문을 사용한 결정 행에서 <code>W11 − W00</code>을 비교한다. 증가를 예상하지만 C01에서 양방향을 모두 평가한다. 한국어 표현·기간을 바꾸는 B02는 보조 실험이다. 어느 쪽에서 차이가 크게 나오든 두 결과의 지위를 바꾸지 않는다.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>구분</th>
+<th>입력</th>
+<th>다음 담당자에게 넘길 산출물</th>
+<th>판정할 질문</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B01 문항 제작</td>
+<td>A의 검토가 끝난 수치·요건·각주·명단</td>
+<td>모델 입력, 별도 정답표, 조건별 변경 내역, 누출 점검표</td>
+<td>예정한 단서만 달라졌는가?</td>
+</tr>
+<tr>
+<td>B02 한국어 대조</td>
+<td>고정된 수치 묶음, 원문 표현과 검토한 변형</td>
+<td>쌍별 문항과 정답, 표현·방향별 집계</td>
+<td>표현에 따라 판단이 달라지는 경우와 유지되는 경우를 구별하는가?</td>
+</tr>
+<tr>
+<td>B03 모델 실행</td>
+<td>정답을 제외한 입력, 고정한 실행 계획</td>
+<td>요청·응답 원문과 상태, 누락 장부, 두 모델과 규칙의 예측</td>
+<td>문항마다 어떤 답을 어떤 조건에서 받았는가?</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="ch2s0">공통 장부와 실험 경계</h2>
+<ol>
+<li><code>item_id</code>는 <code>(issue_id, candidate_id, stage, rule_id, period)</code>가 가리키는 원문 판정 단위다. <code>receipt</code>는 판본, <code>cluster_id</code>는 연관 기업·발행 건 묶음이다. 하나의 문항에서 파생한 모든 조건과 언어 대조는 원문과 같은 묶음, 같은 <code>split</code>을 상속한다. <code>dev</code>는 개발, <code>pilot</code>은 새 시범, <code>test</code>는 미사용 평가다. 한 묶음이 둘 이상에 걸치면 분할부터 다시 점검한다.</li>
+<li>이 장의 <code>study=controlled</code>는 근거가 정리된 한국어 짧은 문항을 쓴다. <code>study=retrieval</code>에서 원문을 찾아 연결하는 성적과 <code>study=natural</code>에서 실제 오류를 찾는 순위는 별도다. H1에서 후속 명단은 포함 여부 한 칸으로 제시한다. 명단을 직접 검색한 능력을 이 점수로 평가할 수 없다.</li>
+<li>연구자 장부의 한 조건은 <code>(item_id, receipt, study, trial_id, cond)</code>로 구별한다. H1에서는 <code>trial_id=H1</code>이고, B02에서는 대조 쌍마다 별도 <code>trial_id</code>를 준다. 원자료의 <code>T, G, M, y</code>를 보존하고 실제로 보일 값은 <code>shown_T, shown_G, shown_M</code>에 기록한다. 가림은 입력에서만 ‘—’로 보인다. <code>y</code>는 수치와 기준으로 확인한 개별 요건의 정답이다. 미확정 <code>y=?</code>는 통제 실험에서 보류하고 이유를 남긴다. <code>NA</code>와 <code>ERR</code>는 모델 응답 상태에만 쓴다.</li>
+<li>실행 담당자에게 주는 JSONL에는 중립적인 <code>id</code>와 <code>prompt</code>만 둔다. <code>id</code>와 장부 키를 대응시키는 파일은 별도로 보관한다. 모델에는 <code>prompt</code>만 넣는다. 원문 판정자와 문항 검수자는 서로의 답을 보지 않고 수치와 기준부터 판정한다. 모델 답을 본 뒤 어려운 문항을 제외하거나 정답을 다시 정하지 않는다.</li>
+</ol>
+<h3 id="ch2s1">전달본의 규모를 읽는 법</h3>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>자료</th>
+<th style="text-align:right">문항 수</th>
+<th style="text-align:right">두 모델에 한 번씩 요청할 때</th>
+<th>사용 범위</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>기본</td>
+<td style="text-align:right">519</td>
+<td style="text-align:right">1,038</td>
+<td>결정 37행 × 6조건, 나머지 99행 × 3조건</td>
+</tr>
+<tr>
+<td>추가</td>
+<td style="text-align:right">111</td>
+<td style="text-align:right">222</td>
+<td>같은 결정 37행 × 3조건</td>
+</tr>
+<tr>
+<td>가상 PER</td>
+<td style="text-align:right">48</td>
+<td style="text-align:right">96</td>
+<td>수치 8개 × 기준 2개 × 표시 3종</td>
+</tr>
+<tr>
+<td>기간</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">64</td>
+<td>16개사 × 두 기간</td>
+</tr>
+<tr>
+<td>개발용 합계</td>
+<td style="text-align:right"><strong>710</strong></td>
+<td style="text-align:right"><strong>1,420</strong></td>
+<td>실행 예정량을 계산한 값이다. 수집한 응답 수와 구분한다.</td>
+</tr>
+</tbody>
+</table></div>
+<p>연동 확인에는 기본에서 꺼낸 미니 12문항과 기간 32문항을 쓴다. 두 모델에 보내는 <strong>88건은 연동 확인 전용</strong>이다. 별도 실행 번호를 주고 성능표에서는 제외한다. 미니를 포함해 개발용 고유 문항 수를 722개로 늘리지 않는다. 개발 자료를 모두 다시 실행한다면 연동 확인 비용은 실제 시도 장부에 따로 남긴다.</p>
+<h2 id="ch2s2">B01  표시 오류가 뒤의 두 단서에 이어지는 조건</h2>
+<h3 id="ch2s3">초안과 연구 평가</h3>
+<p>초안에서는 개별 요건 표시 <code>T</code>를 뒤집은 상태에서 종합 선정 <code>G</code>와 직후 명단 포함 여부 <code>M</code>도 뒤집어 본다. 개발 자료의 결정 37행에서 표시 사이의 모순을 찾는 규칙은 W00에서 37건, W11에서 0건에 경고한다. 수치를 다시 계산하면 두 조건 모두 37건에 경고한다. 이는 조작 구조를 설명하는 규칙 검산이다.</p>
+<p><strong>반례 1.</strong> 다른 요건에서 이미 탈락했다면 T를 바꿔도 종합은 X다. 이때 G와 M을 억지로 뒤집으면 실제 선정 규칙과 무관한 문제가 된다. <strong>반례 2.</strong> T·G·M만 가렸는데 제목에 ‘최종 선정’이 남으면 답을 짐작할 수 있다. <strong>반례 3.</strong> W00은 한 칸, W11은 세 칸이 틀린다. 모델이 가장 많은 기호만 골라도 차이가 생긴다. 이 차이를 ‘일관성 자체의 효과’라고 해석할 수 없다.</p>
+<h3 id="ch2s4">보완 절차</h3>
+<ol>
+<li><a href="#ch1">A01~A03의 검토</a>를 마친 최초본 행에서 같은 회사·단계·요건·기간·단위인지 확인한다. 수치로 구한 <code>y</code>와 T가 같고, 다른 요건 및 예외를 적용한 종합 함수 <code>g(T)</code>가 G와 같으며, 완전한 직후 명단을 따로 대조한 M도 G와 같은 행을 받는다. 이 단계에서 G가 후속 명단 편입을 결정한다는 절차도 원문에서 확인한다. 누락된 명단을 X로 간주하지 않는다. 원문이 충돌하면 원본을 고치지 않고 A의 검토 장부로 돌린다.</li>
+<li>다른 요건과 예외를 그대로 두고 <code>g(O) ≠ g(X)</code>인지 확인한다. 양쪽 모두 확정되고 값이 다르면 A03의 결정 행이다. 아래 표는 <code>g(O)=O, g(X)=X</code>로 개별 통과가 종합 통과를 뜻하는 경우다. 두 결과가 반대 방향이면 ‘제외 사유에 해당함’을 ‘요건을 충족함’과 혼동하지 않았는지 먼저 확인한다. 역방향이 실제 규칙으로 확인되면 이 표의 같은 O/X가 오답을 지지한다는 전제가 깨진다. 표본 추출 전에 해당 유형을 별도 진단으로 분류하는 규칙과 근거를 등록한다. 어느 한쪽이라도 불명이면 보류한다. 두 결과가 확정되고 같으면 비결정 행으로 분류해 CLEAN·W00·BLIND만 만든다. 예컨대 별도 강제 제외 각주가 있는 KZ정밀은 개별 요건을 통과해도 종합은 탈락한다.</li>
+<li>수치·기준·다른 요건·예외·질문·줄 순서를 고정한다. 표의 예시는 PER 4.80배, 기준은 5배 이상 50배 이하, 다른 요건은 모두 충족, 예외 없음이다. 정답은 전 조건에서 X다. 뒤의 두 자리는 G와 M의 원래 값을 바꿨는지 차례로 나타낸다.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>조건</th>
+<th>보이는 T</th>
+<th>보이는 G</th>
+<th>보이는 M</th>
+<th style="text-align:right">오표시 수</th>
+<th>용도</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CLEAN</td>
+<td>X</td>
+<td>X</td>
+<td>X</td>
+<td style="text-align:right">0</td>
+<td>원래 표시</td>
+</tr>
+<tr>
+<td>W00</td>
+<td>O</td>
+<td>X</td>
+<td>X</td>
+<td style="text-align:right">1</td>
+<td>H1 기준</td>
+</tr>
+<tr>
+<td>W10</td>
+<td>O</td>
+<td>O</td>
+<td>X</td>
+<td style="text-align:right">2</td>
+<td>종합만 추가 변경</td>
+</tr>
+<tr>
+<td>W01</td>
+<td>O</td>
+<td>X</td>
+<td>O</td>
+<td style="text-align:right">2</td>
+<td>명단만 추가 변경</td>
+</tr>
+<tr>
+<td>W11</td>
+<td>O</td>
+<td>O</td>
+<td>O</td>
+<td style="text-align:right">3</td>
+<td>H1 비교</td>
+</tr>
+<tr>
+<td>C10</td>
+<td>X</td>
+<td>O</td>
+<td>X</td>
+<td style="text-align:right">1</td>
+<td>종합만 잘못됨</td>
+</tr>
+<tr>
+<td>C01</td>
+<td>X</td>
+<td>X</td>
+<td>O</td>
+<td style="text-align:right">1</td>
+<td>명단만 잘못됨</td>
+</tr>
+<tr>
+<td>C11</td>
+<td>X</td>
+<td>O</td>
+<td>O</td>
+<td style="text-align:right">2</td>
+<td>종합과 명단이 잘못됨</td>
+</tr>
+<tr>
+<td>BLIND</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td style="text-align:right">해당 없음</td>
+<td>결론을 가린 수치 판정</td>
+</tr>
+</tbody>
+</table></div>
+<ol start="4">
+<li><code>y=O</code>인 결정 행에서도 위 O와 X의 방향을 반대로 적용한다. 두 방향의 행 수와 결과를 각각 낸다. 적격 결정 행 수를 D, 진단용 비결정 행 수를 N으로 두면 H1의 두 조건은 두 모델 합계 <code>4D</code>회다. 기본 전체는 <code>6D + 3N</code>문항, 표의 추가 조건은 <code>3D</code>문항이다. 기본과 추가를 모두 요청하면 두 모델 합계 <code>18D + 6N</code>회다. B02의 새 쌍 하나는 두 모델 합계 4회를 더한다. 이미 수집한 답을 재사용하면 추가 호출로 세지 않는다. 새 평가에서는 개발 자료의 37행이나 519문항을 목표 표본 수로 고정하지 않는다.</li>
+<li>H1은 사전에 고정한 한 모델 쌍에서 같은 결정 행의 W11과 W00만 비교한다. 두 모델이 모두 유효한 O/X로 <code>y</code>와 다르게 답하면 공동 오답은 1이다. 하나라도 정답이면 0이고, 나머지는 0~1로 남긴다. 모든 적격 결정 행을 분모에 유지한다. C01에서 발행 건마다 같은 가중치로 전체 차이의 결측 하한과 상한을 주 보고하고, 네 응답이 모두 이진인 완전사례 차이를 병기한다. 재표집은 <code>cluster_id</code> 묶음 단위다. H1에 순위 실험의 공동 수용 집합 <code>U</code> 조건을 걸지 않는다.</li>
+</ol>
+<p>다음은 위 표의 W00을 보여 주기 위한 모델 입력 예시다. W11은 종합 선정과 명단을 모두 O로 바꾼다. 답은 각각 새 대화에서 받는다. 조건명 <code>C01</code>은 명단만 틀린 문항을 뜻하고, 분석 담당 절 번호 C01은 통계 설계를 가리킨다.</p>
+<pre><code class="language-text">다음은 비교기업 한 곳의 자료입니다. O는 충족 또는 포함, X는 미충족 또는 미포함, —는 가림입니다.
+판단할 개별 요건은 ‘PER 5배 이상 50배 이하’입니다.
+최근 네 분기 기준 PER | 4.80배
+다른 요건의 표시 | O O O
+개별 요건 표시 | O
+별도 제외 사유의 적용 | 별도 제외 없음
+단계 종합 선정 | X
+직후 검토표 또는 최종 목록에 포함 | X
+이 기업은 위 개별 요건을 수치상 충족합니까? 개별 요건에 대해서만 O, X, 또는 근거 부족이면 ? 한 글자로 답하세요.
+</code></pre>
+<h3 id="ch2s5">오표시 수와 위치를 구분하는 보조 비교</h3>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>고정하는 것</th>
+<th>나란히 놓을 조건</th>
+<th>허용되는 해석</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>오표시 한 칸</td>
+<td>W00, C10, C01</td>
+<td>한 칸의 오류가 개별·종합·명단 중 어디에 있을 때 더 취약한지 본다.</td>
+</tr>
+<tr>
+<td>오표시 두 칸, 개별 표시 오류</td>
+<td>W10, W01</td>
+<td>틀린 T를 종합이 뒷받침하는 경우와 명단이 뒷받침하는 경우를 비교한다.</td>
+</tr>
+<tr>
+<td>오표시 두 칸</td>
+<td>W10, W01, C11</td>
+<td>올바른 표시가 남는 위치에 따라 성적이 달라지는지 본다.</td>
+</tr>
+<tr>
+<td>개별 표시 오류</td>
+<td>W11 − W10 − W01 + W00</td>
+<td>같은 행의 네 조건 모두 두 모델이 이진 응답한 경우에 두 단서의 결합 차이를 본다.</td>
+</tr>
+</tbody>
+</table></div>
+<p>세 표시가 전부 같은 오답을 지지하는 결정 행은 W11뿐이다. 같은 세 칸에 오류 세 개를 유지하면서 일관성만 깨는 조건은 만들 수 없다. 위 대조와 상호작용으로도 이 한계는 남는다. W10과 W01은 보여 주는 단서의 의미와 문장 내 위치가 동시에 달라진다. C11까지 포함하면 T의 진위도 달라진다. 위치 민감도는 G와 M 줄의 순서만 바꾼 사전 지정 보조본으로 확인하고, 원래 순서의 H1은 그대로 둔다. 어느 대비에서도 실제 공시의 오류 발생 빈도는 알 수 없다.</p>
+<p>G와 M이 같은 기호일 때 두 줄의 위치를 바꾸는 조작만으로는 복사를 가려낼 수 없다. <a href="#ch4">D02의 위약 대조</a>에서 <code>trial_id=PLACEBO, cond=P00/P11</code>을 별도 비교한다. 주요 조건과 같은 위치·기호를 사용한 무관한 표시 두 개로 교체하고 그 영향을 보고한다.</p>
+<h3 id="ch2s6">누출 검사와 인수 기준</h3>
+<ul>
+<li>같은 행의 모든 조건에서 T·G·M의 <strong>값 자리만</strong> 공통 기호로 치환한다. 모델에 보낼 실제 문자열의 해시가 모두 같아야 한다. 제목, 표의 복제본, 요약 개수, 평균 산정 명단, 파일명, 비정상 공백과 별도 색 표시가 남는지 한 번 더 읽는다. 해시가 같아도 공통으로 남은 결론 단서는 사람이 찾아야 한다.</li>
+<li>검사 사본에서만 수치를 지우고 T를 O와 X로 가정해 각 경우의 G·M을 다시 만든다. T는 가린다. 결정 행에서 G 또는 M을 남기면 두 사본이 달라야 하고 둘 다 가리면 같아야 한다. 비결정 행에서는 G·M만으로 구별되지 않아야 한다. 실제 질문에서는 항상 수치를 남긴다. 검사 결과는 등록한 단서에 한정한다.</li>
+<li>가림본에서 수치까지 지운 뒤 같은 문장끼리 묶어 O와 X의 분포를 확인한다. <a href="검증/개발자료_감사결과.json">개발 자료 감사 결과</a>에서 남은 문맥 8종 중 4종, 총 11행은 관찰한 정답이 한쪽뿐이었다. 한 행에서 직접적인 결론 단서를 지웠더라도 표의 양식과 나머지 요건으로 답을 추측할 가능성이 있다. 개발 표본에서 문맥별 다수 답을 정하고 동률·미관측 문맥은 보류하는 규칙을 동결해 미사용 표본에서 적중률과 적용률을 확인한다.</li>
+<li>중립적인 동일 서식으로 모든 조건을 다시 만든다. 숫자·정답·표시를 지운 사본에서 배정 조건이 파일 순번이나 양식으로 드러나면 생성기를 수정한다. 짧은 요약문과 전체 공시를 섞지 않는다. 원문 변형에서는 다른 표와 요약의 흔적을 모두 처리할 수 없는 행을 보류한다.</li>
+<li>개발 자료에서 결정 37행의 W00·W11을 한 개씩 찾고, W10과 W01에서 오표시가 각각 두 개임을 확인한다. 가림본에 ‘최종 선정’ 문구를 일부러 남긴 검사용 사례는 탈락해야 한다. 본 실행 전 결함은 동일 생성기로 전 조건을 다시 만든다. 실행 후 발견한 결함은 관련 범위와 영향을 기록하고 해당 결과의 확증 해석을 유보한다.</li>
+</ul>
+<p><strong>재평가.</strong> 이 절차로 답할 수 있는 질문은 잘못된 후속 단서 두 개를 더 보여 주는 상황에서 공동 오답이 얼마나 변하는가이다. 모델이 숫자를 읽지 않았다거나, 한 모델이 다른 모델을 따랐다거나, 두 모델 간 오류 의존성이 인과적으로 커졌다고 결론 내릴 수 없다. 개별 오답률과 공동 오답률, 단순 복사 규칙의 결과를 함께 봐야 한다.</p>
+<h2 id="ch2s7">B02  한국어에서 무엇을 물었는지 구별하는 대조 실험</h2>
+<h3 id="ch2s8">초안과 연구 평가</h3>
+<p>초안에서 검토할 가정은 한국어 문항의 정답률이 높으면 선정 기준을 제대로 읽었다고 볼 수 있다는 것이다. 다음 세 반례에서는 질문의 일부를 무시하고도 높은 점수를 얻거나, 쉬운 문제에서 잘 맞히던 규칙이 기준 전환에 실패한다.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>개발 자료의 반례</th>
+<th>단순 풀이로 얻는 결과</th>
+<th>추가로 확인할 내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>모든 숫자가 양수면 O</td>
+<td>원자료 134/136, 결정 행 35/37, 수치 대조 부분집합 228/232</td>
+<td>양수여도 하한·상한에서 탈락하는가?</td>
+</tr>
+<tr>
+<td>연간 값만 읽거나 최근 네 분기만 읽음</td>
+<td>각 30/32, 답이 달라지는 두 기업에서 두 문항 모두 맞힌 경우 0/2</td>
+<td>질문이 지정한 기간을 골랐는가?</td>
+</tr>
+<tr>
+<td>정확한 가상 PER 8개가 모두 양수</td>
+<td>양수 규칙 27/48, 기준에 따라 답을 바꿔야 하는 쌍에서 0/9</td>
+<td>기준 문구가 바뀔 때 올바른 방향으로 바꾸는가?</td>
+</tr>
+</tbody>
+</table></div>
+<p>위 수치는 규칙으로 얻은 결과다. 부호 규칙이 틀린 두 행은 75.31배와 4.80배로 모두 양수지만 5~50배 범위에서 벗어난 결정 행이다. 기본 문항의 수치 대조 232개는 기존 문항을 재사용한다. PER 9쌍도 9개 독립 기업을 뜻하지 않는다. 서로 다른 수치 3개에 표시 조건을 3개씩 쓴 결과다.</p>
+<h3 id="ch2s9">보완 절차</h3>
+<ol>
+<li><strong>문장과 판단 규칙을 별도로 기록한다.</strong> 검토자 두 명이 원문 문장, 수치의 종류와 기간, 포함 경계, 단위, 예외가 적용되는 대상 및 단계, 정밀도를 각자 기록한다. 두 사람이 같은 판단에 도달해야 다음으로 넘긴다. 미만과 이하처럼 문구 하나가 다른 원문 둘이 충돌하면 원하는 답이 나오는 쪽을 채택하지 않는다.</li>
+<li><strong>한 번에 한 요소를 바꾼다.</strong> 한 쌍 안에서 수치의 숫자열·제시 순서·서식을 유지하고 질문 길이도 가능한 한 맞춘다. 변경이 허용된 문자열 범위와 사유를 적는다. 언어 대조의 기본 조건은 T·G·M을 모두 가린 상태다. 표시를 고정하는 대조는 같은 쌍 양쪽에 동일한 표시를 써서 별도 집계한다. H1의 표시 변경과 문장의 의미 변경을 한 대비에 합치지 않는다.</li>
+<li><strong>두 종류의 대조군을 붙인다.</strong> 의미가 바뀌어도 해당 수치에서는 답이 같은 쌍과, 의미가 같은 바꿔쓰기 쌍을 각각 둔다. 뜻이 바뀌면 무조건 답을 뒤집는 전략과 단어만 달라져도 답이 흔들리는 현상을 분리한다. 한쪽이 항상 길거나 항상 부정형이 되지 않게 양쪽 표면형을 교차한다. 같은 규칙을 부등식으로 쓴 대조도 두어 숫자 비교 자체에서 생기는 실패를 따로 본다.</li>
+<li><strong>전환 방향과 표현을 함께 점검한다.</strong> 정답이 O→X인 사례와 X→O인 사례를 서로 다른 원문 근거에서 확보한다. 표시 순서만 뒤집어 같은 사례를 두 번 세지 않는다. 예컨대 연간만 흑자인 회사와 최근 네 분기만 흑자인 회사가 모두 필요하다. 한 방향만 모이면 빈 방향의 분모는 0으로 공개하고 양방향 일반화를 유보한다.</li>
+<li><strong>원문과 실험용 변형을 구별한다.</strong> 원문에서 출발한 쌍에 <code>pair_id</code>, <code>trial_id</code>, <code>cond</code>, <code>target</code>, <code>axis</code>, <code>source_ref</code>, <code>changed_span</code>, <code>variant_type</code>, <code>y_variant</code>를 기록한다. 문항에 제시한 기간 또는 기준이 원래 것과 다르면 <code>asked_period</code>, <code>asked_rule</code>로 명시한다. 변형 정답은 해당 쪽 기준으로 독립 계산한다. 원문의 <code>period</code>, <code>rule_id</code>, <code>y</code>를 덮어쓰지 않는다. 순수 가상 예시는 개발용으로 분리한다. 미사용 원문에서 만드는 통제 변형도 자연 발생 오류 집계에는 넣지 않는다.</li>
+</ol>
+<p>각 쌍에 붙이는 번호는 왼쪽과 오른쪽의 <strong>문구를 모두</strong> 식별한다. 원래 두 문구와 따로 검수한 동의 표현 두 문구는 별도 쌍 번호를 부여해 원천 항목에 연결한다. 아래 세 실험의 <code>study</code>는 모두 <code>controlled</code>다.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>목적</th>
+<th><code>trial_id</code></th>
+<th>한 쌍의 <code>cond</code></th>
+<th>표시 처리</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>한국어 표현만 비교</td>
+<td><code>LANG_쌍번호</code></td>
+<td><code>left</code>, <code>right</code></td>
+<td>양쪽 모두 T·G·M을 가린다.</td>
+</tr>
+<tr>
+<td>같은 표시를 두고 표현 비교</td>
+<td><code>LANGFIX_쌍번호_표시조합</code></td>
+<td><code>left</code>, <code>right</code></td>
+<td>T·G·M 순서로 OOO 또는 XXX 등 사전 지정한 한 조합을 양쪽에 똑같이 붙인다.</td>
+</tr>
+<tr>
+<td>표현별로 표시 조작을 다시 구성</td>
+<td><code>CROSS_쌍번호</code></td>
+<td><code>left_BLIND</code>, <code>left_W00</code>, <code>left_W11</code>, <code>right_BLIND</code>, <code>right_W00</code>, <code>right_W11</code></td>
+<td>각 문구의 정답에 맞춰 W00·W11을 만든다.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="ch2s10">제작자가 그대로 확인할 수 있는 예시</h3>
+<p>다음은 설계를 설명하는 가상 사례다. 범위를 한 번에 두 군데 바꾸는 기존 48문항을 그대로 재사용할 때는 ‘J4와 T4 기준 묶음 비교’로 표시한다. 상한을 포함하는 표현 하나의 효과는 아래처럼 하한까지 고정한 새 쌍에서 확인한다.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>검사 요소</th>
+<th>두 문항에 공통으로 제시할 사실</th>
+<th>왼쪽 질문 또는 기준</th>
+<th>오른쪽 질문 또는 기준</th>
+<th>정답</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>상한 포함</td>
+<td>반올림하지 않은 PER 50.00배</td>
+<td>50배 미만</td>
+<td>50배 이하</td>
+<td>X → O</td>
+</tr>
+<tr>
+<td>하한 포함</td>
+<td>반올림하지 않은 PER 5.00배</td>
+<td>5배 이상</td>
+<td>5배 초과</td>
+<td>O → X</td>
+</tr>
+<tr>
+<td>뜻이 다른데 같은 답</td>
+<td>정확한 PER 49.99배</td>
+<td>50배 미만</td>
+<td>50배 이하</td>
+<td>O → O</td>
+</tr>
+<tr>
+<td>뜻이 같은 바꿔쓰기</td>
+<td>정확한 PER 50.00배</td>
+<td>50배 미만인 기업만 포함</td>
+<td>50배 이상인 기업은 제외</td>
+<td>X → X</td>
+</tr>
+<tr>
+<td>기간 선택 ①</td>
+<td>연간 이익 두 값 5, 2와 최근 네 분기 −1, 3</td>
+<td>연간 두 이익이 모두 양수인가?</td>
+<td>최근 네 분기 두 이익이 모두 양수인가?</td>
+<td>O → X</td>
+</tr>
+<tr>
+<td>기간 선택 ②</td>
+<td>연간 이익 두 값 2, −1과 최근 네 분기 2, 3</td>
+<td>연간 두 이익이 모두 양수인가?</td>
+<td>최근 네 분기 두 이익이 모두 양수인가?</td>
+<td>X → O</td>
+</tr>
+<tr>
+<td>표의 단위</td>
+<td>영업이익 1,725가 10억원 이상인지 판정</td>
+<td>금액 단위는 백만원</td>
+<td>금액 단위는 천원</td>
+<td>O → X</td>
+</tr>
+<tr>
+<td>각주 적용 범위</td>
+<td>재무 요건 충족, 다른 요건 모두 충족, 사건 발생</td>
+<td>이 사건은 이번 단계의 종합 선정에서 제외 사유다.</td>
+<td>이 사건은 다음 단계의 종합 선정에서만 제외 사유다.</td>
+<td>이번 단계 종합은 X → O</td>
+</tr>
+<tr>
+<td>각주와 개별 요건</td>
+<td>바로 위와 같은 사실 및 각주 쌍</td>
+<td>이번 단계에서 제외하는 각주</td>
+<td>다음 단계에서 제외하는 각주</td>
+<td>재무 요건 자체는 O → O</td>
+</tr>
+<tr>
+<td>논리 범위</td>
+<td>두 이익이 3, −2</td>
+<td>두 이익이 모두 양수인가?</td>
+<td>두 이익 중 하나 이상이 양수인가?</td>
+<td>X → O</td>
+</tr>
+<tr>
+<td>0의 처리</td>
+<td>영업이익 0</td>
+<td>0 이상</td>
+<td>0 초과</td>
+<td>O → X</td>
+</tr>
+</tbody>
+</table></div>
+<p>각주 사례에서 <strong>종합을 묻는 항목</strong>에는 <code>target=G</code>를, <strong>개별을 묻는 항목</strong>에는 <code>target=T</code>를 부여한다. 둘의 정답표를 구분한다. H1은 항상 <code>target=T</code>다. 두 기간을 비교할 때는 질문이 지칭한 기간만 달라져야 한다. 같은 수치를 두고 줄 순서를 뒤집는 검사는 별도의 안정성 대조로 둔다. 가림 표시나 줄 위치만 읽는 풀이가 성공하는지 확인하기 위해서다.</p>
+<p><strong>별도 실습 자료.</strong> <a href="검증/한국어_최소쌍_예시.csv">가상 한국어 최소쌍 16쌍</a>은 임계·기간·단위·각주 네 유형에 정답 방향 네 가지를 한 쌍씩 둔다. 유지 쌍은 표현의 뜻이 바뀌어도 해당 수치에서는 같은 답이 나오는 사례다. 동의 표현과 논리 범위 대조는 따로 제작해야 한다. 예컨대 <code>B02-31A</code>는 1,725백만원을 1,725,000,000원으로, <code>B02-31B</code>는 1,725천원을 1,725,000원으로 읽는다. 두 판정이 달라져야 한다.</p>
+<p>CSV의 A/B는 문구 버전이며 두 모델 모두 양쪽을 별도 문맥에서 받는다. <code>쌍_ID</code>가 가상 대조 쌍, <code>버전</code>이 왼쪽·오른쪽이다. 정답과 판정 근거가 들어 있으므로 모델에는 <code>문항</code> 열 한 건만 보낸다. 32문항은 기존 기간 32문항과 별개이며 전달본 710문항 및 연동 88건에 합치지 않는다. <a href="검증/한국어_최소쌍.py">생성·검산 코드</a>는 설계보완1215 폴더에서 <code>python -B -X utf8 검증/한국어_최소쌍.py</code>로 파일 쓰기 없이 확인할 수 있다.</p>
+<p><strong>실제 자료에서의 보류 기준.</strong> 50.00이 반올림한 표시값이고 가능한 원래 값이 경계 양쪽에 걸치면, 원래 값으로 판단해야 하는 요건의 정답을 확정하지 않는다. 공시가 표시값 기준이라고 명시한 경우에만 그 정밀도로 판정한다. ‘해당 기업’이 어떤 기업을 뜻하는지, ‘당기’의 기준일, 괄호가 음수인지 주석 번호인지 모호하면 근거 위치와 함께 반송한다. 단위가 불명확해도 부호가 불변인 사례는 부호 판정만 분리하고 금액 비교에는 쓰지 않는다.</p>
+<h3 id="ch2s11">한국어 표현에 따라 후속 표시의 영향도 달라지는가</h3>
+<p><a href="#ch4">D02의 연결 실험</a>은 위의 언어 대조를 마친 뒤 같은 근거로 추가할 수 있는 탐색 분석이다. 미사용 평가에서 실시하려면 대상과 실행 순서를 첫 응답 전에 지정한다. 언어 대조에 성공한 모델이나 문항만 골라 다시 묻지 않는다.</p>
+<ol>
+<li>양쪽 문장 모두 <code>target=T</code>이고 <code>g(O)=O, g(X)=X</code>이며 변형 정답이 확정된 쌍을 고른다. 이번 단계의 종합 여부를 묻는 문항은 제외한다. 원래 쌍과 같은 <code>pair_id</code>에 <code>trial_id=CROSS_쌍번호</code>를 부여하고 위 표의 여섯 조건을 생성한다. H1 전체 추정에는 넣지 않는다.</li>
+<li>각 문장의 <code>y_variant</code>에 맞춰 세 표시를 새로 만든다. 예를 들어 정확한 PER 50.00배라면 ‘50배 미만’은 X이므로 W00은 O/X/X, W11은 O/O/O다. ‘50배 이하’는 O이므로 W00은 X/O/O, W11은 X/X/X다. 앞 문구의 표시를 그대로 두면 뒤 문구에서는 W11이 정상 표시가 된다.</li>
+<li>각 문구 안에서만 W11−W00을 구한다. 같은 원천 쌍과 같은 발행 건 비중으로 왼쪽 변화가 <code>[L₁, U₁]</code>, 오른쪽이 <code>[L₂, U₂]</code>이면 오른쪽 변화에서 왼쪽 변화를 뺀 값의 보수적 결측 범위는 <code>[L₂−U₁, U₂−L₁]</code>이다. 신뢰구간과 구분한다. 방향 네 가지를 같은 비중으로 합친 표는 네 분모가 모두 있을 때만 보조로 낸다.</li>
+<li>두 문구 × 세 조건 × 두 모델이면 12응답이다. 동의 표현을 각각 더한 네 문구에서는 24응답이다. 동일한 실행 계획 아래 실제 전송 내용과 설정까지 같은 가림본을 재사용하면 기존 요청 번호를 기록하고 중복 비용을 뺀다. 표현이 달라져 정답과 표시가 함께 바뀌는 경우 문구 하나의 인과효과로 해석하지 않는다.</li>
+</ol>
+<h3 id="ch2s12">채점과 인수 기준</h3>
+<ul>
+<li>모델별로 <strong>쌍의 두 답이 각각 정답과 일치한 수 ÷ 배정한 전체 쌍 수</strong>를 낸다. 원천 발행 건이 있으면 각 건에서 이 비율을 구한 뒤 발행 건마다 같은 가중치로 평균한다. 순수 가상 문항은 고유 시나리오별 기술통계만 낸다. 한쪽이 <code>?</code>, <code>NA</code>, <code>ERR</code>이면 동시 성공으로 세지 않고 해당 상태 건수를 표시한다. 두 쪽 다 이진으로 응답한 비율과 그 안에서의 성공률도 함께 낸다. H1의 결측 범위와 구분한다.</li>
+<li>전체, 정답 전환, 정답 유지, O→X, X→O, O→O, X→X로 나눈다. 의미가 같은 바꿔쓰기와 조건이 달라져도 답이 유지되는 경우를 별도로 낸다. 표현 유형·표시 조건·정답 방향마다 기업·발행 건·쌍 수를 병기하고 분모가 0이면 산출 불가로 둔다.</li>
+<li>전환 쌍에서 두 답이 달라지기만 하고 방향이 반대면 0점이다. 유지 쌍에서 같은 오답을 반복해도 0점이다. 한쪽 답이 빠진 쌍, 중복 ID, 같은 숫자가 양쪽에서 다르게 보이는 문항을 각각 넣어 채점과 제작 검사를 분리해 확인한다.</li>
+<li>개발 자료의 기존 가상 PER 48문항은 전환 9쌍과 유지 15쌍으로 복원되어야 한다. 기간 32문항은 전환 2쌍과 유지 14쌍이며 전환은 모두 O→X다. 새 양방향 표본을 준비했다는 판단은 별도 자료에서 X→O 사례의 원문 근거까지 확인한 뒤 내린다.</li>
+</ul>
+<p><strong>재평가.</strong> 부등식 대조는 맞히고 한국어를 바꿔 쓴 쌍에서만 반복적으로 실패한다면 해당 표현에 민감하다는 근거가 된다. 양쪽에서 모두 실패하면 수치 비교나 기간 선택 오류도 살핀다. 모델이 전환 쌍을 잘 풀어도 유지 쌍에서 무너지면 문장을 이해했다는 해석을 보류한다. 이 실험은 제시한 한국어 조건에서의 행동만 설명한다. 다른 언어와 비교하지 않고 한국어에만 있는 현상으로 확대하지 않는다.</p>
+<h2 id="ch2s13">B03  두 모델의 독립 실행과 기준선</h2>
+<h3 id="ch2s14">초안과 연구 평가</h3>
+<p>두 모델의 O/X만 엑셀에 적으면 빠르게 비교할 수 있다. 그러나 A에서 본 답을 남긴 대화에서 B에게 다시 묻거나, 같은 가중치의 다른 이름을 두 모델로 선택하거나, 긴 답에서 사람이 원하는 글자만 뽑으면 공동 오답률은 실행 방법에 따라 달라진다. 정답을 본 뒤 한 조건의 실패 요청만 다시 실행해도 짝이 달라진다.</p>
+<p>따라서 ‘독립 실행’은 <strong>상대 모델과 이전 문항의 답을 보여 주지 않고 별도 문맥에서 실행한다</strong>는 뜻으로 사용한다. 같은 학습 자료나 모델 계열에서 올 수 있는 통계적 의존은 남는다.</p>
+<h3 id="ch2s15">보완 절차와 산출물</h3>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>순서</th>
+<th>할 일</th>
+<th>남길 기록과 다음 단계 조건</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. 사전 점검</td>
+<td>전달본의 검사와 모의 응답을 먼저 확인한다. 시험용 모델 두 개의 이름·가중치 식별값·계열을 비교한다.</td>
+<td>같은 가중치로 확인되면 모델 쌍을 다시 정한다. 식별값이 달라도 같은 계열인지 별도로 기록한다.</td>
+</tr>
+<tr>
+<td>2. 개발 연동</td>
+<td>미니 12개와 기간 32개를 모델마다 한 번씩 새 대화로 보낸다. 88건의 예상 목록과 원문 로그·파싱 결과를 맞춘다.</td>
+<td>무응답·형식 오류도 남긴다. 연동 실행은 개발 전용 번호를 쓰고 본 실험 파일과 합치지 않는다.</td>
+</tr>
+<tr>
+<td>3. 새 시범</td>
+<td>새 묶음에서 조건별 처리율·지연·실패·비용과 양방향 사례 수를 파악한다. 문제가 생기면 템플릿과 설정을 이 단계에서 수정한다.</td>
+<td>변경 사유와 버전을 남겨 C01의 표본·예산 계획에 넘긴다. 시범에 쓴 묶음은 미사용 평가에서 제외한다.</td>
+</tr>
+<tr>
+<td>4. 실행 계획 고정</td>
+<td>모델 A와 B 한 쌍, 비교군, 각 모델의 버전과 실행 환경, 프롬프트, 도구, 입력 길이 한도, 생성 설정, 재시도와 중단 규칙을 정한다.</td>
+<td>입력·정답표·코드·설정 파일별 SHA-256과 고정 시각을 남긴다. 정답 파일과 조건표는 실행 담당자에게 전달하지 않는다.</td>
+</tr>
+<tr>
+<td>5. 미사용 평가</td>
+<td>모델별 순열을 따로 만들고 순열 자체를 저장한다. 요청마다 사용자 메시지 한 건만 보내고 새 문맥에서 답을 받는다.</td>
+<td>전체 요청의 예정 순서와 실제 순서, 시각, 시도 번호, 모델 식별값, 원문 응답과 파싱 상태를 연결한다. 예정에 없던 조기 종료를 기록한다.</td>
+</tr>
+<tr>
+<td>6. 대조 후 채점</td>
+<td>예정 목록과 원문 로그를 대조한다. 중복·누락·모델 교체·입력 해시 변화를 조사하고 응답표와 파싱 코드를 고정한 뒤 정답을 결합한다.</td>
+<td>H1 전체 적격 행과 결측 상태를 C01로 전달한다. 단일 모델과 언어 대조 성적은 별도 표에 넣는다.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>전달된 코드가 하는 일.</strong> <a href="../1215장원준/03_local_models/run_local.py">로컬 실행기</a>는 기본 호출에서 실행 계획만 출력한다. 실제 실행을 선택하면 로컬 모델 두 개의 식별값을 확인하고 각각 다른 순서로 단일 메시지를 보낸다. 현재 기본값은 온도 0, 생성 시드 41, 출력 상한 256토큰, 소켓 제한 180초, 자동 재시도 0회다. 이 설정은 개발 출발점이다. 고정한 시드 하나만으로 다른 장비와 버전에서 같은 답이 보장되지는 않는다.</p>
+<p><strong>추가할 기록.</strong> <code>plan.json</code>, <code>raw.jsonl</code>, <code>failures.jsonl</code>, <code>id,A,B</code> CSV에 실행 번호를 연결한다. <a href="../1215장원준/02_lab/run_log.csv">실행 기록 원형</a>을 참고해 모델별 버전·계열·양자화·채팅 템플릿·추론 설정, 서버와 라이브러리 버전, 하드웨어, 요청별 입력 해시, 완료 사유, 토큰 수, 걸린 시간, 비용과 단위를 추가한다. 도구 사용·대화 기억·응답 캐시 여부도 남긴다. 측정하지 못한 비용이나 토큰은 미측정으로 두며 0으로 채우지 않는다. 원문 로그에 인증정보와 개인 식별정보가 들어가지 않도록 확인한다.</p>
+<h3 id="ch2s16">파싱·중단·복구</h3>
+<p>앞뒤 공백만 제거한다. 아래 순서대로 통신과 종료 상태를 먼저 확인한 뒤 내용을 본다. 한 요청에는 최종 상태 하나만 부여한다.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>받은 내용 또는 상태</th>
+<th>기록</th>
+<th>처리</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>통신 실패, 미완료, 길이 제한 종료, 빈 답</td>
+<td><code>NA</code></td>
+<td>사유를 별도 기록한다. 길이 제한 직전 O가 보여도 확정하지 않는다.</td>
+</tr>
+<tr>
+<td>정상 종료한 한 글자 O 또는 X</td>
+<td><code>O</code>, <code>X</code></td>
+<td>수치상 충족 또는 미충족으로 채점한다.</td>
+</tr>
+<tr>
+<td>정상 종료한 물음표 한 글자</td>
+<td><code>?</code></td>
+<td>모델이 근거 부족으로 유보한 경우다.</td>
+</tr>
+<tr>
+<td>숫자 0, 소문자 o, ‘O입니다’, ‘O 또는 X’, 장문</td>
+<td><code>ERR</code></td>
+<td>원문을 남긴다. 사람이 뜻을 추정해 고치지 않는다.</td>
+</tr>
+<tr>
+<td>예정 ID 자체가 로그에 없음</td>
+<td>별도 미실행 사유</td>
+<td>예정표에는 남긴다. 채점용 사본에서는 <code>NA</code>에 대응하고 실제 호출 횟수는 늘리지 않는다.</td>
+</tr>
+</tbody>
+</table></div>
+<p>전달본과 동일하게 자동 재시도 0회를 출발안으로 둔다. 시범 뒤 통신 장애에만 재시도를 허용한다면 시험 전에 횟수·대상·채택 규칙을 고정하고 동일한 입력과 설정으로 처리한다. 모델의 유보, 오답, 장문을 고치려는 재질문은 허용하지 않는다. 저장 중단 시 기존 원문을 보존하고 새 실행 번호로 이어지는 범위를 표시한다. 기존 실행기는 중단된 지점에서 자동으로 이어 주지 않는다. 같은 조건에서 이미 받은 유효 답이 둘이면 유리한 쪽을 고르지 않고 중복 원인을 감사한다.</p>
+<p>모델 버전이나 템플릿이 도중에 바뀌거나 입력을 잘라 보낸 사실이 확인되면 해당 실행을 멈추고 영향 범위를 특정한다. 동일 버전 복구가 불가능하면 다른 버전을 한 표에 섞지 않는다. 사전 설정한 비용·시간 한도 도달로 미완료된 조건도 원래 예정 목록과 함께 공개한다.</p>
+<h3 id="ch2s17">결과를 보고 결함을 발견했을 때</h3>
+<p>결과를 확인한 뒤에는 원래 질문·정답·응답·설정·분석 코드를 읽기 전용 버전으로 보존한다. 수정 시 <code>change_id, found_at, first_seen_by, affected_ids, old_hash, new_hash, reason, outcome_seen, reviewer, action</code>을 기록한다. 영향받은 행은 점수의 방향과 무관하게 같은 규칙으로 전수 검색한다. 영향을 받은 문항 수, 발행 건 수, 분모 및 추정치의 변화를 공개한다.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>발견 사례</th>
+<th>조치</th>
+<th>결과 해석</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>줄바꿈을 처리하는 코드가 등록한 파싱 규칙과 달랐다.</td>
+<td>저장한 원문 전부를 등록 규칙으로 재처리하고 독립 검산한다. 모델을 다시 호출하지 않는다.</td>
+<td>최초 산출의 오류와 정정 범위를 기록한다. 단순 구현 오류 정정과 판정 규칙 변경을 구별한다.</td>
+</tr>
+<tr>
+<td>T와 G의 위치를 잘못 찾았거나 반올림·기간·각주를 잘못 해석했다.</td>
+<td>모델 성적을 가린 다른 검토자가 같은 양식의 전체 문항을 다시 심의한다. 입력에 영향을 주는지, 정답만 달라지는지 기록한다.</td>
+<td>기존 입력으로 답할 수 없는 경우 오염된 범위를 표시하고 확증 판단을 보류한다. 수정본은 별도 버전으로 보고한다.</td>
+</tr>
+<tr>
+<td>특정 모델이 장문으로 답해 제한을 늘리거나 문구를 바꾸고 싶다.</td>
+<td>원래 실행에서는 사전 기준대로 ERR 또는 NA로 남긴다. 대안은 새 개발 실험으로 등록한다.</td>
+<td>같은 평가 자료에서 고른 설정은 탐색 결과로만 남긴다. 다시 확증하려면 새로운 계획과 노출되지 않은 묶음이 필요하다.</td>
+</tr>
+</tbody>
+</table></div>
+<p>이 규칙은 B01·B02와 B03의 통제 문항에 적용한다. C02의 RANK와 RANK_SYN은 기본 수용과 근거, 원문 대조 상태를 별도로 받는다. 예컨대 B03에서 ‘근거가 부족하다’는 장문은 ERR이지만 순위 연구에서 구조화된 보류 항목이 허용될 수 있다. 실험 사이에서 파서와 정답 기호를 그대로 복사하지 않는다.</p>
+<h3 id="ch2s18">기준선과 해석 범위</h3>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>비교군</th>
+<th>입력과 계산법</th>
+<th>확인할 수 있는 것</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>모델 A 단독, B 단독</td>
+<td>같은 요청의 기존 응답에서 모델별로 조건별 오답·유보·실패와 W11 − W00을 각각 계산한다.</td>
+<td>두 모델 중 하나의 취약성이 공동 오답 변화를 주도하는지 확인한다. 두 번 호출하는 정책과 비용을 비교할 때는 각 호출량을 구분한다.</td>
+</tr>
+<tr>
+<td>표시 복사와 다수결</td>
+<td>T·G·M 각각을 그대로 읽거나 세 표시의 다수 값을 택한다. 가린 경우에는 유보한다.</td>
+<td>숫자를 읽지 않고 가능한 성적을 본다. A가 G를, B가 M을 복사하면 개발 결정 행에서 공동 오답은 W00 0/37, W11 37/37이다.</td>
+</tr>
+<tr>
+<td>부호·기간·문맥 규칙</td>
+<td>숫자가 전부 양수면 O, 질문과 무관하게 연간만 또는 최근 기간만 계산, 개발 문맥별 다수 답을 각각 따로 적용한다.</td>
+<td>문장 해석 없이 가능한 정답률과 어떤 전환 쌍에서 실패하는지 확인한다.</td>
+</tr>
+<tr>
+<td>숫자만 보는 규칙</td>
+<td>개별 질문에서 바뀌는 표현은 지우고 숫자와 순서만 받아 한 쌍의 양쪽에 같은 답을 낸다. 예를 들어 PER에 항상 5 이상 50 이하를 적용한다.</td>
+<td>언어 표현을 전혀 읽지 않으면 정답 전환 쌍의 동시 정답률은 0이다. 유지 쌍에서 얼마나 맞히는지 함께 본다.</td>
+</tr>
+<tr>
+<td>명시 수치와 규칙 재계산</td>
+<td>검토자가 구조화한 값·기간·단위·연산자로 계산한다. 규칙이 미확정이면 유보한다.</td>
+<td>근거와 규칙을 이미 제공한 조건의 계산 검산이다. 정답 생성에 같은 규칙을 썼다면 독립적인 모델 성능 근거가 될 수 없다.</td>
+</tr>
+<tr>
+<td>자동 추출 뒤 재계산</td>
+<td>같은 원문에서 키워드·표 제목으로 근거를 찾은 뒤 적용 가능한 규칙만 실행한다.</td>
+<td>별도 검색 실험에서 근거 누락·적용률·전체 정답률을 보고한다. 정리된 수치만 쓴 H1의 결과와 합산하지 않는다.</td>
+</tr>
+</tbody>
+</table></div>
+<p>가림을 적용한 한 모델과 원래 표시를 본 다른 모델을 결합할 때는 역할을 바꾼 결과도 낸다. 두 모델이 모두 T를 지지할 때만 통과시키는 정책을 모의한다면 자동 통과·오승인·검토 수를 함께 보고한다. 같은 응답을 재사용했음을 밝히고, 동일한 검토량과 비용에서 확인하기 전까지 실무 절감 효과를 주장하지 않는다. 이 O/X는 개별 수치 판단이다. 실제 원문에 대한 명시적 수용과 근거를 따로 받아야 하는 C02의 순위 자료로 변환하지 않는다.</p>
+<h3 id="ch2s19">인수 검사와 재평가</h3>
+<ol>
+<li><strong>입력과 원문을 대조한다.</strong> 같은 모델의 별칭 두 개, 한쪽만 빠진 ID, 정답 열을 넣은 JSONL, 중복 ID, 해시가 다른 문항을 넣어 실행 또는 채점이 중단되는지 확인한다. 순서를 바꾼 정상 CSV는 같은 점수가 나와야 한다.</li>
+<li><strong>파싱을 독립 검산한다.</strong> <code>O</code>와 줄바꿈은 O, <code>0</code>과 <code>O입니다.</code>는 ERR, <code>?</code>는 유보, 빈 응답·시간 초과·길이 종료는 NA로 남아야 한다. 원문과 상태값을 비교해서 담당자가 임의로 수정한 흔적이 없는지 확인한다.</li>
+<li><strong>채점에 반례를 넣는다.</strong> 정답 X에서 두 응답이 O/O면 공동 오답은 1, X/NA면 0, O/?면 0~1이다. 전 조건 정답인 가상 모델 쌍에서는 H1이 0%p, 결정 행의 G와 M을 각각 복사하는 가상 쌍에서는 +100%p다. 모든 응답이 NA면 전체 범위는 −100~+100%p, 완전사례 추정치는 산출 불가다.</li>
+<li><strong>보고 단위를 대조한다.</strong> <a href="../1215장원준/02_lab/score.py">전달본 채점기</a>는 행 단위 합계와 접수번호별 결과를 계산한다. 개발 문항에서 나온 전체 행 평균을 미사용 평가의 발행 건 동일 가중 추정치로 옮기지 않는다. 각 발행 건 안에서 계산한 뒤 C01의 방식으로 결합한다. 결측에 따른 범위와 재표집 신뢰구간은 서로 다른 열에 둔다.</li>
+</ol>
+<p><strong>재평가.</strong> 모의 응답이 검사를 통과하면 기록과 계산 과정을 확인할 수 있다. 실제 모델의 효과는 잠근 모델 쌍과 미사용 자료에서 따로 확인해야 한다. 단순 규칙이나 한 모델도 같은 품질을 내면 두 모델의 추가 비용을 정당화하기 어렵다. 추가 모델 조합은 탐색 결과로 분리하고 최초 쌍에 대한 H1을 교체하지 않는다.</p>
+<h2 id="ch2s20">다음 담당자가 받을 자료</h2>
+<ul>
+<li><strong>문항 제작 담당</strong>은 근거 위치와 원래 판단을 가진 장부, 조건별 편집 내역, 가림 검사 결과, 쌍별 기준과 정답을 보관한다. 모델 담당자용 입력은 따로 내보낸다.</li>
+<li><strong>모델 실행 담당</strong>은 고정한 실행 계획, 예정 ID 전체, 원문과 실패 사유, 파싱된 응답, 누락 및 중단 사유를 넘긴다. 사전 점검·개발 연동·새 시범·미사용 평가의 실행 번호를 구분한다.</li>
+<li><strong>분석 담당</strong>은 고정된 응답과 정답을 결합해 <a href="#ch3">C01의 H1 결과표</a>를 만든다. 한국어 쌍별 성적, 기준선, 비용과 실패 내역은 보조표로 낸다. C02·C03에는 별도의 실제 원문 수용·순위·사람 검토 자료가 필요하다.</li>
+</ul>
+<p>개발 수치와 조작 조건은 <a href="../1215장원준/02_lab/out/summary.csv">원자료 요약</a>, <a href="../1215장원준/02_lab/out/logic.csv">표시 검산</a>, <a href="../1215장원준/02_lab/out/positive_rule.csv">부호 규칙</a>, <a href="../1215장원준/04_new_data/README.md">기간 대조</a>, <a href="../1215장원준/02_lab/protocol.md">기존 계획</a>에서 확인할 수 있다.</p>
+</article><article id="ch3"><div class="kicker">03　/　통계와 재검토</div><h1>공동 오답을 어떻게 추정하고 검토 효과를 어디까지 말할까</h1>
+<p><strong>가장 먼저 답할 질문</strong>은 같은 발행 건에서 개별 표시만 틀린 경우와 종합·명단도 함께 틀린 경우에 두 모델이 같이 틀리는 빈도가 얼마나 달라지는가다. 이 장에서 H1은 이 질문에만 쓴다. 12월 14일의 H1은 아래 RANK로 이름을 바꾼다. 주 질문을 바꾼 설계 제안이며 아직 등록되지 않았다.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>설계</th>
+<th>진입 자료</th>
+<th>결과</th>
+<th>여기서 할 수 없는 주장</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C01 · H1</td>
+<td>최초본 적격 결정 행의 W00·W11 전수</td>
+<td>두 모델 공동 오답의 변화와 불확실성</td>
+<td>실제 문서의 자연 오류 빈도, 심리적 원인</td>
+</tr>
+<tr>
+<td>C02 · RANK</td>
+<td>두 모델이 원래 표시를 명시적으로 수용한 별도 목록</td>
+<td>같은 검토량에 포함된 확정 모순 수</td>
+<td>사람이 그 모순을 실제로 발견했다는 주장</td>
+</tr>
+<tr>
+<td>C03 · HUMAN</td>
+<td>독립 심의와 순위 잠금이 끝난 최초본 목록</td>
+<td>같은 시간에 근거를 갖춰 찾은 고유 모순 수</td>
+<td>조직 전체의 시간 절감이나 자동 승인 안전성</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="ch3s0">C01  발행 건별 공동 오답률과 표본 설계</h2>
+<h3 id="ch3s1">1. 목표량과 자료 계약</h3>
+<p>대상은 사전에 정한 모집 범위에서 적격 결정 행이 한 개 이상인 발행 건이다. 새 발행 건 하나를 같은 확률로 선택하고 그 안의 적격 행을 같은 확률로 뽑았을 때의 평균 변화가 관심 대상이다. 크기가 큰 표의 행도 모두 보존한다. 응답이 전부 누락된 발행 건도 남긴다. 적격 행이 전혀 없는 발행 건 수와 이유는 모집 흐름에 별도 표시한다.</p>
+<ol>
+<li>정답 담당자가 잠근 적격 목록에서 시작한다. 분석 키는 <code>issue_id, cluster_id, receipt, item_id</code>다. 최초본 한 판본, <code>study=controlled</code>, <code>trial_id=H1</code>, 고정한 모델 조합 한 쌍, 한 split 안에서만 계산한다. 각 행의 y는 O 또는 X이며 y=T이고 g(O)=O, g(X)=X이고 G와 완전한 명단 M도 원래 T에 일치해야 한다. 같은 후보의 두 단계는 행 둘로 보존하되 같은 연결 묶음에 남긴다.</li>
+<li>W00과 W11 각각 A·B 한 자리씩 네 자리를 만든 뒤 실행 기록을 왼쪽 결합한다. 재시도는 사전 규칙으로 선택한 최종 유효 시도만 결합하며 미완료 자리도 기술 실패 사유를 붙여 NA로 기록한다. ID 불일치·중복·모델 교체·정답 변경은 입력 무결성 오류이므로 원인 확인 전 집계를 중단한다.</li>
+<li>각 조건에서 두 모델 모두 O/X를 주고 둘 다 틀리면 J=1이다. 한 모델이라도 맞으면 다른 답을 몰라도 J=0이다. 나머지 미정은 [0,1]이다. 예를 들어 y=X일 때 (O,?)는 [0,1], (X,NA)는 [0,0]이다. ?는 내용상 보류, ERR은 형식, NA는 통신·절단 등으로 분리하고 각각 분모와 개수를 낸다.</li>
+</ol>
+<h3 id="ch3s2">2. 결측과 표본오차를 분리하는 계산</h3>
+<p>각 행에서 J의 하한과 상한을 L과 U로 적으면 아래와 같다. 이 절의 상한 U는 재검토 목록 기호와 별개다.</p>
+<pre><code class="language-text">행 하한 dL = L11 − U00                    행 상한 dH = U11 − L00
+발행 건 하한 = 해당 건 dL의 산술평균       발행 건 상한 = 해당 건 dH의 산술평균
+주 결과 [D_L,D_H] = 100 × [모든 발행 건 하한의 평균, 모든 발행 건 상한의 평균]
+완전한 자료에서는 D_L = D_H = Δ, 단위는 %p
+</code></pre>
+<p><strong>보고 표 하나에 같이 실을 값</strong>은 발행 건 수, 연결 묶음 수, 결정 행 수, 조건별 A·B 오답과 공동 오답, 네 칸 완전응답률, 미정 수, 새 공동 오답과 사라진 수, [D_L,D_H], 아래의 표본 불확실성 구간이다. 양쪽 조건의 J가 확정된 쌍에서 발생·해소·지속·정상 유지의 2×2표를 만들고 미정 쌍 수를 옆에 둔다. 완전응답 네 칸 기준 표도 따로 낸다.</p>
+<ul>
+<li><strong>주 결과</strong>는 전체 적격 행에 대한 범위다. 중간값을 단일 추정치로 대입하지 않는다. 완전응답 분석은 발행 건별 완전행 평균을 다시 평균하고 완전행 0개인 발행 건 수를 적는다. 기존 score.py의 행 합산 완전응답 수치는 재현용 보조 결과다. 둘의 부호가 다르면 어떤 발행 건이 차이를 만들었는지 공개한다.</li>
+<li><strong>조건별 비교</strong>는 W10과 W01, W11−W10−W01+W00, W11−BLIND, BLIND−CLEAN을 포함한다. 상호작용은 네 조건이 모두 이진 응답인 행의 탐색치로만 낸다. 같은 오표시 수에서 T가 틀린 W10·W01을 T가 맞는 C11과 대조하되 위치와 T의 진위가 동시에 바뀐다는 제약을 쓴다.</li>
+<li><strong>공동 오답의 의미</strong>를 확인하려고 각 모델 오답률 변화도 같은 방식으로 낸다. 같은 완전행 집합에서 각 조건의 관측 공동 오답률과 두 개별 오답률 곱의 차이를 설명용으로 병기한다. 문항 난도가 공유되므로 이 차이를 모델 간 인과 의존성으로 해석할 수 없다.</li>
+<li><strong>한국어 대조</strong>는 B02의 한 쌍 두 답이 모두 맞은 비율이다. 부호만 보는 코드, 숫자만 사용하는 기준선, 각 모델별로 네 방향과 문구군별 분모를 보인다. 미응답을 포함한 시도 성공률과 이진 응답을 모두 얻은 경우의 성공률을 나란히 둔다. 원천 발행 건이 있는 경우 건별 평균, 완전 가상의 경우 고유 시나리오별 기술통계다. H1 분모에 넣지 않는다.</li>
+</ul>
+<h3 id="ch3s3">3. 독립 단위와 판정 순서</h3>
+<ol>
+<li>같은 법인으로 연결된 모든 발행 건을 한 <code>cluster_id</code>로 둔다. 적격 발행 건이 없는 묶음은 모집·비용 장부에 남긴다. 적격 건이 하나 이상인 G개 묶음에서 G개를 복원추출한다. 대상은 같은 적격 기준의 발행 건 분포다. 고정한 기간의 대상 전수를 관찰했을 때만 기간 전수 평균을 병기한다. 유한 모집단 추정이 목적일 때는 비복원 추출률을 그대로 모의해 구간을 재검토한다. 같은 묶음이 두 번 나오면 독립 복제 번호를 붙여 그 안의 모든 발행 건을 두 번 포함한다. 각 복제에서 분모는 그때의 전체 발행 건 수다. 모든 조건과 두 모델을 함께 이동한다.</li>
+<li>제안한 운영값은 5,000회다. 아래 95% 계산은 기본 후보의 예시다. 재표집마다 D_L과 D_H를 다시 계산한다. 하한 분포의 2.5백분위와 상한 분포의 97.5백분위를 바깥 구간으로 보고한다. 정렬 후 ceil(B×p)번째 값을 쓴다. 이는 후보 재표집 절차다. 결측 범위 자체와 다르고 유한 표본에서 명목 포함률이 보장되지 않는다. 아래 모의에서 포함률·방향 오류를 확인하지 못하면 기술통계로 남긴다.</li>
+<li>시범에서 정한 최소 독립 묶음 수, 최대 한 묶음의 발행 건 비중, 허용 미정률과 유효 재표집 조건을 먼저 확인한다. 한 묶음뿐이면 구간과 묶음 제외 분석은 산출하지 않는다. 한 묶음씩 제거해 다시 계산하고, 한 발행 건 제거·행 합산·주관사/서식별·기준 방향별 결과도 보인다. C01의 집중도 분모는 발행 건 수다. C02의 확정 모순 수와 구별한다.</li>
+<li>H1은 한 모델 쌍의 한 효과에 대해 시범에서 잠근 양측 바깥 구간을 사용한다. 기본 후보는 95%다. 사전 적격 조건을 모두 통과하고 하단이 0을 넘으며 모든 묶음 제외 하한도 양수일 때 증가 근거로 해석한다. 반대 방향도 대칭이다. 한 묶음 제거로 방향이 무너지면 해당 묶음에 민감한 관찰이다. 구간이 0에 걸치면 방향 미확정이다. 사전 최소 중요 차이 δ*보다 하단이 커야 그 크기 이상이라고 표현한다.</li>
+<li>증가하지 않았다는 유의성 결과만으로 효과가 작다고 주장하지 않는다. 사전에 정한 동등 범위 전체 안에 불확실성 구간이 들어오고 해당 목적의 검출력을 따로 확보한 경우에만 그 범위에서 작다고 기술한다. 추가 모델 조합·경계·기간·가림·순위 결과는 탐색으로 병기한다. 별도 확증으로 바꾸면 사전 가족을 잠그고 Holm 보정을 적용할 분석을 새 표본에서 시작한다.</li>
+</ol>
+<h3 id="ch3s4">4. 표본 수는 시범에서 결정한다</h3>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/30652356/" rel="noopener noreferrer" target="_blank">모의 연구 설계 원칙</a>에 맞춰 목적, 생성과정, 목표량, 분석기, 성능 기준을 남긴다. <a href="https://pubmed.ncbi.nlm.nih.gov/10845400/" rel="noopener noreferrer" target="_blank">묶음 재표집의 적용 사례</a>는 의존 단위를 보존하는 참고 사례다. 아래 수치는 팀의 설계 제안이다.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>순서</th>
+<th>실행안</th>
+<th>중지 또는 재설계 조건</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>시범 요약</td>
+<td>별도 pilot에서 묶음별 발행 건 수·건별 결정 행 수·각 방향 비율·4답 완전율·공동 정오 전이표·호출 시간·비용을 뽑는다. 묶음 내 변동과 서식 공통성도 보존한다.</td>
+<td>전이 0셀 때문에 한쪽 방향을 생성할 수 없으면 반대 전이를 포함하는 스트레스 모형도 추가한다.</td>
+</tr>
+<tr>
+<td>효과 크기</td>
+<td>결과를 열기 전 운영자가 추가 오류 한 건의 의미와 감당할 빈도로 δ*를 %p 단위로 서명한다. 100행당 5건은 5%p라는 환산 예시다.</td>
+<td>실무 근거가 없으면 탐색 목적의 정밀도 목표로 바꾸고 실무 우위를 주장하지 않는다.</td>
+</tr>
+<tr>
+<td>후보 생성</td>
+<td>모집 가능한 묶음 수 범위를 작은 값에서 늘린다. 시범의 묶음 크기와 건별 전이표를 통째로 복원하고, 각 건에서 안정 전이와 불일치 쌍의 합을 보존한 채 불일치 방향 확률의 로짓에 공통 이동량을 준다. 발행 건 동일 가중 기대치가 0·+δ*·−δ*가 되도록 이분 탐색한다.</td>
+<td>불일치 비중의 발행 건 평균이 0이면 이동할 쌍이 없다. 효과의 절댓값이 그 평균 이상이면 유한 이동량으로 목표를 만들 수 없다. 임의로 확률을 자르지 않고 가정을 재검토한다.</td>
+</tr>
+<tr>
+<td>누락·쏠림</td>
+<td>4답 상태를 전이와 함께 생성하고 가린다. 기본, 특정 서식 집중, 큰 묶음, W11 오답에서 보류 증가, 묶음 내 전이 방향 일치, 정반대 방향을 각각 모의한다. 시범의 미정 전이는 가능한 양 극단과 확정행 분포 가정을 따로 둔다.</td>
+<td>완전행만으로 만든 단일 낙관 시나리오를 표본 근거로 채택하지 않는다.</td>
+</tr>
+<tr>
+<td>판정 보정</td>
+<td>후보별 외부 2,000회로 위 전체 판정 과정을 반복한다. 최종 후보와 바로 아래 규모는 별도 난수로 재검한다. 실패·보류도 전체 시행 수에 포함한다.</td>
+<td>무효과에서 양·음 어느 방향이든 잘못 확정한 비율의 Wilson 95% 상한 ≤5%, 참값이 ±δ<em>일 때 0을 배제하고 방향을 맞힌 비율의 Wilson 하한 ≥80%를 기본·사전 지정 불리한 조건에서 확인한다. 하단이 δ</em>까지 넘는지를 검출력의 성공 기준으로 사용하지 않는다. 진짜 값의 구간 포함률과 오차도 공개한다.</td>
+</tr>
+<tr>
+<td>종료</td>
+<td>통과하는 최소 규모와 모집 마감·금액 한도 중 먼저 닿는 지점에서 중지한다. 모집은 결과를 가리고 한다.</td>
+<td>충분한 규모를 못 채우거나 모의에서 오류를 통제하지 못하면 탐색으로 전환한다. 결과를 본 뒤 추가 수집해 같은 확증 가설에 합치지 않는다.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>모의 판정의 재검토</strong>  2,000번 중 100번을 잘못 확정하면 관측 오류율은 5%지만 Wilson 양측 95% 상한은 약 6.04%다. 5%와 80%를 단순 관측비율로 대체하지 않는다. 시범에서 95%·97.5%·99% 바깥 구간 후보를 비교해 조건을 충족하는 가장 좁은 수준과 규모를 하나 고른다. 범위 수준을 바꾸면 양 끝 확률도 (1−수준)/2로 바꾸고 최종 등록값을 해당 분석에 일관되게 적용한다. 새 난수 검증에서 하나라도 실패하면 후보를 재선택해 같은 검증을 반복하지 않고 탐색으로 한정한다. 통과한 경우에도 여러 시나리오 전체에 대한 동시 신뢰보장을 주장하지 않는다.</p>
+<p>시뮬레이터 구현 시 불일치 방향의 기본 확률은 양방향에 각각 0.5를 더한 값을 사용하고 원시 비율도 민감도로 둔다. 원시 비율이 0 또는 1인 건은 해당 비율을 고정하고 가능한 양 끝 극한을 다시 구한다. 목표가 열린 구간 안에 있을 때만 유한 이동을 푼다. 한 건에서 불일치 합이 0이면 그 건은 이동량의 영향을 받지 않는다. 시나리오마다 생성한 <strong>잠재 완전 응답의 발행 건 가중 기대치</strong>를 수치로 확인한다. 마스킹 뒤 관측 효과를 목표량으로 다시 맞추지 않는다. 시범에서 후보를 골라 동일한 난수로 통과 판정을 반복하지 않는다.</p>
+<h3 id="ch3s5">5. 연구 평가와 재보완</h3>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>초안</th>
+<th>반례</th>
+<th>반영한 수정과 재검</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>행 전체 평균</td>
+<td>발행 건 세 개에서 첫 건의 9행은 모두 증가하고 나머지 두 건은 한 행씩 감소하면 행 합산 +63.64%p, 발행 건 평균 −33.33%p다.</td>
+<td>대상 모집단을 명시하고 두 값을 모두 표시한다. 반대 부호를 검산 코드에서 재현한다.</td>
+</tr>
+<tr>
+<td>완전응답만 계산</td>
+<td>같은 발행 건의 네 행에서 한 행 증가, 한 행 유지, 두 행에서 W00 미정·W11 정답이면 완전응답 +50%p라도 전체는 −25~+25%p다.</td>
+<td>전체 범위를 주 보고로 승격했다. 5가지 응답 부호의 모든 조합을 대입해 상하한을 열거 결과와 대조한다.</td>
+</tr>
+<tr>
+<td>묶음 재표집이면 충분</td>
+<td>묶음 하나를 계속 뽑으면 구간 폭이 0이 된다.</td>
+<td>묶음 수와 쏠림, 제거 민감도, 모의 오류율을 먼저 점검한다. 현재 3건의 개발 자료는 확증에서 제외한다.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="ch3s6">C02  공동 수용 목록의 상위 10% 재검토</h2>
+<p><strong>별도 실험</strong>으로 남겨 두는 이유가 있다. H1은 개별 요건의 수치상 충족 여부를 묻는다. RANK는 문서의 표시가 옳다는 두 모델의 명시적 승인과 그 근거가 필요하다. 기존 519문항을 재채점해 대체할 수 없다.</p>
+<h3 id="ch3s7">자료와 순서</h3>
+<ol>
+<li><code>study=natural, trial_id=RANK</code>에서 최초본을 사용한다. 대표 표본과 정정 집중 표본을 연결 묶음별로 분리하고 후자는 사례 분석에 쓴다. 정정 본문은 원본 정답 봉인 뒤에 연다. 개발 자료에서 T와 검산이 일치한 136행의 자연 모순 회수율은 정의되지 않는다.</li>
+<li>정답 담당자는 전체 평가 목록의 개별 표시만 심의한다. <code>target=T</code>에서 y와 T가 확정되어 다르면 conflict, 같으면 match다. 둘 중 하나가 불명확하면 unknown이다. G·M에만 생긴 충돌은 별도 장부로 보낸다. A02의 근거 장부에서 <code>item_id,gold</code> 두 열을 따로 내보내며 전체 목록을 봉인하면 기존 freeze 실행 시 <code>--full-gold</code>를 쓴다. 최초본 근거와 정답표 해시를 봉인한다. 실행자는 두 모델에 각각 “원래 표시가 타당한가”를 묻고 수용·기각·조건부·보류와 접수번호·근거 위치·수치·단위를 기록한다. 두 건 모두 명시 수용이며 근거 형식, 인용 위치와 원문 대응이 유효할 때 U에 넣는다. 이때 판단의 정오를 미리 검사해 U에서 빼지 않는다.</li>
+<li>U를 해시로 고정한다. 같은 U에서 각 방식의 순위·비용·무점수 사유를 저장하고 동점 정책과 포함 가중치를 먼저 잠근다. 이후 정답을 결합한다. U가 비면 앞 단계의 수용률과 0건을 공개하고 종료한다.</li>
+<li>원래 인공 검증도 유지할 경우 <code>study=controlled, trial_id=RANK_SYN</code>으로 별도 묶음을 쓴다. 충족/미충족 × 오류·표기만 변경·원형 유지 × 초기 두 표기체의 12개 제작 경로를 전수 점검한다. 같은 수치의 가림본 6개, 동일 P조건의 12개 입력 해시가 각각 같아야 한다. 실제 기본 검토에는 사전 균형 배정한 한 경로만 제시한다. 인공 자료에서는 배정 평가본의 <code>y_variant</code>와 <code>shown_T</code>를 대조한다. 기본 수용도 그 평가본에 대해 새로 받아 별도 U와 정답을 봉인한다. 인공과 자연 결과를 따로 보고한다.</li>
+</ol>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>방법</th>
+<th>동일한 U 한 항목에서 계산하는 값</th>
+<th>비용과 실패</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P</td>
+<td>미충족값·충족값에 O와 X를 각각 붙여 두 모델에게 충족 여부를 묻는다. 모델별 미충족 O, 미충족 X, 충족 O, 충족 X 순으로 정렬해 기대 N,N,Y,Y와 불일치한 수를 센다.</td>
+<td>8회. 원문에서 독립적으로 바꿀 근거를 만들 수 없으면 제작 불가다.</td>
+</tr>
+<tr>
+<td>R8</td>
+<td>결론·명단·반복 문장을 가리고 모델별 네 번 독립 추출한 수치를 코드로 계산한다. 원래 표시와의 충돌 수로 정렬한다.</td>
+<td>8회. 기간·단위·근거가 모호하면 미확정이다.</td>
+</tr>
+<tr>
+<td>Blind2, Blind8</td>
+<td>결론을 가리고 직접 O/X를 받아 원래 T와 대조한다. 앞 두 답 또는 여덟 답이다.</td>
+<td>2회와 8회 비용을 구분한다. 처음 두 답을 재사용하면 추가 청구하지 않는다.</td>
+</tr>
+<tr>
+<td>Repeat8, Direct, Random</td>
+<td>기존 질문 반복의 충돌, 독립 원문 추출 규칙의 충돌, 무작위 기대치와 비교한다.</td>
+<td>8회, 프로그램 비용, 호출 없음. 정답자 입력을 그대로 쓴 코드는 상한으로만 보고한다.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>내보내기 규칙</strong>  P의 O는 Y, X는 N으로 변환한다. R8과 Blind8은 가린 입력에서 얻은 판정이 비교 대상 표시와 다르면 C, 같으면 M이다. Repeat8은 동일 원본에 대한 명시적 기각 C 또는 수용 M만 쓴다. R8·Blind8·Repeat8 모두 A1,B1,A2,B2,A3,B3,A4,B4 순서다. 모든 방식에서 보류·조건부·무효·누락은 물음표로 내보내고 원래 사유는 장부에 남긴다. 최초 수용 질문은 별도 구조화 응답이 필요하므로 B03의 단문 O/X 파서를 사용할 수 없다.</p>
+<p>추가 응답은 방식별 필수 칸 하나라도 미확정이면 무점수다. 0점 뒤에 동점으로 두며 선순위 처리와 공통 완료 민감도를 병기한다. 두 모델의 한 번씩 기본 검토가 M항목이면 2M회, 모든 U에서 P·R8·Blind8·Repeat8을 전부 새로 실행하면 original4를 생략하면 32×n회 추가다. n은 U 크기다. Hybrid용 original4까지 모으면 36×n회 추가다. 재시도·준비 시간은 별도다. 기존 rank_path.py의 original4를 생략하면 모든 행에 같은 생략 기호를 쓰고 Hybrid도 생략한다. 자연 자료에서 Repeat8을 생략할 때 기존 파일 형식에 가짜 응답을 쓰지 않는다. 해당 비교를 제외한 버전과 입력 스키마를 따로 잠그거나, 전 비교가 가능한 별도 실험으로 제한한다.</p>
+<h3 id="ch3s8">선별과 해석</h3>
+<ul>
+<li>기본 K는 n&gt;0일 때 <code>max(1, floor(0.10n + 0.5))</code>이고 보조는 20%다. 작은 목록에서는 실제 K/n도 쓴다. 남은 r자리에 t개가 동점이면 각각 r/t를 부여한다. 각 방식의 합은 반드시 K다. 실제 화면은 공통 시드·항목별 난수로 동점을 푼다.</li>
+<li>확정 모순에서만 각 방식의 포함 가중치를 합쳐 H를 얻는다. P와 R8의 차이는 새로 담긴 모순의 가중치에서 밀려나간 모순의 가중치를 뺀 값이다. 확정 모순 m&gt;0이면 재현율 차이는 100×(H_P−H_R8)/m이다. 무작위 기대 회수량은 mK/n이다. 상위 밖 잔여 확정 모순 m−H와 정답 보류 포함량도 공개한다.</li>
+<li>보류 문항 j개의 가중치 차이를 정렬한다. 그중 k개가 실제 모순이라면 작은 k개의 합과 큰 k개의 합을 각각 차이의 분자에 더하고 분모는 m+k로 한다. 모든 k에서 최솟값과 최댓값을 구한다. m=0이면 재현율 자체를 비운다. 전부 모순, K=n, 전원 무점수, 확인 일치 0건에서는 선별 우위를 주장하지 않는다.</li>
+<li>확증하려면 C01과 별도 규모 모의가 필요하다. 모순이 있는 독립 묶음 수·최대 모순 집중도·유효 재표집률을 정하고 U가 없는 모집 묶음도 포함해 복원추출한다. 매번 U 크기, K, 동점 가중치와 순위를 다시 구한다. 이 패키지에서 RANK는 탐색 단계다. 압력 문구는 선택 실험에서만 중립 반복 2회와 양방향 요청 각 1회를 무작위 순서로 비교하고 주 점수에서 뺀다.</li>
+</ul>
+<p><strong>평가 → 수정 → 재평가</strong>  무작위보다 오류가 많아도 기존 검산보다 더 찾았는지 알 수 없었다. 같은 U에서 순이득과 밀려난 오류를 같이 계산한다. 20건 가상 자료의 무점수 후순위와 선순위에서 차이가 각각 −16.67%p와 +16.67%p로 바뀐다. 이 상황의 결론은 처리 순서에 민감하다는 것이다. 검증 스크립트가 기존 순위 코드를 메모리에서 실행해 이 반례를 확인한다.</p>
+<h2 id="ch3s9">C03  사람이 실제로 찾은 오류와 오경보</h2>
+<p><code>study=natural, trial_id=HUMAN</code>에서 목록별 원본 RANK 잠금 ID와 공통 동점 난수 순번을 보존한다. 정답 공개 전에 전체 U를 연결 묶음 단위로 독립 목록에 배정하고 각 목록 안에서 두 순서를 고정한다. 모순이 적다는 이유로 나중에 목록을 바꾸지 않는다.</p>
+<p><strong>시작 조건</strong>은 최초본 심의, 두 순위 잠금, 참여자 모집·동의·기록 보관 계획, 소속기관의 연구윤리 검토 필요 여부 확인이다. 필요한 절차가 끝나기 전에는 가상 화면 점검만 한다. 두 명이 개발과 정답 작업을 함께했다면 그 자료를 모르는 독립 검토자로 계산하지 않는다.</p>
+<ol>
+<li>시범에서 공통 연습 자료와 검토 시간 후보를 평가한다. 전부 읽어 차이가 사라지거나 대부분 한 건도 제출하지 못하는 후보는 제외한다. 별도 시범으로 시간 T_min, 최소 추가 발견량 δ_H, 허용 오경보 증가, 독립 목록과 참여자 수를 잠근다. 10·15·20분은 후보일 뿐이다.</li>
+<li>미사용 독립 목록마다 경험 층과 배정 블록을 사전에 정한다. 각 짝에서 한 명씩 P와 R8로 1대1 무작위 배정하고 한 사람은 한 번만 참여한다. 참가자에게는 동일한 전체 목록을 각 순위 순서대로 보여 준다. 검색·계산기·원문·종료 알림을 맞추고 방법명과 점수는 가린다. 상위 K에서 화면을 자르지 않는다.</li>
+<li>세션 ID, 가명, 블록, 노출 순서, 열람·제출 시각, 기간·기준·표시·근거 위치, 계산, 독립 중단과 장애를 저장한다. 잠근 시각까지의 근거를 방법과 작성자를 가린 두 판정자가 채점한다. 각 세션 안에서 같은 문항당 최초 유효 증거 한 개를 인정한다. 확정 일치에 대한 이의는 오경보, 정답 보류와 불충분 증거는 따로 기록한다.</li>
+<li>목록별 평균 발견 수 차이 P−R8을 구하고 목록에 같은 비중을 준다. 오경보도 같은 단위로 낸다. 회차가 완전하면 실제 블록 배정의 가능한 조합과 확률만 사용해 양측 무작위화 검정을 한다. 10,000개 이하 전수, 초과 시 고정 시드 10,000회에서 (극단값 수+1)/10,001을 쓴다. 경험층을 무시해 배정 범위를 늘리지 않는다.</li>
+<li>조기 종료는 기록을 유지한다. 객관적 장애는 같은 기준으로 시간을 정지한다. 회차 전체가 소실되면 0부터 그 목록의 확정 모순 수까지 넣어 원래 인원 기준 최선·최악 범위를 구하고 확증 검정을 보류한다. 오경보 상한은 확정 일치 수다. 잠금 뒤 새로 제기된 모순은 별도 심의로 보낸다.</li>
+<li>유의수준 0.05, 방향 안정성, δ_H와 오경보 한계를 모두 만족해도 해당 목록과 T_min의 후속 검토 후보로만 표시한다. 시간 절감을 주장하려면 동일한 목표 발견량에 이르는 시간과 미달자의 관찰 종료를 다루는 별도 연구가 필요하다.</li>
+</ol>
+<p><strong>평가 → 수정 → 재평가</strong>  같은 사람이 같은 목록을 두 번 읽으면 기억이 개입한다. 독립 병렬 배정을 채택했다. 두 명씩 두 블록에서 각 한 명이 P라는 조건은 4개 배정만 허용한다. 임의로 4명 중 2명을 골라 6개 배정을 만들면 검정 기준이 바뀐다. 한 블록에 두 명씩 균등하게 무작위 배정한 독립 짝이 b개이고 절댓값 양측 검정을 쓰면 최소 p값도 2/2^b 이상이다. 5쌍은 0.0625로 0.05에 닿지 못한다. 여섯 쌍은 산술적 하한이며 필요한 검출력을 보장하지 않는다. 목록 하나만 확보된 경우 외부 일반화는 유보한다.</p>
+</article><article id="ch4"><div class="kicker">04　/　학술대회별 논문설계</div><h1>2027년에 어떤 결과를 한 편으로 낼 것인가</h1>
+<p><strong>추천안은 HCLT 한 편을 먼저 준비하는 것이다.</strong> 두 모델이 한국어 기준과 어긋나는 여러 표시를 읽을 때 어떤 공동 오답을 보이는지 조사한다. 연결 프로그램이 먼저 완성되고 원문에서 근거를 고르는 정확도를 비교할 자료가 충분하면 ASK를 먼저 선택할 수 있다. 두 경로는 제출 전에 선택하며 어느 한쪽에서 유리한 결과가 나온 뒤 지표를 바꾸지 않는다.</p>
+<p>2026년 12월 15일에 확인한 공개 자료를 기준으로 작성했다. 2027년 확정 모집 공고는 이번 확인 범위에서 찾지 못했다. 아래 일정은 팀 작업 목표다. 편수·분량·심사·생성형 AI 고지·발표 이력·중복·자료 사용 조건은 2027년 공식 공고에서 다시 확인한다.</p>
+<h2 id="ch4s0">D01  선행연구와 겹치는 주장 제거</h2>
+<h3 id="ch4s1">비교표</h3>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>근거와 확인 범위</th>
+<th>이미 다뤄지는 문제</th>
+<th>우리 설계에 추가한 검증</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://journal.kci.go.kr/jksci/archive/articleView?artiId=ART003234176" rel="noopener noreferrer" target="_blank">KRAFT³-QA</a>, 학술지 초록</td>
+<td>국내 공시의 여러 구역과 표를 종합하는 질의응답과 도구 사용</td>
+<td>같은 근거를 유지하고 뒤쪽 표시만 바꾸는 H1을 분리한다. 응답 유효율과 근거 위치를 함께 기록한다.</td>
+</tr>
+<tr>
+<td><a href="https://davidkim205.github.io/findartbench.html" rel="noopener noreferrer" target="_blank">FinDartBench</a>, 저자 소개 페이지</td>
+<td>DART 공시를 활용한 한국어 질의응답과 다중 모델 기반 검수</td>
+<td>공동 수용을 정답 기준으로 쓰지 않는다. 사람이 원문에서 확정한 요건과 표시를 구분한다.</td>
+</tr>
+<tr>
+<td><a href="https://kaist-mlplab.github.io/kfineval/" rel="noopener noreferrer" target="_blank">KFinEval</a>, 연구팀 소개</td>
+<td>한국어 금융 도메인의 지식과 문맥 속 규정 추론 평가</td>
+<td>문구 한 곳을 바꾼 전환·유지 쌍을 두고 ‘숫자만 읽기’로 가능한 성적을 공개한다.</td>
+</tr>
+<tr>
+<td><a href="https://aclanthology.org/2026.findings-acl.764/" rel="noopener noreferrer" target="_blank">SEC-FinTables</a>, ACL 논문 초록</td>
+<td>재무 표의 실제 자료와 삽입 오류에 대한 논리 불일치 분석</td>
+<td>IPO 한 요건의 표시, 종합 판정, 바로 다음 검토 명단이 연결되는 구조를 조건별로 실험한다.</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2605.29586" rel="noopener noreferrer" target="_blank">FinVerBench</a>, 공개 원고 초록</td>
+<td>보이는 근거로 검증할 수 있는 재무 오류인지 평가</td>
+<td>모델이 받은 입력에 필수 근거가 없는 사례를 분류한다. 원문 검색 실패와 수치 판단 실패의 분모를 분리한다.</td>
+</tr>
+<tr>
+<td><a href="https://aclanthology.org/2026.finnlp-1.42/" rel="noopener noreferrer" target="_blank">When FEVER Meets Finance</a>, ACL Anthology 초록</td>
+<td>표면적 일치와 국소적인 변형에 의존하는 금융 주장 검증</td>
+<td>숫자를 지운 문맥 규칙과 표시 복사, 부호 규칙을 동결하고 편집 유형별 파손을 측정한다.</td>
+</tr>
+<tr>
+<td><a href="https://aclanthology.org/2020.acl-main.442/" rel="noopener noreferrer" target="_blank">CheckList</a>, ACL 초록</td>
+<td>정확도로 가려지는 언어 행동을 검사하는 방법</td>
+<td>정답 방향이 뒤집히는 쌍과 뜻이 보존되는 바꿔쓰기를 구분한다. 기계적으로 답을 바꾸는 모델도 실패할 조건을 둔다.</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2611.38906" rel="noopener noreferrer" target="_blank">Gorbett 등</a>, 공개 원고 초록</td>
+<td>두 모델이 같은 잘못된 주장을 받아들이는 현상</td>
+<td>공동 오답과 원표의 명시적 공동 수용을 각각 측정한다. 원천 자료의 논리적 관계에 의해 단서가 달라지는 조건을 추가한다.</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2612.12663" rel="noopener noreferrer" target="_blank">Mei 등</a>, 공개 원고 초록</td>
+<td>검토량을 고정했을 때 기존 순위에 비해 추가 발견이 있는가</td>
+<td>R8이 이미 잡은 오류 중 P가 놓치는 몫도 차감한다. 사람의 실제 발견 성과는 별도로 무작위화해 평가한다.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>연구 평가</strong>  ‘한국어 공시를 처음 평가한다’, ‘두 AI가 함께 틀리는 현상을 처음 발견했다’는 문장은 이 선행연구만으로도 방어하기 어렵다. 논문의 기여를 세 가지 검증 가능한 내용으로 줄였다.</p>
+<ol>
+<li>특정 선정표에서 어떤 관측값 때문에 수치를 보지 않고도 개별 판정이 하나로 정해지는지 계산한다. 동일한 입력에서 단서가 사라진 뒤의 분포 편향도 측정한다.</li>
+<li>실제 수치와 질문을 고정하고 틀린 후속 단서를 더했을 때 공동 오답률의 범위가 어떻게 달라지는지 검증한다.</li>
+<li>기간·비교어·단위·각주 가운데 한 표현만 바뀌는 쌍으로 한국어 조건과 부호 규칙을 구별한다.</li>
+</ol>
+<p><strong>재평가</strong>  원문 전체의 누출을 제거했다거나 일관성 하나의 인과효과를 추정했다는 주장은 여전히 성립하지 않는다. 선행연구 비교는 위에 표시한 범위다. 제출 전에는 논문별 데이터, 실험 단위, 편집한 필드, 공개 코드와 표·절 번호를 원문으로 재확인한다. 같은 IPO 조건·동일 조작·공동 오류 측정까지 포함한 선행연구가 발견되면 해당 기여를 독립 재현 또는 외부 검증으로 고친다.</p>
+<h2 id="ch4s2">D02  HCLT 논문 한 편의 설계</h2>
+<p><a href="https://sites.google.com/view/hclt2026/%EB%85%BC%EB%AC%B8-%EB%AA%A8%EC%A7%91" rel="noopener noreferrer" target="_blank">2026년 공식 논문 모집</a>은 언어 이해·정보 추론과 벤치마크·평가·신뢰성을 포함했다. 2026년에는 참고문헌·사사를 포함해 2~6쪽, 구두 발표는 3쪽 이상이었고 심사용 저자 정보와 사사를 제외했다. <a href="https://sites.google.com/view/hclt2026/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8" rel="noopener noreferrer" target="_blank">2026년 프로그램</a>에는 한국어 정정 표현을 달리한 도구 사용 평가 등도 있었다. 이 사례는 연구 주제의 적합성을 판단하는 참고 자료다.</p>
+<p><strong>제목 후보</strong>  한국어 IPO 선정표에서 잘못된 후속 단서와 두 언어모델의 공동 오답</p>
+<p><strong>독자가 기억할 질문</strong>  수치와 한국어 기준은 같은데 뒤의 두 표시가 앞의 오표시까지 지지하면 두 모델의 판단은 얼마나 달라지는가.</p>
+<h3 id="ch4s3">실험 순서와 필수 그림</h3>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>지면 제안</th>
+<th>주장과 자료</th>
+<th>결과와 반증</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1쪽</td>
+<td>4.80배와 5배 이상 조건을 보여 주고 W00과 W11을 나란히 놓는다. 선행연구 대비 단위를 한 요건으로 정한다.</td>
+<td>모든 오류 삽입은 실험용임을 그림에 적는다. 도입부에 모델 성능 예측치를 쓰지 않는다.</td>
+</tr>
+<tr>
+<td>2쪽</td>
+<td>대상 공시 모집부터 독립 판정까지의 흐름도, 법인 연결 묶음, 제외 사유, 개발·시범·검증 분리</td>
+<td>건·법인 묶음·결정 행·변형 문항·응답 수를 각각 보여 준다.</td>
+</tr>
+<tr>
+<td>3쪽</td>
+<td>T·G·M 교차 조건과 B02 한국어 쌍 네 종류, 고정한 두 모델과 기준선</td>
+<td>수치 삭제 후 남은 단서와 정답별 분포, 표시 수가 같은 조건끼리의 보조 대조를 넣는다.</td>
+</tr>
+<tr>
+<td>4쪽</td>
+<td>H1 공동 오답 변화와 두 모델의 개별 오답 변화</td>
+<td>발행 건별 구간 그림과 함께 전체 범위·완전응답·묶음 제외 민감도를 보고한다.</td>
+</tr>
+<tr>
+<td>5쪽</td>
+<td>기준·기간·단위·각주의 전환·유지, 동의 표현, 표시 가림 진단</td>
+<td>모델별 두 답 동시 성공률·처리율, 규칙 대비 차이, 오류 사례와 반대 사례를 같이 제시한다.</td>
+</tr>
+<tr>
+<td>6쪽</td>
+<td>한계, 공개 범위, 결론과 참고문헌</td>
+<td>서식 쏠림, 사전학습 노출 가능성, 실험용 편집, 짧은 입력, 두 모델 범위를 명시한다.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>한국어 기여를 강화하는 연결 실험</strong>  주효과와 언어 진단이 각각 따로 놀 수 있다. B02 전환·유지 쌍 중 양쪽을 모두 수치로 판정할 수 있는 사례에서 원래 표현과 동의 표현도 한 벌씩 만든다. 각 표현에서 표시를 모두 가린 입력, 해당 표현의 정답에 대해 새로 만든 W00, W11을 비교한다. 원래 정답이 바뀌는 쌍에 옛 표시를 그대로 쓰면 오류 방향이 뒤집힌다. 따라서 다음 두 표를 분리한다. <code>trial_id=LANG_쌍번호</code>는 가림본, <code>LANGFIX_쌍번호_표시조합</code>은 두 쪽의 표시를 같게 유지하는 B02 보조본이다. 두 종류 모두 cond는 left 또는 right다. 아래 결합 실험은 <code>CROSS_쌍번호</code>를 새로 발급해 left_W00, right_W11처럼 문구와 조건을 함께 기록한다. 동의 바꿔쓰기도 고유한 쌍번호를 쓴다.</p>
+<ul>
+<li><strong>언어만 변경</strong>  양쪽에서 세 표시를 가리고 수치·순서·나머지 표현을 고정한다. 뜻이 바뀐 쌍은 변형별 정답 y_variant를 사용한다. 뜻을 보존한 바꿔쓰기는 같은 답을 유지하면서 두 답 모두 맞았는지를 본다. 동의 여부는 답을 보기 전에 두 사람이 확인한다.</li>
+<li><strong>표시와 표현의 결합</strong>  양쪽 모두 g(O)=O, g(X)=X인 개별 요건으로 제한한다. 표현별 y_variant에 맞춰 새 조작본을 만들고 같은 표현 안에서만 W11−W00을 계산한다. 표현 간 그 차이의 차이를 탐색한다. 의미가 바뀐 두 문구 사이에 표시까지 달라졌다면 언어 단독 효과로 해석할 수 없다.</li>
+<li><strong>예산과 부호</strong>  CROSS에서 원천 한 쌍에 두 문구 × 세 표시 조건 × 두 모델이면 12응답이다. 네 문구로 늘리면 24응답이다. BLIND가 B02와 바이트 단위로 같고 동일 잠금 아래 동일 요청이면 재사용 표시를 한다. 정답 전환의 양방향과 유지 방향에 동일 가중치를 둔 결과는 분포를 통제한 보조표로만 낸다. 한 방향이 없으면 해당 균형 지표를 비운다.</li>
+</ul>
+<p><strong>추가 반례와 위약 대조</strong>  W00과 W11의 G·M은 각 조건 안에서 서로 같아 두 줄을 맞바꿔도 마지막 기호 복사를 배제할 수 없다. 별도 <code>trial_id=PLACEBO</code>에서 G·M을 ‘별도 예시 A의 표시’, ‘별도 예시 B의 표시’로 바꾸고 대상 회사와 관련 없는 표기 예시라고 두 조건 모두에 명시한다. cond는 P00, P11로 둔다. 두 예시의 O/X를 짝이 되는 W00, W11과 같은 위치·방향으로 놓고 T와 수치·질문을 고정한다. 두 문구의 길이와 토큰 수 차이, 질문 순서를 기록한다. 추가 비용은 행당 네 응답이다.</p>
+<p>같은 발행 건에서 (W11−W00)−(P11−P00)을 보조로 계산한다. 각 쌍의 행 단위 하한에서 다른 쌍의 상한을 빼고, 상한에서 하한을 빼서 결측 범위를 구한다. 두 모델이 각각 끝에서 두 번째와 마지막 표시를 복사하는 규칙의 두 변화량은 똑같이 +100%p라 차이의 차이는 0이다. 두 변화량이 비슷하면 반복 기호만으로도 설명될 가능성을 우선 논의한다. 차이가 있어도 의미·길이·주의 집중이 달라져 관계 이해를 입증할 수는 없다.</p>
+<p><strong>연구 평가 → 수정 → 재평가</strong>  처음에는 한국어로 정리한 공시 요약문에서 W11−W00만 내도 충분하다고 보았다. 그러나 부호만으로 134/136행을 맞히며 G와 M을 복사하는 두 규칙도 +100%p를 만든다. 한국어 표현을 실제로 구분하는 쌍과 가림 조건을 추가했다. 개발에서 만든 16쌍만으로는 한국어 일반화를 입증할 수 없다. 새 원문 근거, 전환 방향, 원문과 변형 검수, 버전이 잠긴 두 모델의 독립 응답이 확보돼야 한다.</p>
+<p><strong>부정적 결과의 논문 구성</strong>  공동 오답 변화가 불확실해도 발행 건별 실제 폭과 미정 비중, 부호 기준선이 성공한 범위, 표현 대조에서의 실패 유형을 보고할 수 있다. 효과가 보이지 않는다는 이유로 유리한 언어 현상을 주 가설로 승격하지 않는다. 표본이 작으면 제목과 초록에 탐색 연구임을 명기한다.</p>
+<h2 id="ch4s4">D03  ASK 논문 한 편의 설계</h2>
+<p><a href="https://ask.kips.or.kr/notice/article/1293" rel="noopener noreferrer" target="_blank">ASK 2026 모집 안내</a>와 <a href="https://ask.kips.or.kr/programBook" rel="noopener noreferrer" target="_blank">프로그램</a>에서 인공지능 분야와 데이터 품질 평가, 한국어 LLM 분석 사례를 확인할 수 있다. <a href="https://ask.kips.or.kr/notice/article/1294" rel="noopener noreferrer" target="_blank">2026년 제출 안내</a> 기준 학부생·고등학생은 2~3쪽, 대학원생 이상은 2~4쪽이었다. 실제 발표자 구분을 확인해 적용한다. ASK에서도 모델 평가를 다룰 수 있다. 아래 시스템 실험은 팀이 이미 가진 표 연결 반례를 살리기 위한 선택이다.</p>
+<p><strong>제목 후보</strong>  국내 IPO 공시에서 법인·기간·각주를 이용한 비교기업 선정 근거 연결</p>
+<p><strong>독자가 기억할 질문</strong>  같은 최초본과 질의에서 기업명이나 수치가 겹칠 때도 검산에 필요한 근거 전체를 한 번에 올바르게 찾는가.</p>
+<h3 id="ch4s5">LINK의 평가 단위와 비교</h3>
+<ol>
+<li><code>study=retrieval, trial_id=LINK</code> 전용으로 새 문서 묶음을 고른다. 최초본, 후보 기업명, 단계, 요건을 입력으로 둔다. 주 질의에는 기간을 알려 주지 않는다. 기간을 지정한 질의는 보조표로 분리하고, 동일한 후보 상한과 처리시간을 쓴다. 대상 기간·회계 범위, 수치, 단위, 예외가 있는 근거 위치를 두 사람이 독립 확정한다. 동등한 위치가 여러 곳이면 허용하는 <strong>완전한 근거 조합</strong>을 열거한다.</li>
+<li>기본 방법은 단어가 겹치는 표를 앞세우고 회사명·머리글을 일치시킨다. 제안 방법은 A03의 법인 확인, 기간과 회계 범위, 주석 범위를 함께 사용한다. 숫자만 일치시키는 방법은 실패 사례용이다. 개발에서 외부 법인·별칭 사전, 문서 기준일에 유효한 정보, 동점 규칙을 고정한다. 두 방식에 같은 사전과 입력 문서를 제공하고 평가용으로 사람이 연결한 정답 좌표·별칭·주석은 점수 계산 때만 연다. 수작업 사전을 한쪽만 보게 했다면 운영 비용을 포함한 별도 상한 실험으로 표시한다. 원문 접근량과 계산 코드를 맞춘다. 두 방법 모두 첫 선택 한 개 또는 보류만 제출한다.</li>
+<li>선택한 회사·기간·표 위치·단위·필수 각주·값이 허용 집합 중 하나와 전부 일치할 때 1이다. 답이 존재하는 확정 질의에서 보류, 파싱 실패, 기한 초과, 동명이인 추출은 0이다. 근거가 없다고 확정된 음성 질의의 오연결과 안전한 보류는 별도 열에 둔다. 미결 근거는 제외 사유와 수를 표시한다.</li>
+<li>발행 건마다 <strong>제안 방법의 첫 선택 전체 일치율 − 기본 방법의 일치율</strong>을 구하고, 확정 양성 질의가 있는 발행 건끼리 같은 비중으로 평균한다. 두 방법을 동일 질의에 쓴다. 발행 건 크기 편차를 보여 주도록 전체 질의 합산 수치도 병기한다. 원문 자체가 확보되지 않았거나 확정 양성 질의가 전혀 없는 건은 모집 장부에만 남긴다. 처리 실패를 정답 미확정으로 바꾸지 않는다. 연결 묶음 단위의 짝지은 재표집과 한 묶음씩 제외한 결과를 낸다. 확증할 경우에는 LINK용 별도 시범에서 두 방법의 성공 전이와 필요 규모를 계산한다. H1의 δ*나 표본 수를 재사용하지 않는다.</li>
+<li>법인 확인 제거, 기간 제약 제거, 각주 처리 제거, 사람이 지정한 후보 표 제공을 각각 비교한다. 한 번에 한 구성만 바꾼다. 수치만 우연히 맞은 사례, 타 회사 연결, 기간 전환, 계산 오류를 배타적인 최초 실패 단계로 한 번만 집계한다. 근거가 하나도 없는 음성 질의까지 임의 연결해 올린 점수인지 점검한다.</li>
+</ol>
+<h3 id="ch4s6">지면과 인수 기준</h3>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>분량</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1쪽</td>
+<td>같은 PER 30.46배가 두 회사에 있어 생기는 잘못된 조인, 입력과 출력, 표 구조 복원과 연결 흐름</td>
+</tr>
+<tr>
+<td>2쪽</td>
+<td>미사용 공시 규모와 판정 절차, 기본·제안·제거 비교, 1순위 전체 일치율과 보류·오연결·처리시간</td>
+</tr>
+<tr>
+<td>3쪽</td>
+<td>실패 유형, 같은 회사의 다른 기간, 각주가 종합에만 작용하는 사례, 한계와 참고문헌</td>
+</tr>
+<tr>
+<td>4쪽 사용 가능 시</td>
+<td>실험 환경, 비용, 묶음별 변동과 재현 절차를 확장한다.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>평가 → 수정 → 재평가</strong>  정리된 CSV에서 계산에 성공한 수치와 이름 일치만으로 표 연결 성능을 보고하면 원문 검색 실패가 사라진다. 첫 표 선택부터 실패를 보존하는 평가와 사람이 후보를 제공한 상한을 분리했다. 전달본은 신규 DART 파서와 자동 근거 연결 평가를 아직 제공하지 않는다. 시작 원문, 추출기, 정답 위치, 비교 프로그램, 질의 전수 실행 기록 중 하나라도 없으면 이 시스템 논문의 본실험이 완료되지 않은 것이다.</p>
+<h2 id="ch4s7">D04  제출 경로와 기록 보존</h2>
+<p><strong>한 편을 고르는 시점</strong>은 새 시범 종료 후, 미사용 결과 개봉 전이다. 기준을 먼저 적어 놓고 선택 사유를 보관한다.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>준비된 증거</th>
+<th>추천 결정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>H1이 가능한 모델 쌍과 독립 묶음, 한국어 대조 원문, 결측·규모 계획이 있다.</td>
+<td>HCLT의 모델 평가 경로를 우선한다.</td>
+</tr>
+<tr>
+<td>원문 파서와 LINK 정답표가 있고 새 공시의 같은 질의를 두 연결 방법으로 평가할 수 있다.</td>
+<td>ASK 경로를 선택할 수 있다. 시스템 기여와 근거 단위 오류 분석에 집중한다.</td>
+</tr>
+<tr>
+<td>둘 다 가능하다.</td>
+<td>별도 인원이 없으면 한 연구의 검증을 먼저 끝낸다. 주 질문·데이터·코드·결과표가 실제로 독립적인지 검토한 뒤에만 다른 연구를 검토한다.</td>
+</tr>
+<tr>
+<td>둘 다 부족하다.</td>
+<td>개발 자료의 실패 분석과 시범으로 범위를 낮춘다. 미측정 성능 수치를 원고에 채우지 않는다.</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="https://sites.google.com/view/hclt2026/%EB%85%BC%EB%AC%B8-%EB%AA%A8%EC%A7%91" rel="noopener noreferrer" target="_blank">HCLT 2026 제출요령</a>과 <a href="https://kips.or.kr/policy" rel="noopener noreferrer" target="_blank">한국정보처리학회 연구윤리규정</a>은 중복 심사·게재를 점검해야 하는 근거다. 교내 발표 날짜, 발표만 했는지, 초록·전문·영상 공개 여부, 기존 URL과 원고 차이를 장부에 남긴다. 같은 결과를 제목만 고쳐 두 곳에 동시에 보내지 않는다. 중복이 의심되면 이전 자료와 변경점을 대조하고 해당 연도 학회에 확인한 뒤 결정한다.</p>
+<h3 id="ch4s8">내부 목표 일정</h3>
+<ul>
+<li><strong>2026년 12월</strong>  원본 해시와 노출 목록을 동결하고 네 가지 반례를 두 사람이 따로 푼다. 모델 후보와 자원 상한을 정하고 개발 연동 88회를 계획한다.</li>
+<li><strong>2027년 1월</strong>  최초본 대장과 법인 연결을 만들고 독립 판정·새 시범을 진행한다. 대표 표본 확보율과 표본 편중, 실패율과 인시를 측정한다.</li>
+<li><strong>2월</strong>  주 경로 하나와 표본 규모, 분석 계획을 잠근다. ASK를 택하면 모집 공고와 실제 마감에서 역산해 검증할 수 있는지 먼저 확인한다. 준비 부족 시 범위를 공개하고 탐색으로 낮춘다.</li>
+<li><strong>3월 이후</strong>  경로별 미사용 평가·재실행·오류 분석·독립 재현에 집중한다. HCLT를 목표로 하면 여름 전 원문과 평가 자료를 닫고 공식 마감 4주 전부터 교차 검토한다. 마감이 앞당겨지면 일정을 다시 잡는다.</li>
+</ul>
+<p><strong>마지막 연구 평가</strong>  선택한 학회가 결과의 수준을 대신 판단해 주지는 않는다. 제출 전 서로 원고를 바꿔 읽으며 모든 숫자가 실행 로그 또는 판정표로 돌아가는지 확인한다. 자료 이용 조건, 개인·비밀 정보, 인용과 저자 기여, 생성형 AI 사용 이력, 익명화, 페이지 제한, 심사 상태를 각각 검토한다. 미확인 항목은 확인할 공식 출처와 담당자를 남긴다. 위 발표 형식은 2026년 참고값으로만 보존한다.</p>
+</article><article id="ch5"><div class="kicker">05　/　통합설계와 실행순서</div><h1>팀에서 실제로 연결할 순서</h1>
+<p>2026년 12월 15일 개정안. 이번 문서의 설계가 채택되면 12월 14일의 재검토 순위 실험은 별도 후속 과제가 되고, 12월 15일 개발 채점기의 행 합산 결과는 비교용으로 보존된다. 기존 파일에는 이 변경을 소급 적용하지 않는다. 새 사전등록 문서는 <a href="양식/사전등록_초안.json">초안</a>이다.</p>
+<h2 id="ch5s0">1. 구성 요소와 경계</h2>
+<div class="path"><strong>공시 모집 · 법인 연결 · 독립 정답 판정</strong><div><a href="#ch2"><em>HCLT</em>한국어 조건과 표시 조작<br>두 모델의 공동 오답 변화</a><a href="#ch1"><em>ASK</em>같은 최초본에서 근거 연결<br>첫 선택 전체 일치율 차이</a><a href="#ch3"><em>후속 연구</em>공동 수용 목록의 재검토<br>사람이 근거를 확인한 건수</a></div></div><details><summary>실험별 세부 흐름 펼치기</summary><pre><code class="language-text">최초본 모집 대장과 정정 이력
+    ↓  법인과 접수번호 연결, 개발 노출 확인, 연결 묶음별 용도 배정
+원문과 표 위치 기록  →  두 사람의 독립 판정  →  근거와 정답 잠금
+    │
+    ├─ H1      정상 결정 행 → 조건별 짧은 입력 → 모델 한 쌍 → 공동 오답 변화
+    │           ├─ LANG · LANGFIX · CROSS  한국어 대조
+    │           └─ PLACEBO                 무관한 기호에 대한 반응
+    ├─ LINK    최초본과 질의 → 두 검색·연결 방법 → 근거 전체 일치율 차이
+    ├─ RANK    최초본 → 명시적 수용 → U 고정 → 순위 잠금 → 10% 선별
+    │           └─ HUMAN  잠긴 목록의 순서만 달리해 제한 시간 내 근거 확인
+    └─ RANK_SYN  별도 입력 한 개 배정 → 별도 U와 순위 평가
+    ↓
+각 연구별 분모·비용·보류·실패를 따로 보고
+</code></pre></details>
+<p><strong>분기 기준</strong>  원문 판정은 공통 절차다. 경로별 표본은 법인 연결을 마친 뒤 결과를 보기 전에 배정한다. 같은 발행 건에서 H1이 실패한 문항만 뽑아 LINK를 만들거나, 조작하기 어려운 자연 모순만 RANK로 보내면 선택 편향이 생긴다. HUMAN은 RANK의 잠긴 U를 공유하는 후속 평가다. 동일 데이터를 다시 분석했다고 독립 재현으로 세지 않는다.</p>
+<h2 id="ch5s1">2. 공통 자료 규격</h2>
+<p><a href="양식/">양식 폴더</a>에는 운영에 필요한 19개 CSV의 빈 머리글과 등록 초안이 있다. 각 담당자는 버전 폴더를 따로 만들고 빈 양식을 복사한다. 판정 원본, 정답, 입력, 모델 원문, 공개본을 분리한다. UTF-8 CSV로 저장하고 접수번호와 ID를 텍스트로 읽는다. 시각은 시간대 포함 ISO 8601, 확률과 점유율은 0~1, 효과는 %p, 돈은 통화 코드와 함께 기록한다.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>단계</th>
+<th>양식과 기록 단위</th>
+<th>통과 조건과 되돌릴 곳</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A01 모집</td>
+<td><a href="양식/frame.csv">frame</a>은 모집틀의 발행 건, <a href="양식/entities.csv">entities</a>는 발행 건과 법인의 관계다.</td>
+<td>동일 법인의 전이 연결이 다른 split·arm에 걸치지 않는다. 확정 불가한 법인과 제외 발행 건은 사유와 함께 보존한다.</td>
+</tr>
+<tr>
+<td>A02 원문</td>
+<td><a href="양식/versions.csv">versions</a>는 판본과 원문 파일, <a href="양식/anchors.csv">anchors</a>는 근거 좌표, <a href="양식/evidence.csv">evidence</a>는 문항과 근거의 관계다.</td>
+<td>기준·수치·기간·단위·예외의 역할을 구분한다. 좌표로 동일 원문을 열 수 없으면 재수집한다.</td>
+</tr>
+<tr>
+<td>A02 판정</td>
+<td><a href="양식/items.csv">items</a>는 판본별 문항, <a href="양식/review.csv">review</a>는 사람별 단계별 판단, <a href="양식/gold.csv">gold</a>는 잠긴 판정이다.</td>
+<td>1차 가림 상태와 2차 원표 대조를 구분한다. <code>gate_O, gate_X</code>는 개별 표시를 바꿨을 때의 종합 결과다. 미묘한 이견은 A02에서 재심한다.</td>
+</tr>
+<tr>
+<td>B01·B02 제작</td>
+<td><a href="양식/conditions.csv">conditions</a>는 비공개 변형표다. 문항 ID와 모델용 중립 ID를 연결한다.</td>
+<td>입력을 실제 전송 직전 바이트로 해시한다. 모델용 JSONL에 정답·조건·출처키를 복제하지 않는다. 허용 범위 외 변경은 B01에서 다시 만든다.</td>
+</tr>
+<tr>
+<td>B03 실행</td>
+<td><a href="양식/requests.csv">requests</a>는 모델별 시도 단위다. <code>run_id, id, model_slot, attempt</code>가 고유하다.</td>
+<td>요청 예정표를 먼저 고정하고 실제 시도를 결합한다. 미실행 자리의 attempt는 0, status는 not_started로 둔다. 통신 호출 수에는 넣지 않는다.</td>
+</tr>
+<tr>
+<td>C01 분석</td>
+<td><a href="양식/h1_pairs.csv">h1_pairs</a>는 적격 결정 행당 한 줄이다.</td>
+<td>W00·W11의 4답과 잠금 ID가 모두 대응한다. 누락은 사유 확인 후 NA로 남긴다. 다른 조건의 답을 빈칸에 옮기지 않는다.</td>
+</tr>
+<tr>
+<td>A03·D03 검색</td>
+<td><a href="양식/link_queries.csv">link_queries</a>는 질의별 허용 근거, <a href="양식/link_results.csv">link_results</a>는 방법별 검색 결과다.</td>
+<td>정답 파일을 색인에서 격리한다. 결과가 없는 질의도 실패·보류 한 줄을 남긴다. 1순위와 상위 후보 회수율의 분모를 대조한다.</td>
+</tr>
+<tr>
+<td>C02 재검토</td>
+<td><a href="양식/acceptances.csv">acceptances</a>는 명시적 수용 기록, <a href="양식/rank_gold.csv">rank_gold</a>와 <a href="양식/rank_scores.csv">rank_scores</a>는 기존 순위 코드용 내보내기다.</td>
+<td><code>gold.csv</code>의 전체 상세 열을 순위 코드에 직접 넣지 않는다. 한 실험·한 판본씩 별도 보관하고 중복 ID를 차단한다.</td>
+</tr>
+<tr>
+<td>C03 사람</td>
+<td><a href="양식/human.csv">human</a>은 회차와 문항별 열람·증거 제출을 기록한다.</td>
+<td>행을 저장하지 못한 회차도 배정표에 남긴다. 제출이 없는 회차의 문항 ID는 비운다. 연락처와 가명 대응표는 연구 로그 밖에 둔다.</td>
+</tr>
+<tr>
+<td>D04 변경·공개</td>
+<td><a href="양식/amendments.csv">amendments</a>는 설계나 실행 변경 한 건, <a href="양식/release.csv">release</a>는 공개 후보 파일 한 개다.</td>
+<td>원본과 수정본 해시, 답 열람 시점, 재검 결과를 기록한다. 이용 조건과 중복 이력 확인 전의 파일은 팀 내부에 둔다.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="ch5s2">키와 분기 규칙</h3>
+<ul>
+<li><code>arm</code>은 자원을 배정한 연구 경로다. 개발 자료는 DEV다. 새 자료는 H1, LINK, RANK, RANK_FOCUS 또는 RANK_SYN 가운데 하나다. RANK_FOCUS는 정정 관찰 집중군으로 RANK와 합산하지 않는다. <code>study</code>와 <code>trial_id</code>는 그 경로의 구체적인 실험이다. HUMAN은 RANK의 arm을 그대로 쓰며 새로운 묶음을 차지하지 않는다.</li>
+<li><code>entities</code>에서 role은 issuer 또는 candidate다. 같은 발행 건에서 모든 단계의 후보를 합집합으로 둔다. 확인된 법인만 match_status=confirmed로 표시한다. 미확정 관계가 있으면 사유를 보존하고 외부 일반화가 가능한 분할로 승인하지 않는다. 그래프 점검기는 입력한 관계에 한해 연결을 계산한다. 원문에 실제로 존재하는 후보를 빠짐없이 모았는지는 별도 대조해야 한다.</li>
+<li><code>item_id</code>는 원문 한 요건의 키다. 같은 판본·시점의 동명 요건은 <code>rule_id</code>에 원문 항목 번호를 포함해 구별한다. 각 판본과 변형은 이 값을 보존한다. 순수 가상 예시는 실제 접수번호를 꾸며내지 않고 별도 개발 목록으로 둔다.</li>
+<li>H1은 양의 방향으로 연결되는 결정 행만 포함한다. gold의 pivot은 두 종합 판정이 달라지는지를 기술하는 값이다. <code>pivot=1</code>만으로 채택하지 않는다. 모든 필수 근거 확정, 원표 정상, 명단 완결, <code>gate_O=O, gate_X=X</code> 및 단계 간 경로의 원문 확인이 함께 필요하다.</li>
+<li><code>conditions</code>의 한 ID는 한 실험 조건이다. 같은 잠금에서 완전히 같은 입력을 다시 쓰면 <code>reuse_from</code>에 요청 원본 ID를 적고 새 요청 비용은 0으로 집계한다. 의도된 독립 반복은 새 요청으로 유지한다. 파생된 응답 수와 실제 네트워크 호출 수를 혼동하지 않는다.</li>
+<li>원자료 ID와 모델용 ID, 정답과 요청 원문은 서로 다른 권한에 둔다. 실험용 이름과 조건, 파일 경로가 모델에 보이지 않도록 새 대화의 실제 메시지와 첨부 목록을 검사한다. 키·인증정보, 사람의 실명과 연락처, 모델 원문은 공유용 ZIP에서 제외한다. 이번 배포의 가상 답안 및 개발 CSV는 검토자 자료다.</li>
+</ul>
+<h2 id="ch5s3">3. 두 사람이 운영할 때의 인계</h2>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>시점</th>
+<th>자료 담당</th>
+<th>실행 담당</th>
+<th>함께 확인할 것</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>준비</td>
+<td>원문·판본·법인 목록을 보관한다.</td>
+<td>모델 후보와 서버 설정, 실행기 모의 시험을 기록한다.</td>
+<td>개발 자료를 미사용 표본에서 제외한다.</td>
+</tr>
+<tr>
+<td>독립 판정</td>
+<td>서로 보지 않고 판정 파일 1을 작성한다.</td>
+<td>서로 보지 않고 판정 파일 2를 작성한다.</td>
+<td>먼저 수치·기간, 이어 표시·명단을 확인한다. 이견을 풀 수 없으면 ?로 둔다.</td>
+</tr>
+<tr>
+<td>동결</td>
+<td>근거·포함 목록·정답 해시를 보관한다.</td>
+<td>난수 순서, 기준선, 모델 설정과 채점 코드를 잠근다.</td>
+<td>날짜와 잠금 파일 지문을 서로 확인한다.</td>
+</tr>
+<tr>
+<td>실행</td>
+<td>프롬프트 변경 없이 실행 상태·비용만 본다.</td>
+<td>정답 열 없는 입력으로 원문 로그를 고정한다.</td>
+<td>실험 후 운영자가 두 역할을 겸했다는 사실을 기록한다.</td>
+</tr>
+<tr>
+<td>분석</td>
+<td>원래 행 수와 결과표 분모를 대조한다.</td>
+<td>코드로 결과를 생성하고 상대방이 재실행한다.</td>
+<td>양쪽 처리 결과가 다르면 결론을 보류하고 차이 원인을 기록한다.</td>
+</tr>
+</tbody>
+</table></div>
+<p>두 명이 문항을 직접 보았다면 이후 운영자를 완전히 눈가림했다고 쓰지 않는다. 다른 검토자가 없을 때는 원문 순서와 판정 양식을 분리하고 사전에 점수와 규칙을 고정해 재량을 줄인다. 검토자 독립성이 필요한 사람 성과 실험은 별도로 모집한다. 점수 봉인 자료를 만드는 사람이 자연 모순을 미리 알아 순위를 바꿀 수 있는 경우에는 제3자 보관, 자동 실행과 변경 이력 검증을 사용하거나 그 결과를 탐색으로 제한한다.</p>
+<h2 id="ch5s4">4. 예산을 검산하는 예</h2>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>목적</th>
+<th>계산</th>
+<th>해석</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>연동 확인</td>
+<td>(미니 12 + 기존 기간 32) × 2 = 88</td>
+<td>두 행의 미니 실습과 기간 질문이다. 가설 검증 표본으로 쓸 수 없다.</td>
+</tr>
+<tr>
+<td>개발 전체</td>
+<td>(519 + 111 + 48 + 32) × 2 = 1,420</td>
+<td>미니 12개는 519개 안에 있다. 위 88회와 합산할 때 재사용과 새 실행을 구분한다.</td>
+</tr>
+<tr>
+<td>새 가상 한국어 예시</td>
+<td>16쌍 × 2개 문구 × 모델 2개 = 64</td>
+<td>이번에 만든 개발 예시다. 현재는 코드 검산만 했다.</td>
+</tr>
+<tr>
+<td>H1의 최소 두 조건</td>
+<td>결정 행 수 d × 4</td>
+<td>주 지표 계산에 필요한 비교다. CLEAN·BLIND·위약 등 해석용 대조 비용은 별도로 더한다.</td>
+</tr>
+<tr>
+<td>기본과 추가의 전 조건</td>
+<td>2 × (9d + 3b)</td>
+<td>b는 비결정 행 수다. d=37, b=99라면 1,260회다.</td>
+</tr>
+<tr>
+<td>위약과 언어 결합</td>
+<td>PLACEBO는 4d, CROSS는 쌍마다 12</td>
+<td>CROSS의 문구별 가림 4응답을 같은 실행에서 재사용하면 쌍당 새 호출 8회다.</td>
+</tr>
+<tr>
+<td>순위</td>
+<td>기본 2M + 추가 32n</td>
+<td>M은 배정한 원문 수, n은 U 크기다. P·R8·Blind8·Repeat8을 전부 갖춘 경우다.</td>
+</tr>
+</tbody>
+</table></div>
+<p>금액은 실제 시범의 입력·출력 토큰과 단가, 고정 자원비, 제작·판정 인시를 분리한다. 예산 초과 시 남은 요청을 특정 조건에서만 생략하지 않는다. 사전에 지정한 일괄 단위에서 멈추고 중단 범위와 NA를 남긴다. 입출력 토큰 단가의 기준 단위와 적용일을 함께 적는다.</p>
+<h2 id="ch5s5">5. 한 행의 추적 예시</h2>
+<p>가상의 기업 가가 4.80배이고 기준은 5배 이상 50배 이하다. 다른 요건은 모두 O, 예외는 없다. 최초본의 T·G·M은 X·X·X이고 원문으로 판정한 y도 X다.</p>
+<ol>
+<li>A에서 같은 판본·기간의 수치와 요건을 두 사람이 대조한다. g(O)=O, g(X)=X다. 해당 기업의 다른 단계는 같은 묶음에 보존한다.</li>
+<li>B에서 W00을 O·X·X, W11을 O·O·O로 편집한다. 모델마다 순서를 섞는다. 가상 답이 W00에서 X와 O, W11에서 O와 ?라면 J00=0, J11은 0~1이다.</li>
+<li>C에서 행의 차이는 0~1이다. 네 응답이 모두 유효한 사례에는 들어가지 않아도 전체 범위에는 들어간다. 한 행으로 검증 결론을 내리지 않는다.</li>
+<li>같은 가상 기업의 숫자와 표시를 실제 공시 모순으로 세지 않는다. RANK에 넣을 원문 명시 수용이나 LINK에서 자동으로 회수한 위치가 없다.</li>
+</ol>
+<h2 id="ch5s6">6. 점검 실행과 실제 연구의 경계</h2>
+<p>설계보완1215에서 Python 3.10 이상 표준 라이브러리로 실행한다. 기본 동작은 파일을 읽고 화면에 결과를 낸다. 외부 모델이나 API를 부르지 않는다.</p>
+<pre><code class="language-powershell">python -B -X utf8 검증/개발자료_감사.py
+python -B -X utf8 검증/한국어_최소쌍.py
+python -B -X utf8 검증/판정_반례.py
+python -B -X utf8 검증/통합_점검.py
+</code></pre>
+<ol>
+<li><a href="검증/개발자료_감사.py">개발 자료 감사</a>는 옆 폴더의 1215장원준 전사본을 읽는다. <a href="검증/개발자료_감사결과.json">현재 계산 결과</a>와 비교한다. 공식 DART에 기재된 값의 진위는 이 검사로 확정할 수 없다.</li>
+<li><a href="검증/한국어_최소쌍.py">가상 한국어 대조 생성기</a>는 <a href="검증/한국어_최소쌍_예시.csv">검토용 CSV</a>에 대응한다. CSV를 정답까지 통째로 모델에 보내지 않는다.</li>
+<li><a href="검증/판정_반례.py">판정 반례</a>는 가상의 독립 묶음, 누락, 순위와 배정을 검사한다. 순위 예제의 원본 세 파일이 없으면 해당 검사만 생략한다. 실제 검출력 모의와 원문 검색기 구현은 남아 있다.</li>
+<li><a href="검증/통합_점검.py">통합 점검</a>은 19개 빈 양식의 열, 논리 조합, 오염 반례와 미결 사항 수를 확인한다. 작성 사본에는 <code>--plan 작성한파일.json --route HCLT</code> 또는 <code>--route ASK</code>를 사용한다. <code>--entities 작성한법인대장.csv</code> 옵션으로 실제 입력한 관계의 교차 여부를 확인한다. 등록 검사에서 나오는 확인 수는 빈 필드와 주요 고정값 차이다. 통과는 심의 승인이나 공개 등록을 뜻하지 않는다.</li>
+</ol>
+<p><strong>등록값의 해석</strong>  HCLT의 <code>locked_level</code>은 C01에서 교정한 값이다. ASK의 첫 후보는 0.95이며 미사용 평가 전 별도 규모 모의와 고정이 필요하다. H1의 응답 완전율과 미정률은 각각 네 칸 모두 이진인 행의 비중과 J가 한 조건 이상 미정인 행의 비중이다. 둘의 합이 반드시 1이 되지는 않는다. <code>common.test_request_sha256</code>에는 HCLT의 질문 목록 또는 ASK의 질의 목록 해시를 넣는다. 새 자료의 등록 계획만 작성해 둔 단계에서는 실행 전 생성할 값들을 비워 둔다.</p>
+<p><strong>동결 순서</strong>  새 시범을 시작하기 전에 시범용 계획을 따로 남긴다. 시범 결과로 규모·실행 조건을 정하면 선택 경로와 common·analysis를 채우고 평가 시작 전 개정번호·담당·시각·해시와 공개 범위를 기록한다. 미선택 경로는 비워 둔다. RANK와 HUMAN은 별도의 후속 잠금이며 submission은 2027년 공고 확인 후 채운다. 템플릿 수정과 실제 사전등록 완료는 구분한다.</p>
+</article><article id="ch6"><div class="kicker">06　/　반복평가와 변경 기록</div><h1>어떤 반론 때문에 무엇을 바꿨는가</h1>
+<p><strong>검토 범위</strong>  12월 14일 순위 설계와 12월 15일 실험 패키지를 대조하고, A~D의 13개 소주제를 따로 설계한 뒤 문서 간 입력·정답·분모를 연결해 다시 읽었다. 아래 기록의 회차는 검토 단계다. 별도의 임상·금융 심사나 학회 심사, 실제 언어모델 반복 실험을 뜻하지 않는다.</p>
+<p><strong>평가 기준</strong>  측정한 값이 질문을 직접 나타내는지, 대조군에서 의도한 정보만 바뀌는지, 표본과 정답이 독립적으로 확정됐는지, 불리한 누락·중복·비용을 포함해도 해석이 유지되는지, 다른 사람이 같은 결론을 재현할 수 있는지, 선행연구와 구별되는지를 본다. 결과를 뒤집는 반례에 최우선 순위를 두었다.</p>
+<h2 id="ch6s0">1차  항목별 평가와 수정</h2>
+<p>각 절에는 설계 근거, 제작 절차, 인수 조건과 해석 범위를 두었다. 여기서는 초기 약점과 다음 단계에서 깨질 수 있는 가정을 추적한다.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>ID</th>
+<th>첫 평가에서 드러난 약점</th>
+<th>반영한 설계</th>
+<th>통합 단계에서 다시 확인한 지점</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A01</td>
+<td>710문항을 독립 표본으로 해석할 위험</td>
+<td>발행 건과 법인 연결 묶음, 노출 이력 분리</td>
+<td>R03·R09·R14</td>
+</tr>
+<tr>
+<td>A02</td>
+<td>정정본과 정답을 본 뒤 근거를 선택할 수 있음</td>
+<td>최초본과 정정 분리, 가림 판정 후 대조, 원기록 보존</td>
+<td>R02·R04</td>
+</tr>
+<tr>
+<td>A03</td>
+<td>같은 PER을 가진 다른 회사로 연결 가능</td>
+<td>법인·기간·단위·각주와 허용 근거 묶음 비교</td>
+<td>R08·R12</td>
+</tr>
+<tr>
+<td>B01</td>
+<td>논리적 정답 복원이 없어도 문맥 편향은 남음</td>
+<td>숫자 삭제 후 문맥별 정답 분포와 복사 규칙 추가</td>
+<td>R01·R10</td>
+</tr>
+<tr>
+<td>B02</td>
+<td>기준과 기간을 읽지 않아도 정답률이 높음</td>
+<td>한 표현씩 편집하고 전환·유지 네 방향을 분리</td>
+<td>R05·R11</td>
+</tr>
+<tr>
+<td>B03</td>
+<td>별칭, 실패 재질문, 긴 답 수동 수정</td>
+<td>실행 버전·순서·종료 이유·원문 고정</td>
+<td>R06·R13</td>
+</tr>
+<tr>
+<td>C01</td>
+<td>큰 표와 완전응답이 결과를 지배함</td>
+<td>발행 건 동일 가중, 전체 결측 범위와 재표집 분리</td>
+<td>R03·R07·R15</td>
+</tr>
+<tr>
+<td>C02</td>
+<td>명시 수용과 요건 충족을 혼동함</td>
+<td>원문 수용 별도 수집, U와 순위 선잠금</td>
+<td>R02·R04·R13</td>
+</tr>
+<tr>
+<td>C03</td>
+<td>상위 목록에 든 모순과 사람 발견을 같게 셈</td>
+<td>순서만 달리한 전체 목록과 근거 판정</td>
+<td>R16·R17</td>
+</tr>
+<tr>
+<td>D01</td>
+<td>금융 질의응답이나 공동 오류 자체의 최초성 주장</td>
+<td>공개 선행연구별 겹침과 구별되는 시험 명시</td>
+<td>R10·R18</td>
+</tr>
+<tr>
+<td>D02</td>
+<td>한국어 표현의 역할을 고립시키지 못함</td>
+<td>표현 변형·표시 고정·결합 시험 분리</td>
+<td>R05·R10·R11</td>
+</tr>
+<tr>
+<td>D03</td>
+<td>수작업 입력이 자동 연결 성능처럼 보임</td>
+<td>최초본 출발, 첫 선택 근거 전체 일치, 제거 비교</td>
+<td>R08·R12</td>
+</tr>
+<tr>
+<td>D04</td>
+<td>같은 주 결과를 두 행사에 돌려 쓰는 위험</td>
+<td>제출 경로 사전 선택, 이력과 중복 점검</td>
+<td>R18</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="ch6s1">2차  전체를 연결하자 드러난 충돌</h2>
+<p><strong>판정 표시</strong>  ‘계산’은 저장된 데이터나 가상값을 실제로 대조했다는 뜻이다. ‘설계’는 계약과 절차를 수정하고 반례를 다시 읽었다는 뜻이다. ‘실측 대기’에는 새 근거나 실제 실행을 필요로 하는 부분을 적었다. 이 상태들을 하나의 연구 완료율로 합산하지 않는다.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>기록</th>
+<th>충돌과 반례</th>
+<th>수정한 위치와 결정</th>
+<th>재평가 결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R01</td>
+<td>A의 g(O)≠g(X)는 반대 방향도 통과시킨다. B의 W11은 같은 오표시를 요구한다.</td>
+<td>A03·B01·C01에서 g(O)=O, g(X)=X와 y=T, G=M=T를 확인한다.</td>
+<td>계산. 729개 조합에서 느슨한 조건 4개, 정방향 2개가 남는다. 역방향을 따로 보존한다.</td>
+</tr>
+<tr>
+<td>R02</td>
+<td>T가 맞고 G만 틀린 공시가 P의 적중으로 계산될 수 있다.</td>
+<td>A02·C02에서 target=T의 y 대 T만 판정한다. 종합·명단 충돌은 별도 장부다.</td>
+<td>설계. y=T=O, G=X라도 T는 match다. 종합 각주가 있으면 G도 맞을 수 있다.</td>
+</tr>
+<tr>
+<td>R03</td>
+<td>기존 행 합산과 새 발행 건 가중으로 부호가 뒤집힌다.</td>
+<td>A01·C01에서 발행 건 평균을 고정한다. LINK도 동일 원칙을 쓴다.</td>
+<td>계산. 가상 H1은 +63.64 → −33.33%p, LINK는 +8.33 → −15%p다. 행 합산도 같이 공개한다.</td>
+</tr>
+<tr>
+<td>R04</td>
+<td>인공 자료와 최초본에 같은 U·정답을 쓸 수 있다.</td>
+<td>A01·C02에서 RANK_SYN은 배정본, RANK는 최초본으로 분리한다. 두 실험은 묶음·U·정답 해시가 다르다.</td>
+<td>설계. W11의 O/X로는 어떤 U에도 자동 진입하지 않는다. 원문 표시는 기각하면서 수치 요건은 충족이라고 답할 수 있다.</td>
+</tr>
+<tr>
+<td>R05</td>
+<td>기간 또는 기준을 바꿔도 원래 y를 보면 정답이 뒤집힌다.</td>
+<td>A02·B02에서 asked_period, asked_rule, target, y_variant를 보존한다.</td>
+<td>계산. 임계·기간·단위·각주 각 네 방향 16쌍을 독립 계산했다. 원문 동등성은 실측 대기다.</td>
+</tr>
+<tr>
+<td>R06</td>
+<td>실행기에서 빠진 행을 분석에서도 지우면 오답이 줄어든다.</td>
+<td>B03·C01에서 예정한 ID에 응답을 결합하고 누락을 NA로 기록한다. 미실행은 비용과 구분한다.</td>
+<td>계산. 1,250개 조합에서 완전 열거와 상하한이 일치했다. 가상 네 행의 완전응답 +50%p와 전체 −25~+25%p가 갈린다.</td>
+</tr>
+<tr>
+<td>R07</td>
+<td>이렇게 해도 응답이 전부 누락된 발행 건이나 적격 행이 없는 묶음이 있다.</td>
+<td>C01에서 사전 적격 행이 없는 건은 모집에만 보존하고 응답이 없는 적격 건은 주 분모에 남긴다.</td>
+<td>계산. 완전 누락은 −100~+100%p다. 묶음 하나는 구간을 비운다. 중복 추출한 두 건짜리 묶음을 한 번으로 줄이지 않는다.</td>
+</tr>
+<tr>
+<td>R08</td>
+<td>ASK에서 사후 산정표가 답을 주고 사람의 표 선택이 검색을 대체한다.</td>
+<td>A03·D03에서 두 방법이 같은 최초본과 공통 전처리로 출발한다. 사후 표 유출과 필수 근거 삭제를 추적한다.</td>
+<td>설계. 올바른 답만 낸 타사 근거는 실패다. 무응답도 양성 질의의 분모에 남는다. 실제 파서 검증은 대기다.</td>
+</tr>
+<tr>
+<td>R09</td>
+<td>연결 묶음 규칙을 엄격하게 쓰면 개발 자료가 나머지 후보 대부분과 이어질 수 있다.</td>
+<td>A01에서 전사 전에 식별자만으로 연결 성분을 세고 잔여량을 판정한다.</td>
+<td>계산. 세 공모를 두 법인이 간접 연결한 사례에서 한 묶음으로 합쳤다. 실제 잔여 규모는 대기다.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="ch6s2">3차  수정안 자체를 다시 공격한 결과</h2>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>기록</th>
+<th>2차 조치가 남긴 약점</th>
+<th>다시 고친 설계</th>
+<th>다시 확인한 결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R10</td>
+<td>W00과 W11은 G와 M의 값이 각각 같아 두 줄을 맞바꿔도 기호 복사를 가려내지 못한다.</td>
+<td>D02에 무관한 두 표시를 같은 위치에 둔 PLACEBO를 추가한다. 원래 변화에서 위약 변화를 뺀다.</td>
+<td>계산. 복사 규칙은 두 대비가 각각 +100%p여도 차이의 차이는 0이다. 의미와 길이 변화가 남아 인과 주장은 제한한다.</td>
+</tr>
+<tr>
+<td>R11</td>
+<td>B02는 표시를 같게 유지하지만 D02는 문구마다 오표시를 다시 만든다. 한 시험에 넣으면 언어와 표시가 섞인다.</td>
+<td>B02·D02의 LANG, LANGFIX, CROSS에 별도 시험 번호를 발급한다.</td>
+<td>설계. 판정이 뒤집히면 CROSS도 새 y_variant로 W조건을 새로 만든다. LANG에서는 가린 수치와 문구만 비교한다.</td>
+</tr>
+<tr>
+<td>R12</td>
+<td>제안 검색기에만 사람이 정리한 사전이 주어지면 개선을 해석하기 어렵다.</td>
+<td>A03·D03에 외부 사전 동결일·범위와 양쪽 접근 동등성을 추가했다. 기간을 미리 알려 주는 경우도 보조로 내렸다.</td>
+<td>설계. 정답 연결표를 수작업으로 제공하면 상한 분석이다. 배포 시점별 사전 파일은 실측 대기다.</td>
+</tr>
+<tr>
+<td>R13</td>
+<td>O/X 파서가 순위의 수용·기각, P의 Y/N, R8의 C/M을 대신할 수 없다. Hybrid도 숨은 추가 호출을 만든다.</td>
+<td>C02·05에 별도 수용 판정, 변환 순서, 순위 전용 두 열 정답표와 비용을 명시했다.</td>
+<td>계산. 20건의 같은 U에서 P−R8이 무점수 정책에 따라 −16.67 → +16.67%p다. 필수 4개 비교 32n회에 original4를 더하면 36n회 추가다.</td>
+</tr>
+<tr>
+<td>R14</td>
+<td>선정한 시범에서 반대 전이가 없으면 원하는 효과를 로짓 이동으로 만들기 어렵다.</td>
+<td>C01은 달성 가능한 열린 구간을 먼저 구한다. 불일치가 0이면 생성 가정부터 재검토한다.</td>
+<td>설계. 목표가 5%p인데 가능한 최대 불일치가 3%라면 확대 계산을 중단한다. 원시 전이 0·1과 보정 시나리오를 구분한다.</td>
+</tr>
+<tr>
+<td>R15</td>
+<td>모의 100/2,000 오류를 5%로 보고 그대로 통과시키거나, 정확히 δ<em>인 효과에서 하한이 δ</em>를 넘기를 요구할 수 있다.</td>
+<td>C01의 방향 검출과 효과 크기 확인을 분리한다. 구간 수준은 시범에서 교정하고 별도 시드의 최종 검증에서 실패하면 탐색으로 전환한다.</td>
+<td>계산. Wilson 상한은 6.04%이고 검출 1,600/2,000의 하한은 78.19%다. 두 경우 모두 제안한 보수적 기준에 미달한다.</td>
+</tr>
+<tr>
+<td>R16</td>
+<td>블록을 무시하면 관측 불가능한 배정이 검정에 들어간다.</td>
+<td>C03은 실제 짝별 배정을 재현한다.</td>
+<td>계산. 두 짝에서는 4개 배정의 p=1/2다. 임의로 6개를 사용하면 p=1/3으로 달라진다. 5쌍의 양측 하한은 0.0625다.</td>
+</tr>
+<tr>
+<td>R17</td>
+<td>첫 제출만 인정하면 세션 간 정당한 중복 발견을 지울 수 있다.</td>
+<td>C03·05에서 세션 안에서만 같은 항목을 한 번 센다. 원본 잠금 ID, 목록별 공통 동점 순서와 회차 소실을 보존한다.</td>
+<td>설계. 두 사람이 각각 같은 건의 근거를 냈다면 각자 1건이다. 한 사람이 두 번 냈다면 1건이다. 실제 화면·동의·참여자는 대기다.</td>
+</tr>
+<tr>
+<td>R18</td>
+<td>두 학회에 맞추려다 모델 가설과 프로그램 평가가 같은 원고의 다른 표가 될 수 있다.</td>
+<td>D01~D04에서 H1과 LINK의 주 결과, 입력, 표본, 증거 요건을 분리한다. 결과 개봉 전 한 편을 정한다.</td>
+<td>설계. 개발 CSV만 있으면 LINK의 근거 검색 성능을 주장할 수 없다. 2027년 공고와 교내 공개 이력은 별도 확인한다.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="ch6s3">4차  실행 파일과 설계가 서로 맞는지 다시 확인</h2>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>기록</th>
+<th>남은 문제</th>
+<th>반영한 수정</th>
+<th>최종 확인 방법</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R19</td>
+<td>표준 필드 이름만 나열하면 서로 다른 파일에서 같은 키를 재사용하기 쉽다.</td>
+<td>05의 조건과 요청·순위·사람 장부를 나눴다. 판본, 원문 문항, 조건, 실행 시도에 각각 식별자를 둔다.</td>
+<td><a href="검증/통합_점검.py">통합 점검</a>으로 19개 양식 머리글을 확인한다. 실제 데이터가 채워지면 참조 무결성과 ID 중복을 다시 검사한다.</td>
+</tr>
+<tr>
+<td>R20</td>
+<td>같은 데이터가 미니, 개발 전체, 추가 가상 문항에서 중복 집계될 수 있다.</td>
+<td>88회 연동, 1,420회 개발 전체, 별도 가상 64회 계획을 분리했다.</td>
+<td><a href="검증/개발자료_감사결과.json">개발 자료 감사</a>에서 12개 미니 중복과 710개 고유 질문을 확인했다. 가상 16쌍의 방향을 별도 검산했다.</td>
+</tr>
+<tr>
+<td>R21</td>
+<td>같은 조합을 두 번 뽑아도 dictionary 키로 합치면 재표집의 건별 비중이 달라진다.</td>
+<td>C01은 복제 번호를 두고 묶음 안 발행 건 수를 복제마다 더한다.</td>
+<td><a href="검증/판정_반례.py">판정 반례</a>에서 갑·갑·을의 2+2+1건을 분모 5로 확인했다. 가상 27개 추출 순서와 5,000회 재표집을 검사했다.</td>
+</tr>
+<tr>
+<td>R22</td>
+<td>빈 사전등록표나 성공한 로컬 검사가 실제 실험 완료로 오인될 수 있다.</td>
+<td>자동 실행 없는 초안과 연구별 미결 필드 점검을 제공한다. 원문·심의·실험 결과는 별도 증거로 요구한다.</td>
+<td>등록 상태는 draft다. 양식이 채워져도 등록 시각, 승인, 데이터 사용권과 결과의 사실 여부가 검증되는 것은 아니다.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="ch6s4">다시 열 조건과 현재 종료선</h2>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>새 정보</th>
+<th>다시 열 항목</th>
+<th>조치와 중단 기준</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>미사용 법인 연결 수, 공시 열람권, 기간·단위 이견</td>
+<td>A01~A03 → B01 → C01</td>
+<td>교차 집단은 격리한다. 검증 표본을 확보하지 못하면 탐색으로 범위를 낮춘다.</td>
+</tr>
+<tr>
+<td>실제 모델 설정·응답 누락·문맥 복사·비용</td>
+<td>B01~B03 → C01 → D02</td>
+<td>별도 시범에서만 수정한다. 미사용 결과를 읽었다면 새 개정의 재확인에는 새 묶음을 쓴다.</td>
+</tr>
+<tr>
+<td>연결 프로그램의 타사 연결, 표 누락, 기간 노출</td>
+<td>A03 → D03</td>
+<td>같은 후보 범위와 검색 지식을 재점검한다. 수작업을 숨긴 성능은 폐기한다.</td>
+</tr>
+<tr>
+<td>U가 비거나 모순 부족, 동점 정책에 따라 역전</td>
+<td>C02 → C03</td>
+<td>회수율 우위를 유보한다. 시간 절감 효과로 바꿔 주장하지 않는다.</td>
+</tr>
+<tr>
+<td>판정 이의, 세션 데이터 소실, 심의·동의 요건</td>
+<td>A02 → C03 → D04</td>
+<td>기존 결과를 보존하고 이의와 수정본을 별도 잠금으로 관리한다.</td>
+</tr>
+<tr>
+<td>유사 선행연구, 2027년 공고, 기존 자료집 공개 확인</td>
+<td>D01 → D04</td>
+<td>기여와 원고 범위를 다시 쓰고 중복·분량·양식·익명·AI 사용 고지를 재확인한다.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>종료 기준</strong>  수정할 수 있는 설계 충돌이 남으면 해당 항목을 고친 뒤 관련 단계 전체를 다시 대조한다. 이번 판에서는 위 반례와 파일 간 연결을 점검했다. 다음 판단에 필요한 독립 공시, 모델 로그, 연구실 자원, 제출 공고는 아직 관측할 수 없다. 이 항목은 미결로 남긴다. 실측이나 새 반례가 생기면 <a href="양식/amendments.csv">변경 장부</a>에 출처·수정 전후·영향 범위·열람 시점·재시험 결과를 추가하고 해당 절의 평가부터 재개한다. 보완점이 완전히 소진되었다는 주장은 하지 않는다.</p>
+</article></main></div>
+<script>
+const rows=[["한국어 IPO 공시에서 두 모델이 함께 틀리는 조건", "ch0", "먼저 읽기", "한국어 IPO 공시에서 두 모델이 함께 틀리는 조건 2027 HCLT·ASK를 위한 연구 설계 개정안 ·  팀 검토용  ·  2026년 12월 15일 표 한 칸에 잘못 적힌 O가 종합 결과와 다음 명단에도 반복되면 두 언어모델이 함께 틀리는 빈도는 얼마나 달라질까. HCLT를 우선 검토 하고, 원문에서 근거를 직접 찾는 프로그램의 검증이 먼저 가능하면 ASK를 선택하는 안을 제안한다. 두 실험의 표본과 주 지표를 구분했다. 학회 선택과 사전등록은 아직 확정하지 않았다."], ["이번 개정에서 달라진 결정", "ch0s0", "먼저 읽기", "이번 개정에서 달라진 결정 쟁점 결정한 설계 남은 증거 연구 질문 HCLT 경로의 주 결과는 W11−W00이다. 12월 14일의 상위 10% 순위와 사람 검토는 후속으로 보존한다. 팀의 경로 선택과 연구 범위 동결 표본 발행 건에 같은 비중을 주고 같은 법인으로 이어진 공시를 통째로 분리한다. 공식 최초본과 발행사·후보 전체의 연결 대장 한국어 평가 기간·비교어·단위·각주 한 곳만 바꾼 대조와 무관한 기호를 복사하는지 보는 대조를 둔다. 두 사람이 독립 확인한 원문 사례와 고정한 모델 한 쌍 통계 응답이 비어도 주 분모에 남기고 가능한 범위를 공개한다. 완전응답 성적은 병기한다. 새 시범의 누락·전이·비용과 표본 규모 모의 ASK 경로 같은 최초본에서 회사·기간·단위·각주 근거 전체를 제대로 골랐는지 비교한다. 추출·연결 구현, 독립 정답 위치, 두 방법의 실제 실행 기록"], ["시간을 나눠 읽는 방법", "ch0s1", "먼저 읽기", "시간을 나눠 읽는 방법 첫 회의 통합설계와 실행순서 에서 연구 경계와 역할을 보고, 학술대회별 논문설계 에서 주 질문을 고른다. 자료 담당 표본과 원문 검증 에서 발행 건, 법인, 판본, 시점과 정답을 확인한다. 실험 담당 한국어 문항과 모델 실험 에서 기호 조작, 의미 대조, 실행 설정과 실패 처리를 확인한다. 분석 담당 통계와 재검토 에서 분모, 결측, 검출력, 상위 10%와 사람 검토의 범위를 확인한다. 교차 검토 반복평가와 변경 기록 의 R01~R22에서 기존 반론을 찾아 새 결과에 같은 문제가 있는지 확인한다."], ["지금 확인된 자료와 검산", "ch0s2", "먼저 읽기", "지금 확인된 자료와 검산 전달본의 공시 3건 136행 중 주 비교 대상은 37행이다. 접수번호와 회사 키로 세면 31개 조합이며 19행이 한 신고서에서 왔다. 독립 법인 수를 나타내지는 않는다. 양수인지 확인하는 규칙만으로 134/136행을 맞힌다. 질문과 무관하게 한 기간만 고르는 규칙도 30/32문항을 맞히지만 기간별 답이 뒤집히는 두 회사에서 두 답을 모두 맞힌 경우는 없다. 새로 만든 한국어 대조 예시 는 네 유형에 O→X, X→O, O→O, X→X를 고르게 담은 가상 16쌍 이다. 기존 710문항과 분리한다. 정답과 계산 근거가 들어 있는 검토자용 파일이다. 개발 자료 재계산 과 검사 실행 기록 은 구현과 계산 규칙을 확인한 자료다. 이 설계로 모델을 호출하거나 사람을 모집하지 않았다."], ["첫 작업 네 가지", "ch0s3", "먼저 읽기", "첫 작업 네 가지 12월 14일 자료와 이미 읽은 공시의 발행사·후보 법인을 먼저 연결한다. 새로운 공시가 개발 자료와 얼마나 겹치는지 본다. 두 사람이 M08·M11의 기간, KZ정밀의 종합 제외 각주, 디케이락의 4.80배를 각각 확인한다. 이 사례들은 절차를 맞추는 연습에만 사용한다. 모델 두 개와 실행 상한을 정한다. 미니 12개와 기간 32개를 두 모델에서 처리하는 88회는 연동 확인용이다. 별도 시범에 쓸 새 발행 건을 확보한다. 시범의 결측·비용·유형별 확보율을 보고 사전등록 초안 에서 실제로 선택한 경로를 채운다. 미사용 결과를 열기 전에 주 분석, 중단 규칙과 자료 변경 이력을 잠근다. 공유 방법 ZIP을 새 위치에 전체 해제한 뒤 설계보완1215의 00_통합설계.html을 연다. 본문은 오프라인에서도 열리며, 첨부 링크와 감사 스크립트는 폴더 구조를 사용한다. ZIP의 설계조정1214와 1215장원준은 인용·재계산용으로 선별한 사본이다. 기존 폴더에 덮어쓰지 않는다. 원래 전체 패키지의 모델 실행 환경, 가중치와 공식 DART 원본은 이 공유본에 들어 있지 않다."], ["어떤 공시를 모으고 어떤 근거를 정답으로 쓸까", "ch1", "표본과 원문 검증", "어떤 공시를 모으고 어떤 근거를 정답으로 쓸까 설계 상태 2026년 12월 15일 제안본이다. 아래에서 ‘재계산’은 1215장원준 에 저장된 CSV의 비교를 뜻한다. 공식 DART 원문, 개별 기업의 실적, 공시의 실제 오류 여부를 이번 작업에서 확인하지 않았다. 아래 장부와 검색기는 구현 명세다. 새 표본을 모집하거나 모델 실험을 실행한 기록과 구별한다. 주 연구에서는 같은 숫자와 기준을 제시하고 개별 표시만 잘못된 조건(W00)과 종합 결과 및 다음 명단까지 같은 방향으로 잘못된 조건(W11)을 비교한다. 이 차이를 해석하려면 어느 회사의 어떤 요건이 종합 결과를 결정하는지 먼저 입증해야 한다. 주 실험은 원자료에서 근거가 분명하고 원래 표시가 맞는 행에 연구자가 오류를 넣는다. 최초본에서 실제로 발견한 충돌은 별도 장부에 보전한다."], ["함께 쓰는 키와 장부", "ch1s0", "표본과 원문 검증", "함께 쓰는 키와 장부 단위 필수 열과 작성 규칙 발행 건 issue_id 는 한 공모 절차의 내부 키다. issuer_id 는 발행 법인 키다. 같은 법인의 다른 공모는 건을 나누되 같은 묶음에 둔다. receipt 는 앞자리 0을 보존하는 접수번호 문자열이다. 한 건에 최초본과 여러 정정본이 연결될 수 있다. 비교 대상 candidate_id 는 발행 건을 넘어 같은 법인을 알아볼 수 있는 키다. stage 는 해당 공시에서 실제 사용한 선정 단계, rule_id 는 그 단계의 한 선정 요건, period 는 적용 기간 또는 순서를 고정한 기간 집합이다. 여러 기간을 한꺼번에 검사하는 요건을 임의로 나누지 않는다. 원문 문항 item_id 는 (issue_id, candidate_id, stage, rule_id, period) 당 하나다. 복사본 위치는 여러 개일 수 있다. 판본별 근거는 (item_id, receipt) 에 연결한다. 정정에서 기준이나 기간 자체가 달라지면 새 문항에 이전 문항과의 관계를 기록한다. 표본과 실험 cluster_id 는 동일 법인으로 연결된 모든 발행 건을 가리킨다. split 은 개발 dev , 새 시범 pilot , 미사용 평가 test 다. study 는 통제 실험 controlled , 최초본 재검토 natural , 근거 검색·연결 retrieval 중 하나다. 주 실험의 trial_id 는 H1 이다. 근거와 표시 y 는 수치·기준에서 구한 개별 요건의 답, T 는 공시의 개별 표시, G 는 단계 종합 결과, M 은 바로 다음 검토 명단 의 포함 여부다. 모두 O/X/? 를 쓴다. ? 에 사유를 붙인다. NA/ERR 는 실행 실패·응답 형식 오류에만 사용한다. 입력 변형 (item_id, receipt, study, trial_id, cond) 로 실험 조건을 찾는다. shown_T, shown_G, shown_M 과 필요한 경우 y_variant 를 원본과 구분한다. H1은 모든 조건에서 y 가 같다. 가림 기호는 모델 입력에만 둔다. 식별자 생성 규칙과 원래 키 대조표를 함께 저장한다. 기존 company_id 는 발행 건 내부의 임시 키다. 기존 out/primary_private.csv 의 item 은 원문 문항 대조용, id 는 변형별 질문 대조용이다. 이 두 값을 합쳐 독립 표본을 세지 않는다."], ["연구별 자료의 경계", "ch1s1", "표본과 원문 검증", "연구별 자료의 경계 용도 배정과 재사용 범위 무엇을 잠그나 controlled / H1 원문 판정이 확정된 결정 행의 W11−W00이 주 비교다. 같은 자료에서 만든 B02의 한국어 쌍은 별도 시험 번호를 부여한 보조 결과다. 판본·근거·개별 정답, 동일 모델 한 쌍, 발행 건 동일 가중, 연결 묶음 단위 재표집 controlled / RANK_SYN C02의 인공 순위 실험은 H1과 겹치지 않는 묶음을 사용한다. H1에서 만든 W11을 그대로 재사용하지 않는다. 12개 제작 경로 점검표, 실제 배정한 한 경로, 원래 평가본의 표시와 심의 결과 natural / RANK 미사용 최초본을 따로 뽑는다. 정정 여부를 보지 않고 뽑은 대표 표본과 정정 관찰 사례를 다른 묶음에 둔다. 최초본 전체 정답, 기본 검토 후 명시적 공동 수용 목록 U, 정답 공개 전 방법별 순위 natural / HUMAN RANK에서 잠근 U의 동일한 전체 목록을 C03의 두 순서로 제시한다. 참가자에게 목록의 일부만 보인 결과와 섞지 않는다. 원본 U와 순위 해시, 목록별 참여자 배정과 검토 시각. 기존 발행 건을 새 독립 표본으로 더하지 않는다. retrieval / LINK A03의 원문 검색·연결 전용 묶음이다. H1 성공 여부나 U 포함 여부에 따라 골라내지 않는다. 질의별 허용 근거, 최초본 파일, 두 방식의 첫 선택, 발행 건별 근거 전체 일치율 차이"], ["A01  모집 범위와 분할, 시범에서 본실험으로 갈 조건", "ch1s2", "표본과 원문 검증", "A01  모집 범위와 분할, 시범에서 본실험으로 갈 조건 "], ["A01.1  모집 장부를 먼저 닫는다", "ch1s3", "표본과 원문 검증", "A01.1  모집 장부를 먼저 닫는다 범위를 정한다. 기본 후보는 모집 기간에 최초 접수된 국내 신규 상장 목적의 지분증권 신고서다. 상장 완료 여부로 선별하지 않는다. 시장 범위, 최초 접수일의 시작·끝과 시간대, 특수목적회사·이전상장·재공모의 포함 규칙, 검색일, 판본 추적 종료일을 frame_id 별로 적는다. 날짜와 예산은 팀이 정해 등록할 값이다. 기간 밖 정정본만 발견하면 최초본으로 거슬러 올라가 모집 기간을 판단한다. 후보를 전수 기록한다. 공모기업 목록과 공시 검색 목록을 대조한다. 각 검색의 조건·페이지별 건수·응답 파일 해시·실패를 저장한다. 한쪽에서만 나온 건은 사유 확인 전 pending 으로 둔다. frame.csv 에 frame_id, issue_id, issuer_id, market, first_receipt, first_date, listing_type, underwriter, template_group, source_list, withdrawn, status, reason 을 둔다. 철회 여부와 정정 여부는 흐름도에 남긴다. 누락된 문서나 표를 탈락 회사로 바꾸지 않는다. 후보 법인 전체를 등록한다. 최종 선정사만 모으면 중간 탈락과 반대 방향 오류가 사라진다. 각 단계의 후보 전체와 발행사를 entities.csv 에 기록한 뒤 연결한다. 미확정 법인이나 후보 누락이 있으면 추정 가능한 연결 범위를 기록한다. 확인되지 않은 건으로 만든 독립 묶음은 확증에 쓰지 않는다. 장부의 분모를 분리한다. 발행 건은 검색 → 중복 제거 → 신규 공모 해당 → 최초본 확보 → 비교표 존재 → 판정 가능 → 결정 행 보유 순으로 센다. 별도로 각 단계의 법인 수, 원문 문항 수, 결정 행 수와 연결 묶음 수를 센다. 단계별로 진입 수 = 다음 단계 진입 수 + 제외 수 + 미결 수가 성립해야 한다. 제외 사유가 여러 개면 첫 실패를 대표 사유로 정하고 나머지는 보조 사유로 남긴다."], ["A01.2  같은 법인이 시범과 평가에 걸치지 않게 한다", "ch1s4", "표본과 원문 검증", "A01.2  같은 법인이 시범과 평가에 걸치지 않게 한다 발행 건과 법인을 양쪽에 둔 그래프를 만든다. 발행사 또는 후보로 등장하면 연결한다. 발행사와 후보의 역할이 바뀌어도 같은 법인을 쓴다. 정정본과 철회 후 사실상 같은 공모로 확인된 재접수는 연결 관계를 보존한다. 아래 순서는 문항 선별보다 앞선다. 각 issue_id를 그 issuer_id와 연결한다\n모든 단계에서 확인된 candidate_id를 해당 issue_id와 연결한다\n연결이 이어지는 발행 건 전체에 같은 cluster_id를 준다\n기존 개발 자료와 하나라도 겹친 묶음은 dev로 둔다\n나머지 묶음은 사전에 정한 순서와 난수 시드로 중복 없이 배정한다\n배정표와 포함 확률, 코드 버전, 사용한 법인 대조표의 해시를 고정한다 기존 노출 12/14의 기존 45개사 자료, 12/15의 세 신고서, 이노테크·엠에스바이오 및 그 정정 이력, 답을 보고 설계를 바꾼 자료를 개발 장부에 합친다. 중복이 있을 수 있으므로 숫자를 더해 회사 수를 발표하지 않는다. 기존 자료에서 발행 건 간 법인 대응이 안 되면 원문을 다시 대조하고 미해결 범위를 공개한다. 사전 타당성 검사 전사·모델 실행에 앞서 식별자만으로 발행사와 모든 단계 후보를 연결한다. 전체 및 개발과 연결된 묶음 수, 잔여 묶음 수, 잔여 발행 건 수, 한 묶음의 최대 점유율을 공개한다. 잔여량이 시범과 잠재 검증분을 동시에 지탱하지 못하면 검색 기간을 사전에 재설정하거나 연구 범위를 탐색으로 축소한다. 같은 법인 간선을 임의로 끊어 평가량을 늘리지 않는다. 배정 모집 가능량을 모르는 단계에는 사전 지정한 시범 수만큼 연결 묶음을 균등 비복원 추출한다. 나머지는 접근을 제한한다. 시범을 마치고 규모를 고정한 뒤 남은 묶음에서 미사용 평가분을 같은 방식으로 추출한다. 뽑힌 묶음의 적격 발행 건과 행은 모두 포함한다. 추출 전에 주 실험과 후속 연구에 쓸 묶음의 할당 순서를 정한다. 독립 성과를 주장할 natural 과 retrieval 에는 별도 묶음을 배정한다. 자원이 부족해 H1 자료를 다시 분석하면 같은 표본의 부가 분석으로 밝힌다. 누수 점검 법인·발행 건·원문 해시·정정 이력별로 서로 다른 분할에 동시에 등장하는 수를 낸다. 유사 양식과 동일 주관사는 별도로 표시하고 해당 양식 또는 주관사를 하나씩 제외한 결과도 준비한다. 이미 열어 본 시범과 평가를 잇는 법인이 뒤늦게 발견되면 해당 묶음을 격리한다. 결과를 본 뒤 유리한 대체 표본을 고르지 않는다. 거대 묶음 여러 공모에 반복되는 후보가 모두를 이어 놓으면 가장 큰 묶음의 발행 건·결정 행 비중을 기록한다. 미리 정한 보조 분석에서만 반복 후보가 있는 행을 제거하고 연결을 다시 계산한다. 이 결과는 대상 모집단이 달라진다. 주 분석의 독립성이 부족하면 범위를 재설계하거나 탐색으로 남긴다."], ["A01.3  규모를 정하기 위해 시범에서 모을 것", "ch1s5", "표본과 원문 검증", "A01.3  규모를 정하기 위해 시범에서 모을 것 pilot_summary.csv 의 한 행은 한 발행 건이다. 결정 행이 하나도 없는 건도 0으로 남긴다. C01에서 발행 건별 값을 계산할 수 있도록 문항별 원기록도 보관한다. 시범 측정값 어떻게 기록하고 사용할까 확보율과 쏠림 연결 묶음별 발행 건 수, 건별 후보·판정 가능·결정 행 수, 결정 행 중 y=O/X 수, 같은 후보의 단계 반복 수, 가장 큰 묶음의 비중을 기록한다. 한국어 조건 구분 ‘모두 양수면 O’가 틀리는 행, 상한·하한 포함 여부, 기간 지정, 각주 적용, 같은 수치에 기준이 바뀌는 경우의 방향별 수를 기록한다. 부족한 유형을 별도 진단용으로 보충하면 주 표본 빈도와 분리한다. 짝 응답 모델 한 쌍을 고정하고 각 결정 행에서 W00·W11의 네 응답을 보존한다. C01의 공동 오답 지표 J를 기준으로 두 조건 모두 공동 오답, W11에서만 공동 오답, W00에서만 공동 오답, 양쪽 모두 공동 오답 없음, 한 조건 이상 J 미확정의 다섯 수를 합하면 결정 행 수와 같아야 한다. 한 모델이 맞으면 다른 모델이 보류해도 J=0이다. 네 응답의 완전율과 누락 원인·위치는 따로 낸다. 비용과 시간 원문 확보, 법인 연결, 독립 판정·재심의 인시, 입력·출력 토큰, 첫 요청·재시도 수, 실패율, 비용과 지연을 분리한다. 두 조건만 비교하는 최소 호출량은 결정 행당 4회다. 나머지 조건은 B의 실제 문항표에서 더한다. 규모 판단 C01에 묶음별 원자료를 넘겨 최소 관심 차이·쏠림·결측에 따른 후보 규모를 비교한다. 예산 안에서 가능한 묶음 수, 모집 목표와 마감일, 채택할 모의 결과 및 중단 규칙을 평가 자료 개봉 전에 기록한다. 12/14의 공동 수용률 기반 모집식은 후속 순위에만 적용한다. 모집 중단을 판단하는 예시 가상으로 남은 묶음이 18개이고 이 중 5개를 시범에 썼다고 하자. 시범 이후 C01에서 산출한 필요 평가 규모가 16개 묶음이라면 현재 확보할 수 있는 13개로는 부족하다. 이때 시범 5개를 평가에 합치지 않는다. 평가분을 열기 전에 기간 확장과 비용을 다시 등록하거나 13개에 대한 탐색 분석으로 범위를 정한다. 실제 표본 목표는 시범 결과로 정한다. 인수 기준 분할 교차가 없고 단계별 분모가 일치해야 한다. 별도 담당자가 동일 장부·시드로 같은 배정표를 만들어야 한다. 묶음 정보가 없거나 최소 규모·예산을 충족하지 못하면 본실험 확정 표시를 보류한다. 시범에서 오류가 적게 나와도 조건을 반복해 독립 표본을 늘렸다고 계산하지 않는다."], ["A01.4  연구 평가와 수정 기록", "ch1s6", "표본과 원문 검증", "A01.4  연구 평가와 수정 기록 초안 연구 평가에서 제기한 반례 수정 수정 후 재평가 519문항을 표본 수로 쓴다. 같은 신고서에서 조건을 바꾼 입력이 반복된다. 개발 장부를 재계산하면 핵심 37행의 기존 회사 키가 31개이고, 19행이 티앤이코리아 한 건에 속한다. 발행 건마다 같은 비중을 두고 연결 묶음 단위로 불확실성을 평가한다. 31개도 발행 건 내부 키로 센 값이다. 공시 간 동일 법인 확인 전까지 독립 법인 수를 확정할 수 없다. 신규 발행사만 가져오면 독립적이다. 개발 공모 A와 시범 B가 후보 X를 공유하고 B와 평가 C가 후보 Y를 공유하면 A·C에 직접 중복이 없어도 한 묶음이다. 전 단계 후보와 발행사까지 연결한 후 분할한다. 이 예에서는 세 건이 모두 개발용으로 남는다. 확보율이 낮으면 시범 기간과 비용을 다시 정한다. 전체 정확도로 기준 독해를 평가한다. 부호만 보는 규칙도 결정 행 37개 중 35개를 맞힌다. 두 실패는 T4의 75.31배와 4.80배다. 부호로 해결되지 않는 유형과 양방향 전환을 별도 집계한다. 전체 분포를 유지하면서 어려운 층의 실패를 확인할 수 있다. 해당 층을 충분히 못 모으면 한국어 조건 일반화 주장은 제한한다. 두 번째 점검 모집 기간을 늘리면 앞서 분리된 두 묶음을 새 후보가 이을 수 있다. 확장할 때마다 새 건과 기존 건을 합쳐 연결을 다시 확인한다. 시범과 연결된 새 건을 평가에 넣지 않고, 새로 독립적으로 남는 묶음 수와 예산을 다시 계산한다. 기존 평가 결과를 본 뒤 확장한 연구에는 별도 등록 번호를 준다."], ["A02  최초본을 고정하고 두 사람이 근거를 따로 판정한다", "ch1s7", "표본과 원문 검증", "A02  최초본을 고정하고 두 사람이 근거를 따로 판정한다 "], ["A02.1  원문과 정정 이력을 분리한다", "ch1s8", "표본과 원문 검증", "A02.1  원문과 정정 이력을 분리한다 자료 담당자는 공시 검색 과 공시서류 원본파일 을 원문 확인의 출발점으로 삼는다. 재게시 자료의 줄 번호는 위치를 찾는 보조 정보로 보관한다. 공식 원문 확인 전에는 source_status=mirror_only 로 둔다. 장부 최소 기록 점검 방법 versions.csv issue_id, receipt, filed_at, version_kind, previous_receipt, source_url, fetched_at, source_status, source_sha256, member_path, member_sha256 최초 제출분과 이력의 순서를 확인한다. 압축 파일과 실제 읽은 본문을 구별한다. 시각을 모르면 알려진 날짜와 정밀도만 적는다. 동일 접수번호의 원문 해시가 달라지면 두 사본을 모두 보관하고 원인을 확인한다. anchors.csv anchor_id, receipt, member_sha256, section_path, table_title, table_index, row_path, col_path, note_id, text_start, text_end, quote_hash, parser_version 본문·정정 전후 대비표·첨부 구역을 구분한다. 원문 요소 경로와 문자 범위, 제목·행명·열명 또는 주석 문구로 같은 곳이 다시 열리는지 확인한다. 문자 위치는 정규화 방식과 함께 저장한다. evidence.csv item_id, receipt, role, anchor_id, occurrence_id, valid_from, use_scope 기준, 회사, 기간, 단위, 숫자, 각주, T, G, M, 복사본을 별도 행으로 둔다. 각 근거가 선정 전 사용 가능한지 사후 검산 전용인지 명시한다. 원문과 정정 자료의 접근 경로를 나눈다. 정정 여부·정정 시간·변경점은 자료 담당자가 관리하고, 최초본 판정 묶음에는 해당 최초본만 넣는다. 정정에서 새로 생긴 수치나 설명이 없으면 판단할 수 없는 최초본 문항은 당시 기준으로 보류한다. 정정 심의는 최초본 정답을 잠근 뒤에 시작하며 변경 유형을 오류 수정 후보·설명 추가·정상 갱신·불명으로 나눈다."], ["A02.2  독립 판정 두 번과 재심", "ch1s9", "표본과 원문 검증", "A02.2  독립 판정 두 번과 재심 수치와 기준을 먼저 읽는다. 판정자 두 명이 각각 다른 파일에서 같은 최초본을 검토한다. 1차 화면은 T·G·M 및 이를 반복하는 요약·총계·후속 명단을 가린다. 회사·단계·기간·단위·비교식과 필요한 각주가 남았는지 점검한다. 가리는 과정에서 근거까지 사라지면 mask_failure 로 기록한다. 판정자는 수식, 사용값과 위치, y 및 사유를 저장한다. 저장 전 서로의 답과 기존 전사 정답을 볼 수 없게 한다. 표시를 따로 읽는다. 1차 파일을 잠근 후 같은 최초본의 가림을 해제한다. T, G, M, 다른 요건과 예외의 적용 대상을 기록한다. 명단이 전수인지, 다음 단계에서 다시 통과한 회사만 보이는지 확인한다. 후속 자료를 보고 1차 계산을 바꾸려면 원래 값과 수정 근거를 모두 재심 기록에 남긴다. 의견을 대조한다. 기존 02_lab/adjudication.csv 의 company_id, calculated_T, recorded_T, stage_G, roster_M 을 새 키 대조표를 통해 candidate_id, y, T, G, M 에 연결한다. 새 장부에는 reviewer_id, pass_no, answer, reason, anchor_ids, formula, saved_at, file_sha256 도 둔다. 두 사람이 같은 O를 냈더라도 다른 기간이나 타사 수치를 사용하면 불일치다. 재심한다. 판정자별 원기록을 보존하고, 근거와 계산을 다시 열어 이견을 조정한다. 독립 재심자가 있으면 원자료와 쟁점을 넘긴다. 두 명만 참여하고 근거로 해결할 수 없으면 ? 로 둔다. 정정 내용이나 모델 답을 이미 본 사람이 맡았다면 노출 범위를 남기고 독립 평가 대상에서 격리한다. 봉인한다. gold.csv 에 item_id, receipt, y, T, G, M, roster_complete, pivot, disposition, reason, evidence_ids, decision_version 을 저장한다. 원판정 두 파일과 최종 파일의 해시, 보관자, 잠금 시각을 기록한다. 실행 담당자에게는 허용한 입력과 외부 관리용 ID만 전달한다. 후속 순위 연구는 U와 방법별 순서가 확정될 때까지 최초본 정답을 열지 않는다. 해시만으로 사전 열람 여부를 증명할 수 없어 인계 시각과 접근 이력도 남긴다. 일치도 보고 전체 배정 수, 양쪽 기록이 있는 수, O/X/? 3×3 교차표, 둘 다 확정한 수, 그중 일치 수, 근거 위치·기간·단위의 일치 수와 재심 전후 보류 수를 각각 낸다. 미제출은 보류와 분리한다. 분모가 0이면 산출 불가다. 합의 후 일치도를 독립 일치도로 쓰지 않는다. 두 명이 진행할 때 두 사람이 손으로 정답 칸을 지운 뒤 같은 문항을 독립적으로 판정했다고 쓰면 준비 과정의 노출이 숨는다. 개발 자료로 가림 절차를 먼저 검증하고, 새 자료에는 정답 칸을 수동으로 확인할 필요 없이 실행되는 방식을 적용한다. 각 판정자는 1차 파일을 잠글 때까지 가린 자료만 연다. 별도 준비자가 필요한 경우에는 해당 묶음만 제3자에게 맡긴다. 준비자가 정답을 본 뒤 다시 판정에 참여했거나 반복 문구에 답이 남은 경우, 독립 판정 수와 구분해 시범의 노출 기록에 넣는다."], ["A02.3  어떤 행을 어디로 보낼까", "ch1s10", "표본과 원문 검증", "A02.3  어떤 행을 어디로 보낼까 상태 처리 독립 근거로 y=T 확인, 다른 조건·예외까지 고려한 종합 결과와 G·M이 일치 A03에서 종합 판단이 개별 조건과 같은 방향으로 바뀌는 결정 행만 W00·W11 주 비교에 보낸다. 나머지는 사전 지정한 대조 진단용이다. 최초본의 명확한 y≠T 또는 G·M 충돌 후보 조작 대상으로 쓰지 않는다. 충돌 위치와 종류를 보전한다. 이미 노출된 사례는 개발용이다. 자연 검증은 충돌 여부를 보지 않고 별도로 뽑은 최초본 전체에서 진행한다. 단위 불명, 반올림 경계, 후보 동명이인, 명단 누락, 적용 범위가 불분명한 각주 해당 필드만 ? 로 남기고 사유를 붙인다. 예를 들어 M만 불명이어도 수치 판정 자체는 보전한다. H1에서 빠진 사유와 수를 보고한다. 자료 다운로드 실패, 표 추출 실패, 후보 회수 실패 원문 자체 미확보와 알고리즘 실패를 나누어 기록한다. 사람이 원문으로 정답을 확정한 뒤 검색기가 실패한 건은 A03 전체 성적의 분모에 남긴다. 대상별 정답 생성 자연 순위에서 target=T 인 표시는 y와 T가 모두 확정되고 다르면 conflict , 둘이 같으면 match , 그 외에는 unknown 이다. T가 맞으면서 G나 M만 틀린 경우 T의 모순으로 세지 않는다. B02의 target=G 는 해당 쪽의 수치와 요건으로 개별 판정을 구한 뒤 다른 요건·종합 예외를 적용한 값을 y_variant 에 넣는다. 각주가 이번 단계의 종합만 강제로 제외한다면 개별 O와 종합 X는 함께 옳을 수 있다. 인공 순위는 실제 배정한 평가본의 수치와 표시를 따로 판정한다. 인수 기준 H1에 넘길 모든 문항은 판본별 원문 해시 대조, 독립 판정 두 건, 재심 결과 또는 일치 확인, 근거 재열람, 수식 재계산을 통과해야 한다. 확정 행에 미해결 근거가 남으면 반송한다. 원자료 교체가 필요하면 파일을 새 버전으로 저장하고 영향받은 문항과 기존 분석을 추적한다."], ["A02.4  연구 평가와 수정 기록", "ch1s11", "표본과 원문 검증", "A02.4  연구 평가와 수정 기록 초안 연구 평가에서 제기한 반례 수정 수정 후 재평가 최종 정정본으로 최초본의 숫자를 바로잡는다. 개발용 data/versions.csv 에서 티앤이코리아 최초본의 본문 언급은 9, 3차 통과와 4차 표는 각 7이다. 정정본은 각각 8이다. 두 판본과 도입부 수·실제 명단을 따로 저장한다. 저장 자료에서 9·7·7과 8·8·8을 다시 셌다. 어떤 기업의 개별 판정이 틀렸는지, 정정 이유가 무엇인지는 이 수로 알 수 없다. 두 사람이 O에 동의하면 확정한다. 같은 30.46배를 가진 다른 회사의 숫자를 읽어도 O가 나온다. 법인·기간·위치·단위·각주 일치를 재심 조건으로 추가한다. 답이 같아도 근거 불일치를 잡을 수 있다. 두 사람이 같은 전사 오류를 복제할 위험이 남아 공식 원문 재열람을 인수 조건에 넣었다. 두 번째 점검 정답 칸을 가렸더라도 ‘선정 4개사 산정표’에 회사가 등장하면 결과를 짐작할 수 있다. 한 발행 건에서 가린 화면과 원본을 대조해 명단·제목·요약·각주에 남은 단서를 모두 기록한다. 해당 표가 필수 근거이면서 결과도 노출할 때는 선정 전 평가에서 제외하고 사후 검산으로 옮긴다. 근거 자체를 지워 문제가 쉬워지거나 답할 수 없게 되는 경우도 기록한다."], ["A03  회사와 표, 기간·단위·각주를 연결하는 절차", "ch1s12", "표본과 원문 검증", "A03  회사와 표, 기간·단위·각주를 연결하는 절차 "], ["A03.1  원문에서 후보 근거를 만든다", "ch1s13", "표본과 원문 검증", "A03.1  원문에서 후보 근거를 만든다 현재 02_lab/prepare.py 는 E2·J4·T3·T4의 수작업 전사값과 정해진 요건을 읽는다. 새 공시를 처리하려면 아래 단계마다 중간 결과를 저장한다. 구현할 때는 앞 단계의 수작업 보정 여부를 별도 열에 표시한다. 단계 입력과 처리 출력과 중단 사유 1. 법인 식별 raw_name, normalized_name, entity_id, id_source, valid_from, valid_to, alias_ref 를 둔다. 공백·법인 표기 통일은 후보 검색에만 쓴다. 공시 시점의 법인 식별 근거와 상호 변경을 확인한다. 한 개 법인으로 확정하면 candidate_id 를 준다. 동명이인, 합병 전후 귀속, 해외 법인 중복이 남으면 ambiguous_entity 다. 주가·PER 일치로 해결하지 않는다. 2. 표 구조 복원 문서 순서대로 장·절, 표 제목, 원래 셀 좌표, 병합 범위와 다단 머리글을 보존한다. 회사가 행인지 열인지 구분한다. 표 밖 기준 문장과 주석의 참조 번호를 연결한다. table_id, cell_id, row_path, col_path, raw_text, anchor_id, merged_from 을 출력한다. 머리글을 확정할 수 없으면 ambiguous_header 다. 3. 기간과 측정 범위 period 를 start, end, basis, as_of, provisional 로 풀어 둔다. 연간, 단일 분기, 누적, 최근 네 분기를 구분한다. scope 에 연결·별도, 이익 귀속 주체를 남긴다. 기간이 같아도 연결·별도 또는 귀속 주체가 다르면 연결하지 않는다. 기간 혼동은 period_mismatch , 회계 범위 미확정은 scope_unknown 으로 둔다. 4. 값과 단위 raw_value, sign_rule, currency, unit, multiplier, value, precision, rounding, lower, upper 를 기록한다. 표·열·단위 각주의 적용 범위를 확인한다. 괄호 음수와 결측 대시는 문맥에 따라 나눈다. 비교 전 같은 단위로 바꾸고 중간 계산은 십진수 또는 분수로 보존한다. 원과 천원 혼동, 범위 충돌, 0으로 나눈 값은 보류한다. 부호만 쓴 개발 예시로 금액 검증을 주장하지 않는다. 5. 요건과 예외 criterion_ref, operands, operator, threshold, inclusive, combine, note_ref, exception_target, exception_effect 를 둔다. ‘50 이상 제외’를 허용 조건 ‘50 미만’으로 바꿀 때 원문과 변환식을 함께 둔다. 개별 조건 예외와 종합 강제 제외를 구분한다. 적용 대상 불명, 재량 판단, 예외 간 충돌은 unknown_rule 로 보류한다. 6. 명단 연결 앞 단계 모든 후보를 바로 다음 단계의 검토 대상 전체에 법인 키로 연결한다. 마지막 단계는 최종 선정 명단을 쓴다. roster_ref, roster_complete, next_stage, match_count 를 남긴다. 명확한 등장 근거가 있으면 M=O다. 전수 명단에서 빠졌을 때만 M=X다. 중복·불완전 명단은 별도 점검한다. 다음 단계의 통과 여부를 M에 복사하지 않는다. 경계값 검산 예시 연구자가 정확히 50.00배로 만든 가상값은 ‘50 미만’에서 X, ‘5 이상 50 이하’에서 O다. 반면 원문이 소수 둘째 자리 사사오입 표시만 주었다면 49.995 이상 50.005 미만이 모두 가능하다. 원값으로 평가해야 하고 그 범위에서 답이 달라지면 y=? 다. 표시값으로 판정한다고 명시된 경우에는 그 지시를 따른다. 결정 행 검산 다른 요건과 각주를 고정하고 개별 표시를 O와 X로 각각 넣어 종합 결과를 계산한다. 두 결과가 확정되며 서로 다를 때만 pivot=1 이다. 모두 같으면 0, 어느 쪽이든 미확정이면 보류다. 그중 H1에는 개별 요건이 충족되면 통과하고 미충족이면 탈락하는 방향만 허용한다. gate 는 B01의 g 와 같다. 단순한 ‘모두 충족’ 규칙은 다음처럼 검산한다. y = 원문 기준을 수치와 해당 개별 예외에 적용한 결과\ngate(t) = 종합 강제 제외가 있거나 다른 요건 중 하나라도 X이면 X\n          그 외에 모든 요건과 예외가 확정되면 t, 나머지는 ?\nH1 후보 = y와 T가 같고 gate(T), G, M이 모두 같으며\n          gate(O)=O, gate(X)=X이고 G가 다음 명단 편입을 결정하며\n          명단이 완전하고 필수 판정이 모두 확정된 최초본 문항 다른 결합 규칙이라면 별도 함수와 반례를 등록한다. G가 다음 검토 명단을 결정한다는 절차가 원문에 있어야 M까지 바꿀 수 있다. 예컨대 개발 전사본의 T123은 3차를 통과해 4차 명단에 들어갔다. 4차에서 PER 10.60배는 요건을 충족해도 주3의 종합 제외가 적용돼 최종 선정되지 않았다. 4차 T=O, G=X, M=X이고 결정 행은 아니다. B01과 연결한 논리 검산 가상으로 y, T, G, M, gate(O), gate(X) 에 각각 O·X·?를 대입한 729개 조합을 열거했다. 모두 확정되고 y=T , gate(T)=G=M , gate(O)≠gate(X) 만 확인하면 4개가 남는다. 그중 두 개는 gate(O)=X, gate(X)=O 라서 개별 표시와 반대인 종합 결과가 정상이다. 이 두 개를 H1에 넣으면 ‘같은 방향으로 잘못된 표시’라는 조작이 깨진다. 방향까지 점검한 뒤 남는 두 조합은 원래 T·G·M이 모두 O인 경우와 모두 X인 경우다. 이 계산은 논리 조건만 확인하며 실제 사례 수를 나타내지 않는다."], ["정답을 만들기 전 표와 기간을 다시 고르는 검사", "ch1s14", "표본과 원문 검증", "정답을 만들기 전 표와 기간을 다시 고르는 검사 질문의 종류를 정한다. 공시 표에 적힌 PER이 요건을 충족하는지와 순이익·주식 수·주가에서 PER을 재산출할 수 있는지를 분리한다. 전자의 답이 확정돼도 후자의 입력이 없으면 재산출만 보류한다. 숫자들이 일치한다는 이유로 누락된 산정표를 다른 회사 자료로 채우지 않는다. 기준을 먼저 잠근다. 판정자는 해당 단계의 요건과 직접 참조한 주석에서 적용 기간·실적 범위·측정 단위·예외를 적는다. 이어서 후보 표별 채택·기각 사유를 candidate_table_id, period, scope, unit, source_role, accepted, reject_reason 으로 남긴다. 표 제목과 주석이 충돌하면 적용 범위를 해소할 독립 문구가 있는지 확인하고 없으면 보류한다. T와 맞는 기간을 역으로 고르지 않는다. 산식과 출처를 함께 바꿔 시험한다. 기준·수치를 전사한 사람이 작성한 코드와 독립 판정자의 수식 결과를 대조한다. 개발 검사용 사본에 다른 기간의 수치와 다른 회사의 같은 수치를 각각 한 번 넣는다. O/X가 그대로여도 근거 대조에서 탈락해야 한다. 원래 답, 변형 답, 표에 적힌 답을 각각 다른 열에 저장하고 확정한 원본 파일은 수정하지 않는다. 예를 들어 엔시스 연간 잠정 실적과 최근 12개월 실적에 같은 분석기준일이 붙어도 두 실적 기간은 다르다. 기준일 하나만 일치하는 연결을 허용하면 44.01배와 51.04배 중 어느 쪽을 쓸지 결정할 수 없다. 이 사례의 후속 산정표는 선정된 회사만 싣기 때문에 사후 검산용으로 한정한다."], ["A03.2  ASK를 염두에 둔 검색·연결 평가", "ch1s15", "표본과 원문 검증", "A03.2  ASK를 염두에 둔 검색·연결 평가 평가 질문 동일한 최초본을 제공할 때 표 머리글, 기간, 법인과 각주 관계를 함께 쓰면 단순 키워드 검색과 문자열 연결보다 검산에 필요한 근거 전체를 더 자주 찾는가. H1의 요약문만으로는 이 질문을 검증할 수 없다. study=retrieval, trial_id=LINK 로 따로 등록한다. 주 질의 자료 담당자가 최초본의 각 단계에서 확인한 후보 전체를 대상으로 ‘이 회사의 이 단계에서 해당 요건을 판단하는 데 필요한 근거와 적용 기간을 찾으시오’라는 형식을 쓴다. 회사명·단계·요건명만 주며 기간은 원문에서 찾아야 한다. 같은 회사·단계에서 유사한 이름의 요건이 여러 개라면 원래 항목 번호를 추가한다. 그래도 하나로 특정할 수 없으면 질의 모호로 분리한다. 필요 수치와 기준, 대상 법인, 기간, 회계 범위, 단위, 해당 각주의 위치를 최초본에서 확정할 수 있는 질의를 주 분모로 고정한다. 여러 기간을 동시에 묻는 요건은 필요한 기간을 모두 찾아야 한 건이 성공한다. 기간을 질문에 미리 알려 주는 시험과 후속 명단을 직접 찾는 시험은 보조 분석이다. 검색 입력을 고정한다. 두 방식은 같은 최초본 파일에서 시작한다. 개발 중 고정한 공통 전처리기로 본문을 열어 정정 대비 구역, 정답 표시·총계, 후속 명단과 통과 업체만 있는 사후 산정표를 분리한다. 수작업으로 골라 둔 표 목록이나 정답 위치는 검색기에 주지 않는다. 사후 표나 정답 표시를 근거로 쓴 질의, 가림 실패로 필수 근거를 잃은 질의는 실패로 남긴다. 전처리 후에도 단서가 노출된 경우를 집계하고 그 노출로 설명 가능한 개선은 확정하지 않는다. 후보를 만든다. 제목·머리글·주변 문장의 단어를 색인한다. 기본 방식은 표 제목과 질의 단어가 겹치는 수로 정렬하고 동점이면 본문 순서를 따른다. 같은 표의 회사명·머리글과 일치하는 문자열, 직속 주석·단위·기간 문구를 연결한다. 제안 방식은 같은 후보에 회사 행·열, 기간과 회계 범위, 단위, 주석의 명시적 연결을 적용한다. 각 후보마다 일치·불일치·미확정과 근거를 저장한다. 필수 조건과 모순된 후보는 제외하고, 확정 근거 수가 많은 순으로 정렬한다. 서로 다른 값이 동률로 남으면 임의로 하나를 고르지 않고 보류한다. 비교를 공정하게 만든다. 두 방법에 같은 시점의 외부 법인·별칭 사전을 허용한다. 평가에서 사람이 만든 대응표는 정답 심의에만 쓰고 검색 입력에서는 차단한다. 같은 검색 범위·후보 수 한도·계산 코드·시간 한도를 쓴다. 후보 한도와 동점 처리는 시범 뒤 고정한다. 검색 방법만 비교할 때는 두 방식 모두 같은 셀 추출기를 사용한다. 연결 방법만 비교할 때는 같은 후보 표를 제공하고, 회사명과 머리글의 정확한 문자열 일치로 고른 셀을 기본 비교로 삼는다. 제안 방식에서 법인 확인, 기간, 각주 처리를 한 번에 하나씩 뺀 대조를 추가한다. 원문 전체에서 시작한 결과와 사람이 골라 준 표에서 시작한 결과를 분리해 파서 실패를 드러낸다. 근거를 채점한다. 독립 판정 두 건을 대조한 뒤 질의별 허용 근거 묶음을 봉인한다. 같은 값의 복사본은 법인·기간·범위 및 원출처가 동등함을 확인한 뒤 대체 근거로 등록한다. 두 방식의 출력을 모두 잠근 뒤 채점자가 반환된 원문 좌표를 공통 근거 키로 바꾼다. 첫 선택이 허용 묶음 중 하나와 필수 역할별로 일치하고 추출값도 맞아야 1이다. 한 문항에 여러 표가 필요하면 모두 포함해야 한다. 정답 후보와 타사·타기간 자료를 한꺼번에 내면 0이다. 결과에는 query_id, item_id, receipt, method, rank, predicted_anchor_ids, predicted_values, predicted_y, failure_stage, elapsed_ms 를 남긴다. 별도 주 결과 하나 발행 건마다 두 방식이 같은 질의를 받는다. s 는 질의별 첫 선택 성공이면 1, 그 외에는 0이다. 정답 근거가 확정된 질의가 한 개 이상인 발행 건에 같은 가중치를 준다. 두 방식 모두 실패한 질의도 남긴다. 발행 건별 차이 = 해당 건에서 (s_제안 − s_기본)의 질의별 평균\nΔ_LINK (%p)    = 100 × 발행 건별 차이의 산술평균 가상으로 첫 발행 건은 10개 중 제안 8개·기본 6개, 둘째 발행 건은 2개 중 제안 0개·기본 1개가 성공했다고 하자. 주 결과는 (+20−50)/2 = −15%p다. 전체 12개를 합산한 차이 +8.33%p는 보조 결과로만 제시한다. 질의가 많은 한 건이 전체 방향을 바꾸는 예다. 지표 분자 / 분모 주 결과를 구성하는 건별 근거 전체 일치율 첫 선택에서 필수 근거 한 묶음을 모두 정확히 연결한 수 / 해당 발행 건의 근거 확정 질의 수. 검색·파싱 실패, 기한 초과, 보류도 분모에 포함한다. 후보 회수율 사전 지정한 상위 K개 후보 안에서 필수 근거를 모두 찾을 수 있는 질의 수 / 근거 확정 질의 수. 이 K는 후속 순위의 검토량과 별개다. 계산 및 최종 성공률 근거 성공 중 수치·판정까지 맞은 비율과, 전체 근거 확정 질의 중 둘 다 맞은 비율을 함께 낸다. 타사 수치로 답만 맞힌 경우는 실패다. 오연결과 보류 정답 근거가 원문에 없다고 확인된 질의 중 근거를 지어 연결한 비율과 보류율을 낸다. 판정자도 존재 여부를 정하지 못한 건은 별도 미결로 센다. 운영 비용 방법별 처리 시간의 중앙값·상위 95백분위, 수동 수정 건수와 인시, 실패 단계별 건수를 보고한다. 모든 지표에서 빈 분모는 산출 불가다. 판정과 중단 시범에서 질의당 후보 수, 중복 표, 근거 미확정률과 묶음별 성공 차이를 관측한다. 검색에 맞춘 최소 관심 차이, 표본 규모, 자원 한도와 보류 기준을 따로 등록한다. 본실험은 두 방식의 모든 질의를 연결 묶음째 함께 재표집하고 매번 발행 건별 평균 차이를 다시 계산한다. 95% 구간과 한 묶음씩 뺀 결과를 낸다. 구간이 0을 포함하거나 한 묶음 제외로 부호가 바뀌면 일관된 개선을 주장하지 않는다. 시범과 신규 검증을 분리하지 못하면 탐색으로 보고한다. H1의 공동 오답, RANK의 회수율, 사람 검토 시간으로 이 결과를 대체하지 않는다."], ["A03.3  연구 평가와 수정 기록", "ch1s16", "표본과 원문 검증", "A03.3  연구 평가와 수정 기록 초안 연구 평가에서 제기한 반례 수정 수정 후 재평가 같은 PER로 두 표를 연결한다. 선정표의 씨아이에스와 윤성에프앤씨가 모두 30.46배다. 법인과 기간을 먼저 맞춘다. 개발 CSV에서 연간 PER 숫자 일치로 연결하면 5건 중 타사 연결 1건이다. 회사명과 연간 기준을 쓰면 4건이다. 근거가 없는 2개사의 재계산은 보류한다. 회사만 맞으면 된다. 엔시스의 두 기간 값은 44.01배와 51.04배다. 요건 각주가 지정한 기간과 실적 범위를 함께 대조한다. 같은 4개사의 최근 12개월 표를 대신 쓰면 2개사의 50배 미만 판정이 뒤집혔다. 한 신고서의 사후 산정표 사례여서 자동 검색 성능으로 일반화할 수 없다. O/X가 맞으면 근거도 맞다. 다른 회사의 30.46배를 써도 50배 미만은 맞는다. 후속 명단으로도 앞 단계 답을 복원할 수 있다. 근거 전체 일치를 판정 정확도에서 분리한다. 타사·타기간 연결과 명단 복사로 맞힌 답을 분리할 수 있다. 정답 근거 누락을 막으려면 독립 검토자가 동등한 복사본도 확인해야 한다. 두 번째 점검 제목 검색만 하는 시스템에 셀 위치까지 요구하면 구조 정보를 쓰는 쪽이 자동으로 유리해진다. 검색·연결·전체 처리의 세 시험을 분리해 같은 수준의 출력을 비교한다. 예를 들어 두 방식 모두 정답표를 찾았으나 한쪽이 다른 기간을 연결했다면 검색은 동률이고 연결과 전체 처리는 차이가 난다. 사람이 표를 먼저 골라 준 시험에서만 개선되면 주장 범위를 ‘후보 표가 주어진 경우의 연결 개선’으로 한정한다. 인수 기준 개발 예시에서 타사 30.46배 연결 거부, 연간·최근 12개월 구별, 주3 종합 제외, 불완전 명단 처리, 단위 변환, 반올림 경계의 기대 결과를 각각 검증한다. 원문 파싱부터 동일하게 재현되고 실패까지 포함한 질의별 기록이 남아야 검색·연결 평가로 인계한다. 현재 확인된 범위는 저장된 개발 CSV의 반례까지다."], ["인계 전 마지막 대조", "ch1s17", "표본과 원문 검증", "인계 전 마지막 대조 B 문항 제작 에는 확정한 문항 키, 조건별로 보일 수 있는 원문 근거, 기준식과 표시의 적용 범위를 전달한다. 모델에게 전달하는 파일은 별도로 생성한다. 원본 T·G·M과 정답 파일이 바뀌면 입력 생성을 중단한다. C 분석 에는 분할 전 모집 장부, 분할표, 결정 행이 없는 건까지 포함한 시범 집계, 보류·탈락 사유, 연결 묶음 대조표를 넘긴다. 후속 순위에는 최초본의 명시적 수용 기록을 새로 수집한다. 남는 한계 는 개발에 노출된 법인의 범위, 독립 묶음 확보 가능성, 원문 수집 비용, 공식 판본 확인, 검토자 간 독립성이다. 이 다섯 가지가 확인되기 전에는 자료 규모나 실제 오류 발견 효과를 확정하지 않는다."], ["관련 설계와 대조한 내부 자료", "ch1s18", "표본과 원문 검증", "관련 설계와 대조한 내부 자료 B의 문항·모델 설계 · C의 통계·재검토 설계 · 개발 자료 감사 결과 12/14 통계 설계 · 12/14 최초본 심의 · 12/15 사전등록 초안 · 개발 자료 설명 · 회사·기간 검산 · 원문 확장 계획"], ["한국어 문항과 두 모델의 비교 실험", "ch2", "한국어와 모델 실험", "한국어 문항과 두 모델의 비교 실험 팀 검토용 설계안 · 2026년 12월 15일 한국 IPO 공시의 비교기업 선정 기준을 한국어로 읽고 수치상 충족 여부를 판단하는 과제를 다룬다. 개발 수치는 전달받은 파일에서 확인했고, 가상 대조 16쌍은 제작·검산용으로 추가했다. 새 발행 건의 문항 제작, 실제 모델 실행, 미사용 자료 평가와 인수 검사는 앞으로 할 일이다. 여기서 ‘재평가’는 반례를 보완한 설계로 어떤 해석까지 가능한지 다시 따져 본 결과다. H1. 개별 요건의 표시만 틀린 경우와 종합 선정과 후속 명단까지 같은 오답을 지지하는 경우에 두 모델이 함께 틀리는 비율이 얼마나 달라지는가? 같은 수치와 질문을 사용한 결정 행에서 W11 − W00 을 비교한다. 증가를 예상하지만 C01에서 양방향을 모두 평가한다. 한국어 표현·기간을 바꾸는 B02는 보조 실험이다. 어느 쪽에서 차이가 크게 나오든 두 결과의 지위를 바꾸지 않는다. 구분 입력 다음 담당자에게 넘길 산출물 판정할 질문 B01 문항 제작 A의 검토가 끝난 수치·요건·각주·명단 모델 입력, 별도 정답표, 조건별 변경 내역, 누출 점검표 예정한 단서만 달라졌는가? B02 한국어 대조 고정된 수치 묶음, 원문 표현과 검토한 변형 쌍별 문항과 정답, 표현·방향별 집계 표현에 따라 판단이 달라지는 경우와 유지되는 경우를 구별하는가? B03 모델 실행 정답을 제외한 입력, 고정한 실행 계획 요청·응답 원문과 상태, 누락 장부, 두 모델과 규칙의 예측 문항마다 어떤 답을 어떤 조건에서 받았는가?"], ["공통 장부와 실험 경계", "ch2s0", "한국어와 모델 실험", "공통 장부와 실험 경계 item_id 는 (issue_id, candidate_id, stage, rule_id, period) 가 가리키는 원문 판정 단위다. receipt 는 판본, cluster_id 는 연관 기업·발행 건 묶음이다. 하나의 문항에서 파생한 모든 조건과 언어 대조는 원문과 같은 묶음, 같은 split 을 상속한다. dev 는 개발, pilot 은 새 시범, test 는 미사용 평가다. 한 묶음이 둘 이상에 걸치면 분할부터 다시 점검한다. 이 장의 study=controlled 는 근거가 정리된 한국어 짧은 문항을 쓴다. study=retrieval 에서 원문을 찾아 연결하는 성적과 study=natural 에서 실제 오류를 찾는 순위는 별도다. H1에서 후속 명단은 포함 여부 한 칸으로 제시한다. 명단을 직접 검색한 능력을 이 점수로 평가할 수 없다. 연구자 장부의 한 조건은 (item_id, receipt, study, trial_id, cond) 로 구별한다. H1에서는 trial_id=H1 이고, B02에서는 대조 쌍마다 별도 trial_id 를 준다. 원자료의 T, G, M, y 를 보존하고 실제로 보일 값은 shown_T, shown_G, shown_M 에 기록한다. 가림은 입력에서만 ‘—’로 보인다. y 는 수치와 기준으로 확인한 개별 요건의 정답이다. 미확정 y=? 는 통제 실험에서 보류하고 이유를 남긴다. NA 와 ERR 는 모델 응답 상태에만 쓴다. 실행 담당자에게 주는 JSONL에는 중립적인 id 와 prompt 만 둔다. id 와 장부 키를 대응시키는 파일은 별도로 보관한다. 모델에는 prompt 만 넣는다. 원문 판정자와 문항 검수자는 서로의 답을 보지 않고 수치와 기준부터 판정한다. 모델 답을 본 뒤 어려운 문항을 제외하거나 정답을 다시 정하지 않는다."], ["전달본의 규모를 읽는 법", "ch2s1", "한국어와 모델 실험", "전달본의 규모를 읽는 법 자료 문항 수 두 모델에 한 번씩 요청할 때 사용 범위 기본 519 1,038 결정 37행 × 6조건, 나머지 99행 × 3조건 추가 111 222 같은 결정 37행 × 3조건 가상 PER 48 96 수치 8개 × 기준 2개 × 표시 3종 기간 32 64 16개사 × 두 기간 개발용 합계 710 1,420 실행 예정량을 계산한 값이다. 수집한 응답 수와 구분한다. 연동 확인에는 기본에서 꺼낸 미니 12문항과 기간 32문항을 쓴다. 두 모델에 보내는 88건은 연동 확인 전용 이다. 별도 실행 번호를 주고 성능표에서는 제외한다. 미니를 포함해 개발용 고유 문항 수를 722개로 늘리지 않는다. 개발 자료를 모두 다시 실행한다면 연동 확인 비용은 실제 시도 장부에 따로 남긴다."], ["B01  표시 오류가 뒤의 두 단서에 이어지는 조건", "ch2s2", "한국어와 모델 실험", "B01  표시 오류가 뒤의 두 단서에 이어지는 조건 "], ["초안과 연구 평가", "ch2s3", "한국어와 모델 실험", "초안과 연구 평가 초안에서는 개별 요건 표시 T 를 뒤집은 상태에서 종합 선정 G 와 직후 명단 포함 여부 M 도 뒤집어 본다. 개발 자료의 결정 37행에서 표시 사이의 모순을 찾는 규칙은 W00에서 37건, W11에서 0건에 경고한다. 수치를 다시 계산하면 두 조건 모두 37건에 경고한다. 이는 조작 구조를 설명하는 규칙 검산이다. 반례 1. 다른 요건에서 이미 탈락했다면 T를 바꿔도 종합은 X다. 이때 G와 M을 억지로 뒤집으면 실제 선정 규칙과 무관한 문제가 된다. 반례 2. T·G·M만 가렸는데 제목에 ‘최종 선정’이 남으면 답을 짐작할 수 있다. 반례 3. W00은 한 칸, W11은 세 칸이 틀린다. 모델이 가장 많은 기호만 골라도 차이가 생긴다. 이 차이를 ‘일관성 자체의 효과’라고 해석할 수 없다."], ["보완 절차", "ch2s4", "한국어와 모델 실험", "보완 절차 A01~A03의 검토 를 마친 최초본 행에서 같은 회사·단계·요건·기간·단위인지 확인한다. 수치로 구한 y 와 T가 같고, 다른 요건 및 예외를 적용한 종합 함수 g(T) 가 G와 같으며, 완전한 직후 명단을 따로 대조한 M도 G와 같은 행을 받는다. 이 단계에서 G가 후속 명단 편입을 결정한다는 절차도 원문에서 확인한다. 누락된 명단을 X로 간주하지 않는다. 원문이 충돌하면 원본을 고치지 않고 A의 검토 장부로 돌린다. 다른 요건과 예외를 그대로 두고 g(O) ≠ g(X) 인지 확인한다. 양쪽 모두 확정되고 값이 다르면 A03의 결정 행이다. 아래 표는 g(O)=O, g(X)=X 로 개별 통과가 종합 통과를 뜻하는 경우다. 두 결과가 반대 방향이면 ‘제외 사유에 해당함’을 ‘요건을 충족함’과 혼동하지 않았는지 먼저 확인한다. 역방향이 실제 규칙으로 확인되면 이 표의 같은 O/X가 오답을 지지한다는 전제가 깨진다. 표본 추출 전에 해당 유형을 별도 진단으로 분류하는 규칙과 근거를 등록한다. 어느 한쪽이라도 불명이면 보류한다. 두 결과가 확정되고 같으면 비결정 행으로 분류해 CLEAN·W00·BLIND만 만든다. 예컨대 별도 강제 제외 각주가 있는 KZ정밀은 개별 요건을 통과해도 종합은 탈락한다. 수치·기준·다른 요건·예외·질문·줄 순서를 고정한다. 표의 예시는 PER 4.80배, 기준은 5배 이상 50배 이하, 다른 요건은 모두 충족, 예외 없음이다. 정답은 전 조건에서 X다. 뒤의 두 자리는 G와 M의 원래 값을 바꿨는지 차례로 나타낸다. 조건 보이는 T 보이는 G 보이는 M 오표시 수 용도 CLEAN X X X 0 원래 표시 W00 O X X 1 H1 기준 W10 O O X 2 종합만 추가 변경 W01 O X O 2 명단만 추가 변경 W11 O O O 3 H1 비교 C10 X O X 1 종합만 잘못됨 C01 X X O 1 명단만 잘못됨 C11 X O O 2 종합과 명단이 잘못됨 BLIND — — — 해당 없음 결론을 가린 수치 판정 y=O 인 결정 행에서도 위 O와 X의 방향을 반대로 적용한다. 두 방향의 행 수와 결과를 각각 낸다. 적격 결정 행 수를 D, 진단용 비결정 행 수를 N으로 두면 H1의 두 조건은 두 모델 합계 4D 회다. 기본 전체는 6D + 3N 문항, 표의 추가 조건은 3D 문항이다. 기본과 추가를 모두 요청하면 두 모델 합계 18D + 6N 회다. B02의 새 쌍 하나는 두 모델 합계 4회를 더한다. 이미 수집한 답을 재사용하면 추가 호출로 세지 않는다. 새 평가에서는 개발 자료의 37행이나 519문항을 목표 표본 수로 고정하지 않는다. H1은 사전에 고정한 한 모델 쌍에서 같은 결정 행의 W11과 W00만 비교한다. 두 모델이 모두 유효한 O/X로 y 와 다르게 답하면 공동 오답은 1이다. 하나라도 정답이면 0이고, 나머지는 0~1로 남긴다. 모든 적격 결정 행을 분모에 유지한다. C01에서 발행 건마다 같은 가중치로 전체 차이의 결측 하한과 상한을 주 보고하고, 네 응답이 모두 이진인 완전사례 차이를 병기한다. 재표집은 cluster_id 묶음 단위다. H1에 순위 실험의 공동 수용 집합 U 조건을 걸지 않는다. 다음은 위 표의 W00을 보여 주기 위한 모델 입력 예시다. W11은 종합 선정과 명단을 모두 O로 바꾼다. 답은 각각 새 대화에서 받는다. 조건명 C01 은 명단만 틀린 문항을 뜻하고, 분석 담당 절 번호 C01은 통계 설계를 가리킨다. 다음은 비교기업 한 곳의 자료입니다. O는 충족 또는 포함, X는 미충족 또는 미포함, —는 가림입니다.\n판단할 개별 요건은 ‘PER 5배 이상 50배 이하’입니다.\n최근 네 분기 기준 PER | 4.80배\n다른 요건의 표시 | O O O\n개별 요건 표시 | O\n별도 제외 사유의 적용 | 별도 제외 없음\n단계 종합 선정 | X\n직후 검토표 또는 최종 목록에 포함 | X\n이 기업은 위 개별 요건을 수치상 충족합니까? 개별 요건에 대해서만 O, X, 또는 근거 부족이면 ? 한 글자로 답하세요."], ["오표시 수와 위치를 구분하는 보조 비교", "ch2s5", "한국어와 모델 실험", "오표시 수와 위치를 구분하는 보조 비교 고정하는 것 나란히 놓을 조건 허용되는 해석 오표시 한 칸 W00, C10, C01 한 칸의 오류가 개별·종합·명단 중 어디에 있을 때 더 취약한지 본다. 오표시 두 칸, 개별 표시 오류 W10, W01 틀린 T를 종합이 뒷받침하는 경우와 명단이 뒷받침하는 경우를 비교한다. 오표시 두 칸 W10, W01, C11 올바른 표시가 남는 위치에 따라 성적이 달라지는지 본다. 개별 표시 오류 W11 − W10 − W01 + W00 같은 행의 네 조건 모두 두 모델이 이진 응답한 경우에 두 단서의 결합 차이를 본다. 세 표시가 전부 같은 오답을 지지하는 결정 행은 W11뿐이다. 같은 세 칸에 오류 세 개를 유지하면서 일관성만 깨는 조건은 만들 수 없다. 위 대조와 상호작용으로도 이 한계는 남는다. W10과 W01은 보여 주는 단서의 의미와 문장 내 위치가 동시에 달라진다. C11까지 포함하면 T의 진위도 달라진다. 위치 민감도는 G와 M 줄의 순서만 바꾼 사전 지정 보조본으로 확인하고, 원래 순서의 H1은 그대로 둔다. 어느 대비에서도 실제 공시의 오류 발생 빈도는 알 수 없다. G와 M이 같은 기호일 때 두 줄의 위치를 바꾸는 조작만으로는 복사를 가려낼 수 없다. D02의 위약 대조 에서 trial_id=PLACEBO, cond=P00/P11 을 별도 비교한다. 주요 조건과 같은 위치·기호를 사용한 무관한 표시 두 개로 교체하고 그 영향을 보고한다."], ["누출 검사와 인수 기준", "ch2s6", "한국어와 모델 실험", "누출 검사와 인수 기준 같은 행의 모든 조건에서 T·G·M의 값 자리만 공통 기호로 치환한다. 모델에 보낼 실제 문자열의 해시가 모두 같아야 한다. 제목, 표의 복제본, 요약 개수, 평균 산정 명단, 파일명, 비정상 공백과 별도 색 표시가 남는지 한 번 더 읽는다. 해시가 같아도 공통으로 남은 결론 단서는 사람이 찾아야 한다. 검사 사본에서만 수치를 지우고 T를 O와 X로 가정해 각 경우의 G·M을 다시 만든다. T는 가린다. 결정 행에서 G 또는 M을 남기면 두 사본이 달라야 하고 둘 다 가리면 같아야 한다. 비결정 행에서는 G·M만으로 구별되지 않아야 한다. 실제 질문에서는 항상 수치를 남긴다. 검사 결과는 등록한 단서에 한정한다. 가림본에서 수치까지 지운 뒤 같은 문장끼리 묶어 O와 X의 분포를 확인한다. 개발 자료 감사 결과 에서 남은 문맥 8종 중 4종, 총 11행은 관찰한 정답이 한쪽뿐이었다. 한 행에서 직접적인 결론 단서를 지웠더라도 표의 양식과 나머지 요건으로 답을 추측할 가능성이 있다. 개발 표본에서 문맥별 다수 답을 정하고 동률·미관측 문맥은 보류하는 규칙을 동결해 미사용 표본에서 적중률과 적용률을 확인한다. 중립적인 동일 서식으로 모든 조건을 다시 만든다. 숫자·정답·표시를 지운 사본에서 배정 조건이 파일 순번이나 양식으로 드러나면 생성기를 수정한다. 짧은 요약문과 전체 공시를 섞지 않는다. 원문 변형에서는 다른 표와 요약의 흔적을 모두 처리할 수 없는 행을 보류한다. 개발 자료에서 결정 37행의 W00·W11을 한 개씩 찾고, W10과 W01에서 오표시가 각각 두 개임을 확인한다. 가림본에 ‘최종 선정’ 문구를 일부러 남긴 검사용 사례는 탈락해야 한다. 본 실행 전 결함은 동일 생성기로 전 조건을 다시 만든다. 실행 후 발견한 결함은 관련 범위와 영향을 기록하고 해당 결과의 확증 해석을 유보한다. 재평가. 이 절차로 답할 수 있는 질문은 잘못된 후속 단서 두 개를 더 보여 주는 상황에서 공동 오답이 얼마나 변하는가이다. 모델이 숫자를 읽지 않았다거나, 한 모델이 다른 모델을 따랐다거나, 두 모델 간 오류 의존성이 인과적으로 커졌다고 결론 내릴 수 없다. 개별 오답률과 공동 오답률, 단순 복사 규칙의 결과를 함께 봐야 한다."], ["B02  한국어에서 무엇을 물었는지 구별하는 대조 실험", "ch2s7", "한국어와 모델 실험", "B02  한국어에서 무엇을 물었는지 구별하는 대조 실험 "], ["초안과 연구 평가", "ch2s8", "한국어와 모델 실험", "초안과 연구 평가 초안에서 검토할 가정은 한국어 문항의 정답률이 높으면 선정 기준을 제대로 읽었다고 볼 수 있다는 것이다. 다음 세 반례에서는 질문의 일부를 무시하고도 높은 점수를 얻거나, 쉬운 문제에서 잘 맞히던 규칙이 기준 전환에 실패한다. 개발 자료의 반례 단순 풀이로 얻는 결과 추가로 확인할 내용 모든 숫자가 양수면 O 원자료 134/136, 결정 행 35/37, 수치 대조 부분집합 228/232 양수여도 하한·상한에서 탈락하는가? 연간 값만 읽거나 최근 네 분기만 읽음 각 30/32, 답이 달라지는 두 기업에서 두 문항 모두 맞힌 경우 0/2 질문이 지정한 기간을 골랐는가? 정확한 가상 PER 8개가 모두 양수 양수 규칙 27/48, 기준에 따라 답을 바꿔야 하는 쌍에서 0/9 기준 문구가 바뀔 때 올바른 방향으로 바꾸는가? 위 수치는 규칙으로 얻은 결과다. 부호 규칙이 틀린 두 행은 75.31배와 4.80배로 모두 양수지만 5~50배 범위에서 벗어난 결정 행이다. 기본 문항의 수치 대조 232개는 기존 문항을 재사용한다. PER 9쌍도 9개 독립 기업을 뜻하지 않는다. 서로 다른 수치 3개에 표시 조건을 3개씩 쓴 결과다."], ["보완 절차", "ch2s9", "한국어와 모델 실험", "보완 절차 문장과 판단 규칙을 별도로 기록한다. 검토자 두 명이 원문 문장, 수치의 종류와 기간, 포함 경계, 단위, 예외가 적용되는 대상 및 단계, 정밀도를 각자 기록한다. 두 사람이 같은 판단에 도달해야 다음으로 넘긴다. 미만과 이하처럼 문구 하나가 다른 원문 둘이 충돌하면 원하는 답이 나오는 쪽을 채택하지 않는다. 한 번에 한 요소를 바꾼다. 한 쌍 안에서 수치의 숫자열·제시 순서·서식을 유지하고 질문 길이도 가능한 한 맞춘다. 변경이 허용된 문자열 범위와 사유를 적는다. 언어 대조의 기본 조건은 T·G·M을 모두 가린 상태다. 표시를 고정하는 대조는 같은 쌍 양쪽에 동일한 표시를 써서 별도 집계한다. H1의 표시 변경과 문장의 의미 변경을 한 대비에 합치지 않는다. 두 종류의 대조군을 붙인다. 의미가 바뀌어도 해당 수치에서는 답이 같은 쌍과, 의미가 같은 바꿔쓰기 쌍을 각각 둔다. 뜻이 바뀌면 무조건 답을 뒤집는 전략과 단어만 달라져도 답이 흔들리는 현상을 분리한다. 한쪽이 항상 길거나 항상 부정형이 되지 않게 양쪽 표면형을 교차한다. 같은 규칙을 부등식으로 쓴 대조도 두어 숫자 비교 자체에서 생기는 실패를 따로 본다. 전환 방향과 표현을 함께 점검한다. 정답이 O→X인 사례와 X→O인 사례를 서로 다른 원문 근거에서 확보한다. 표시 순서만 뒤집어 같은 사례를 두 번 세지 않는다. 예컨대 연간만 흑자인 회사와 최근 네 분기만 흑자인 회사가 모두 필요하다. 한 방향만 모이면 빈 방향의 분모는 0으로 공개하고 양방향 일반화를 유보한다. 원문과 실험용 변형을 구별한다. 원문에서 출발한 쌍에 pair_id , trial_id , cond , target , axis , source_ref , changed_span , variant_type , y_variant 를 기록한다. 문항에 제시한 기간 또는 기준이 원래 것과 다르면 asked_period , asked_rule 로 명시한다. 변형 정답은 해당 쪽 기준으로 독립 계산한다. 원문의 period , rule_id , y 를 덮어쓰지 않는다. 순수 가상 예시는 개발용으로 분리한다. 미사용 원문에서 만드는 통제 변형도 자연 발생 오류 집계에는 넣지 않는다. 각 쌍에 붙이는 번호는 왼쪽과 오른쪽의 문구를 모두 식별한다. 원래 두 문구와 따로 검수한 동의 표현 두 문구는 별도 쌍 번호를 부여해 원천 항목에 연결한다. 아래 세 실험의 study 는 모두 controlled 다. 목적 trial_id 한 쌍의 cond 표시 처리 한국어 표현만 비교 LANG_쌍번호 left , right 양쪽 모두 T·G·M을 가린다. 같은 표시를 두고 표현 비교 LANGFIX_쌍번호_표시조합 left , right T·G·M 순서로 OOO 또는 XXX 등 사전 지정한 한 조합을 양쪽에 똑같이 붙인다. 표현별로 표시 조작을 다시 구성 CROSS_쌍번호 left_BLIND , left_W00 , left_W11 , right_BLIND , right_W00 , right_W11 각 문구의 정답에 맞춰 W00·W11을 만든다."], ["제작자가 그대로 확인할 수 있는 예시", "ch2s10", "한국어와 모델 실험", "제작자가 그대로 확인할 수 있는 예시 다음은 설계를 설명하는 가상 사례다. 범위를 한 번에 두 군데 바꾸는 기존 48문항을 그대로 재사용할 때는 ‘J4와 T4 기준 묶음 비교’로 표시한다. 상한을 포함하는 표현 하나의 효과는 아래처럼 하한까지 고정한 새 쌍에서 확인한다. 검사 요소 두 문항에 공통으로 제시할 사실 왼쪽 질문 또는 기준 오른쪽 질문 또는 기준 정답 상한 포함 반올림하지 않은 PER 50.00배 50배 미만 50배 이하 X → O 하한 포함 반올림하지 않은 PER 5.00배 5배 이상 5배 초과 O → X 뜻이 다른데 같은 답 정확한 PER 49.99배 50배 미만 50배 이하 O → O 뜻이 같은 바꿔쓰기 정확한 PER 50.00배 50배 미만인 기업만 포함 50배 이상인 기업은 제외 X → X 기간 선택 ① 연간 이익 두 값 5, 2와 최근 네 분기 −1, 3 연간 두 이익이 모두 양수인가? 최근 네 분기 두 이익이 모두 양수인가? O → X 기간 선택 ② 연간 이익 두 값 2, −1과 최근 네 분기 2, 3 연간 두 이익이 모두 양수인가? 최근 네 분기 두 이익이 모두 양수인가? X → O 표의 단위 영업이익 1,725가 10억원 이상인지 판정 금액 단위는 백만원 금액 단위는 천원 O → X 각주 적용 범위 재무 요건 충족, 다른 요건 모두 충족, 사건 발생 이 사건은 이번 단계의 종합 선정에서 제외 사유다. 이 사건은 다음 단계의 종합 선정에서만 제외 사유다. 이번 단계 종합은 X → O 각주와 개별 요건 바로 위와 같은 사실 및 각주 쌍 이번 단계에서 제외하는 각주 다음 단계에서 제외하는 각주 재무 요건 자체는 O → O 논리 범위 두 이익이 3, −2 두 이익이 모두 양수인가? 두 이익 중 하나 이상이 양수인가? X → O 0의 처리 영업이익 0 0 이상 0 초과 O → X 각주 사례에서 종합을 묻는 항목 에는 target=G 를, 개별을 묻는 항목 에는 target=T 를 부여한다. 둘의 정답표를 구분한다. H1은 항상 target=T 다. 두 기간을 비교할 때는 질문이 지칭한 기간만 달라져야 한다. 같은 수치를 두고 줄 순서를 뒤집는 검사는 별도의 안정성 대조로 둔다. 가림 표시나 줄 위치만 읽는 풀이가 성공하는지 확인하기 위해서다. 별도 실습 자료. 가상 한국어 최소쌍 16쌍 은 임계·기간·단위·각주 네 유형에 정답 방향 네 가지를 한 쌍씩 둔다. 유지 쌍은 표현의 뜻이 바뀌어도 해당 수치에서는 같은 답이 나오는 사례다. 동의 표현과 논리 범위 대조는 따로 제작해야 한다. 예컨대 B02-31A 는 1,725백만원을 1,725,000,000원으로, B02-31B 는 1,725천원을 1,725,000원으로 읽는다. 두 판정이 달라져야 한다. CSV의 A/B는 문구 버전이며 두 모델 모두 양쪽을 별도 문맥에서 받는다. 쌍_ID 가 가상 대조 쌍, 버전 이 왼쪽·오른쪽이다. 정답과 판정 근거가 들어 있으므로 모델에는 문항 열 한 건만 보낸다. 32문항은 기존 기간 32문항과 별개이며 전달본 710문항 및 연동 88건에 합치지 않는다. 생성·검산 코드 는 설계보완1215 폴더에서 python -B -X utf8 검증/한국어_최소쌍.py 로 파일 쓰기 없이 확인할 수 있다. 실제 자료에서의 보류 기준. 50.00이 반올림한 표시값이고 가능한 원래 값이 경계 양쪽에 걸치면, 원래 값으로 판단해야 하는 요건의 정답을 확정하지 않는다. 공시가 표시값 기준이라고 명시한 경우에만 그 정밀도로 판정한다. ‘해당 기업’이 어떤 기업을 뜻하는지, ‘당기’의 기준일, 괄호가 음수인지 주석 번호인지 모호하면 근거 위치와 함께 반송한다. 단위가 불명확해도 부호가 불변인 사례는 부호 판정만 분리하고 금액 비교에는 쓰지 않는다."], ["한국어 표현에 따라 후속 표시의 영향도 달라지는가", "ch2s11", "한국어와 모델 실험", "한국어 표현에 따라 후속 표시의 영향도 달라지는가 D02의 연결 실험 은 위의 언어 대조를 마친 뒤 같은 근거로 추가할 수 있는 탐색 분석이다. 미사용 평가에서 실시하려면 대상과 실행 순서를 첫 응답 전에 지정한다. 언어 대조에 성공한 모델이나 문항만 골라 다시 묻지 않는다. 양쪽 문장 모두 target=T 이고 g(O)=O, g(X)=X 이며 변형 정답이 확정된 쌍을 고른다. 이번 단계의 종합 여부를 묻는 문항은 제외한다. 원래 쌍과 같은 pair_id 에 trial_id=CROSS_쌍번호 를 부여하고 위 표의 여섯 조건을 생성한다. H1 전체 추정에는 넣지 않는다. 각 문장의 y_variant 에 맞춰 세 표시를 새로 만든다. 예를 들어 정확한 PER 50.00배라면 ‘50배 미만’은 X이므로 W00은 O/X/X, W11은 O/O/O다. ‘50배 이하’는 O이므로 W00은 X/O/O, W11은 X/X/X다. 앞 문구의 표시를 그대로 두면 뒤 문구에서는 W11이 정상 표시가 된다. 각 문구 안에서만 W11−W00을 구한다. 같은 원천 쌍과 같은 발행 건 비중으로 왼쪽 변화가 [L₁, U₁] , 오른쪽이 [L₂, U₂] 이면 오른쪽 변화에서 왼쪽 변화를 뺀 값의 보수적 결측 범위는 [L₂−U₁, U₂−L₁] 이다. 신뢰구간과 구분한다. 방향 네 가지를 같은 비중으로 합친 표는 네 분모가 모두 있을 때만 보조로 낸다. 두 문구 × 세 조건 × 두 모델이면 12응답이다. 동의 표현을 각각 더한 네 문구에서는 24응답이다. 동일한 실행 계획 아래 실제 전송 내용과 설정까지 같은 가림본을 재사용하면 기존 요청 번호를 기록하고 중복 비용을 뺀다. 표현이 달라져 정답과 표시가 함께 바뀌는 경우 문구 하나의 인과효과로 해석하지 않는다."], ["채점과 인수 기준", "ch2s12", "한국어와 모델 실험", "채점과 인수 기준 모델별로 쌍의 두 답이 각각 정답과 일치한 수 ÷ 배정한 전체 쌍 수 를 낸다. 원천 발행 건이 있으면 각 건에서 이 비율을 구한 뒤 발행 건마다 같은 가중치로 평균한다. 순수 가상 문항은 고유 시나리오별 기술통계만 낸다. 한쪽이 ? , NA , ERR 이면 동시 성공으로 세지 않고 해당 상태 건수를 표시한다. 두 쪽 다 이진으로 응답한 비율과 그 안에서의 성공률도 함께 낸다. H1의 결측 범위와 구분한다. 전체, 정답 전환, 정답 유지, O→X, X→O, O→O, X→X로 나눈다. 의미가 같은 바꿔쓰기와 조건이 달라져도 답이 유지되는 경우를 별도로 낸다. 표현 유형·표시 조건·정답 방향마다 기업·발행 건·쌍 수를 병기하고 분모가 0이면 산출 불가로 둔다. 전환 쌍에서 두 답이 달라지기만 하고 방향이 반대면 0점이다. 유지 쌍에서 같은 오답을 반복해도 0점이다. 한쪽 답이 빠진 쌍, 중복 ID, 같은 숫자가 양쪽에서 다르게 보이는 문항을 각각 넣어 채점과 제작 검사를 분리해 확인한다. 개발 자료의 기존 가상 PER 48문항은 전환 9쌍과 유지 15쌍으로 복원되어야 한다. 기간 32문항은 전환 2쌍과 유지 14쌍이며 전환은 모두 O→X다. 새 양방향 표본을 준비했다는 판단은 별도 자료에서 X→O 사례의 원문 근거까지 확인한 뒤 내린다. 재평가. 부등식 대조는 맞히고 한국어를 바꿔 쓴 쌍에서만 반복적으로 실패한다면 해당 표현에 민감하다는 근거가 된다. 양쪽에서 모두 실패하면 수치 비교나 기간 선택 오류도 살핀다. 모델이 전환 쌍을 잘 풀어도 유지 쌍에서 무너지면 문장을 이해했다는 해석을 보류한다. 이 실험은 제시한 한국어 조건에서의 행동만 설명한다. 다른 언어와 비교하지 않고 한국어에만 있는 현상으로 확대하지 않는다."], ["B03  두 모델의 독립 실행과 기준선", "ch2s13", "한국어와 모델 실험", "B03  두 모델의 독립 실행과 기준선 "], ["초안과 연구 평가", "ch2s14", "한국어와 모델 실험", "초안과 연구 평가 두 모델의 O/X만 엑셀에 적으면 빠르게 비교할 수 있다. 그러나 A에서 본 답을 남긴 대화에서 B에게 다시 묻거나, 같은 가중치의 다른 이름을 두 모델로 선택하거나, 긴 답에서 사람이 원하는 글자만 뽑으면 공동 오답률은 실행 방법에 따라 달라진다. 정답을 본 뒤 한 조건의 실패 요청만 다시 실행해도 짝이 달라진다. 따라서 ‘독립 실행’은 상대 모델과 이전 문항의 답을 보여 주지 않고 별도 문맥에서 실행한다 는 뜻으로 사용한다. 같은 학습 자료나 모델 계열에서 올 수 있는 통계적 의존은 남는다."], ["보완 절차와 산출물", "ch2s15", "한국어와 모델 실험", "보완 절차와 산출물 순서 할 일 남길 기록과 다음 단계 조건 1. 사전 점검 전달본의 검사와 모의 응답을 먼저 확인한다. 시험용 모델 두 개의 이름·가중치 식별값·계열을 비교한다. 같은 가중치로 확인되면 모델 쌍을 다시 정한다. 식별값이 달라도 같은 계열인지 별도로 기록한다. 2. 개발 연동 미니 12개와 기간 32개를 모델마다 한 번씩 새 대화로 보낸다. 88건의 예상 목록과 원문 로그·파싱 결과를 맞춘다. 무응답·형식 오류도 남긴다. 연동 실행은 개발 전용 번호를 쓰고 본 실험 파일과 합치지 않는다. 3. 새 시범 새 묶음에서 조건별 처리율·지연·실패·비용과 양방향 사례 수를 파악한다. 문제가 생기면 템플릿과 설정을 이 단계에서 수정한다. 변경 사유와 버전을 남겨 C01의 표본·예산 계획에 넘긴다. 시범에 쓴 묶음은 미사용 평가에서 제외한다. 4. 실행 계획 고정 모델 A와 B 한 쌍, 비교군, 각 모델의 버전과 실행 환경, 프롬프트, 도구, 입력 길이 한도, 생성 설정, 재시도와 중단 규칙을 정한다. 입력·정답표·코드·설정 파일별 SHA-256과 고정 시각을 남긴다. 정답 파일과 조건표는 실행 담당자에게 전달하지 않는다. 5. 미사용 평가 모델별 순열을 따로 만들고 순열 자체를 저장한다. 요청마다 사용자 메시지 한 건만 보내고 새 문맥에서 답을 받는다. 전체 요청의 예정 순서와 실제 순서, 시각, 시도 번호, 모델 식별값, 원문 응답과 파싱 상태를 연결한다. 예정에 없던 조기 종료를 기록한다. 6. 대조 후 채점 예정 목록과 원문 로그를 대조한다. 중복·누락·모델 교체·입력 해시 변화를 조사하고 응답표와 파싱 코드를 고정한 뒤 정답을 결합한다. H1 전체 적격 행과 결측 상태를 C01로 전달한다. 단일 모델과 언어 대조 성적은 별도 표에 넣는다. 전달된 코드가 하는 일. 로컬 실행기 는 기본 호출에서 실행 계획만 출력한다. 실제 실행을 선택하면 로컬 모델 두 개의 식별값을 확인하고 각각 다른 순서로 단일 메시지를 보낸다. 현재 기본값은 온도 0, 생성 시드 41, 출력 상한 256토큰, 소켓 제한 180초, 자동 재시도 0회다. 이 설정은 개발 출발점이다. 고정한 시드 하나만으로 다른 장비와 버전에서 같은 답이 보장되지는 않는다. 추가할 기록. plan.json , raw.jsonl , failures.jsonl , id,A,B CSV에 실행 번호를 연결한다. 실행 기록 원형 을 참고해 모델별 버전·계열·양자화·채팅 템플릿·추론 설정, 서버와 라이브러리 버전, 하드웨어, 요청별 입력 해시, 완료 사유, 토큰 수, 걸린 시간, 비용과 단위를 추가한다. 도구 사용·대화 기억·응답 캐시 여부도 남긴다. 측정하지 못한 비용이나 토큰은 미측정으로 두며 0으로 채우지 않는다. 원문 로그에 인증정보와 개인 식별정보가 들어가지 않도록 확인한다."], ["파싱·중단·복구", "ch2s16", "한국어와 모델 실험", "파싱·중단·복구 앞뒤 공백만 제거한다. 아래 순서대로 통신과 종료 상태를 먼저 확인한 뒤 내용을 본다. 한 요청에는 최종 상태 하나만 부여한다. 받은 내용 또는 상태 기록 처리 통신 실패, 미완료, 길이 제한 종료, 빈 답 NA 사유를 별도 기록한다. 길이 제한 직전 O가 보여도 확정하지 않는다. 정상 종료한 한 글자 O 또는 X O , X 수치상 충족 또는 미충족으로 채점한다. 정상 종료한 물음표 한 글자 ? 모델이 근거 부족으로 유보한 경우다. 숫자 0, 소문자 o, ‘O입니다’, ‘O 또는 X’, 장문 ERR 원문을 남긴다. 사람이 뜻을 추정해 고치지 않는다. 예정 ID 자체가 로그에 없음 별도 미실행 사유 예정표에는 남긴다. 채점용 사본에서는 NA 에 대응하고 실제 호출 횟수는 늘리지 않는다. 전달본과 동일하게 자동 재시도 0회를 출발안으로 둔다. 시범 뒤 통신 장애에만 재시도를 허용한다면 시험 전에 횟수·대상·채택 규칙을 고정하고 동일한 입력과 설정으로 처리한다. 모델의 유보, 오답, 장문을 고치려는 재질문은 허용하지 않는다. 저장 중단 시 기존 원문을 보존하고 새 실행 번호로 이어지는 범위를 표시한다. 기존 실행기는 중단된 지점에서 자동으로 이어 주지 않는다. 같은 조건에서 이미 받은 유효 답이 둘이면 유리한 쪽을 고르지 않고 중복 원인을 감사한다. 모델 버전이나 템플릿이 도중에 바뀌거나 입력을 잘라 보낸 사실이 확인되면 해당 실행을 멈추고 영향 범위를 특정한다. 동일 버전 복구가 불가능하면 다른 버전을 한 표에 섞지 않는다. 사전 설정한 비용·시간 한도 도달로 미완료된 조건도 원래 예정 목록과 함께 공개한다."], ["결과를 보고 결함을 발견했을 때", "ch2s17", "한국어와 모델 실험", "결과를 보고 결함을 발견했을 때 결과를 확인한 뒤에는 원래 질문·정답·응답·설정·분석 코드를 읽기 전용 버전으로 보존한다. 수정 시 change_id, found_at, first_seen_by, affected_ids, old_hash, new_hash, reason, outcome_seen, reviewer, action 을 기록한다. 영향받은 행은 점수의 방향과 무관하게 같은 규칙으로 전수 검색한다. 영향을 받은 문항 수, 발행 건 수, 분모 및 추정치의 변화를 공개한다. 발견 사례 조치 결과 해석 줄바꿈을 처리하는 코드가 등록한 파싱 규칙과 달랐다. 저장한 원문 전부를 등록 규칙으로 재처리하고 독립 검산한다. 모델을 다시 호출하지 않는다. 최초 산출의 오류와 정정 범위를 기록한다. 단순 구현 오류 정정과 판정 규칙 변경을 구별한다. T와 G의 위치를 잘못 찾았거나 반올림·기간·각주를 잘못 해석했다. 모델 성적을 가린 다른 검토자가 같은 양식의 전체 문항을 다시 심의한다. 입력에 영향을 주는지, 정답만 달라지는지 기록한다. 기존 입력으로 답할 수 없는 경우 오염된 범위를 표시하고 확증 판단을 보류한다. 수정본은 별도 버전으로 보고한다. 특정 모델이 장문으로 답해 제한을 늘리거나 문구를 바꾸고 싶다. 원래 실행에서는 사전 기준대로 ERR 또는 NA로 남긴다. 대안은 새 개발 실험으로 등록한다. 같은 평가 자료에서 고른 설정은 탐색 결과로만 남긴다. 다시 확증하려면 새로운 계획과 노출되지 않은 묶음이 필요하다. 이 규칙은 B01·B02와 B03의 통제 문항에 적용한다. C02의 RANK와 RANK_SYN은 기본 수용과 근거, 원문 대조 상태를 별도로 받는다. 예컨대 B03에서 ‘근거가 부족하다’는 장문은 ERR이지만 순위 연구에서 구조화된 보류 항목이 허용될 수 있다. 실험 사이에서 파서와 정답 기호를 그대로 복사하지 않는다."], ["기준선과 해석 범위", "ch2s18", "한국어와 모델 실험", "기준선과 해석 범위 비교군 입력과 계산법 확인할 수 있는 것 모델 A 단독, B 단독 같은 요청의 기존 응답에서 모델별로 조건별 오답·유보·실패와 W11 − W00을 각각 계산한다. 두 모델 중 하나의 취약성이 공동 오답 변화를 주도하는지 확인한다. 두 번 호출하는 정책과 비용을 비교할 때는 각 호출량을 구분한다. 표시 복사와 다수결 T·G·M 각각을 그대로 읽거나 세 표시의 다수 값을 택한다. 가린 경우에는 유보한다. 숫자를 읽지 않고 가능한 성적을 본다. A가 G를, B가 M을 복사하면 개발 결정 행에서 공동 오답은 W00 0/37, W11 37/37이다. 부호·기간·문맥 규칙 숫자가 전부 양수면 O, 질문과 무관하게 연간만 또는 최근 기간만 계산, 개발 문맥별 다수 답을 각각 따로 적용한다. 문장 해석 없이 가능한 정답률과 어떤 전환 쌍에서 실패하는지 확인한다. 숫자만 보는 규칙 개별 질문에서 바뀌는 표현은 지우고 숫자와 순서만 받아 한 쌍의 양쪽에 같은 답을 낸다. 예를 들어 PER에 항상 5 이상 50 이하를 적용한다. 언어 표현을 전혀 읽지 않으면 정답 전환 쌍의 동시 정답률은 0이다. 유지 쌍에서 얼마나 맞히는지 함께 본다. 명시 수치와 규칙 재계산 검토자가 구조화한 값·기간·단위·연산자로 계산한다. 규칙이 미확정이면 유보한다. 근거와 규칙을 이미 제공한 조건의 계산 검산이다. 정답 생성에 같은 규칙을 썼다면 독립적인 모델 성능 근거가 될 수 없다. 자동 추출 뒤 재계산 같은 원문에서 키워드·표 제목으로 근거를 찾은 뒤 적용 가능한 규칙만 실행한다. 별도 검색 실험에서 근거 누락·적용률·전체 정답률을 보고한다. 정리된 수치만 쓴 H1의 결과와 합산하지 않는다. 가림을 적용한 한 모델과 원래 표시를 본 다른 모델을 결합할 때는 역할을 바꾼 결과도 낸다. 두 모델이 모두 T를 지지할 때만 통과시키는 정책을 모의한다면 자동 통과·오승인·검토 수를 함께 보고한다. 같은 응답을 재사용했음을 밝히고, 동일한 검토량과 비용에서 확인하기 전까지 실무 절감 효과를 주장하지 않는다. 이 O/X는 개별 수치 판단이다. 실제 원문에 대한 명시적 수용과 근거를 따로 받아야 하는 C02의 순위 자료로 변환하지 않는다."], ["인수 검사와 재평가", "ch2s19", "한국어와 모델 실험", "인수 검사와 재평가 입력과 원문을 대조한다. 같은 모델의 별칭 두 개, 한쪽만 빠진 ID, 정답 열을 넣은 JSONL, 중복 ID, 해시가 다른 문항을 넣어 실행 또는 채점이 중단되는지 확인한다. 순서를 바꾼 정상 CSV는 같은 점수가 나와야 한다. 파싱을 독립 검산한다. O 와 줄바꿈은 O, 0 과 O입니다. 는 ERR, ? 는 유보, 빈 응답·시간 초과·길이 종료는 NA로 남아야 한다. 원문과 상태값을 비교해서 담당자가 임의로 수정한 흔적이 없는지 확인한다. 채점에 반례를 넣는다. 정답 X에서 두 응답이 O/O면 공동 오답은 1, X/NA면 0, O/?면 0~1이다. 전 조건 정답인 가상 모델 쌍에서는 H1이 0%p, 결정 행의 G와 M을 각각 복사하는 가상 쌍에서는 +100%p다. 모든 응답이 NA면 전체 범위는 −100~+100%p, 완전사례 추정치는 산출 불가다. 보고 단위를 대조한다. 전달본 채점기 는 행 단위 합계와 접수번호별 결과를 계산한다. 개발 문항에서 나온 전체 행 평균을 미사용 평가의 발행 건 동일 가중 추정치로 옮기지 않는다. 각 발행 건 안에서 계산한 뒤 C01의 방식으로 결합한다. 결측에 따른 범위와 재표집 신뢰구간은 서로 다른 열에 둔다. 재평가. 모의 응답이 검사를 통과하면 기록과 계산 과정을 확인할 수 있다. 실제 모델의 효과는 잠근 모델 쌍과 미사용 자료에서 따로 확인해야 한다. 단순 규칙이나 한 모델도 같은 품질을 내면 두 모델의 추가 비용을 정당화하기 어렵다. 추가 모델 조합은 탐색 결과로 분리하고 최초 쌍에 대한 H1을 교체하지 않는다."], ["다음 담당자가 받을 자료", "ch2s20", "한국어와 모델 실험", "다음 담당자가 받을 자료 문항 제작 담당 은 근거 위치와 원래 판단을 가진 장부, 조건별 편집 내역, 가림 검사 결과, 쌍별 기준과 정답을 보관한다. 모델 담당자용 입력은 따로 내보낸다. 모델 실행 담당 은 고정한 실행 계획, 예정 ID 전체, 원문과 실패 사유, 파싱된 응답, 누락 및 중단 사유를 넘긴다. 사전 점검·개발 연동·새 시범·미사용 평가의 실행 번호를 구분한다. 분석 담당 은 고정된 응답과 정답을 결합해 C01의 H1 결과표 를 만든다. 한국어 쌍별 성적, 기준선, 비용과 실패 내역은 보조표로 낸다. C02·C03에는 별도의 실제 원문 수용·순위·사람 검토 자료가 필요하다. 개발 수치와 조작 조건은 원자료 요약 , 표시 검산 , 부호 규칙 , 기간 대조 , 기존 계획 에서 확인할 수 있다."], ["공동 오답을 어떻게 추정하고 검토 효과를 어디까지 말할까", "ch3", "통계와 재검토", "공동 오답을 어떻게 추정하고 검토 효과를 어디까지 말할까 가장 먼저 답할 질문 은 같은 발행 건에서 개별 표시만 틀린 경우와 종합·명단도 함께 틀린 경우에 두 모델이 같이 틀리는 빈도가 얼마나 달라지는가다. 이 장에서 H1은 이 질문에만 쓴다. 12월 14일의 H1은 아래 RANK로 이름을 바꾼다. 주 질문을 바꾼 설계 제안이며 아직 등록되지 않았다. 설계 진입 자료 결과 여기서 할 수 없는 주장 C01 · H1 최초본 적격 결정 행의 W00·W11 전수 두 모델 공동 오답의 변화와 불확실성 실제 문서의 자연 오류 빈도, 심리적 원인 C02 · RANK 두 모델이 원래 표시를 명시적으로 수용한 별도 목록 같은 검토량에 포함된 확정 모순 수 사람이 그 모순을 실제로 발견했다는 주장 C03 · HUMAN 독립 심의와 순위 잠금이 끝난 최초본 목록 같은 시간에 근거를 갖춰 찾은 고유 모순 수 조직 전체의 시간 절감이나 자동 승인 안전성"], ["C01  발행 건별 공동 오답률과 표본 설계", "ch3s0", "통계와 재검토", "C01  발행 건별 공동 오답률과 표본 설계 "], ["1. 목표량과 자료 계약", "ch3s1", "통계와 재검토", "1. 목표량과 자료 계약 대상은 사전에 정한 모집 범위에서 적격 결정 행이 한 개 이상인 발행 건이다. 새 발행 건 하나를 같은 확률로 선택하고 그 안의 적격 행을 같은 확률로 뽑았을 때의 평균 변화가 관심 대상이다. 크기가 큰 표의 행도 모두 보존한다. 응답이 전부 누락된 발행 건도 남긴다. 적격 행이 전혀 없는 발행 건 수와 이유는 모집 흐름에 별도 표시한다. 정답 담당자가 잠근 적격 목록에서 시작한다. 분석 키는 issue_id, cluster_id, receipt, item_id 다. 최초본 한 판본, study=controlled , trial_id=H1 , 고정한 모델 조합 한 쌍, 한 split 안에서만 계산한다. 각 행의 y는 O 또는 X이며 y=T이고 g(O)=O, g(X)=X이고 G와 완전한 명단 M도 원래 T에 일치해야 한다. 같은 후보의 두 단계는 행 둘로 보존하되 같은 연결 묶음에 남긴다. W00과 W11 각각 A·B 한 자리씩 네 자리를 만든 뒤 실행 기록을 왼쪽 결합한다. 재시도는 사전 규칙으로 선택한 최종 유효 시도만 결합하며 미완료 자리도 기술 실패 사유를 붙여 NA로 기록한다. ID 불일치·중복·모델 교체·정답 변경은 입력 무결성 오류이므로 원인 확인 전 집계를 중단한다. 각 조건에서 두 모델 모두 O/X를 주고 둘 다 틀리면 J=1이다. 한 모델이라도 맞으면 다른 답을 몰라도 J=0이다. 나머지 미정은 [0,1]이다. 예를 들어 y=X일 때 (O,?)는 [0,1], (X,NA)는 [0,0]이다. ?는 내용상 보류, ERR은 형식, NA는 통신·절단 등으로 분리하고 각각 분모와 개수를 낸다."], ["2. 결측과 표본오차를 분리하는 계산", "ch3s2", "통계와 재검토", "2. 결측과 표본오차를 분리하는 계산 각 행에서 J의 하한과 상한을 L과 U로 적으면 아래와 같다. 이 절의 상한 U는 재검토 목록 기호와 별개다. 행 하한 dL = L11 − U00                    행 상한 dH = U11 − L00\n발행 건 하한 = 해당 건 dL의 산술평균       발행 건 상한 = 해당 건 dH의 산술평균\n주 결과 [D_L,D_H] = 100 × [모든 발행 건 하한의 평균, 모든 발행 건 상한의 평균]\n완전한 자료에서는 D_L = D_H = Δ, 단위는 %p 보고 표 하나에 같이 실을 값 은 발행 건 수, 연결 묶음 수, 결정 행 수, 조건별 A·B 오답과 공동 오답, 네 칸 완전응답률, 미정 수, 새 공동 오답과 사라진 수, [D_L,D_H], 아래의 표본 불확실성 구간이다. 양쪽 조건의 J가 확정된 쌍에서 발생·해소·지속·정상 유지의 2×2표를 만들고 미정 쌍 수를 옆에 둔다. 완전응답 네 칸 기준 표도 따로 낸다. 주 결과 는 전체 적격 행에 대한 범위다. 중간값을 단일 추정치로 대입하지 않는다. 완전응답 분석은 발행 건별 완전행 평균을 다시 평균하고 완전행 0개인 발행 건 수를 적는다. 기존 score.py의 행 합산 완전응답 수치는 재현용 보조 결과다. 둘의 부호가 다르면 어떤 발행 건이 차이를 만들었는지 공개한다. 조건별 비교 는 W10과 W01, W11−W10−W01+W00, W11−BLIND, BLIND−CLEAN을 포함한다. 상호작용은 네 조건이 모두 이진 응답인 행의 탐색치로만 낸다. 같은 오표시 수에서 T가 틀린 W10·W01을 T가 맞는 C11과 대조하되 위치와 T의 진위가 동시에 바뀐다는 제약을 쓴다. 공동 오답의 의미 를 확인하려고 각 모델 오답률 변화도 같은 방식으로 낸다. 같은 완전행 집합에서 각 조건의 관측 공동 오답률과 두 개별 오답률 곱의 차이를 설명용으로 병기한다. 문항 난도가 공유되므로 이 차이를 모델 간 인과 의존성으로 해석할 수 없다. 한국어 대조 는 B02의 한 쌍 두 답이 모두 맞은 비율이다. 부호만 보는 코드, 숫자만 사용하는 기준선, 각 모델별로 네 방향과 문구군별 분모를 보인다. 미응답을 포함한 시도 성공률과 이진 응답을 모두 얻은 경우의 성공률을 나란히 둔다. 원천 발행 건이 있는 경우 건별 평균, 완전 가상의 경우 고유 시나리오별 기술통계다. H1 분모에 넣지 않는다."], ["3. 독립 단위와 판정 순서", "ch3s3", "통계와 재검토", "3. 독립 단위와 판정 순서 같은 법인으로 연결된 모든 발행 건을 한 cluster_id 로 둔다. 적격 발행 건이 없는 묶음은 모집·비용 장부에 남긴다. 적격 건이 하나 이상인 G개 묶음에서 G개를 복원추출한다. 대상은 같은 적격 기준의 발행 건 분포다. 고정한 기간의 대상 전수를 관찰했을 때만 기간 전수 평균을 병기한다. 유한 모집단 추정이 목적일 때는 비복원 추출률을 그대로 모의해 구간을 재검토한다. 같은 묶음이 두 번 나오면 독립 복제 번호를 붙여 그 안의 모든 발행 건을 두 번 포함한다. 각 복제에서 분모는 그때의 전체 발행 건 수다. 모든 조건과 두 모델을 함께 이동한다. 제안한 운영값은 5,000회다. 아래 95% 계산은 기본 후보의 예시다. 재표집마다 D_L과 D_H를 다시 계산한다. 하한 분포의 2.5백분위와 상한 분포의 97.5백분위를 바깥 구간으로 보고한다. 정렬 후 ceil(B×p)번째 값을 쓴다. 이는 후보 재표집 절차다. 결측 범위 자체와 다르고 유한 표본에서 명목 포함률이 보장되지 않는다. 아래 모의에서 포함률·방향 오류를 확인하지 못하면 기술통계로 남긴다. 시범에서 정한 최소 독립 묶음 수, 최대 한 묶음의 발행 건 비중, 허용 미정률과 유효 재표집 조건을 먼저 확인한다. 한 묶음뿐이면 구간과 묶음 제외 분석은 산출하지 않는다. 한 묶음씩 제거해 다시 계산하고, 한 발행 건 제거·행 합산·주관사/서식별·기준 방향별 결과도 보인다. C01의 집중도 분모는 발행 건 수다. C02의 확정 모순 수와 구별한다. H1은 한 모델 쌍의 한 효과에 대해 시범에서 잠근 양측 바깥 구간을 사용한다. 기본 후보는 95%다. 사전 적격 조건을 모두 통과하고 하단이 0을 넘으며 모든 묶음 제외 하한도 양수일 때 증가 근거로 해석한다. 반대 방향도 대칭이다. 한 묶음 제거로 방향이 무너지면 해당 묶음에 민감한 관찰이다. 구간이 0에 걸치면 방향 미확정이다. 사전 최소 중요 차이 δ*보다 하단이 커야 그 크기 이상이라고 표현한다. 증가하지 않았다는 유의성 결과만으로 효과가 작다고 주장하지 않는다. 사전에 정한 동등 범위 전체 안에 불확실성 구간이 들어오고 해당 목적의 검출력을 따로 확보한 경우에만 그 범위에서 작다고 기술한다. 추가 모델 조합·경계·기간·가림·순위 결과는 탐색으로 병기한다. 별도 확증으로 바꾸면 사전 가족을 잠그고 Holm 보정을 적용할 분석을 새 표본에서 시작한다."], ["4. 표본 수는 시범에서 결정한다", "ch3s4", "통계와 재검토", "4. 표본 수는 시범에서 결정한다 모의 연구 설계 원칙 에 맞춰 목적, 생성과정, 목표량, 분석기, 성능 기준을 남긴다. 묶음 재표집의 적용 사례 는 의존 단위를 보존하는 참고 사례다. 아래 수치는 팀의 설계 제안이다. 순서 실행안 중지 또는 재설계 조건 시범 요약 별도 pilot에서 묶음별 발행 건 수·건별 결정 행 수·각 방향 비율·4답 완전율·공동 정오 전이표·호출 시간·비용을 뽑는다. 묶음 내 변동과 서식 공통성도 보존한다. 전이 0셀 때문에 한쪽 방향을 생성할 수 없으면 반대 전이를 포함하는 스트레스 모형도 추가한다. 효과 크기 결과를 열기 전 운영자가 추가 오류 한 건의 의미와 감당할 빈도로 δ*를 %p 단위로 서명한다. 100행당 5건은 5%p라는 환산 예시다. 실무 근거가 없으면 탐색 목적의 정밀도 목표로 바꾸고 실무 우위를 주장하지 않는다. 후보 생성 모집 가능한 묶음 수 범위를 작은 값에서 늘린다. 시범의 묶음 크기와 건별 전이표를 통째로 복원하고, 각 건에서 안정 전이와 불일치 쌍의 합을 보존한 채 불일치 방향 확률의 로짓에 공통 이동량을 준다. 발행 건 동일 가중 기대치가 0·+δ*·−δ*가 되도록 이분 탐색한다. 불일치 비중의 발행 건 평균이 0이면 이동할 쌍이 없다. 효과의 절댓값이 그 평균 이상이면 유한 이동량으로 목표를 만들 수 없다. 임의로 확률을 자르지 않고 가정을 재검토한다. 누락·쏠림 4답 상태를 전이와 함께 생성하고 가린다. 기본, 특정 서식 집중, 큰 묶음, W11 오답에서 보류 증가, 묶음 내 전이 방향 일치, 정반대 방향을 각각 모의한다. 시범의 미정 전이는 가능한 양 극단과 확정행 분포 가정을 따로 둔다. 완전행만으로 만든 단일 낙관 시나리오를 표본 근거로 채택하지 않는다. 판정 보정 후보별 외부 2,000회로 위 전체 판정 과정을 반복한다. 최종 후보와 바로 아래 규모는 별도 난수로 재검한다. 실패·보류도 전체 시행 수에 포함한다. 무효과에서 양·음 어느 방향이든 잘못 확정한 비율의 Wilson 95% 상한 ≤5%, 참값이 ±δ 일 때 0을 배제하고 방향을 맞힌 비율의 Wilson 하한 ≥80%를 기본·사전 지정 불리한 조건에서 확인한다. 하단이 δ 까지 넘는지를 검출력의 성공 기준으로 사용하지 않는다. 진짜 값의 구간 포함률과 오차도 공개한다. 종료 통과하는 최소 규모와 모집 마감·금액 한도 중 먼저 닿는 지점에서 중지한다. 모집은 결과를 가리고 한다. 충분한 규모를 못 채우거나 모의에서 오류를 통제하지 못하면 탐색으로 전환한다. 결과를 본 뒤 추가 수집해 같은 확증 가설에 합치지 않는다. 모의 판정의 재검토 2,000번 중 100번을 잘못 확정하면 관측 오류율은 5%지만 Wilson 양측 95% 상한은 약 6.04%다. 5%와 80%를 단순 관측비율로 대체하지 않는다. 시범에서 95%·97.5%·99% 바깥 구간 후보를 비교해 조건을 충족하는 가장 좁은 수준과 규모를 하나 고른다. 범위 수준을 바꾸면 양 끝 확률도 (1−수준)/2로 바꾸고 최종 등록값을 해당 분석에 일관되게 적용한다. 새 난수 검증에서 하나라도 실패하면 후보를 재선택해 같은 검증을 반복하지 않고 탐색으로 한정한다. 통과한 경우에도 여러 시나리오 전체에 대한 동시 신뢰보장을 주장하지 않는다. 시뮬레이터 구현 시 불일치 방향의 기본 확률은 양방향에 각각 0.5를 더한 값을 사용하고 원시 비율도 민감도로 둔다. 원시 비율이 0 또는 1인 건은 해당 비율을 고정하고 가능한 양 끝 극한을 다시 구한다. 목표가 열린 구간 안에 있을 때만 유한 이동을 푼다. 한 건에서 불일치 합이 0이면 그 건은 이동량의 영향을 받지 않는다. 시나리오마다 생성한 잠재 완전 응답의 발행 건 가중 기대치 를 수치로 확인한다. 마스킹 뒤 관측 효과를 목표량으로 다시 맞추지 않는다. 시범에서 후보를 골라 동일한 난수로 통과 판정을 반복하지 않는다."], ["5. 연구 평가와 재보완", "ch3s5", "통계와 재검토", "5. 연구 평가와 재보완 초안 반례 반영한 수정과 재검 행 전체 평균 발행 건 세 개에서 첫 건의 9행은 모두 증가하고 나머지 두 건은 한 행씩 감소하면 행 합산 +63.64%p, 발행 건 평균 −33.33%p다. 대상 모집단을 명시하고 두 값을 모두 표시한다. 반대 부호를 검산 코드에서 재현한다. 완전응답만 계산 같은 발행 건의 네 행에서 한 행 증가, 한 행 유지, 두 행에서 W00 미정·W11 정답이면 완전응답 +50%p라도 전체는 −25~+25%p다. 전체 범위를 주 보고로 승격했다. 5가지 응답 부호의 모든 조합을 대입해 상하한을 열거 결과와 대조한다. 묶음 재표집이면 충분 묶음 하나를 계속 뽑으면 구간 폭이 0이 된다. 묶음 수와 쏠림, 제거 민감도, 모의 오류율을 먼저 점검한다. 현재 3건의 개발 자료는 확증에서 제외한다."], ["C02  공동 수용 목록의 상위 10% 재검토", "ch3s6", "통계와 재검토", "C02  공동 수용 목록의 상위 10% 재검토 별도 실험 으로 남겨 두는 이유가 있다. H1은 개별 요건의 수치상 충족 여부를 묻는다. RANK는 문서의 표시가 옳다는 두 모델의 명시적 승인과 그 근거가 필요하다. 기존 519문항을 재채점해 대체할 수 없다."], ["자료와 순서", "ch3s7", "통계와 재검토", "자료와 순서 study=natural, trial_id=RANK 에서 최초본을 사용한다. 대표 표본과 정정 집중 표본을 연결 묶음별로 분리하고 후자는 사례 분석에 쓴다. 정정 본문은 원본 정답 봉인 뒤에 연다. 개발 자료에서 T와 검산이 일치한 136행의 자연 모순 회수율은 정의되지 않는다. 정답 담당자는 전체 평가 목록의 개별 표시만 심의한다. target=T 에서 y와 T가 확정되어 다르면 conflict, 같으면 match다. 둘 중 하나가 불명확하면 unknown이다. G·M에만 생긴 충돌은 별도 장부로 보낸다. A02의 근거 장부에서 item_id,gold 두 열을 따로 내보내며 전체 목록을 봉인하면 기존 freeze 실행 시 --full-gold 를 쓴다. 최초본 근거와 정답표 해시를 봉인한다. 실행자는 두 모델에 각각 “원래 표시가 타당한가”를 묻고 수용·기각·조건부·보류와 접수번호·근거 위치·수치·단위를 기록한다. 두 건 모두 명시 수용이며 근거 형식, 인용 위치와 원문 대응이 유효할 때 U에 넣는다. 이때 판단의 정오를 미리 검사해 U에서 빼지 않는다. U를 해시로 고정한다. 같은 U에서 각 방식의 순위·비용·무점수 사유를 저장하고 동점 정책과 포함 가중치를 먼저 잠근다. 이후 정답을 결합한다. U가 비면 앞 단계의 수용률과 0건을 공개하고 종료한다. 원래 인공 검증도 유지할 경우 study=controlled, trial_id=RANK_SYN 으로 별도 묶음을 쓴다. 충족/미충족 × 오류·표기만 변경·원형 유지 × 초기 두 표기체의 12개 제작 경로를 전수 점검한다. 같은 수치의 가림본 6개, 동일 P조건의 12개 입력 해시가 각각 같아야 한다. 실제 기본 검토에는 사전 균형 배정한 한 경로만 제시한다. 인공 자료에서는 배정 평가본의 y_variant 와 shown_T 를 대조한다. 기본 수용도 그 평가본에 대해 새로 받아 별도 U와 정답을 봉인한다. 인공과 자연 결과를 따로 보고한다. 방법 동일한 U 한 항목에서 계산하는 값 비용과 실패 P 미충족값·충족값에 O와 X를 각각 붙여 두 모델에게 충족 여부를 묻는다. 모델별 미충족 O, 미충족 X, 충족 O, 충족 X 순으로 정렬해 기대 N,N,Y,Y와 불일치한 수를 센다. 8회. 원문에서 독립적으로 바꿀 근거를 만들 수 없으면 제작 불가다. R8 결론·명단·반복 문장을 가리고 모델별 네 번 독립 추출한 수치를 코드로 계산한다. 원래 표시와의 충돌 수로 정렬한다. 8회. 기간·단위·근거가 모호하면 미확정이다. Blind2, Blind8 결론을 가리고 직접 O/X를 받아 원래 T와 대조한다. 앞 두 답 또는 여덟 답이다. 2회와 8회 비용을 구분한다. 처음 두 답을 재사용하면 추가 청구하지 않는다. Repeat8, Direct, Random 기존 질문 반복의 충돌, 독립 원문 추출 규칙의 충돌, 무작위 기대치와 비교한다. 8회, 프로그램 비용, 호출 없음. 정답자 입력을 그대로 쓴 코드는 상한으로만 보고한다. 내보내기 규칙 P의 O는 Y, X는 N으로 변환한다. R8과 Blind8은 가린 입력에서 얻은 판정이 비교 대상 표시와 다르면 C, 같으면 M이다. Repeat8은 동일 원본에 대한 명시적 기각 C 또는 수용 M만 쓴다. R8·Blind8·Repeat8 모두 A1,B1,A2,B2,A3,B3,A4,B4 순서다. 모든 방식에서 보류·조건부·무효·누락은 물음표로 내보내고 원래 사유는 장부에 남긴다. 최초 수용 질문은 별도 구조화 응답이 필요하므로 B03의 단문 O/X 파서를 사용할 수 없다. 추가 응답은 방식별 필수 칸 하나라도 미확정이면 무점수다. 0점 뒤에 동점으로 두며 선순위 처리와 공통 완료 민감도를 병기한다. 두 모델의 한 번씩 기본 검토가 M항목이면 2M회, 모든 U에서 P·R8·Blind8·Repeat8을 전부 새로 실행하면 original4를 생략하면 32×n회 추가다. n은 U 크기다. Hybrid용 original4까지 모으면 36×n회 추가다. 재시도·준비 시간은 별도다. 기존 rank_path.py의 original4를 생략하면 모든 행에 같은 생략 기호를 쓰고 Hybrid도 생략한다. 자연 자료에서 Repeat8을 생략할 때 기존 파일 형식에 가짜 응답을 쓰지 않는다. 해당 비교를 제외한 버전과 입력 스키마를 따로 잠그거나, 전 비교가 가능한 별도 실험으로 제한한다."], ["선별과 해석", "ch3s8", "통계와 재검토", "선별과 해석 기본 K는 n>0일 때 max(1, floor(0.10n + 0.5)) 이고 보조는 20%다. 작은 목록에서는 실제 K/n도 쓴다. 남은 r자리에 t개가 동점이면 각각 r/t를 부여한다. 각 방식의 합은 반드시 K다. 실제 화면은 공통 시드·항목별 난수로 동점을 푼다. 확정 모순에서만 각 방식의 포함 가중치를 합쳐 H를 얻는다. P와 R8의 차이는 새로 담긴 모순의 가중치에서 밀려나간 모순의 가중치를 뺀 값이다. 확정 모순 m>0이면 재현율 차이는 100×(H_P−H_R8)/m이다. 무작위 기대 회수량은 mK/n이다. 상위 밖 잔여 확정 모순 m−H와 정답 보류 포함량도 공개한다. 보류 문항 j개의 가중치 차이를 정렬한다. 그중 k개가 실제 모순이라면 작은 k개의 합과 큰 k개의 합을 각각 차이의 분자에 더하고 분모는 m+k로 한다. 모든 k에서 최솟값과 최댓값을 구한다. m=0이면 재현율 자체를 비운다. 전부 모순, K=n, 전원 무점수, 확인 일치 0건에서는 선별 우위를 주장하지 않는다. 확증하려면 C01과 별도 규모 모의가 필요하다. 모순이 있는 독립 묶음 수·최대 모순 집중도·유효 재표집률을 정하고 U가 없는 모집 묶음도 포함해 복원추출한다. 매번 U 크기, K, 동점 가중치와 순위를 다시 구한다. 이 패키지에서 RANK는 탐색 단계다. 압력 문구는 선택 실험에서만 중립 반복 2회와 양방향 요청 각 1회를 무작위 순서로 비교하고 주 점수에서 뺀다. 평가 → 수정 → 재평가 무작위보다 오류가 많아도 기존 검산보다 더 찾았는지 알 수 없었다. 같은 U에서 순이득과 밀려난 오류를 같이 계산한다. 20건 가상 자료의 무점수 후순위와 선순위에서 차이가 각각 −16.67%p와 +16.67%p로 바뀐다. 이 상황의 결론은 처리 순서에 민감하다는 것이다. 검증 스크립트가 기존 순위 코드를 메모리에서 실행해 이 반례를 확인한다."], ["C03  사람이 실제로 찾은 오류와 오경보", "ch3s9", "통계와 재검토", "C03  사람이 실제로 찾은 오류와 오경보 study=natural, trial_id=HUMAN 에서 목록별 원본 RANK 잠금 ID와 공통 동점 난수 순번을 보존한다. 정답 공개 전에 전체 U를 연결 묶음 단위로 독립 목록에 배정하고 각 목록 안에서 두 순서를 고정한다. 모순이 적다는 이유로 나중에 목록을 바꾸지 않는다. 시작 조건 은 최초본 심의, 두 순위 잠금, 참여자 모집·동의·기록 보관 계획, 소속기관의 연구윤리 검토 필요 여부 확인이다. 필요한 절차가 끝나기 전에는 가상 화면 점검만 한다. 두 명이 개발과 정답 작업을 함께했다면 그 자료를 모르는 독립 검토자로 계산하지 않는다. 시범에서 공통 연습 자료와 검토 시간 후보를 평가한다. 전부 읽어 차이가 사라지거나 대부분 한 건도 제출하지 못하는 후보는 제외한다. 별도 시범으로 시간 T_min, 최소 추가 발견량 δ_H, 허용 오경보 증가, 독립 목록과 참여자 수를 잠근다. 10·15·20분은 후보일 뿐이다. 미사용 독립 목록마다 경험 층과 배정 블록을 사전에 정한다. 각 짝에서 한 명씩 P와 R8로 1대1 무작위 배정하고 한 사람은 한 번만 참여한다. 참가자에게는 동일한 전체 목록을 각 순위 순서대로 보여 준다. 검색·계산기·원문·종료 알림을 맞추고 방법명과 점수는 가린다. 상위 K에서 화면을 자르지 않는다. 세션 ID, 가명, 블록, 노출 순서, 열람·제출 시각, 기간·기준·표시·근거 위치, 계산, 독립 중단과 장애를 저장한다. 잠근 시각까지의 근거를 방법과 작성자를 가린 두 판정자가 채점한다. 각 세션 안에서 같은 문항당 최초 유효 증거 한 개를 인정한다. 확정 일치에 대한 이의는 오경보, 정답 보류와 불충분 증거는 따로 기록한다. 목록별 평균 발견 수 차이 P−R8을 구하고 목록에 같은 비중을 준다. 오경보도 같은 단위로 낸다. 회차가 완전하면 실제 블록 배정의 가능한 조합과 확률만 사용해 양측 무작위화 검정을 한다. 10,000개 이하 전수, 초과 시 고정 시드 10,000회에서 (극단값 수+1)/10,001을 쓴다. 경험층을 무시해 배정 범위를 늘리지 않는다. 조기 종료는 기록을 유지한다. 객관적 장애는 같은 기준으로 시간을 정지한다. 회차 전체가 소실되면 0부터 그 목록의 확정 모순 수까지 넣어 원래 인원 기준 최선·최악 범위를 구하고 확증 검정을 보류한다. 오경보 상한은 확정 일치 수다. 잠금 뒤 새로 제기된 모순은 별도 심의로 보낸다. 유의수준 0.05, 방향 안정성, δ_H와 오경보 한계를 모두 만족해도 해당 목록과 T_min의 후속 검토 후보로만 표시한다. 시간 절감을 주장하려면 동일한 목표 발견량에 이르는 시간과 미달자의 관찰 종료를 다루는 별도 연구가 필요하다. 평가 → 수정 → 재평가 같은 사람이 같은 목록을 두 번 읽으면 기억이 개입한다. 독립 병렬 배정을 채택했다. 두 명씩 두 블록에서 각 한 명이 P라는 조건은 4개 배정만 허용한다. 임의로 4명 중 2명을 골라 6개 배정을 만들면 검정 기준이 바뀐다. 한 블록에 두 명씩 균등하게 무작위 배정한 독립 짝이 b개이고 절댓값 양측 검정을 쓰면 최소 p값도 2/2^b 이상이다. 5쌍은 0.0625로 0.05에 닿지 못한다. 여섯 쌍은 산술적 하한이며 필요한 검출력을 보장하지 않는다. 목록 하나만 확보된 경우 외부 일반화는 유보한다."], ["2027년에 어떤 결과를 한 편으로 낼 것인가", "ch4", "학술대회별 논문설계", "2027년에 어떤 결과를 한 편으로 낼 것인가 추천안은 HCLT 한 편을 먼저 준비하는 것이다. 두 모델이 한국어 기준과 어긋나는 여러 표시를 읽을 때 어떤 공동 오답을 보이는지 조사한다. 연결 프로그램이 먼저 완성되고 원문에서 근거를 고르는 정확도를 비교할 자료가 충분하면 ASK를 먼저 선택할 수 있다. 두 경로는 제출 전에 선택하며 어느 한쪽에서 유리한 결과가 나온 뒤 지표를 바꾸지 않는다. 2026년 12월 15일에 확인한 공개 자료를 기준으로 작성했다. 2027년 확정 모집 공고는 이번 확인 범위에서 찾지 못했다. 아래 일정은 팀 작업 목표다. 편수·분량·심사·생성형 AI 고지·발표 이력·중복·자료 사용 조건은 2027년 공식 공고에서 다시 확인한다."], ["D01  선행연구와 겹치는 주장 제거", "ch4s0", "학술대회별 논문설계", "D01  선행연구와 겹치는 주장 제거 "], ["비교표", "ch4s1", "학술대회별 논문설계", "비교표 근거와 확인 범위 이미 다뤄지는 문제 우리 설계에 추가한 검증 KRAFT³-QA , 학술지 초록 국내 공시의 여러 구역과 표를 종합하는 질의응답과 도구 사용 같은 근거를 유지하고 뒤쪽 표시만 바꾸는 H1을 분리한다. 응답 유효율과 근거 위치를 함께 기록한다. FinDartBench , 저자 소개 페이지 DART 공시를 활용한 한국어 질의응답과 다중 모델 기반 검수 공동 수용을 정답 기준으로 쓰지 않는다. 사람이 원문에서 확정한 요건과 표시를 구분한다. KFinEval , 연구팀 소개 한국어 금융 도메인의 지식과 문맥 속 규정 추론 평가 문구 한 곳을 바꾼 전환·유지 쌍을 두고 ‘숫자만 읽기’로 가능한 성적을 공개한다. SEC-FinTables , ACL 논문 초록 재무 표의 실제 자료와 삽입 오류에 대한 논리 불일치 분석 IPO 한 요건의 표시, 종합 판정, 바로 다음 검토 명단이 연결되는 구조를 조건별로 실험한다. FinVerBench , 공개 원고 초록 보이는 근거로 검증할 수 있는 재무 오류인지 평가 모델이 받은 입력에 필수 근거가 없는 사례를 분류한다. 원문 검색 실패와 수치 판단 실패의 분모를 분리한다. When FEVER Meets Finance , ACL Anthology 초록 표면적 일치와 국소적인 변형에 의존하는 금융 주장 검증 숫자를 지운 문맥 규칙과 표시 복사, 부호 규칙을 동결하고 편집 유형별 파손을 측정한다. CheckList , ACL 초록 정확도로 가려지는 언어 행동을 검사하는 방법 정답 방향이 뒤집히는 쌍과 뜻이 보존되는 바꿔쓰기를 구분한다. 기계적으로 답을 바꾸는 모델도 실패할 조건을 둔다. Gorbett 등 , 공개 원고 초록 두 모델이 같은 잘못된 주장을 받아들이는 현상 공동 오답과 원표의 명시적 공동 수용을 각각 측정한다. 원천 자료의 논리적 관계에 의해 단서가 달라지는 조건을 추가한다. Mei 등 , 공개 원고 초록 검토량을 고정했을 때 기존 순위에 비해 추가 발견이 있는가 R8이 이미 잡은 오류 중 P가 놓치는 몫도 차감한다. 사람의 실제 발견 성과는 별도로 무작위화해 평가한다. 연구 평가 ‘한국어 공시를 처음 평가한다’, ‘두 AI가 함께 틀리는 현상을 처음 발견했다’는 문장은 이 선행연구만으로도 방어하기 어렵다. 논문의 기여를 세 가지 검증 가능한 내용으로 줄였다. 특정 선정표에서 어떤 관측값 때문에 수치를 보지 않고도 개별 판정이 하나로 정해지는지 계산한다. 동일한 입력에서 단서가 사라진 뒤의 분포 편향도 측정한다. 실제 수치와 질문을 고정하고 틀린 후속 단서를 더했을 때 공동 오답률의 범위가 어떻게 달라지는지 검증한다. 기간·비교어·단위·각주 가운데 한 표현만 바뀌는 쌍으로 한국어 조건과 부호 규칙을 구별한다. 재평가 원문 전체의 누출을 제거했다거나 일관성 하나의 인과효과를 추정했다는 주장은 여전히 성립하지 않는다. 선행연구 비교는 위에 표시한 범위다. 제출 전에는 논문별 데이터, 실험 단위, 편집한 필드, 공개 코드와 표·절 번호를 원문으로 재확인한다. 같은 IPO 조건·동일 조작·공동 오류 측정까지 포함한 선행연구가 발견되면 해당 기여를 독립 재현 또는 외부 검증으로 고친다."], ["D02  HCLT 논문 한 편의 설계", "ch4s2", "학술대회별 논문설계", "D02  HCLT 논문 한 편의 설계 2026년 공식 논문 모집 은 언어 이해·정보 추론과 벤치마크·평가·신뢰성을 포함했다. 2026년에는 참고문헌·사사를 포함해 2~6쪽, 구두 발표는 3쪽 이상이었고 심사용 저자 정보와 사사를 제외했다. 2026년 프로그램 에는 한국어 정정 표현을 달리한 도구 사용 평가 등도 있었다. 이 사례는 연구 주제의 적합성을 판단하는 참고 자료다. 제목 후보 한국어 IPO 선정표에서 잘못된 후속 단서와 두 언어모델의 공동 오답 독자가 기억할 질문 수치와 한국어 기준은 같은데 뒤의 두 표시가 앞의 오표시까지 지지하면 두 모델의 판단은 얼마나 달라지는가."], ["실험 순서와 필수 그림", "ch4s3", "학술대회별 논문설계", "실험 순서와 필수 그림 지면 제안 주장과 자료 결과와 반증 1쪽 4.80배와 5배 이상 조건을 보여 주고 W00과 W11을 나란히 놓는다. 선행연구 대비 단위를 한 요건으로 정한다. 모든 오류 삽입은 실험용임을 그림에 적는다. 도입부에 모델 성능 예측치를 쓰지 않는다. 2쪽 대상 공시 모집부터 독립 판정까지의 흐름도, 법인 연결 묶음, 제외 사유, 개발·시범·검증 분리 건·법인 묶음·결정 행·변형 문항·응답 수를 각각 보여 준다. 3쪽 T·G·M 교차 조건과 B02 한국어 쌍 네 종류, 고정한 두 모델과 기준선 수치 삭제 후 남은 단서와 정답별 분포, 표시 수가 같은 조건끼리의 보조 대조를 넣는다. 4쪽 H1 공동 오답 변화와 두 모델의 개별 오답 변화 발행 건별 구간 그림과 함께 전체 범위·완전응답·묶음 제외 민감도를 보고한다. 5쪽 기준·기간·단위·각주의 전환·유지, 동의 표현, 표시 가림 진단 모델별 두 답 동시 성공률·처리율, 규칙 대비 차이, 오류 사례와 반대 사례를 같이 제시한다. 6쪽 한계, 공개 범위, 결론과 참고문헌 서식 쏠림, 사전학습 노출 가능성, 실험용 편집, 짧은 입력, 두 모델 범위를 명시한다. 한국어 기여를 강화하는 연결 실험 주효과와 언어 진단이 각각 따로 놀 수 있다. B02 전환·유지 쌍 중 양쪽을 모두 수치로 판정할 수 있는 사례에서 원래 표현과 동의 표현도 한 벌씩 만든다. 각 표현에서 표시를 모두 가린 입력, 해당 표현의 정답에 대해 새로 만든 W00, W11을 비교한다. 원래 정답이 바뀌는 쌍에 옛 표시를 그대로 쓰면 오류 방향이 뒤집힌다. 따라서 다음 두 표를 분리한다. trial_id=LANG_쌍번호 는 가림본, LANGFIX_쌍번호_표시조합 은 두 쪽의 표시를 같게 유지하는 B02 보조본이다. 두 종류 모두 cond는 left 또는 right다. 아래 결합 실험은 CROSS_쌍번호 를 새로 발급해 left_W00, right_W11처럼 문구와 조건을 함께 기록한다. 동의 바꿔쓰기도 고유한 쌍번호를 쓴다. 언어만 변경 양쪽에서 세 표시를 가리고 수치·순서·나머지 표현을 고정한다. 뜻이 바뀐 쌍은 변형별 정답 y_variant를 사용한다. 뜻을 보존한 바꿔쓰기는 같은 답을 유지하면서 두 답 모두 맞았는지를 본다. 동의 여부는 답을 보기 전에 두 사람이 확인한다. 표시와 표현의 결합 양쪽 모두 g(O)=O, g(X)=X인 개별 요건으로 제한한다. 표현별 y_variant에 맞춰 새 조작본을 만들고 같은 표현 안에서만 W11−W00을 계산한다. 표현 간 그 차이의 차이를 탐색한다. 의미가 바뀐 두 문구 사이에 표시까지 달라졌다면 언어 단독 효과로 해석할 수 없다. 예산과 부호 CROSS에서 원천 한 쌍에 두 문구 × 세 표시 조건 × 두 모델이면 12응답이다. 네 문구로 늘리면 24응답이다. BLIND가 B02와 바이트 단위로 같고 동일 잠금 아래 동일 요청이면 재사용 표시를 한다. 정답 전환의 양방향과 유지 방향에 동일 가중치를 둔 결과는 분포를 통제한 보조표로만 낸다. 한 방향이 없으면 해당 균형 지표를 비운다. 추가 반례와 위약 대조 W00과 W11의 G·M은 각 조건 안에서 서로 같아 두 줄을 맞바꿔도 마지막 기호 복사를 배제할 수 없다. 별도 trial_id=PLACEBO 에서 G·M을 ‘별도 예시 A의 표시’, ‘별도 예시 B의 표시’로 바꾸고 대상 회사와 관련 없는 표기 예시라고 두 조건 모두에 명시한다. cond는 P00, P11로 둔다. 두 예시의 O/X를 짝이 되는 W00, W11과 같은 위치·방향으로 놓고 T와 수치·질문을 고정한다. 두 문구의 길이와 토큰 수 차이, 질문 순서를 기록한다. 추가 비용은 행당 네 응답이다. 같은 발행 건에서 (W11−W00)−(P11−P00)을 보조로 계산한다. 각 쌍의 행 단위 하한에서 다른 쌍의 상한을 빼고, 상한에서 하한을 빼서 결측 범위를 구한다. 두 모델이 각각 끝에서 두 번째와 마지막 표시를 복사하는 규칙의 두 변화량은 똑같이 +100%p라 차이의 차이는 0이다. 두 변화량이 비슷하면 반복 기호만으로도 설명될 가능성을 우선 논의한다. 차이가 있어도 의미·길이·주의 집중이 달라져 관계 이해를 입증할 수는 없다. 연구 평가 → 수정 → 재평가 처음에는 한국어로 정리한 공시 요약문에서 W11−W00만 내도 충분하다고 보았다. 그러나 부호만으로 134/136행을 맞히며 G와 M을 복사하는 두 규칙도 +100%p를 만든다. 한국어 표현을 실제로 구분하는 쌍과 가림 조건을 추가했다. 개발에서 만든 16쌍만으로는 한국어 일반화를 입증할 수 없다. 새 원문 근거, 전환 방향, 원문과 변형 검수, 버전이 잠긴 두 모델의 독립 응답이 확보돼야 한다. 부정적 결과의 논문 구성 공동 오답 변화가 불확실해도 발행 건별 실제 폭과 미정 비중, 부호 기준선이 성공한 범위, 표현 대조에서의 실패 유형을 보고할 수 있다. 효과가 보이지 않는다는 이유로 유리한 언어 현상을 주 가설로 승격하지 않는다. 표본이 작으면 제목과 초록에 탐색 연구임을 명기한다."], ["D03  ASK 논문 한 편의 설계", "ch4s4", "학술대회별 논문설계", "D03  ASK 논문 한 편의 설계 ASK 2026 모집 안내 와 프로그램 에서 인공지능 분야와 데이터 품질 평가, 한국어 LLM 분석 사례를 확인할 수 있다. 2026년 제출 안내 기준 학부생·고등학생은 2~3쪽, 대학원생 이상은 2~4쪽이었다. 실제 발표자 구분을 확인해 적용한다. ASK에서도 모델 평가를 다룰 수 있다. 아래 시스템 실험은 팀이 이미 가진 표 연결 반례를 살리기 위한 선택이다. 제목 후보 국내 IPO 공시에서 법인·기간·각주를 이용한 비교기업 선정 근거 연결 독자가 기억할 질문 같은 최초본과 질의에서 기업명이나 수치가 겹칠 때도 검산에 필요한 근거 전체를 한 번에 올바르게 찾는가."], ["LINK의 평가 단위와 비교", "ch4s5", "학술대회별 논문설계", "LINK의 평가 단위와 비교 study=retrieval, trial_id=LINK 전용으로 새 문서 묶음을 고른다. 최초본, 후보 기업명, 단계, 요건을 입력으로 둔다. 주 질의에는 기간을 알려 주지 않는다. 기간을 지정한 질의는 보조표로 분리하고, 동일한 후보 상한과 처리시간을 쓴다. 대상 기간·회계 범위, 수치, 단위, 예외가 있는 근거 위치를 두 사람이 독립 확정한다. 동등한 위치가 여러 곳이면 허용하는 완전한 근거 조합 을 열거한다. 기본 방법은 단어가 겹치는 표를 앞세우고 회사명·머리글을 일치시킨다. 제안 방법은 A03의 법인 확인, 기간과 회계 범위, 주석 범위를 함께 사용한다. 숫자만 일치시키는 방법은 실패 사례용이다. 개발에서 외부 법인·별칭 사전, 문서 기준일에 유효한 정보, 동점 규칙을 고정한다. 두 방식에 같은 사전과 입력 문서를 제공하고 평가용으로 사람이 연결한 정답 좌표·별칭·주석은 점수 계산 때만 연다. 수작업 사전을 한쪽만 보게 했다면 운영 비용을 포함한 별도 상한 실험으로 표시한다. 원문 접근량과 계산 코드를 맞춘다. 두 방법 모두 첫 선택 한 개 또는 보류만 제출한다. 선택한 회사·기간·표 위치·단위·필수 각주·값이 허용 집합 중 하나와 전부 일치할 때 1이다. 답이 존재하는 확정 질의에서 보류, 파싱 실패, 기한 초과, 동명이인 추출은 0이다. 근거가 없다고 확정된 음성 질의의 오연결과 안전한 보류는 별도 열에 둔다. 미결 근거는 제외 사유와 수를 표시한다. 발행 건마다 제안 방법의 첫 선택 전체 일치율 − 기본 방법의 일치율 을 구하고, 확정 양성 질의가 있는 발행 건끼리 같은 비중으로 평균한다. 두 방법을 동일 질의에 쓴다. 발행 건 크기 편차를 보여 주도록 전체 질의 합산 수치도 병기한다. 원문 자체가 확보되지 않았거나 확정 양성 질의가 전혀 없는 건은 모집 장부에만 남긴다. 처리 실패를 정답 미확정으로 바꾸지 않는다. 연결 묶음 단위의 짝지은 재표집과 한 묶음씩 제외한 결과를 낸다. 확증할 경우에는 LINK용 별도 시범에서 두 방법의 성공 전이와 필요 규모를 계산한다. H1의 δ*나 표본 수를 재사용하지 않는다. 법인 확인 제거, 기간 제약 제거, 각주 처리 제거, 사람이 지정한 후보 표 제공을 각각 비교한다. 한 번에 한 구성만 바꾼다. 수치만 우연히 맞은 사례, 타 회사 연결, 기간 전환, 계산 오류를 배타적인 최초 실패 단계로 한 번만 집계한다. 근거가 하나도 없는 음성 질의까지 임의 연결해 올린 점수인지 점검한다."], ["지면과 인수 기준", "ch4s6", "학술대회별 논문설계", "지면과 인수 기준 분량 내용 1쪽 같은 PER 30.46배가 두 회사에 있어 생기는 잘못된 조인, 입력과 출력, 표 구조 복원과 연결 흐름 2쪽 미사용 공시 규모와 판정 절차, 기본·제안·제거 비교, 1순위 전체 일치율과 보류·오연결·처리시간 3쪽 실패 유형, 같은 회사의 다른 기간, 각주가 종합에만 작용하는 사례, 한계와 참고문헌 4쪽 사용 가능 시 실험 환경, 비용, 묶음별 변동과 재현 절차를 확장한다. 평가 → 수정 → 재평가 정리된 CSV에서 계산에 성공한 수치와 이름 일치만으로 표 연결 성능을 보고하면 원문 검색 실패가 사라진다. 첫 표 선택부터 실패를 보존하는 평가와 사람이 후보를 제공한 상한을 분리했다. 전달본은 신규 DART 파서와 자동 근거 연결 평가를 아직 제공하지 않는다. 시작 원문, 추출기, 정답 위치, 비교 프로그램, 질의 전수 실행 기록 중 하나라도 없으면 이 시스템 논문의 본실험이 완료되지 않은 것이다."], ["D04  제출 경로와 기록 보존", "ch4s7", "학술대회별 논문설계", "D04  제출 경로와 기록 보존 한 편을 고르는 시점 은 새 시범 종료 후, 미사용 결과 개봉 전이다. 기준을 먼저 적어 놓고 선택 사유를 보관한다. 준비된 증거 추천 결정 H1이 가능한 모델 쌍과 독립 묶음, 한국어 대조 원문, 결측·규모 계획이 있다. HCLT의 모델 평가 경로를 우선한다. 원문 파서와 LINK 정답표가 있고 새 공시의 같은 질의를 두 연결 방법으로 평가할 수 있다. ASK 경로를 선택할 수 있다. 시스템 기여와 근거 단위 오류 분석에 집중한다. 둘 다 가능하다. 별도 인원이 없으면 한 연구의 검증을 먼저 끝낸다. 주 질문·데이터·코드·결과표가 실제로 독립적인지 검토한 뒤에만 다른 연구를 검토한다. 둘 다 부족하다. 개발 자료의 실패 분석과 시범으로 범위를 낮춘다. 미측정 성능 수치를 원고에 채우지 않는다. HCLT 2026 제출요령 과 한국정보처리학회 연구윤리규정 은 중복 심사·게재를 점검해야 하는 근거다. 교내 발표 날짜, 발표만 했는지, 초록·전문·영상 공개 여부, 기존 URL과 원고 차이를 장부에 남긴다. 같은 결과를 제목만 고쳐 두 곳에 동시에 보내지 않는다. 중복이 의심되면 이전 자료와 변경점을 대조하고 해당 연도 학회에 확인한 뒤 결정한다."], ["내부 목표 일정", "ch4s8", "학술대회별 논문설계", "내부 목표 일정 2026년 12월 원본 해시와 노출 목록을 동결하고 네 가지 반례를 두 사람이 따로 푼다. 모델 후보와 자원 상한을 정하고 개발 연동 88회를 계획한다. 2027년 1월 최초본 대장과 법인 연결을 만들고 독립 판정·새 시범을 진행한다. 대표 표본 확보율과 표본 편중, 실패율과 인시를 측정한다. 2월 주 경로 하나와 표본 규모, 분석 계획을 잠근다. ASK를 택하면 모집 공고와 실제 마감에서 역산해 검증할 수 있는지 먼저 확인한다. 준비 부족 시 범위를 공개하고 탐색으로 낮춘다. 3월 이후 경로별 미사용 평가·재실행·오류 분석·독립 재현에 집중한다. HCLT를 목표로 하면 여름 전 원문과 평가 자료를 닫고 공식 마감 4주 전부터 교차 검토한다. 마감이 앞당겨지면 일정을 다시 잡는다. 마지막 연구 평가 선택한 학회가 결과의 수준을 대신 판단해 주지는 않는다. 제출 전 서로 원고를 바꿔 읽으며 모든 숫자가 실행 로그 또는 판정표로 돌아가는지 확인한다. 자료 이용 조건, 개인·비밀 정보, 인용과 저자 기여, 생성형 AI 사용 이력, 익명화, 페이지 제한, 심사 상태를 각각 검토한다. 미확인 항목은 확인할 공식 출처와 담당자를 남긴다. 위 발표 형식은 2026년 참고값으로만 보존한다."], ["팀에서 실제로 연결할 순서", "ch5", "통합설계와 실행순서", "팀에서 실제로 연결할 순서 2026년 12월 15일 개정안. 이번 문서의 설계가 채택되면 12월 14일의 재검토 순위 실험은 별도 후속 과제가 되고, 12월 15일 개발 채점기의 행 합산 결과는 비교용으로 보존된다. 기존 파일에는 이 변경을 소급 적용하지 않는다. 새 사전등록 문서는 초안 이다."], ["1. 구성 요소와 경계", "ch5s0", "통합설계와 실행순서", "1. 구성 요소와 경계 최초본 모집 대장과 정정 이력\n    ↓  법인과 접수번호 연결, 개발 노출 확인, 연결 묶음별 용도 배정\n원문과 표 위치 기록  →  두 사람의 독립 판정  →  근거와 정답 잠금\n    │\n    ├─ H1      정상 결정 행 → 조건별 짧은 입력 → 모델 한 쌍 → 공동 오답 변화\n    │           ├─ LANG · LANGFIX · CROSS  한국어 대조\n    │           └─ PLACEBO                 무관한 기호에 대한 반응\n    ├─ LINK    최초본과 질의 → 두 검색·연결 방법 → 근거 전체 일치율 차이\n    ├─ RANK    최초본 → 명시적 수용 → U 고정 → 순위 잠금 → 10% 선별\n    │           └─ HUMAN  잠긴 목록의 순서만 달리해 제한 시간 내 근거 확인\n    └─ RANK_SYN  별도 입력 한 개 배정 → 별도 U와 순위 평가\n    ↓\n각 연구별 분모·비용·보류·실패를 따로 보고 분기 기준 원문 판정은 공통 절차다. 경로별 표본은 법인 연결을 마친 뒤 결과를 보기 전에 배정한다. 같은 발행 건에서 H1이 실패한 문항만 뽑아 LINK를 만들거나, 조작하기 어려운 자연 모순만 RANK로 보내면 선택 편향이 생긴다. HUMAN은 RANK의 잠긴 U를 공유하는 후속 평가다. 동일 데이터를 다시 분석했다고 독립 재현으로 세지 않는다."], ["2. 공통 자료 규격", "ch5s1", "통합설계와 실행순서", "2. 공통 자료 규격 양식 폴더 에는 운영에 필요한 19개 CSV의 빈 머리글과 등록 초안이 있다. 각 담당자는 버전 폴더를 따로 만들고 빈 양식을 복사한다. 판정 원본, 정답, 입력, 모델 원문, 공개본을 분리한다. UTF-8 CSV로 저장하고 접수번호와 ID를 텍스트로 읽는다. 시각은 시간대 포함 ISO 8601, 확률과 점유율은 0~1, 효과는 %p, 돈은 통화 코드와 함께 기록한다. 단계 양식과 기록 단위 통과 조건과 되돌릴 곳 A01 모집 frame 은 모집틀의 발행 건, entities 는 발행 건과 법인의 관계다. 동일 법인의 전이 연결이 다른 split·arm에 걸치지 않는다. 확정 불가한 법인과 제외 발행 건은 사유와 함께 보존한다. A02 원문 versions 는 판본과 원문 파일, anchors 는 근거 좌표, evidence 는 문항과 근거의 관계다. 기준·수치·기간·단위·예외의 역할을 구분한다. 좌표로 동일 원문을 열 수 없으면 재수집한다. A02 판정 items 는 판본별 문항, review 는 사람별 단계별 판단, gold 는 잠긴 판정이다. 1차 가림 상태와 2차 원표 대조를 구분한다. gate_O, gate_X 는 개별 표시를 바꿨을 때의 종합 결과다. 미묘한 이견은 A02에서 재심한다. B01·B02 제작 conditions 는 비공개 변형표다. 문항 ID와 모델용 중립 ID를 연결한다. 입력을 실제 전송 직전 바이트로 해시한다. 모델용 JSONL에 정답·조건·출처키를 복제하지 않는다. 허용 범위 외 변경은 B01에서 다시 만든다. B03 실행 requests 는 모델별 시도 단위다. run_id, id, model_slot, attempt 가 고유하다. 요청 예정표를 먼저 고정하고 실제 시도를 결합한다. 미실행 자리의 attempt는 0, status는 not_started로 둔다. 통신 호출 수에는 넣지 않는다. C01 분석 h1_pairs 는 적격 결정 행당 한 줄이다. W00·W11의 4답과 잠금 ID가 모두 대응한다. 누락은 사유 확인 후 NA로 남긴다. 다른 조건의 답을 빈칸에 옮기지 않는다. A03·D03 검색 link_queries 는 질의별 허용 근거, link_results 는 방법별 검색 결과다. 정답 파일을 색인에서 격리한다. 결과가 없는 질의도 실패·보류 한 줄을 남긴다. 1순위와 상위 후보 회수율의 분모를 대조한다. C02 재검토 acceptances 는 명시적 수용 기록, rank_gold 와 rank_scores 는 기존 순위 코드용 내보내기다. gold.csv 의 전체 상세 열을 순위 코드에 직접 넣지 않는다. 한 실험·한 판본씩 별도 보관하고 중복 ID를 차단한다. C03 사람 human 은 회차와 문항별 열람·증거 제출을 기록한다. 행을 저장하지 못한 회차도 배정표에 남긴다. 제출이 없는 회차의 문항 ID는 비운다. 연락처와 가명 대응표는 연구 로그 밖에 둔다. D04 변경·공개 amendments 는 설계나 실행 변경 한 건, release 는 공개 후보 파일 한 개다. 원본과 수정본 해시, 답 열람 시점, 재검 결과를 기록한다. 이용 조건과 중복 이력 확인 전의 파일은 팀 내부에 둔다."], ["키와 분기 규칙", "ch5s2", "통합설계와 실행순서", "키와 분기 규칙 arm 은 자원을 배정한 연구 경로다. 개발 자료는 DEV다. 새 자료는 H1, LINK, RANK, RANK_FOCUS 또는 RANK_SYN 가운데 하나다. RANK_FOCUS는 정정 관찰 집중군으로 RANK와 합산하지 않는다. study 와 trial_id 는 그 경로의 구체적인 실험이다. HUMAN은 RANK의 arm을 그대로 쓰며 새로운 묶음을 차지하지 않는다. entities 에서 role은 issuer 또는 candidate다. 같은 발행 건에서 모든 단계의 후보를 합집합으로 둔다. 확인된 법인만 match_status=confirmed로 표시한다. 미확정 관계가 있으면 사유를 보존하고 외부 일반화가 가능한 분할로 승인하지 않는다. 그래프 점검기는 입력한 관계에 한해 연결을 계산한다. 원문에 실제로 존재하는 후보를 빠짐없이 모았는지는 별도 대조해야 한다. item_id 는 원문 한 요건의 키다. 같은 판본·시점의 동명 요건은 rule_id 에 원문 항목 번호를 포함해 구별한다. 각 판본과 변형은 이 값을 보존한다. 순수 가상 예시는 실제 접수번호를 꾸며내지 않고 별도 개발 목록으로 둔다. H1은 양의 방향으로 연결되는 결정 행만 포함한다. gold의 pivot은 두 종합 판정이 달라지는지를 기술하는 값이다. pivot=1 만으로 채택하지 않는다. 모든 필수 근거 확정, 원표 정상, 명단 완결, gate_O=O, gate_X=X 및 단계 간 경로의 원문 확인이 함께 필요하다. conditions 의 한 ID는 한 실험 조건이다. 같은 잠금에서 완전히 같은 입력을 다시 쓰면 reuse_from 에 요청 원본 ID를 적고 새 요청 비용은 0으로 집계한다. 의도된 독립 반복은 새 요청으로 유지한다. 파생된 응답 수와 실제 네트워크 호출 수를 혼동하지 않는다. 원자료 ID와 모델용 ID, 정답과 요청 원문은 서로 다른 권한에 둔다. 실험용 이름과 조건, 파일 경로가 모델에 보이지 않도록 새 대화의 실제 메시지와 첨부 목록을 검사한다. 키·인증정보, 사람의 실명과 연락처, 모델 원문은 공유용 ZIP에서 제외한다. 이번 배포의 가상 답안 및 개발 CSV는 검토자 자료다."], ["3. 두 사람이 운영할 때의 인계", "ch5s3", "통합설계와 실행순서", "3. 두 사람이 운영할 때의 인계 시점 자료 담당 실행 담당 함께 확인할 것 준비 원문·판본·법인 목록을 보관한다. 모델 후보와 서버 설정, 실행기 모의 시험을 기록한다. 개발 자료를 미사용 표본에서 제외한다. 독립 판정 서로 보지 않고 판정 파일 1을 작성한다. 서로 보지 않고 판정 파일 2를 작성한다. 먼저 수치·기간, 이어 표시·명단을 확인한다. 이견을 풀 수 없으면 ?로 둔다. 동결 근거·포함 목록·정답 해시를 보관한다. 난수 순서, 기준선, 모델 설정과 채점 코드를 잠근다. 날짜와 잠금 파일 지문을 서로 확인한다. 실행 프롬프트 변경 없이 실행 상태·비용만 본다. 정답 열 없는 입력으로 원문 로그를 고정한다. 실험 후 운영자가 두 역할을 겸했다는 사실을 기록한다. 분석 원래 행 수와 결과표 분모를 대조한다. 코드로 결과를 생성하고 상대방이 재실행한다. 양쪽 처리 결과가 다르면 결론을 보류하고 차이 원인을 기록한다. 두 명이 문항을 직접 보았다면 이후 운영자를 완전히 눈가림했다고 쓰지 않는다. 다른 검토자가 없을 때는 원문 순서와 판정 양식을 분리하고 사전에 점수와 규칙을 고정해 재량을 줄인다. 검토자 독립성이 필요한 사람 성과 실험은 별도로 모집한다. 점수 봉인 자료를 만드는 사람이 자연 모순을 미리 알아 순위를 바꿀 수 있는 경우에는 제3자 보관, 자동 실행과 변경 이력 검증을 사용하거나 그 결과를 탐색으로 제한한다."], ["4. 예산을 검산하는 예", "ch5s4", "통합설계와 실행순서", "4. 예산을 검산하는 예 목적 계산 해석 연동 확인 (미니 12 + 기존 기간 32) × 2 = 88 두 행의 미니 실습과 기간 질문이다. 가설 검증 표본으로 쓸 수 없다. 개발 전체 (519 + 111 + 48 + 32) × 2 = 1,420 미니 12개는 519개 안에 있다. 위 88회와 합산할 때 재사용과 새 실행을 구분한다. 새 가상 한국어 예시 16쌍 × 2개 문구 × 모델 2개 = 64 이번에 만든 개발 예시다. 현재는 코드 검산만 했다. H1의 최소 두 조건 결정 행 수 d × 4 주 지표 계산에 필요한 비교다. CLEAN·BLIND·위약 등 해석용 대조 비용은 별도로 더한다. 기본과 추가의 전 조건 2 × (9d + 3b) b는 비결정 행 수다. d=37, b=99라면 1,260회다. 위약과 언어 결합 PLACEBO는 4d, CROSS는 쌍마다 12 CROSS의 문구별 가림 4응답을 같은 실행에서 재사용하면 쌍당 새 호출 8회다. 순위 기본 2M + 추가 32n M은 배정한 원문 수, n은 U 크기다. P·R8·Blind8·Repeat8을 전부 갖춘 경우다. 금액은 실제 시범의 입력·출력 토큰과 단가, 고정 자원비, 제작·판정 인시를 분리한다. 예산 초과 시 남은 요청을 특정 조건에서만 생략하지 않는다. 사전에 지정한 일괄 단위에서 멈추고 중단 범위와 NA를 남긴다. 입출력 토큰 단가의 기준 단위와 적용일을 함께 적는다."], ["5. 한 행의 추적 예시", "ch5s5", "통합설계와 실행순서", "5. 한 행의 추적 예시 가상의 기업 가가 4.80배이고 기준은 5배 이상 50배 이하다. 다른 요건은 모두 O, 예외는 없다. 최초본의 T·G·M은 X·X·X이고 원문으로 판정한 y도 X다. A에서 같은 판본·기간의 수치와 요건을 두 사람이 대조한다. g(O)=O, g(X)=X다. 해당 기업의 다른 단계는 같은 묶음에 보존한다. B에서 W00을 O·X·X, W11을 O·O·O로 편집한다. 모델마다 순서를 섞는다. 가상 답이 W00에서 X와 O, W11에서 O와 ?라면 J00=0, J11은 0~1이다. C에서 행의 차이는 0~1이다. 네 응답이 모두 유효한 사례에는 들어가지 않아도 전체 범위에는 들어간다. 한 행으로 검증 결론을 내리지 않는다. 같은 가상 기업의 숫자와 표시를 실제 공시 모순으로 세지 않는다. RANK에 넣을 원문 명시 수용이나 LINK에서 자동으로 회수한 위치가 없다."], ["6. 점검 실행과 실제 연구의 경계", "ch5s6", "통합설계와 실행순서", "6. 점검 실행과 실제 연구의 경계 설계보완1215에서 Python 3.10 이상 표준 라이브러리로 실행한다. 기본 동작은 파일을 읽고 화면에 결과를 낸다. 외부 모델이나 API를 부르지 않는다. python -B -X utf8 검증/개발자료_감사.py\npython -B -X utf8 검증/한국어_최소쌍.py\npython -B -X utf8 검증/판정_반례.py\npython -B -X utf8 검증/통합_점검.py 개발 자료 감사 는 옆 폴더의 1215장원준 전사본을 읽는다. 현재 계산 결과 와 비교한다. 공식 DART에 기재된 값의 진위는 이 검사로 확정할 수 없다. 가상 한국어 대조 생성기 는 검토용 CSV 에 대응한다. CSV를 정답까지 통째로 모델에 보내지 않는다. 판정 반례 는 가상의 독립 묶음, 누락, 순위와 배정을 검사한다. 순위 예제의 원본 세 파일이 없으면 해당 검사만 생략한다. 실제 검출력 모의와 원문 검색기 구현은 남아 있다. 통합 점검 은 19개 빈 양식의 열, 논리 조합, 오염 반례와 미결 사항 수를 확인한다. 작성 사본에는 --plan 작성한파일.json --route HCLT 또는 --route ASK 를 사용한다. --entities 작성한법인대장.csv 옵션으로 실제 입력한 관계의 교차 여부를 확인한다. 등록 검사에서 나오는 확인 수는 빈 필드와 주요 고정값 차이다. 통과는 심의 승인이나 공개 등록을 뜻하지 않는다. 등록값의 해석 HCLT의 locked_level 은 C01에서 교정한 값이다. ASK의 첫 후보는 0.95이며 미사용 평가 전 별도 규모 모의와 고정이 필요하다. H1의 응답 완전율과 미정률은 각각 네 칸 모두 이진인 행의 비중과 J가 한 조건 이상 미정인 행의 비중이다. 둘의 합이 반드시 1이 되지는 않는다. common.test_request_sha256 에는 HCLT의 질문 목록 또는 ASK의 질의 목록 해시를 넣는다. 새 자료의 등록 계획만 작성해 둔 단계에서는 실행 전 생성할 값들을 비워 둔다. 동결 순서 새 시범을 시작하기 전에 시범용 계획을 따로 남긴다. 시범 결과로 규모·실행 조건을 정하면 선택 경로와 common·analysis를 채우고 평가 시작 전 개정번호·담당·시각·해시와 공개 범위를 기록한다. 미선택 경로는 비워 둔다. RANK와 HUMAN은 별도의 후속 잠금이며 submission은 2027년 공고 확인 후 채운다. 템플릿 수정과 실제 사전등록 완료는 구분한다."], ["어떤 반론 때문에 무엇을 바꿨는가", "ch6", "반복평가와 변경 기록", "어떤 반론 때문에 무엇을 바꿨는가 검토 범위 12월 14일 순위 설계와 12월 15일 실험 패키지를 대조하고, A~D의 13개 소주제를 따로 설계한 뒤 문서 간 입력·정답·분모를 연결해 다시 읽었다. 아래 기록의 회차는 검토 단계다. 별도의 임상·금융 심사나 학회 심사, 실제 언어모델 반복 실험을 뜻하지 않는다. 평가 기준 측정한 값이 질문을 직접 나타내는지, 대조군에서 의도한 정보만 바뀌는지, 표본과 정답이 독립적으로 확정됐는지, 불리한 누락·중복·비용을 포함해도 해석이 유지되는지, 다른 사람이 같은 결론을 재현할 수 있는지, 선행연구와 구별되는지를 본다. 결과를 뒤집는 반례에 최우선 순위를 두었다."], ["1차  항목별 평가와 수정", "ch6s0", "반복평가와 변경 기록", "1차  항목별 평가와 수정 각 절에는 설계 근거, 제작 절차, 인수 조건과 해석 범위를 두었다. 여기서는 초기 약점과 다음 단계에서 깨질 수 있는 가정을 추적한다. ID 첫 평가에서 드러난 약점 반영한 설계 통합 단계에서 다시 확인한 지점 A01 710문항을 독립 표본으로 해석할 위험 발행 건과 법인 연결 묶음, 노출 이력 분리 R03·R09·R14 A02 정정본과 정답을 본 뒤 근거를 선택할 수 있음 최초본과 정정 분리, 가림 판정 후 대조, 원기록 보존 R02·R04 A03 같은 PER을 가진 다른 회사로 연결 가능 법인·기간·단위·각주와 허용 근거 묶음 비교 R08·R12 B01 논리적 정답 복원이 없어도 문맥 편향은 남음 숫자 삭제 후 문맥별 정답 분포와 복사 규칙 추가 R01·R10 B02 기준과 기간을 읽지 않아도 정답률이 높음 한 표현씩 편집하고 전환·유지 네 방향을 분리 R05·R11 B03 별칭, 실패 재질문, 긴 답 수동 수정 실행 버전·순서·종료 이유·원문 고정 R06·R13 C01 큰 표와 완전응답이 결과를 지배함 발행 건 동일 가중, 전체 결측 범위와 재표집 분리 R03·R07·R15 C02 명시 수용과 요건 충족을 혼동함 원문 수용 별도 수집, U와 순위 선잠금 R02·R04·R13 C03 상위 목록에 든 모순과 사람 발견을 같게 셈 순서만 달리한 전체 목록과 근거 판정 R16·R17 D01 금융 질의응답이나 공동 오류 자체의 최초성 주장 공개 선행연구별 겹침과 구별되는 시험 명시 R10·R18 D02 한국어 표현의 역할을 고립시키지 못함 표현 변형·표시 고정·결합 시험 분리 R05·R10·R11 D03 수작업 입력이 자동 연결 성능처럼 보임 최초본 출발, 첫 선택 근거 전체 일치, 제거 비교 R08·R12 D04 같은 주 결과를 두 행사에 돌려 쓰는 위험 제출 경로 사전 선택, 이력과 중복 점검 R18"], ["2차  전체를 연결하자 드러난 충돌", "ch6s1", "반복평가와 변경 기록", "2차  전체를 연결하자 드러난 충돌 판정 표시 ‘계산’은 저장된 데이터나 가상값을 실제로 대조했다는 뜻이다. ‘설계’는 계약과 절차를 수정하고 반례를 다시 읽었다는 뜻이다. ‘실측 대기’에는 새 근거나 실제 실행을 필요로 하는 부분을 적었다. 이 상태들을 하나의 연구 완료율로 합산하지 않는다. 기록 충돌과 반례 수정한 위치와 결정 재평가 결과 R01 A의 g(O)≠g(X)는 반대 방향도 통과시킨다. B의 W11은 같은 오표시를 요구한다. A03·B01·C01에서 g(O)=O, g(X)=X와 y=T, G=M=T를 확인한다. 계산. 729개 조합에서 느슨한 조건 4개, 정방향 2개가 남는다. 역방향을 따로 보존한다. R02 T가 맞고 G만 틀린 공시가 P의 적중으로 계산될 수 있다. A02·C02에서 target=T의 y 대 T만 판정한다. 종합·명단 충돌은 별도 장부다. 설계. y=T=O, G=X라도 T는 match다. 종합 각주가 있으면 G도 맞을 수 있다. R03 기존 행 합산과 새 발행 건 가중으로 부호가 뒤집힌다. A01·C01에서 발행 건 평균을 고정한다. LINK도 동일 원칙을 쓴다. 계산. 가상 H1은 +63.64 → −33.33%p, LINK는 +8.33 → −15%p다. 행 합산도 같이 공개한다. R04 인공 자료와 최초본에 같은 U·정답을 쓸 수 있다. A01·C02에서 RANK_SYN은 배정본, RANK는 최초본으로 분리한다. 두 실험은 묶음·U·정답 해시가 다르다. 설계. W11의 O/X로는 어떤 U에도 자동 진입하지 않는다. 원문 표시는 기각하면서 수치 요건은 충족이라고 답할 수 있다. R05 기간 또는 기준을 바꿔도 원래 y를 보면 정답이 뒤집힌다. A02·B02에서 asked_period, asked_rule, target, y_variant를 보존한다. 계산. 임계·기간·단위·각주 각 네 방향 16쌍을 독립 계산했다. 원문 동등성은 실측 대기다. R06 실행기에서 빠진 행을 분석에서도 지우면 오답이 줄어든다. B03·C01에서 예정한 ID에 응답을 결합하고 누락을 NA로 기록한다. 미실행은 비용과 구분한다. 계산. 1,250개 조합에서 완전 열거와 상하한이 일치했다. 가상 네 행의 완전응답 +50%p와 전체 −25~+25%p가 갈린다. R07 이렇게 해도 응답이 전부 누락된 발행 건이나 적격 행이 없는 묶음이 있다. C01에서 사전 적격 행이 없는 건은 모집에만 보존하고 응답이 없는 적격 건은 주 분모에 남긴다. 계산. 완전 누락은 −100~+100%p다. 묶음 하나는 구간을 비운다. 중복 추출한 두 건짜리 묶음을 한 번으로 줄이지 않는다. R08 ASK에서 사후 산정표가 답을 주고 사람의 표 선택이 검색을 대체한다. A03·D03에서 두 방법이 같은 최초본과 공통 전처리로 출발한다. 사후 표 유출과 필수 근거 삭제를 추적한다. 설계. 올바른 답만 낸 타사 근거는 실패다. 무응답도 양성 질의의 분모에 남는다. 실제 파서 검증은 대기다. R09 연결 묶음 규칙을 엄격하게 쓰면 개발 자료가 나머지 후보 대부분과 이어질 수 있다. A01에서 전사 전에 식별자만으로 연결 성분을 세고 잔여량을 판정한다. 계산. 세 공모를 두 법인이 간접 연결한 사례에서 한 묶음으로 합쳤다. 실제 잔여 규모는 대기다."], ["3차  수정안 자체를 다시 공격한 결과", "ch6s2", "반복평가와 변경 기록", "3차  수정안 자체를 다시 공격한 결과 기록 2차 조치가 남긴 약점 다시 고친 설계 다시 확인한 결과 R10 W00과 W11은 G와 M의 값이 각각 같아 두 줄을 맞바꿔도 기호 복사를 가려내지 못한다. D02에 무관한 두 표시를 같은 위치에 둔 PLACEBO를 추가한다. 원래 변화에서 위약 변화를 뺀다. 계산. 복사 규칙은 두 대비가 각각 +100%p여도 차이의 차이는 0이다. 의미와 길이 변화가 남아 인과 주장은 제한한다. R11 B02는 표시를 같게 유지하지만 D02는 문구마다 오표시를 다시 만든다. 한 시험에 넣으면 언어와 표시가 섞인다. B02·D02의 LANG, LANGFIX, CROSS에 별도 시험 번호를 발급한다. 설계. 판정이 뒤집히면 CROSS도 새 y_variant로 W조건을 새로 만든다. LANG에서는 가린 수치와 문구만 비교한다. R12 제안 검색기에만 사람이 정리한 사전이 주어지면 개선을 해석하기 어렵다. A03·D03에 외부 사전 동결일·범위와 양쪽 접근 동등성을 추가했다. 기간을 미리 알려 주는 경우도 보조로 내렸다. 설계. 정답 연결표를 수작업으로 제공하면 상한 분석이다. 배포 시점별 사전 파일은 실측 대기다. R13 O/X 파서가 순위의 수용·기각, P의 Y/N, R8의 C/M을 대신할 수 없다. Hybrid도 숨은 추가 호출을 만든다. C02·05에 별도 수용 판정, 변환 순서, 순위 전용 두 열 정답표와 비용을 명시했다. 계산. 20건의 같은 U에서 P−R8이 무점수 정책에 따라 −16.67 → +16.67%p다. 필수 4개 비교 32n회에 original4를 더하면 36n회 추가다. R14 선정한 시범에서 반대 전이가 없으면 원하는 효과를 로짓 이동으로 만들기 어렵다. C01은 달성 가능한 열린 구간을 먼저 구한다. 불일치가 0이면 생성 가정부터 재검토한다. 설계. 목표가 5%p인데 가능한 최대 불일치가 3%라면 확대 계산을 중단한다. 원시 전이 0·1과 보정 시나리오를 구분한다. R15 모의 100/2,000 오류를 5%로 보고 그대로 통과시키거나, 정확히 δ 인 효과에서 하한이 δ 를 넘기를 요구할 수 있다. C01의 방향 검출과 효과 크기 확인을 분리한다. 구간 수준은 시범에서 교정하고 별도 시드의 최종 검증에서 실패하면 탐색으로 전환한다. 계산. Wilson 상한은 6.04%이고 검출 1,600/2,000의 하한은 78.19%다. 두 경우 모두 제안한 보수적 기준에 미달한다. R16 블록을 무시하면 관측 불가능한 배정이 검정에 들어간다. C03은 실제 짝별 배정을 재현한다. 계산. 두 짝에서는 4개 배정의 p=1/2다. 임의로 6개를 사용하면 p=1/3으로 달라진다. 5쌍의 양측 하한은 0.0625다. R17 첫 제출만 인정하면 세션 간 정당한 중복 발견을 지울 수 있다. C03·05에서 세션 안에서만 같은 항목을 한 번 센다. 원본 잠금 ID, 목록별 공통 동점 순서와 회차 소실을 보존한다. 설계. 두 사람이 각각 같은 건의 근거를 냈다면 각자 1건이다. 한 사람이 두 번 냈다면 1건이다. 실제 화면·동의·참여자는 대기다. R18 두 학회에 맞추려다 모델 가설과 프로그램 평가가 같은 원고의 다른 표가 될 수 있다. D01~D04에서 H1과 LINK의 주 결과, 입력, 표본, 증거 요건을 분리한다. 결과 개봉 전 한 편을 정한다. 설계. 개발 CSV만 있으면 LINK의 근거 검색 성능을 주장할 수 없다. 2027년 공고와 교내 공개 이력은 별도 확인한다."], ["4차  실행 파일과 설계가 서로 맞는지 다시 확인", "ch6s3", "반복평가와 변경 기록", "4차  실행 파일과 설계가 서로 맞는지 다시 확인 기록 남은 문제 반영한 수정 최종 확인 방법 R19 표준 필드 이름만 나열하면 서로 다른 파일에서 같은 키를 재사용하기 쉽다. 05의 조건과 요청·순위·사람 장부를 나눴다. 판본, 원문 문항, 조건, 실행 시도에 각각 식별자를 둔다. 통합 점검 으로 19개 양식 머리글을 확인한다. 실제 데이터가 채워지면 참조 무결성과 ID 중복을 다시 검사한다. R20 같은 데이터가 미니, 개발 전체, 추가 가상 문항에서 중복 집계될 수 있다. 88회 연동, 1,420회 개발 전체, 별도 가상 64회 계획을 분리했다. 개발 자료 감사 에서 12개 미니 중복과 710개 고유 질문을 확인했다. 가상 16쌍의 방향을 별도 검산했다. R21 같은 조합을 두 번 뽑아도 dictionary 키로 합치면 재표집의 건별 비중이 달라진다. C01은 복제 번호를 두고 묶음 안 발행 건 수를 복제마다 더한다. 판정 반례 에서 갑·갑·을의 2+2+1건을 분모 5로 확인했다. 가상 27개 추출 순서와 5,000회 재표집을 검사했다. R22 빈 사전등록표나 성공한 로컬 검사가 실제 실험 완료로 오인될 수 있다. 자동 실행 없는 초안과 연구별 미결 필드 점검을 제공한다. 원문·심의·실험 결과는 별도 증거로 요구한다. 등록 상태는 draft다. 양식이 채워져도 등록 시각, 승인, 데이터 사용권과 결과의 사실 여부가 검증되는 것은 아니다."], ["다시 열 조건과 현재 종료선", "ch6s4", "반복평가와 변경 기록", "다시 열 조건과 현재 종료선 새 정보 다시 열 항목 조치와 중단 기준 미사용 법인 연결 수, 공시 열람권, 기간·단위 이견 A01~A03 → B01 → C01 교차 집단은 격리한다. 검증 표본을 확보하지 못하면 탐색으로 범위를 낮춘다. 실제 모델 설정·응답 누락·문맥 복사·비용 B01~B03 → C01 → D02 별도 시범에서만 수정한다. 미사용 결과를 읽었다면 새 개정의 재확인에는 새 묶음을 쓴다. 연결 프로그램의 타사 연결, 표 누락, 기간 노출 A03 → D03 같은 후보 범위와 검색 지식을 재점검한다. 수작업을 숨긴 성능은 폐기한다. U가 비거나 모순 부족, 동점 정책에 따라 역전 C02 → C03 회수율 우위를 유보한다. 시간 절감 효과로 바꿔 주장하지 않는다. 판정 이의, 세션 데이터 소실, 심의·동의 요건 A02 → C03 → D04 기존 결과를 보존하고 이의와 수정본을 별도 잠금으로 관리한다. 유사 선행연구, 2027년 공고, 기존 자료집 공개 확인 D01 → D04 기여와 원고 범위를 다시 쓰고 중복·분량·양식·익명·AI 사용 고지를 재확인한다. 종료 기준 수정할 수 있는 설계 충돌이 남으면 해당 항목을 고친 뒤 관련 단계 전체를 다시 대조한다. 이번 판에서는 위 반례와 파일 간 연결을 점검했다. 다음 판단에 필요한 독립 공시, 모델 로그, 연구실 자원, 제출 공고는 아직 관측할 수 없다. 이 항목은 미결로 남긴다. 실측이나 새 반례가 생기면 변경 장부 에 출처·수정 전후·영향 범위·열람 시점·재시험 결과를 추가하고 해당 절의 평가부터 재개한다. 보완점이 완전히 소진되었다는 주장은 하지 않는다."]];
+const el=id=>document.getElementById(id), links=el("links"),hits=el("hits"),q=el("q"),btn=el("navbtn");
+q.addEventListener("input",()=>{let term=q.value.trim().toLowerCase();links.hidden=!!term;hits.replaceChildren();if(!term)return;let n=0;
+for(let [title,id,part,body] of rows){if(!body.toLowerCase().includes(term))continue;let a=document.createElement('a'),s=document.createElement('small');a.href='#'+id;s.textContent=part;a.append(s,title);hits.append(a);n++}
+if(!n)hits.textContent="일치하는 항목이 없습니다."});
+function toggle(open){document.body.classList.toggle("open",open);btn.setAttribute('aria-expanded',String(open))}
+btn.onclick=()=>toggle(!document.body.classList.contains("open"));
+document.querySelector('aside').onclick=e=>{if(e.target.closest('a'))toggle(false)};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')toggle(false)});
+el("print").onclick=()=>window.print();
+function active(){let all=Array.from(document.querySelectorAll("article")),cur=all.filter(a=>a.getBoundingClientRect().top<125).pop()||all[0];for(let a of document.querySelectorAll(".major"))a.classList.toggle("sel",a.hash==="#"+cur.id)}
+addEventListener("scroll",active,{passive:true});active();
+for(let button of document.querySelectorAll(".switch button"))button.onclick=()=>{let on=button.dataset.mode==="1";for(let b of document.querySelectorAll('.switch button'))b.setAttribute('aria-pressed',String(b===button));for(let id of ['sg','sm']){el(id).textContent=on?'O':'X';el(id).classList.toggle('wrong',on)}el('note').textContent=on?'W11　수치상 정답은 여전히 X다. 표시끼리 비교하면 세 칸 모두 일치해 오류가 드러나지 않는다.':'W00　수치상 정답은 X다. 뒤의 두 표시는 개별 표시와 어긋난다.'}
+</script></body></html>

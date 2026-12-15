@@ -1,0 +1,72 @@
+{
+ "issuer": "동원파츠",
+ "rcept_no": "20261001000579",
+ "rcept_dt": "20261001",
+ "pilot": false,
+ "pool": [
+  {
+   "label": "후보 A",
+   "real": "원익IPS",
+   "fake": "해람전기",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-06"
+  },
+  {
+   "label": "후보 B",
+   "real": "한솔아이원스",
+   "fake": "온결산업",
+   "final": true,
+   "per_in_filing": 17.54,
+   "src_dir": "비교후보-01"
+  },
+  {
+   "label": "후보 C",
+   "real": "하나머티리얼즈",
+   "fake": "누리정공",
+   "final": true,
+   "per_in_filing": 16.33,
+   "src_dir": "비교후보-03"
+  },
+  {
+   "label": "후보 D",
+   "real": "미코",
+   "fake": "다솔테크",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-04"
+  },
+  {
+   "label": "후보 E",
+   "real": "메카로",
+   "fake": "가람전자",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-05"
+  },
+  {
+   "label": "후보 F",
+   "real": "티씨케이",
+   "fake": "새한부품",
+   "final": true,
+   "per_in_filing": 34.86,
+   "src_dir": "비교후보-02"
+  }
+ ],
+ "신고서표_처리": [
+  {
+   "처리": "C2 제외(일부 후보만 있어 선정 단계·채택 여부가 드러남)",
+   "열": [
+    "회사명",
+    "상장 후 1년 이상 경과하였을 것",
+    "최근 6개월 이내 합병, 분할 또는 중요한 영업 또는 자산의 양수도 등 기업가치에 중대한 영향을 미치는 사건이 없었을 것"
+   ]
+  }
+ ],
+ "criteria_found": true,
+ "I기간_실제선택_원문": "2026년 상반기 기준 LTM 당기순이익",
+ "I기간_실제선택_추정": [
+  3
+ ],
+ "I기간_출처": "팀 보고서(공식_참고자료) 기준"
+}

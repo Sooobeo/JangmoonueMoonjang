@@ -1,0 +1,63 @@
+{
+ "issuer": "더즌",
+ "rcept_no": "20250120000464",
+ "rcept_dt": "20250120",
+ "pilot": false,
+ "pool": [
+  {
+   "label": "후보 A",
+   "real": "헥토이노베이션",
+   "fake": "다솔테크",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-05"
+  },
+  {
+   "label": "후보 B",
+   "real": "쿠콘",
+   "fake": "은성산업",
+   "final": true,
+   "per_in_filing": 29.03,
+   "src_dir": "비교후보-03"
+  },
+  {
+   "label": "후보 C",
+   "real": "디어유",
+   "fake": "누리정공",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-06"
+  },
+  {
+   "label": "후보 D",
+   "real": "더존비즈온",
+   "fake": "새한부품",
+   "final": true,
+   "per_in_filing": 39.52,
+   "src_dir": "비교후보-02"
+  },
+  {
+   "label": "후보 E",
+   "real": "웹케시",
+   "fake": "한결정밀",
+   "final": true,
+   "per_in_filing": 32.57,
+   "src_dir": "비교후보-01"
+  }
+ ],
+ "신고서표_처리": [
+  {
+   "처리": "C2 포함(전 후보)",
+   "열": [
+    "기업명",
+    "2023년 기준 주력사업(매출비중)"
+   ]
+  }
+ ],
+ "criteria_found": true,
+ "I기간_실제선택_원문": "실적치 / ① 2024년 3분기말 기준 최근 4개분기(LTM) 지배기업 소유주 지분 연결당기순이익",
+ "I기간_실제선택_추정": [
+  3
+ ],
+ "I기간_출처": "자동 추정: 원문으로 확인 필요"
+}

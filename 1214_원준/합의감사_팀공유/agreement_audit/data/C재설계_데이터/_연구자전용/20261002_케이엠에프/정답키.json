@@ -1,0 +1,63 @@
+{
+ "issuer": "케이엠에프",
+ "rcept_no": "20261002000390",
+ "rcept_dt": "20261002",
+ "pilot": false,
+ "pool": [
+  {
+   "label": "후보 A",
+   "real": "아미코젠",
+   "fake": "세원산업",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-06"
+  },
+  {
+   "label": "후보 B",
+   "real": "바이오에프디엔씨",
+   "fake": "은성산업",
+   "final": true,
+   "per_in_filing": 12.0,
+   "src_dir": "비교후보-02"
+  },
+  {
+   "label": "후보 C",
+   "real": "노바렉스",
+   "fake": "온결산업",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-04"
+  },
+  {
+   "label": "후보 D",
+   "real": "셀로맥스사이언스",
+   "fake": "보성하이텍",
+   "final": true,
+   "per_in_filing": 14.81,
+   "src_dir": "비교후보-03"
+  },
+  {
+   "label": "후보 E",
+   "real": "현대바이오랜드",
+   "fake": "대명테크",
+   "final": false,
+   "per_in_filing": null,
+   "src_dir": "비교후보-05"
+  },
+  {
+   "label": "후보 F",
+   "real": "아미노로직스",
+   "fake": "다솔테크",
+   "final": true,
+   "per_in_filing": 28.78,
+   "src_dir": "비교후보-01"
+  }
+ ],
+ "신고서표_처리": [],
+ "criteria_found": true,
+ "I기간_실제선택_원문": "2026년 반기 기준 LTM 당기순이익",
+ "I기간_실제선택_추정": [
+  3
+ ],
+ "I기간_출처": "팀 보고서(공식_참고자료) 기준"
+}
