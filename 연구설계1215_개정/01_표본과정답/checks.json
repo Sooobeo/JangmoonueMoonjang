@@ -1,0 +1,331 @@
+{
+  "actual": {
+    "queue": 15,
+    "name_exclusion_ceiling": 10,
+    "unassigned": 15,
+    "eligible_verified": 0,
+    "unopened_metadata_versions": {
+      "최초": 15,
+      "정정": 42,
+      "확정": 13
+    },
+    "dev_stage3_members": 7,
+    "prior_checks": 26,
+    "web_J4": 0,
+    "web_rows_compared": 282,
+    "masked_join": 136,
+    "negative_parentheses_rows": 6,
+    "blank_template_finished_counts": {
+      "1A": 0,
+      "1B": 0,
+      "2A": 0,
+      "2B": 0
+    },
+    "development_counts": {
+      "E2_control": 96,
+      "E2_pivot": 14,
+      "J4_control": 2,
+      "J4_pivot": 4,
+      "T3_pivot": 13,
+      "T4_control": 1,
+      "T4_pivot": 6
+    },
+    "dev_joint_wrong": [
+      7,
+      34
+    ],
+    "dev_controls": 7,
+    "dev_blind_unknown": 5
+  },
+  "synthetic_count": 46,
+  "synthetic": [
+    {
+      "test": "A01_connected",
+      "expected": [
+        3
+      ],
+      "observed": [
+        3
+      ],
+      "pass": true
+    },
+    {
+      "test": "A01_indirect",
+      "expected": "split_leak",
+      "observed": "split_leak",
+      "pass": true
+    },
+    {
+      "test": "A01_prior",
+      "expected": "prior_use",
+      "observed": "prior_use",
+      "pass": true
+    },
+    {
+      "test": "A01_empty",
+      "expected": "entities_pending",
+      "observed": "entities_pending",
+      "pass": true
+    },
+    {
+      "test": "A01_unknown",
+      "expected": "entities_pending",
+      "observed": "entities_pending",
+      "pass": true
+    },
+    {
+      "test": "A01_duplicate",
+      "expected": "duplicate_source",
+      "observed": "duplicate_source",
+      "pass": true
+    },
+    {
+      "test": "A01_arms",
+      "expected": "arm_leak",
+      "observed": "arm_leak",
+      "pass": true
+    },
+    {
+      "test": "A02_valid",
+      "expected": null,
+      "observed": null,
+      "pass": true
+    },
+    {
+      "test": "A02_answer_field",
+      "expected": "query_leak",
+      "observed": "query_leak",
+      "pass": true
+    },
+    {
+      "test": "A02_answer_text",
+      "expected": "query_changed",
+      "observed": "query_changed",
+      "pass": true
+    },
+    {
+      "test": "A02_candidate",
+      "expected": "entity_or_version",
+      "observed": "entity_or_version",
+      "pass": true
+    },
+    {
+      "test": "A02_period",
+      "expected": "entity_or_version",
+      "observed": "entity_or_version",
+      "pass": true
+    },
+    {
+      "test": "A02_receipt",
+      "expected": "entity_or_version",
+      "observed": "entity_or_version",
+      "pass": true
+    },
+    {
+      "test": "A02_allowed_at_cutoff",
+      "expected": "post_event",
+      "observed": "post_event",
+      "pass": true
+    },
+    {
+      "test": "A02_anchors",
+      "expected": "evidence",
+      "observed": "evidence",
+      "pass": true
+    },
+    {
+      "test": "A02_boundary",
+      "expected": [
+        "X",
+        "O",
+        "?"
+      ],
+      "observed": [
+        "X",
+        "O",
+        "?"
+      ],
+      "pass": true
+    },
+    {
+      "test": "A02_sign",
+      "expected": "-1050",
+      "observed": "-1050",
+      "pass": true
+    },
+    {
+      "test": "A03_candidate",
+      "expected": "pivot",
+      "observed": "pivot",
+      "pass": true
+    },
+    {
+      "test": "A03_missing",
+      "expected": "review_count",
+      "observed": "review_count",
+      "pass": true
+    },
+    {
+      "test": "A03_pending",
+      "expected": "needs_source_review",
+      "observed": "needs_source_review",
+      "pass": true
+    },
+    {
+      "test": "A03_conflict",
+      "expected": "hold",
+      "observed": "hold",
+      "pass": true
+    },
+    {
+      "test": "A03_note",
+      "expected": "control",
+      "observed": "control",
+      "pass": true
+    },
+    {
+      "test": "A03_mismatch",
+      "expected": "natural_review",
+      "observed": "natural_review",
+      "pass": true
+    },
+    {
+      "test": "A03_partial",
+      "expected": "hold",
+      "observed": "hold",
+      "pass": true
+    },
+    {
+      "test": "A03_inverse",
+      "expected": "polarity_review",
+      "observed": "polarity_review",
+      "pass": true
+    },
+    {
+      "test": "A03_gate_pending",
+      "expected": "hold",
+      "observed": "hold",
+      "pass": true
+    },
+    {
+      "test": "A03_both_wrong",
+      "expected": "fixture_recalculation",
+      "observed": "fixture_recalculation",
+      "pass": true
+    },
+    {
+      "test": "A03_person",
+      "expected": "review_coverage",
+      "observed": "review_coverage",
+      "pass": true
+    },
+    {
+      "test": "A03_receipt",
+      "expected": "review_key",
+      "observed": "review_key",
+      "pass": true
+    },
+    {
+      "test": "A03_sealed",
+      "expected": "changed",
+      "observed": "changed",
+      "pass": true
+    },
+    {
+      "test": "A03_opened",
+      "expected": "early_unmask",
+      "observed": "early_unmask",
+      "pass": true
+    },
+    {
+      "test": "A03_masked_ok",
+      "expected": "exposed",
+      "observed": "exposed",
+      "pass": true
+    },
+    {
+      "test": "A03_finished",
+      "expected": "timezone",
+      "observed": "timezone",
+      "pass": true
+    },
+    {
+      "test": "A03_field_G",
+      "expected": "early_label",
+      "observed": "early_label",
+      "pass": true
+    },
+    {
+      "test": "A03_field_raw_ref",
+      "expected": "wrong_anchor",
+      "observed": "wrong_anchor",
+      "pass": true
+    },
+    {
+      "test": "A03_field_value",
+      "expected": "disagreement",
+      "observed": "disagreement",
+      "pass": true
+    },
+    {
+      "test": "A03_field_M",
+      "expected": "pending",
+      "observed": "pending",
+      "pass": true
+    },
+    {
+      "test": "A03_release",
+      "expected": null,
+      "observed": null,
+      "pass": true
+    },
+    {
+      "test": "A03_version_key",
+      "expected": "token_mapping",
+      "observed": "token_mapping",
+      "pass": true
+    },
+    {
+      "test": "A03_surrogate",
+      "expected": "surrogate",
+      "observed": "surrogate",
+      "pass": true
+    },
+    {
+      "test": "A03_shifted",
+      "expected": "list_lock",
+      "observed": "list_lock",
+      "pass": true
+    },
+    {
+      "test": "A03_cross_role",
+      "expected": "role_overlap",
+      "observed": "role_overlap",
+      "pass": true
+    },
+    {
+      "test": "A03_human_score",
+      "expected": "human_leak",
+      "observed": "human_leak",
+      "pass": true
+    },
+    {
+      "test": "A03_linkable",
+      "expected": "reused_token",
+      "observed": "reused_token",
+      "pass": true
+    },
+    {
+      "test": "A03_visible_order",
+      "expected": "session_payload",
+      "observed": "session_payload",
+      "pass": true
+    },
+    {
+      "test": "A03_visible_text",
+      "expected": "session_payload",
+      "observed": "session_payload",
+      "pass": true
+    }
+  ]
+}

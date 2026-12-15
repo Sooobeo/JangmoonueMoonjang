@@ -9,6 +9,12 @@
 Thumbs.db
 Desktop.ini
 
+# Python bytecode and test/lint caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
 # Local datasets
 /extra dataset/
 /합의감사_팀공유/agreement_audit/data/

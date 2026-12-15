@@ -1,0 +1,33 @@
+{
+  "raw": 176,
+  "ledger_match": 176,
+  "four_slot_cases": 1250,
+  "synthetic_cases": 8,
+  "descriptive": {
+    "scope": "개발전체",
+    "issues": 3,
+    "items": 37,
+    "n00": 3,
+    "n01": 27,
+    "n10": 0,
+    "n11": 7,
+    "n?": 0,
+    "complete": 37,
+    "empty_complete_issues": 0,
+    "complete_pp": 67.418546,
+    "weighted_L": 67.418546,
+    "weighted_H": 67.418546,
+    "pooled_L": 72.972973,
+    "pooled_H": 72.972973
+  },
+  "calibration_cases": 48,
+  "wilson": {
+    "audited": 576,
+    "n": 2000,
+    "max_false": 80,
+    "min_correct": 1636,
+    "false_100_upper_pct": 6.044411
+  },
+  "development_interval": "산출 보류",
+  "confirmatory": false
+}

@@ -1,0 +1,31 @@
+﻿case,expected,observed,n
+개발 전사 기준선 재구성,pass,pass,136
+필드 변경 receipt,receipt,receipt,136
+필드 변경 file_sha,file_sha,file_sha,136
+필드 변경 candidate,candidate,candidate,136
+필드 변경 criterion,criterion,criterion,136
+필드 변경 scope,scope,scope,136
+필드 변경 period,period,period,136
+필드 변경 unit,unit,unit,136
+필드 변경 stage,stage,stage,136
+필드 변경 numbers,numbers,numbers,136
+필드 변경 evidence,evidence,evidence,136
+필드 변경 y,y,y,136
+필드 변경 rank,rank,rank,136
+필드 변경 forbidden,leak,leak,136
+동일 PER 타사 근거 교체,evidence,evidence,1
+서로 다른 허용안의 조각 혼합,evidence,evidence,1
+온전한 두 번째 허용안,pass,pass,1
+허용안 차단 다른 기간,blocked,blocked,1
+허용안 차단 필수 역할 누락,blocked,blocked,1
+허용안 차단 다른 판본,blocked,blocked,1
+허용안 차단 다른 값,blocked,blocked,1
+허용안 차단 같은 좌표 중복,blocked,blocked,1
+정답 없는 질의에 추측,unsupported,unsupported,1
+정답 없는 질의에 보류,absent_correct,absent_correct,1
+통신누락을 부재 정답으로 인정하지 않음,missing,missing,1
+기간 각주 누락,evidence,evidence,1
+가림 뒤에 추가된 정답표,format,format,1
+누락 행 분모 유지,missing,missing,1
+duplicate,blocked,blocked,1
+foreign,blocked,blocked,1

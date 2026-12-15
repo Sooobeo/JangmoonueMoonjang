@@ -1,0 +1,190 @@
+{
+  "fixture_join_sha256": "5eb454dd1abff419da0e39187a0ec861099e99196ccea0b7d6825dd281d81d69",
+  "synthetic_rank": {
+    "10_last": {
+      "n": 20,
+      "k": 2,
+      "confirmed": 3,
+      "added": "1/4",
+      "displaced": "3/4",
+      "gain": "-1/2",
+      "delta_pp": -16.66667,
+      "low_pp": -16.66667,
+      "high_pp": -10.0,
+      "unidentified_masses": [
+        "1",
+        "1"
+      ],
+      "flags": []
+    },
+    "10_first": {
+      "n": 20,
+      "k": 2,
+      "confirmed": 3,
+      "added": "1",
+      "displaced": "1/2",
+      "gain": "1/2",
+      "delta_pp": 16.66667,
+      "low_pp": 12.5,
+      "high_pp": 25.0,
+      "unidentified_masses": [
+        "1",
+        "1/2"
+      ],
+      "flags": []
+    },
+    "20_last": {
+      "n": 20,
+      "k": 4,
+      "confirmed": 3,
+      "added": "0",
+      "displaced": "1/2",
+      "gain": "-1/2",
+      "delta_pp": -16.66667,
+      "low_pp": -16.66667,
+      "high_pp": -10.0,
+      "unidentified_masses": [
+        "1",
+        "1"
+      ],
+      "flags": []
+    },
+    "20_first": {
+      "n": 20,
+      "k": 4,
+      "confirmed": 3,
+      "added": "1",
+      "displaced": "1/2",
+      "gain": "1/2",
+      "delta_pp": 16.66667,
+      "low_pp": 10.0,
+      "high_pp": 16.66667,
+      "unidentified_masses": [
+        "1",
+        "1"
+      ],
+      "flags": []
+    }
+  },
+  "tie_checks": 4008,
+  "zero": {
+    "n": 0,
+    "k": 0,
+    "confirmed": 0,
+    "added": "0",
+    "displaced": "0",
+    "gain": "0",
+    "delta_pp": null,
+    "low_pp": null,
+    "high_pp": null,
+    "unidentified_masses": [
+      "0",
+      "0"
+    ],
+    "flags": [
+      "empty",
+      "no_conflict",
+      "exhaustive",
+      "no_match",
+      "unscored"
+    ]
+  },
+  "synthetic_human": {
+    "2": {
+      "lists": 2,
+      "blocks": 2,
+      "hit": [
+        "1",
+        "1",
+        "1/2"
+      ],
+      "false": [
+        "0",
+        "0",
+        "1"
+      ]
+    },
+    "5": {
+      "lists": 2,
+      "blocks": 5,
+      "hit": [
+        "1",
+        "1",
+        "1/16"
+      ],
+      "false": [
+        "0",
+        "0",
+        "1"
+      ]
+    },
+    "6": {
+      "lists": 2,
+      "blocks": 6,
+      "hit": [
+        "1",
+        "1",
+        "1/32"
+      ],
+      "false": [
+        "0",
+        "0",
+        "1"
+      ]
+    },
+    "14": {
+      "lists": 2,
+      "blocks": 14,
+      "hit": [
+        "1",
+        "1",
+        "1/10001"
+      ],
+      "false": [
+        "0",
+        "0",
+        "1"
+      ]
+    }
+  },
+  "lost_example": {
+    "lists": 2,
+    "blocks": 3,
+    "hit": [
+      "0",
+      "2",
+      null
+    ],
+    "false": [
+      "0",
+      "7/2",
+      null
+    ]
+  },
+  "stopped_as_expected": [
+    "double coding",
+    "reject:study",
+    "reject:trial_id",
+    "reject:target",
+    "reject:verdict",
+    "reject:receipt",
+    "reject:evidence_valid",
+    "missing slot",
+    "duplicate slot",
+    "score duplicate",
+    "partial vector",
+    "participant reused",
+    "pair missing",
+    "lost as zero",
+    "overcount",
+    "unregistered item",
+    "string classified as true",
+    "same size different list",
+    "different rank lock"
+  ],
+  "fixture_sha256": {
+    "toy_gold.csv": "3f04e439391f603842815cf49af64a182422e0c6cc6beb6d7d56556ae311e387",
+    "toy_path.csv": "7808f4be337fe621852d08a9be0b9e6a1ea2f4735969d9b2268217038a48add3",
+    "rank_path.py": "8b8401b159d635e9f0e1b42df940224c1772751fb9e7e5b24ffc498e20c36536"
+  }
+}
